@@ -13,12 +13,13 @@
 
 ml.xml    ML/search/data roles from Ashby/Greenhouse/Lever boards (companies.txt),
           Apple, HN "Who is hiring?" and nlppeople. Only Bay Area, US/global remote and
-          Greater China jobs; title is prefixed [Bay] / [Remote] / [China], and
-          each day's items are ordered Bay > Remote > China.
+          Greater China jobs (onsite US outside the Bay is dropped); title is prefixed
+          [Bay] / [Remote] / [China] and a role category, ordered by region then role.
 crypto.xml engineering/data/research roles from crypto ATS boards (companies.txt),
           cryptocurrencyjobs.co, jobsincrypto.net and the hashtagweb3 sheet (deduped).
-          Remote (US/global) first, then Bay Area; nothing else.
-quant.xml every job from kadoa-org/quant-jobs (89 quant firms), prefixed [roleCategory].
+          Remote (US/global) > Bay > other US > China.
+quant.xml jobs from kadoa-org/quant-jobs (89 quant firms) in the US, remote or China,
+          prefixed [Remote|US|China] [roleCategory].
 
 state.json remembers every job already seen, so a job appears in the feed once,
 dated by its posting date (or the day found, if undated), for FEED_DAYS (10) days.
@@ -98,33 +99,59 @@ NON_US = re.compile(
     r"france|paris|india|ireland|dublin|netherlands|amsterdam|spain|poland|brazil|latam|"
     r"mexico|israel|switzerland|zurich|asia|apac|singapore|japan|tokyo|korea|seoul|"
     r"taiwan|taipei|australia|sydney|melbourne|new zealand|auckland|"
-    r"china|shanghai|beijing|shenzhen|hong kong|macau|aisa|dubai|uae",
+    r"china|shanghai|beijing|shenzhen|hong kong|macau|aisa|dubai|uae|tel aviv|"
+    r"uruguay|montevideo|argentina|colombia|vietnam|ho chi minh|hanoi|philippines|manila|"
+    r"malaysia|armenia|yerevan|bulgaria|sofia|hungary|budapest|romania|portugal|lisbon",
     re.I,
 )
 
 
-def region(where, remote=False):
-    """Bay > Remote (US/global) > China; None = drop."""
+# Onsite US locations (Bay Area is matched separately by BAY).
+US_ONSITE = re.compile(
+    r"united states|\busa\b|\bu\.s\.|\bus\b|new york|\bnyc\b|chicago|boston|seattle|bellevue|"
+    r"austin|dallas|houston|miami|los angeles|san diego|santa monica|irvine|newport beach|"
+    r"philadelphia|bala cynwyd|radnor|baltimore|owings mills|washington|greenwich|stamford|"
+    r"norwalk|westport|white plains|jersey city|princeton|florham park|east setauket|"
+    r"west palm beach|jupiter|wilmington|denver|boulder|colorado springs|atlanta|wayzata|"
+    r"pittsburgh|portland|salt lake|phoenix|raleigh|minneapolis|detroit|nashville|"
+    r"massachusetts|new jersey|connecticut|california|texas|florida|illinois|"
+    r",\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|"
+    r"MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b",
+    re.I,
+)
+
+
+def places(where, remote=False):
+    """Which allowed location kinds a job matches: Bay, US (onsite, incl. Bay), Remote, China.
+
+    Remote = remote job open to the US (or global); a China-only remote job counts as China.
+    """
+    found = set()
     if BAY.search(where):
-        return "Bay"
-    if (remote or re.search(r"remote", where, re.I)) and (
-        US.search(where) or not NON_US.search(where)
-    ):
-        return "Remote"
+        found |= {"Bay", "US"}
+    if US_ONSITE.search(where):
+        found.add("US")
     if CHINA.search(where):
-        return "China"
-    return None
-
-
-def crypto_region(where, remote=False):
-    """Remote (US/global) > Bay; None = drop."""
+        found.add("China")
     if (remote or re.search(r"remote", where, re.I)) and (
         US.search(where) or not NON_US.search(where)
     ):
-        return "Remote"
-    if BAY.search(where):
-        return "Bay"
-    return None
+        found.add("Remote")
+    return found
+
+
+def place_picker(order):
+    """Tag by the first kind in `order` the job matches; kinds not listed are dropped."""
+    def pick(where, remote=False):
+        found = places(where, remote)
+        return next((kind for kind in order if kind in found), None)
+    return pick
+
+
+# Allowed locations: US, remote (US/China), China. ML is stricter: onsite only in the Bay Area.
+region = place_picker(["Bay", "Remote", "China"])  # ml
+crypto_region = place_picker(["Remote", "Bay", "US", "China"])
+quant_region = place_picker(["Remote", "US", "China"])
 
 
 # Role category by preference: Search/Rec/Ads > ML/NLP > LLM (applied) > Data/SWE > Infra
@@ -159,7 +186,7 @@ def category(title):
 # Order of tags within a day, per feed.
 RANK = {
     "ml": {"[Bay]": 0, "[Remote]": 1, "[China]": 2},
-    "crypto": {"[Remote]": 0, "[Bay]": 1},
+    "crypto": {"[Remote]": 0, "[Bay]": 1, "[US]": 2, "[China]": 3},
 }
 
 
@@ -409,7 +436,9 @@ def collect_quant():
     items, alive = {}, set()
     for job in kadoa_quant():
         alive.add(job["guid"])
-        items[job["guid"]] = item_from(job, job["tag"])
+        where = quant_region(job["where"], job["remote"])
+        if where:
+            items[job["guid"]] = item_from(job, f"{where}] [{job['tag']}")
     return items, alive
 
 
@@ -488,8 +517,9 @@ def main():
     ):
         sub = state.setdefault(name, {})
         for guid in [g for g, it in sub.items()
-                     if name == "ml" and LEADERSHIP.search(it["title"].split("] ", 1)[-1])]:
-            del sub[guid]  # purge roles stored before the leadership filter existed
+                     if name == "ml" and LEADERSHIP.search(it["title"].split("] ", 1)[-1])
+                     or name == "quant" and not it["title"].startswith(("[Remote]", "[US]", "[China]"))]:
+            del sub[guid]  # purge items stored before the leadership / location filters existed
         try:
             items, alive, failed = collect(sub)
         except Exception as error:
