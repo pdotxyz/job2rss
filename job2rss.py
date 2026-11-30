@@ -20,8 +20,8 @@ crypto.xml engineering/data/research roles from crypto ATS boards (companies.txt
           Remote (US/global) first, then Bay Area; nothing else.
 quant.xml every job from kadoa-org/quant-jobs (89 quant firms), prefixed [roleCategory].
 
-state.json remembers when each job was first seen, so a job appears in the feed
-once (dated the day it was found) and stays for FEED_DAYS (10) days.
+state.json remembers every job already seen, so a job appears in the feed once,
+dated by its posting date (or the day found, if undated), for FEED_DAYS (10) days.
 """
 
 import csv
@@ -49,7 +49,8 @@ ROLE = re.compile(
     r"machine learning|\bml\b|\bmle\b|\bai\b|artificial intelligence|\bnlp\b|\bllm|"
     r"deep learning|applied (ai|scien)|research (engineer|scientist)|data scien|"
     r"\bsearch|ranking|relevance|retrieval|recommend|recsys|personali[sz]|"
-    r"query understanding|mlops|inference|model serving|data engineer|data platform|"
+    r"query understanding|\bads\b|advertis|monetiz|discovery|\bfeeds?\b|homefeed|auction|bidding|"
+    r"mlops|inference|model serving|data engineer|data platform|"
     r"data infra|ml infra|ai infra|analytics engineer|statistic|fraud|risk model",
     re.I,
 )
@@ -64,7 +65,8 @@ NOT_ROLE = re.compile(
     r"recruit|marketing|solutions? (engineer|architect|consultant)|customer|support|"
     r"legal|counsel|finance|accountant|go.to.market|\bgtm\b|partner(ship)? manager|"
     r"designer|product manager|program manager|executive assistant|writer|policy|"
-    r"early career|tutor|temporary|revenue|operations|partnerships|product management|"
+    r"front.?end|android|\bios\b|mobile|\bux\b|\bui\b|user experience|ads? experience|"
+    r"coordinator|ad ops|client|ads solutions|early career|tutor|temporary|revenue|operations|partnerships|product management|"
     r"business|regional director|strategist|evangelist|advocate|enablement|transformation|architect|"
     r"(outcomes|success|operations|business|community|deployment) (manager|lead)",
     re.I,
@@ -125,22 +127,27 @@ def crypto_region(where, remote=False):
     return None
 
 
-# Role category by preference: ML/NLP > LLM > Data/SWE > Infra. Checked in list order;
-# anything unmatched (plain SWE) falls back to Data/SWE.
+# Role category by preference: Search/Rec/Ads > ML/NLP > LLM (applied) > Data/SWE > Infra
+# > Research (pre/post-training, RL, researcher roles: kept, but shown last).
+# Checked in list order; anything unmatched (plain SWE) falls back to Data/SWE.
 CATEGORIES = [
+    ("Search/Rec/Ads", re.compile(
+        r"\bsearch|ranking|relevance|retrieval|recommend|recsys|personali[sz]|query understanding|"
+        r"\bads\b|advertis|monetiz|discovery|\bfeeds?\b|homefeed|auction|bidding|matching", re.I)),
+    ("Research", re.compile(
+        r"post.?training|pre.?training|fine.?tun|\brl\b|reinforcement|foundation model|"
+        r"researcher|research (engineer|scientist)|evals?\b|"
+        r"alignment|interpretability", re.I)),
     ("ML", re.compile(
-        r"machine learning|\bml\b|\bmle\b|\bnlp\b|natural language|\bsearch|ranking|relevance|"
-        r"retrieval|recommend|recsys|personali[sz]|query understanding|applied scien|"
-        r"research scientist|data scien|statistic|fraud|deep learning|computer vision", re.I)),
-    ("LLM", re.compile(
-        r"\bllm|\bai\b|genai|generative|agent|post.training|pre.training|fine.?tun|\brl\b|"
-        r"reinforcement|foundation model|research engineer|evals?\b", re.I)),
+        r"machine learning|\bml\b|\bmle\b|\bnlp\b|natural language|applied scien|"
+        r"data scien|statistic|fraud|deep learning|computer vision", re.I)),
+    ("LLM", re.compile(r"\bllm|\bai\b|genai|generative|agent", re.I)),
     ("Data/SWE", re.compile(r"data (engineer|platform|infra)|analytics engineer|\betl\b|pipeline", re.I)),
     ("Infra", re.compile(
         r"infra|inference|serving|mlops|\bgpu|distributed|\bsre\b|devops|reliability|"
         r"security|network|kernel|compiler|cloud|platform", re.I)),
 ]
-CAT_RANK = {"ML": 0, "LLM": 1, "Data/SWE": 2, "Infra": 3}
+CAT_RANK = {"Search/Rec/Ads": 0, "ML": 1, "LLM": 2, "Data/SWE": 3, "Infra": 4, "Research": 5}
 
 
 def category(title):
@@ -410,8 +417,10 @@ def merge(state, items, alive, today, first_run, prune=True):
     """Add new jobs to state, drop vanished old ones (skipped if a source failed)."""
     for guid, item in items.items():
         if guid not in state:
-            # First run: date by posting date so the backlog does not flood the feed.
-            item["first_seen"] = (item["posted"] or "1970-01-01") if first_run else today
+            # Date by posting date, so the backlog of a first run or a newly added
+            # company does not flood the feed; only undated jobs count as today.
+            posted = item["posted"][:10] or ("1970-01-01" if first_run else today)
+            item["first_seen"] = min(posted, today)
             state[guid] = item
     if not prune:
         return
@@ -442,15 +451,23 @@ def write_feed(name, title, state, today):
     feed.title(title)
     feed.link(href="https://github.com/")
     feed.description(title)
+    # Readers sort by pubDate only, so give each item of a day its own time:
+    # 23:59 for the top-ranked item, one minute earlier for each next one.
+    dates, nth = [], {}
     for guid, it in recent:
+        day = it["first_seen"][:10]
+        nth[day] = nth.get(day, -1) + 1
+        dates.append(datetime.fromisoformat(day).replace(tzinfo=timezone.utc)
+                     + timedelta(minutes=24 * 60 - 1 - min(nth[day], 24 * 60 - 1)))
+    for (guid, it), date in zip(recent, dates):
         e = feed.add_entry(order="append")
         e.id(guid)
         e.link(href=it["link"])
         e.title(shown(it))
         e.description(it["desc"])
-        e.pubDate(datetime.fromisoformat(it["first_seen"][:10]).replace(tzinfo=timezone.utc))
+        e.pubDate(date)
     if recent:
-        feed.lastBuildDate(datetime.fromisoformat(recent[0][1]["first_seen"][:10]).replace(tzinfo=timezone.utc))
+        feed.lastBuildDate(dates[0])
     feed.rss_file(f"docs/{name}.xml", pretty=True)
     return len(recent)
 
