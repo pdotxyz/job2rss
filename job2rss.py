@@ -53,6 +53,12 @@ ROLE = re.compile(
     r"data infra|ml infra|ai infra|analytics engineer|statistic|fraud|risk model",
     re.I,
 )
+# Leadership roles, dropped from the ml feed only (IC titles like Staff / Principal / Lead X Engineer stay).
+LEADERSHIP = re.compile(
+    r"manager|management|director|head of|\bhead\b|\bvp\b|vice president|president|chief|"
+    r"officer|\bcto\b|\bceo\b|team lead|managing",
+    re.I,
+)
 NOT_ROLE = re.compile(
     r"intern\b|internship|new grad|university grad|junior|\bsales|account (exec|manager)|"
     r"recruit|marketing|solutions? (engineer|architect|consultant)|customer|support|"
@@ -117,6 +123,30 @@ def crypto_region(where, remote=False):
     if BAY.search(where):
         return "Bay"
     return None
+
+
+# Role category by preference: ML/NLP > LLM > Data/SWE > Infra. Checked in list order;
+# anything unmatched (plain SWE) falls back to Data/SWE.
+CATEGORIES = [
+    ("ML", re.compile(
+        r"machine learning|\bml\b|\bmle\b|\bnlp\b|natural language|\bsearch|ranking|relevance|"
+        r"retrieval|recommend|recsys|personali[sz]|query understanding|applied scien|"
+        r"research scientist|data scien|statistic|fraud|deep learning|computer vision", re.I)),
+    ("LLM", re.compile(
+        r"\bllm|\bai\b|genai|generative|agent|post.training|pre.training|fine.?tun|\brl\b|"
+        r"reinforcement|foundation model|research engineer|evals?\b", re.I)),
+    ("Data/SWE", re.compile(r"data (engineer|platform|infra)|analytics engineer|\betl\b|pipeline", re.I)),
+    ("Infra", re.compile(
+        r"infra|inference|serving|mlops|\bgpu|distributed|\bsre\b|devops|reliability|"
+        r"security|network|kernel|compiler|cloud|platform", re.I)),
+]
+CAT_RANK = {"ML": 0, "LLM": 1, "Data/SWE": 2, "Infra": 3}
+
+
+def category(title):
+    """title is the stored item title '[Region] Company — Role (where)'; classify the role part."""
+    role = re.sub(r"\s*\([^()]*\)$", "", title.split(" — ", 1)[-1])
+    return next((name for name, rx in CATEGORIES if rx.search(role)), "Data/SWE")
 
 
 # Order of tags within a day, per feed.
@@ -334,6 +364,8 @@ def collect(feed, seen, sources, role, where_tag):
                 alive.add(job["guid"])
                 if "title" not in job or NOT_ROLE.search(job["title"]):
                     continue
+                if feed == "ml" and LEADERSHIP.search(job["title"]):
+                    continue
                 if check_role and not role.search(job["title"]):
                     continue
                 tag = where_tag(job["where"], job["remote"])
@@ -390,12 +422,22 @@ def merge(state, items, alive, today, first_run, prune=True):
 
 def write_feed(name, title, state, today):
     cutoff = (datetime.fromisoformat(today) - timedelta(days=FEED_DAYS)).date().isoformat()
-    rank = RANK.get(name, {})
-    recent = sorted(
-        ((g, it) for g, it in state.items() if it["first_seen"] >= cutoff),
-        key=lambda x: (rank.get(x[1]["title"].split(" ")[0], 9), x[1]["title"], x[0]),
-    )
-    recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then tag rank
+    rank = RANK.get(name)
+
+    def shown(it):
+        """ml/crypto: '[Bay] [ML] Company — Role'; quant unchanged."""
+        if not rank:
+            return it["title"]
+        region, rest = it["title"].split(" ", 1)
+        return f"{region} [{category(it['title'])}] {rest}"
+
+    def order(x):
+        if not rank:
+            return (0, 0, x[1]["title"], x[0])
+        return (rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
+
+    recent = sorted(((g, it) for g, it in state.items() if it["first_seen"] >= cutoff), key=order)
+    recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then region, then role
     feed = FeedGenerator()
     feed.title(title)
     feed.link(href="https://github.com/")
@@ -404,7 +446,7 @@ def write_feed(name, title, state, today):
         e = feed.add_entry(order="append")
         e.id(guid)
         e.link(href=it["link"])
-        e.title(it["title"])
+        e.title(shown(it))
         e.description(it["desc"])
         e.pubDate(datetime.fromisoformat(it["first_seen"][:10]).replace(tzinfo=timezone.utc))
     if recent:
@@ -428,6 +470,9 @@ def main():
         ("quant", "Quant firm jobs", lambda s: (*collect_quant(), [])),
     ):
         sub = state.setdefault(name, {})
+        for guid in [g for g, it in sub.items()
+                     if name == "ml" and LEADERSHIP.search(it["title"].split("] ", 1)[-1])]:
+            del sub[guid]  # purge roles stored before the leadership filter existed
         try:
             items, alive, failed = collect(sub)
         except Exception as error:
