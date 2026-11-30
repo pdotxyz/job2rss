@@ -9,7 +9,7 @@
 
 """job2rss: daily job feeds.
 
-    uv run job2rss.py   # writes docs/{ml,crypto,quant}.xml, updates state.json
+    uv run job2rss.py   # writes docs/{ml,crypto,quant,remote}.xml, updates state.json
 
 ml.xml    ML/search/data roles from Ashby/Greenhouse/Lever boards (companies.txt),
           Apple, HN "Who is hiring?" and nlppeople. Only Bay Area, US/global remote and
@@ -20,6 +20,9 @@ crypto.xml engineering/data/research roles from crypto ATS boards (companies.txt
           Remote (US/global) > Bay > other US > China.
 quant.xml jobs from kadoa-org/quant-jobs (89 quant firms) in the US, remote or China,
           prefixed [Remote|US|China] [roleCategory].
+remote.xml every job from the job channels listed in greatghoul/remote-working (Telegram,
+          V2EX, eleduck, remote boards) that is remote in the US, China or worldwide;
+          no role filter. Prefixed [US] / [CN] / [Global] (or combinations).
 
 state.json remembers every job already seen, so a job appears in the feed once,
 dated by its posting date (or the day found, if undated), for FEED_DAYS (10) days.
@@ -358,6 +361,166 @@ def kadoa_quant():
         )
 
 
+# --- remote.xml: job channels listed in greatghoul/remote-working, location filter only ---
+
+
+def strip_html(s):
+    s = re.sub(r"<[^>]+>", " ", re.sub(r"<br\s*/?>", "\n", s))
+    return re.sub(r"[ \t\r\f\v]+", " ", html.unescape(s)).strip()
+
+
+def remote_job(source, url, title, text, date=""):
+    title = re.sub(r"\s+", " ", title).strip()
+    return dict(guid=url, title=title[:120], company="", where="", remote=True,
+                date=date, extra=f"{source} · {text[:600]}", text=f"{title} {text}", source=source)
+
+
+def telegram(channel, days=10):
+    """Public channel preview pages, paged back until older than `days`."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+    before = ""
+    for _ in range(10):
+        page = get(f"https://t.me/s/{channel}" + (f"?before={before}" if before else "")).text
+        posts = re.findall(r'data-post="[^/]+/(\d+)".*?(?:tgme_widget_message_text[^>]*>(.*?)</div>)'
+                           r'.*?<time datetime="([^"]+)"', page, re.S)
+        if not posts:
+            return
+        for pid, body, when in posts:
+            text = strip_html(body)
+            yield remote_job(f"tg:{channel}", f"https://t.me/{channel}/{pid}", text.split("\n")[0], text, when[:10])
+        if min(p[2] for p in posts)[:10] < cutoff:
+            return
+        before = min(int(p[0]) for p in posts)
+
+
+def v2ex(feed):
+    root = get(f"https://www.v2ex.com/feed/{feed}.xml").text
+    for e in re.findall(r"<entry>(.*?)</entry>", root, re.S):
+        content = re.search(r"<content[^>]*>(.*?)</content>", e, re.S)
+        yield remote_job(f"v2ex:{feed}", re.search(r'<link[^>]*href="([^"#]+)', e).group(1),
+                         strip_html(re.search(r"<title[^>]*>(.*?)</title>", e, re.S).group(1)),
+                         strip_html(strip_html(content.group(1))) if content else "",
+                         re.search(r"<published>(.*?)</published>", e).group(1)[:10])
+
+
+def eleduck(pages=4):
+    for page in range(1, pages + 1):
+        for p in get("https://svc.eleduck.com/api/v1/posts", params={"category": 5, "page": page}).json()["posts"]:
+            tags = " ".join(t["name"] for t in p.get("tags", []))
+            yield remote_job("eleduck", f"https://eleduck.com/posts/{p['id']}", p["title"],
+                             f"{tags} | {p.get('summary') or ''}", p["published_at"][:10])
+
+
+# Boards without an API: each job is a card around a link matching the pattern.
+CARD_SITES = [  # (source, list page, base for relative links, job link pattern)
+    ("remotecn", "https://remotecn.com/", "https://remotecn.com", r"/jobs/\d+"),
+    ("yuanchengdao", "https://yuanchengdao.com/", "https://yuanchengdao.com", r"/job/[a-z0-9-]+"),
+    ("remotejobscn", "https://remotejobscn.com/", "https://remotejobscn.com", r"/jobs/[0-9a-f-]{36}"),
+    ("wujiework", "https://www.wujiework.com/", "https://www.wujiework.com", r"/jobs/[A-Za-z0-9-]+/"),
+    ("libnomad", "https://libnomad.com/", "https://libnomad.com", r"/job/detail/\d+/"),
+    ("yuancheng.work", "http://yuancheng.work/", "", r"https://yuancheng\.work/\d+\.html"),
+    ("learnku", "https://learnku.com/laravel/c/php-jobs", "", r"https://learnku\.com/laravel/t/\d+"),
+    ("freshremoteroles", "https://freshremoteroles.com/", "https://freshremoteroles.com", r"/jobs/[a-z0-9-]+"),
+    ("heyrole", "https://heyrole.ai/", "https://heyrole.ai", r"/job/[0-9a-f-]{36}"),
+    ("findremote", "https://findremote.online/", "https://findremote.online", r"/\?job=[0-9a-f-]{36}"),
+    ("job.careers", "https://job.careers/", "https://job.careers", r"/job/[0-9a-f]{32}/"),
+    ("cookllm", "https://cookllm.com/jobs/board", "",
+     r"https?://[a-z0-9.-]+/[^\"]*(?:job|careers|position|application)[^\"]*"),
+]
+BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                            "(KHTML, like Gecko) Chrome/130 Safari/537.36"}
+
+
+def cards(source, url, base, pattern):
+    r = requests.get(url, timeout=30, headers=BROWSER_UA)  # some boards reject the short UA
+    r.raise_for_status()
+    page = r.text
+    hits = [(m.start(), m.group(1)) for m in re.finditer(r'<a\b[^>]*?href="(' + pattern + r')"', page)]
+    best = {}
+    for i, (pos, link) in enumerate(hits):
+        if i + 1 < len(hits) and hits[i + 1][1] == link:
+            continue  # card links to the same job again: take the text up to its last link
+        j = i
+        while j > 0 and hits[j - 1][1] == link:
+            j -= 1
+        end = hits[i + 1][0] if i + 1 < len(hits) else pos + 3000
+        text = strip_html(page[hits[j][0]:min(end, hits[j][0] + 4000)])[:1200]
+        if len(text) > len(best.get(link, "")):
+            best[link] = text
+    for link, text in best.items():
+        title = re.split(r" (?:Sign in|原文|该职位|About this|Posted|·|薪资|来源|招聘 •|🔥|🇺🇸|🇬🇧|🌍)|-->", text)[0]
+        yield remote_job(source, link if link.startswith("http") else base + link, title, text, guess_date(text))
+
+
+MONTHS = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+
+
+def guess_date(t):
+    today = datetime.now(timezone.utc).date()
+    if m := re.search(r"(20\d\d)[-/](\d{1,2})[-/](\d{1,2})", t):
+        return "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3)))
+    if m := re.search(r"(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (20\d\d)", t):
+        return "%s-%02d-%02d" % (m.group(3), MONTHS[m.group(2)], int(m.group(1)))
+    if m := re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\b", t):
+        return "%d-%02d-%02d" % (today.year, MONTHS[m.group(1)], int(m.group(2)))
+    if m := re.search(r"(\d+)\s*(天|周|个月|月|年)前", t):
+        return (today - timedelta(days=int(m.group(1)) * {"天": 1, "周": 7, "个月": 30, "月": 30, "年": 365}[m.group(2)])).isoformat()
+    if re.search(r"\d+\s*(小时|分钟)前|今日新增|今天|hours? ago|today", t):
+        return today.isoformat()
+    return ""
+
+
+REMOTE_ONLY_SOURCES = {"tg:remote_cn", "tg:remote_job_cn", "tg:RemoteJobsCN", "v2ex:remote", "remotecn",
+                       "yuanchengdao", "remotejobscn", "wujiework", "freshremoteroles", "findremote"}
+R_REMOTE = re.compile(r"远程|居家|在家办公|remote|work from home|wfh|anywhere|全球|worldwide|distributed", re.I)
+R_ONSITE = re.compile(r"不支持远程|不接受远程|不可远程|非远程|无远程|不远程|需坐班|驻场|on-?site only|hybrid|混合办公", re.I)
+R_US = re.compile(r"United States|\bUSA\b|\bU\.S\.|\bUS\b|美国|北美|North America|Americas", re.I)
+R_CN = re.compile(r"中国|China|国内|大陆|PRC|北京|上海|深圳|广州|杭州|成都|武汉|南京|西安|苏州|长沙|厦门|天津|重庆", re.I)
+R_WW = re.compile(r"全球|Worldwide|Anywhere|\bGlobal\b|不限地区|地区不限|任何地点", re.I)
+R_OTHER = re.compile(r"Europe|EMEA|\bEU\b|\bUK\b|United Kingdom|Germany|France|Spain|Poland|Netherlands|Portugal|"
+                     r"Ireland|LATAM|Latin America|Brazil|Mexico|Argentina|Colombia|India|Philippines|Vietnam|"
+                     r"Pakistan|Nigeria|Kenya|South Africa|Canada|Australia|Japan|Tokyo|Singapore|Korea|Zürich|"
+                     r"Zurich|London|Berlin|Paris|Toronto|Israel|Turkey|Egypt|APAC|欧洲|英国|日本|新加坡|印度|"
+                     r"菲律宾|越南|加拿大|澳洲|澳大利亚|香港|台湾", re.I)
+
+
+def remote_region(job):
+    """'US' / 'CN' / 'Global' (joined by '/') for US/China/worldwide remote jobs, else None."""
+    t, src = job["text"], job["source"]
+    if R_ONSITE.search(t) or not (src in REMOTE_ONLY_SOURCES or R_REMOTE.search(t)):
+        return None
+    tags = [tag for tag, rx in (("US", R_US), ("CN", R_CN), ("Global", R_WW)) if rx.search(t)]
+    # Chinese-language remote post naming no other region is China-targeted
+    # (findremote / yuanchengdao translate overseas jobs, so not for them).
+    if not tags and re.search(r"[一-鿿]", job["title"]) and not R_OTHER.search(t) \
+            and src not in ("findremote", "yuanchengdao"):
+        tags = ["CN"]
+    return "/".join(tags) or None
+
+
+def collect_remote(seen):
+    sources = [(f"tg:{c}", lambda c=c: telegram(c)) for c in ("remote_cn", "remote_job_cn", "RemoteJobsCN")]
+    sources += [("v2ex:remote", lambda: v2ex("remote")), ("v2ex:jobs", lambda: v2ex("tab/jobs")),
+                ("eleduck", eleduck)]
+    sources += [(s, lambda a=(s, u, b, p): cards(*a)) for s, u, b, p in CARD_SITES]
+    items, alive, failed = {}, set(), []
+    keys = {it.get("key") for it in seen.values()}
+    for name, fetch in sources:
+        try:
+            for job in fetch():
+                alive.add(job["guid"])
+                tag = remote_region(job)
+                key = job_key(job)
+                if not tag or (job["guid"] not in seen and key in keys):
+                    continue  # same title already posted by another channel
+                keys.add(key)
+                items[job["guid"]] = item_from(job, tag)
+        except Exception as error:
+            failed.append(name)
+            print(f"remote/{name}: FAILED {error}", file=sys.stderr)
+    return items, alive, failed
+
+
 # --- feed ---
 
 
@@ -514,6 +677,7 @@ def main():
         ("ml", "ML / search / data jobs", collect_ml),
         ("crypto", "Crypto jobs (remote / Bay Area)", collect_crypto),
         ("quant", "Quant firm jobs", lambda s: (*collect_quant(), [])),
+        ("remote", "Remote jobs (US / China / worldwide)", collect_remote),
     ):
         sub = state.setdefault(name, {})
         for guid in [g for g, it in sub.items()
@@ -527,7 +691,8 @@ def main():
             print(f"{name}: FAILED, old state kept. {error}", file=sys.stderr)
             continue
         errors += failed
-        merge(sub, items, alive, today, first_run=not sub, prune=not failed)
+        # remote: many boards are undated, so show the current listing on the first run too
+        merge(sub, items, alive, today, first_run=not sub and name != "remote", prune=not failed)
         count = write_feed(name, title, sub, today)
         print(f"{name}: {len(items)} matching, wrote {count} items to docs/{name}.xml", flush=True)
 
