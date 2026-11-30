@@ -1,0 +1,28 @@
+name: job2rss
+
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [daily-jobs] # triggered by cron-job.org daily at 16:00 America/Los_Angeles
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job2rss
+  cancel-in-progress: false
+
+jobs:
+  update-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Generate RSS feeds
+        run: mkdir -p docs && uv run job2rss.py
+      - name: Commit updated feeds
+        if: always()
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update job feeds"
+          file_pattern: "docs/*.xml state.json"
