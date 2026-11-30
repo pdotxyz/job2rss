@@ -1,0 +1,451 @@
+#!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.9"
+# dependencies = [
+#   "requests",
+#   "feedgen",
+# ]
+# ///
+
+"""job2rss: daily job feeds.
+
+    uv run job2rss.py   # writes docs/{ml,crypto,quant}.xml, updates state.json
+
+ml.xml    ML/search/data roles from Ashby/Greenhouse/Lever boards (companies.txt),
+          Apple, HN "Who is hiring?" and nlppeople. Only Bay Area, US/global remote and
+          Greater China jobs; title is prefixed [Bay] / [Remote] / [China], and
+          each day's items are ordered Bay > Remote > China.
+crypto.xml engineering/data/research roles from crypto ATS boards (companies.txt),
+          cryptocurrencyjobs.co, jobsincrypto.net and the hashtagweb3 sheet (deduped).
+          Remote (US/global) first, then Bay Area; nothing else.
+quant.xml every job from kadoa-org/quant-jobs (89 quant firms), prefixed [roleCategory].
+
+state.json remembers when each job was first seen, so a job appears in the feed
+once (dated the day it was found) and stays for FEED_DAYS (10) days.
+"""
+
+import csv
+import html
+import io
+import json
+import re
+import sys
+import time
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+import requests
+from feedgen.feed import FeedGenerator
+
+FEED_DAYS = 10
+KEEP_DAYS = 30  # keep state for vanished jobs this long (rides out source outages)
+STATE = "state.json"
+UA = {"User-Agent": "Mozilla/5.0 (job2rss)"}
+
+# --- filters (tuned to cv: staff MLE search/ranking, LLM, data platform, PhD stats) ---
+
+ROLE = re.compile(
+    r"machine learning|\bml\b|\bmle\b|\bai\b|artificial intelligence|\bnlp\b|\bllm|"
+    r"deep learning|applied (ai|scien)|research (engineer|scientist)|data scien|"
+    r"\bsearch|ranking|relevance|retrieval|recommend|recsys|personali[sz]|"
+    r"query understanding|mlops|inference|model serving|data engineer|data platform|"
+    r"data infra|ml infra|ai infra|analytics engineer|statistic|fraud|risk model",
+    re.I,
+)
+NOT_ROLE = re.compile(
+    r"intern\b|internship|new grad|university grad|junior|\bsales|account (exec|manager)|"
+    r"recruit|marketing|solutions? (engineer|architect|consultant)|customer|support|"
+    r"legal|counsel|finance|accountant|go.to.market|\bgtm\b|partner(ship)? manager|"
+    r"designer|product manager|program manager|executive assistant|writer|policy|"
+    r"early career|tutor|temporary|revenue|operations|partnerships|product management|"
+    r"business|regional director|strategist|evangelist|advocate|enablement|transformation|architect|"
+    r"(outcomes|success|operations|business|community|deployment) (manager|lead)",
+    re.I,
+)
+
+CRYPTO_ROLE = re.compile(
+    ROLE.pattern + r"|engineer|developer|\bdata\b|quant|research|scientist|protocol|"
+    r"smart contract|solidity|rust|backend|infrastructure",
+    re.I,
+)
+
+BAY = re.compile(
+    r"san francisco|bay area|palo alto|mountain view|sunnyvale|san jose|menlo park|"
+    r"redwood city|santa clara|cupertino|san mateo|oakland|berkeley|foster city|"
+    r"burlingame|emeryville|san bruno|milpitas|los gatos|fremont|\bsf\b",
+    re.I,
+)
+CHINA = re.compile(
+    r"china|shanghai|beijing|shenzhen|hangzhou|guangzhou|chengdu|suzhou|nanjing|wuhan|"
+    r"hong kong|macau|macao",
+    re.I,
+)
+US = re.compile(
+    r"\bus\b|\busa\b|united states|u\.s\.|americas|north america|anywhere(?! in)|worldwide|global",
+    re.I,
+)
+NON_US = re.compile(
+    r"canada|toronto|vancouver|\buk\b|united kingdom|london|europe|emea|germany|berlin|"
+    r"france|paris|india|ireland|dublin|netherlands|amsterdam|spain|poland|brazil|latam|"
+    r"mexico|israel|switzerland|zurich|asia|apac|singapore|japan|tokyo|korea|seoul|"
+    r"taiwan|taipei|australia|sydney|melbourne|new zealand|auckland|"
+    r"china|shanghai|beijing|shenzhen|hong kong|macau|aisa|dubai|uae",
+    re.I,
+)
+
+
+def region(where, remote=False):
+    """Bay > Remote (US/global) > China; None = drop."""
+    if BAY.search(where):
+        return "Bay"
+    if (remote or re.search(r"remote", where, re.I)) and (
+        US.search(where) or not NON_US.search(where)
+    ):
+        return "Remote"
+    if CHINA.search(where):
+        return "China"
+    return None
+
+
+def crypto_region(where, remote=False):
+    """Remote (US/global) > Bay; None = drop."""
+    if (remote or re.search(r"remote", where, re.I)) and (
+        US.search(where) or not NON_US.search(where)
+    ):
+        return "Remote"
+    if BAY.search(where):
+        return "Bay"
+    return None
+
+
+# Order of tags within a day, per feed.
+RANK = {
+    "ml": {"[Bay]": 0, "[Remote]": 1, "[China]": 2},
+    "crypto": {"[Remote]": 0, "[Bay]": 1},
+}
+
+
+# --- sources: each yields dicts {guid, title, company, where, remote, date, extra} ---
+
+
+def get(url, **kw):
+    for attempt in range(3):
+        if attempt:
+            time.sleep(5 * attempt)
+        try:
+            r = requests.get(url, timeout=30, headers=UA, **kw)
+            if r.ok:
+                return r
+        except requests.RequestException as error:
+            r = error
+    raise RuntimeError(f"GET {url} failed: {r}")
+
+
+def ashby(slug):
+    data = get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true").json()
+    for j in data.get("jobs", []):
+        if not j.get("isListed", True):
+            continue
+        locs = [j.get("location") or ""] + [s.get("location", "") for s in j.get("secondaryLocations") or []]
+        yield dict(
+            guid=j["jobUrl"], title=j["title"], company=slug,
+            where=" | ".join(filter(None, locs)), remote=bool(j.get("isRemote")),
+            date=(j.get("publishedAt") or "")[:10],
+            extra=((j.get("compensation") or {}).get("compensationTierSummary") or ""),
+        )
+
+
+def greenhouse(slug):
+    data = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs").json()
+    for j in data.get("jobs", []):
+        yield dict(
+            guid=j["absolute_url"], title=j["title"], company=j.get("company_name") or slug,
+            where=(j.get("location") or {}).get("name", ""), remote=False,
+            date=(j.get("first_published") or j.get("updated_at") or "")[:10], extra="",
+        )
+
+
+def lever(slug):
+    for j in get(f"https://api.lever.co/v0/postings/{slug}?mode=json").json():
+        cat = j.get("categories") or {}
+        locs = cat.get("allLocations") or [cat.get("location") or ""]
+        yield dict(
+            guid=j["hostedUrl"], title=j["text"], company=slug,
+            where=" | ".join(filter(None, locs)), remote=j.get("workplaceType") == "remote",
+            date=datetime.fromtimestamp(j["createdAt"] / 1000, timezone.utc).strftime("%Y-%m-%d"),
+            extra=cat.get("team") or "",
+        )
+
+
+def hn():
+    """Top-level comments of the latest 'Ask HN: Who is hiring?' thread."""
+    hits = get("https://hn.algolia.com/api/v1/search_by_date",
+               params={"tags": "story,author_whoishiring", "hitsPerPage": 5}).json()["hits"]
+    story = next(h for h in hits if "who is hiring" in h["title"].lower())
+    thread = get(f"https://hn.algolia.com/api/v1/items/{story['objectID']}").json()
+    for c in thread.get("children", []):
+        text = c.get("text") or ""
+        first = html.unescape(re.sub(r"<[^>]+>", "", re.split(r"<p>", text)[0]))
+        first = " ".join(first.split("\n")[0].split())
+        if not first:
+            continue
+        company = first.split("|")[0].strip()[:60]
+        yield dict(
+            guid=f"https://news.ycombinator.com/item?id={c['id']}", title=first[:160],
+            company=company, where=first, remote=False,
+            date=datetime.fromtimestamp(c["created_at_i"], timezone.utc).strftime("%Y-%m-%d"),
+            extra=html.unescape(re.sub(r"<[^>]+>", " ", text))[:1500],
+        )
+
+
+NLP_CATEGORIES = ["AI and LLM Engineers", "Machine Learning Engineers",
+                  "Data Scientists", "AI Researchers and Scientists"]
+
+
+def nlppeople(seen):
+    """List pages -> job URLs; fetch JSON-LD only for jobs not seen before."""
+    for cat in NLP_CATEGORIES:
+        page = get("https://nlppeople.com/jobs", params={"category": cat, "page": 1}).text
+        for path in sorted(set(re.findall(r'href="(/jobs/[^"?#]+)"', page))):
+            url = "https://nlppeople.com" + path
+            if url in seen:
+                yield dict(guid=url)  # still listed; keep state alive
+                continue
+            time.sleep(1)
+            m = re.search(r'<script type="application/ld\+json">(.*?)</script>', get(url).text, re.S)
+            if not m:
+                continue
+            d = json.loads(m.group(1))
+            addr = ((d.get("jobLocation") or {}).get("address") or {})
+            yield dict(
+                guid=url, title=d.get("title", ""),
+                company=(d.get("hiringOrganization") or {}).get("name", ""),
+                where=f"{addr.get('addressLocality', '')}, {addr.get('addressCountry', '')}",
+                remote=d.get("jobLocationType") == "TELECOMMUTE",
+                date=(d.get("datePosted") or "")[:10], extra=cat,
+            )
+
+
+def apple(pages=5):
+    """Newest 'machine learning' postings in the US (sorted newest first)."""
+    for page in range(1, pages + 1):
+        text = get("https://jobs.apple.com/en-us/search",
+                   params={"search": "machine learning", "location": "united-states-USA", "page": page}).text
+        m = re.search(r'window\.__staticRouterHydrationData = JSON\.parse\("(.*?)"\);', text, re.S)
+        data = json.loads(json.loads(f'"{m.group(1)}"'))
+        for j in data["loaderData"]["search"]["searchResults"]:
+            yield dict(
+                guid=f"https://jobs.apple.com/en-us/details/{j['positionId']}/{j['transformedPostingTitle']}",
+                title=j["postingTitle"], company="Apple",
+                where=" | ".join(loc.get("name", "") for loc in j.get("locations") or []),
+                remote=bool(j.get("homeOffice")), date=(j.get("postDateInGMT") or "")[:10],
+                extra=(j.get("team") or {}).get("teamName", ""),
+            )
+
+
+def rss_jobs(url):
+    """Crypto boards whose RSS titles are 'Role at Company'."""
+    root = ET.fromstring(get(url).content)
+    for it in root.iter("item"):
+        title, _, company = (it.findtext("title") or "").rpartition(" at ")
+        desc = it.findtext("description") or ""
+        date = it.findtext("pubDate") or ""
+        # jobsincrypto: "Role at Co, <where>. posted ..."; cryptocurrencyjobs: "... position that is <where>."
+        m = re.search(r", ([^,]*?)\. posted|position that (?:is|can be done|can be) (.*?)\.(?: |$)", desc)
+        where = (m.group(1) or m.group(2)) if m else ""
+        yield dict(
+            guid=it.findtext("guid") or it.findtext("link"), title=title or it.findtext("title"),
+            company=company, where=where, remote=False,
+            date=parsedate_to_datetime(date).strftime("%Y-%m-%d") if date else "", extra="",
+        )
+
+
+HASHTAGWEB3 = "https://docs.google.com/spreadsheets/d/1VDi6ZdhLIWjg_s2s2JDF2E6RehMBzrQ0OqIoTQ5wQN0"
+
+
+def hashtagweb3():
+    """Google Sheet rows (Role, Company, Location) after the 'Role' header; no apply links."""
+    rows = list(csv.reader(io.StringIO(get(f"{HASHTAGWEB3}/gviz/tq", params={"tqx": "out:csv"}).text)))
+    start = next(i for i, r in enumerate(rows) if r[:2] == ["Role", "Company"]) + 1
+    for role, company, where, *_ in rows[start:]:
+        if role and company:
+            yield dict(
+                guid=f"{HASHTAGWEB3}#{company}|{role}|{where}", title=role, company=company,
+                where=where, remote=False, date="", extra="via hashtagweb3 sheet",
+            )
+
+
+def kadoa_quant():
+    url = "https://raw.githubusercontent.com/kadoa-org/quant-jobs/main/public/data/jobs.json"
+    for j in get(url).json():
+        if not j.get("url"):
+            continue
+        extra = " · ".join(filter(None, [
+            j.get("seniorityLevel"), j.get("workMode"),
+            ", ".join(j.get("programmingLanguages") or []),
+            f"${j['salary']:,.0f}" if j.get("salary") else "",
+        ]))
+        yield dict(
+            guid=j["url"], title=j.get("jobTitle") or "", company=j.get("firmName") or "",
+            where=", ".join(j.get("locations") or []), remote=j.get("workMode") == "remote",
+            date=j.get("dateAdded") or j.get("datePosted") or "", extra=extra,
+            tag=j.get("roleCategory") or "other",
+        )
+
+
+# --- feed ---
+
+
+def item_from(job, tag):
+    title = f"[{tag}] {job['title']}"
+    if job["company"] and not job["title"].startswith(job["company"]):
+        title = f"[{tag}] {job['company']} — {job['title']}"
+    if job["where"] and job["where"] != job["title"]:
+        title += f" ({job['where'][:80]})"
+    desc = "".join(
+        f"<p>{html.escape(x)}</p>" for x in (job["company"], job["where"], job["extra"]) if x
+    )
+    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job))
+
+
+def job_key(job):
+    """Same job from two sources (e.g. ATS + board): company + title, alphanumerics only."""
+    return re.sub(r"[^a-z0-9]", "", f"{job['company']}|{job['title']}".lower())
+
+
+ATS = {"ashby": ashby, "greenhouse": greenhouse, "lever": lever}
+
+
+def collect(feed, seen, sources, role, where_tag):
+    """{guid: item} for matching jobs, set of every guid seen in sources, failed sources.
+
+    sources: [(name, fetch, check_role)]; check_role=False for already-filtered boards.
+    """
+    items, alive, failed = {}, set(), []
+    keys = {it.get("key") for it in seen.values()}
+    with open("companies.txt") as f:
+        boards = [line.split() for line in f if line.strip() and not line.startswith("#")]
+    sources = [(f"{ats}/{slug}", lambda a=ats, s=slug: ATS[a](s), True)
+               for name, ats, slug in boards if name == feed] + sources
+    for name, fetch, check_role in sources:
+        try:
+            for job in fetch():
+                alive.add(job["guid"])
+                if "title" not in job or NOT_ROLE.search(job["title"]):
+                    continue
+                if check_role and not role.search(job["title"]):
+                    continue
+                tag = where_tag(job["where"], job["remote"])
+                if not tag:
+                    continue
+                # ATS boards run first, so their copy wins over board duplicates.
+                if job["guid"] not in seen and job_key(job) in keys:
+                    continue
+                keys.add(job_key(job))
+                items[job["guid"]] = item_from(job, tag)
+        except Exception as error:
+            failed.append(name)
+            print(f"{feed}/{name}: FAILED {error}", file=sys.stderr)
+    return items, alive, failed
+
+
+def collect_ml(seen):
+    return collect("ml", seen, [
+        ("apple", apple, True),
+        ("hn", hn, True),  # first line of each comment
+        ("nlppeople", lambda: nlppeople(seen), False),
+    ], ROLE, region)
+
+
+def collect_crypto(seen):
+    return collect("crypto", seen, [
+        ("cryptocurrencyjobs", lambda: rss_jobs("https://cryptocurrencyjobs.co/index.xml"), True),
+        ("jobsincrypto", lambda: rss_jobs("https://jobsincrypto.net/feed.xml"), True),
+        ("hashtagweb3", hashtagweb3, True),
+    ], CRYPTO_ROLE, crypto_region)
+
+
+def collect_quant():
+    items, alive = {}, set()
+    for job in kadoa_quant():
+        alive.add(job["guid"])
+        items[job["guid"]] = item_from(job, job["tag"])
+    return items, alive
+
+
+def merge(state, items, alive, today, first_run, prune=True):
+    """Add new jobs to state, drop vanished old ones (skipped if a source failed)."""
+    for guid, item in items.items():
+        if guid not in state:
+            # First run: date by posting date so the backlog does not flood the feed.
+            item["first_seen"] = (item["posted"] or "1970-01-01") if first_run else today
+            state[guid] = item
+    if not prune:
+        return
+    cutoff = (datetime.fromisoformat(today) - timedelta(days=KEEP_DAYS)).date().isoformat()
+    for guid in [g for g, it in state.items() if g not in alive and it["first_seen"] < cutoff]:
+        del state[guid]
+
+
+def write_feed(name, title, state, today):
+    cutoff = (datetime.fromisoformat(today) - timedelta(days=FEED_DAYS)).date().isoformat()
+    rank = RANK.get(name, {})
+    recent = sorted(
+        ((g, it) for g, it in state.items() if it["first_seen"] >= cutoff),
+        key=lambda x: (rank.get(x[1]["title"].split(" ")[0], 9), x[1]["title"], x[0]),
+    )
+    recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then tag rank
+    feed = FeedGenerator()
+    feed.title(title)
+    feed.link(href="https://github.com/")
+    feed.description(title)
+    for guid, it in recent:
+        e = feed.add_entry(order="append")
+        e.id(guid)
+        e.link(href=it["link"])
+        e.title(it["title"])
+        e.description(it["desc"])
+        e.pubDate(datetime.fromisoformat(it["first_seen"][:10]).replace(tzinfo=timezone.utc))
+    if recent:
+        feed.lastBuildDate(datetime.fromisoformat(recent[0][1]["first_seen"][:10]).replace(tzinfo=timezone.utc))
+    feed.rss_file(f"docs/{name}.xml", pretty=True)
+    return len(recent)
+
+
+def main():
+    today = datetime.now(timezone.utc).date().isoformat()
+    try:
+        with open(STATE) as f:
+            state = json.load(f)
+    except FileNotFoundError:
+        state = {}
+    errors = []
+
+    for name, title, collect in (
+        ("ml", "ML / search / data jobs", collect_ml),
+        ("crypto", "Crypto jobs (remote / Bay Area)", collect_crypto),
+        ("quant", "Quant firm jobs", lambda s: (*collect_quant(), [])),
+    ):
+        sub = state.setdefault(name, {})
+        try:
+            items, alive, failed = collect(sub)
+        except Exception as error:
+            errors.append(name)
+            print(f"{name}: FAILED, old state kept. {error}", file=sys.stderr)
+            continue
+        errors += failed
+        merge(sub, items, alive, today, first_run=not sub, prune=not failed)
+        count = write_feed(name, title, sub, today)
+        print(f"{name}: {len(items)} matching, wrote {count} items to docs/{name}.xml", flush=True)
+
+    with open(STATE, "w") as f:
+        json.dump(state, f, indent=0, sort_keys=True, ensure_ascii=False)
+    if errors:
+        print(f"failed sources: {', '.join(errors)}", file=sys.stderr)
+        if {"ml", "crypto", "quant"} <= set(errors):
+            sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
