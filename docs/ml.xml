@@ -6,167 +6,293 @@
     <description>ML / search / data jobs</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Apple — Senior Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200696282/senior-machine-learning-engineer-ads-signals-intelligence-information-retrieval</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200696282/senior-machine-learning-engineer-ads-signals-intelligence-information-retrieval</guid>
+      <pubDate>Mon, 30 Nov 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Apple — Senior Machine Learning Engineer, Evaluation, Agentic Search Capabilities (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200670397/senior-machine-learning-engineer-evaluation-agentic-search-capabilities</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200670397/senior-machine-learning-engineer-evaluation-agentic-search-capabilities</guid>
+      <pubDate>Mon, 30 Nov 2026 23:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Apple — Staff Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200696281/staff-machine-learning-engineer-ads-signals-intelligence-information-retrieval</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200696281/staff-machine-learning-engineer-ads-signals-intelligence-information-retrieval</guid>
+      <pubDate>Mon, 30 Nov 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Pinterest — Principal Machine Learning Engineer, Ads Quality (San Francisco, CA, US; Palo Alto, CA, US)</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8386360</link>
+      <description>&lt;p&gt;Pinterest&lt;/p&gt;&lt;p&gt;San Francisco, CA, US; Palo Alto, CA, US&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.pinterestcareers.com/jobs/?gh_jid=8386360</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Pinterest — Staff Software Engineer, Ads Formats  (San Francisco, CA, US; Palo Alto, CA, US)</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8274387</link>
+      <description>&lt;p&gt;Pinterest&lt;/p&gt;&lt;p&gt;San Francisco, CA, US; Palo Alto, CA, US&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.pinterestcareers.com/jobs/?gh_jid=8274387</guid>
+      <pubDate>Mon, 30 Nov 2026 23:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Roblox — Senior Data Scientist, Ads Systems (San Mateo, CA, United States)</title>
+      <link>https://careers.roblox.com/jobs/8412794?gh_jid=8412794</link>
+      <description>&lt;p&gt;Roblox&lt;/p&gt;&lt;p&gt;San Mateo, CA, United States&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.roblox.com/jobs/8412794?gh_jid=8412794</guid>
+      <pubDate>Mon, 30 Nov 2026 23:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] Apple — Machine Learning Engineer- Gen AI (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Operations and Supply Chain&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai</guid>
+      <pubDate>Mon, 30 Nov 2026 23:53:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Remote] [LLM] Clarity — Applied AI Engineer (Remote, United States)</title>
       <link>https://nlppeople.com/jobs/applied-ai-engineer-remote</link>
       <description>&lt;p&gt;Clarity&lt;/p&gt;&lt;p&gt;Remote, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
       <guid isPermaLink="false">https://nlppeople.com/jobs/applied-ai-engineer-remote</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 23:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] notion — Staff Software Engineer, AI Agents (San Francisco, California | New York, New York)</title>
       <link>https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de</link>
       <description>&lt;p&gt;notion&lt;/p&gt;&lt;p&gt;San Francisco, California | New York, New York&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bay] [LLM] perplexity — Member of Technical Staff (AI Researcher) (San Francisco | Palo Alto | London | New York City | Dublin)</title>
-      <link>https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764</link>
-      <description>&lt;p&gt;perplexity&lt;/p&gt;&lt;p&gt;San Francisco | Palo Alto | London | New York City | Dublin&lt;/p&gt;&lt;p&gt;$220K – $485K • Offers Equity&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 23:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] perplexity — Member of Technical Staff (AI Software Engineer, Agent Engine) (San Francisco)</title>
       <link>https://jobs.ashbyhq.com/Perplexity/10a51134-6741-40ec-8cca-a8ac1534673b</link>
       <description>&lt;p&gt;perplexity&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$250K – $405K • Offers Equity&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/Perplexity/10a51134-6741-40ec-8cca-a8ac1534673b</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bay] [LLM] thinkingmachines — Research Engineer, Infrastructure, RL Infra / Systems (San Francisco)</title>
-      <link>https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8</link>
-      <description>&lt;p&gt;thinkingmachines&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 23:58:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Data/SWE] Discord — Data Engineer (San Francisco Bay Area)</title>
       <link>https://job-boards.greenhouse.io/discord/jobs/8942144002</link>
       <description>&lt;p&gt;Discord&lt;/p&gt;&lt;p&gt;San Francisco Bay Area&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/discord/jobs/8942144002</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] perplexity — Member of Technical Staff (AI Researcher) (San Francisco | Palo Alto | London | New York City | Dublin)</title>
+      <link>https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764</link>
+      <description>&lt;p&gt;perplexity&lt;/p&gt;&lt;p&gt;San Francisco | Palo Alto | London | New York City | Dublin&lt;/p&gt;&lt;p&gt;$220K – $485K • Offers Equity&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764</guid>
+      <pubDate>Wed, 25 Nov 2026 23:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] thinkingmachines — Research Engineer, Infrastructure, RL Infra / Systems (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8</link>
+      <description>&lt;p&gt;thinkingmachines&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8</guid>
+      <pubDate>Wed, 25 Nov 2026 23:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [LLM] AssemblyAI — Senior Analytics Engineer, AI &amp; Agents (New York City / San Francisco)</title>
+      <link>https://job-boards.greenhouse.io/assemblyai/jobs/4758154005</link>
+      <description>&lt;p&gt;AssemblyAI&lt;/p&gt;&lt;p&gt;New York City / San Francisco&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://job-boards.greenhouse.io/assemblyai/jobs/4758154005</guid>
+      <pubDate>Tue, 24 Nov 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [LLM] openai — Applied AI Engineer, Mid-Market Enterprise (San Francisco | New York City | US - Remote)</title>
+      <link>https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco | New York City | US - Remote&lt;/p&gt;&lt;p&gt;$211K – $278K • Offers Equity&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4</guid>
+      <pubDate>Tue, 24 Nov 2026 23:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [Search/Rec/Ads] openai — Software Engineer, Space Foundations — Search &amp; Databases (Seattle)</title>
+      <link>https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;Seattle&lt;/p&gt;&lt;p&gt;$347K – $445K • Offers Equity&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092</guid>
+      <pubDate>Tue, 24 Nov 2026 23:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] Instacart — Senior Staff Software Engineer, AI Productivity (United States - Remote)</title>
       <link>https://instacart.careers/job/?gh_jid=8415777</link>
       <description>&lt;p&gt;Instacart&lt;/p&gt;&lt;p&gt;United States - Remote&lt;/p&gt;</description>
       <guid isPermaLink="false">https://instacart.careers/job/?gh_jid=8415777</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 24 Nov 2026 23:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Bay] [ML] Pinterest — Sr. Staff Software Engineer - Delivery Retrieval Infrastructure (San Francisco, CA, US; Palo Alto, CA, US)</title>
+      <title>[Bay] [Search/Rec/Ads] Pinterest — Sr. Staff Software Engineer - Delivery Retrieval Infrastructure (San Francisco, CA, US; Palo Alto, CA, US)</title>
       <link>https://www.pinterestcareers.com/jobs/?gh_jid=8244282</link>
       <description>&lt;p&gt;Pinterest&lt;/p&gt;&lt;p&gt;San Francisco, CA, US; Palo Alto, CA, US&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.pinterestcareers.com/jobs/?gh_jid=8244282</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 23:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] Together AI — Forward Deployed Engineer, Applied AI (San Francisco)</title>
       <link>https://job-boards.greenhouse.io/togetherai/jobs/5302781007</link>
       <description>&lt;p&gt;Together AI&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/togetherai/jobs/5302781007</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 23:58:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Data/SWE] decagon — Senior Software Engineer, Data Infrastructure (San Francisco | New York City)</title>
       <link>https://jobs.ashbyhq.com/decagon/97f14fcf-d8ff-41b2-9108-d35ddd9f595e</link>
       <description>&lt;p&gt;decagon&lt;/p&gt;&lt;p&gt;San Francisco | New York City&lt;/p&gt;&lt;p&gt;$200K – $400K • Offers Equity&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/decagon/97f14fcf-d8ff-41b2-9108-d35ddd9f595e</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 23:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Data/SWE] decagon — Staff Software Engineer, Data Infrastructure (San Francisco | New York City)</title>
       <link>https://jobs.ashbyhq.com/decagon/68a779f4-5d46-42c9-ab7b-1c7ad3624939</link>
       <description>&lt;p&gt;decagon&lt;/p&gt;&lt;p&gt;San Francisco | New York City&lt;/p&gt;&lt;p&gt;$200K – $400K • Offers Equity&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/decagon/68a779f4-5d46-42c9-ab7b-1c7ad3624939</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 23:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] Reddit — Senior Software Engineer, AI &amp; Science Platform (Remote - United States)</title>
       <link>https://job-boards.greenhouse.io/reddit/jobs/8411613</link>
       <description>&lt;p&gt;Reddit&lt;/p&gt;&lt;p&gt;Remote - United States&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/reddit/jobs/8411613</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 23:55:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Bay] [LLM] Anthropic — Research Engineer, Finetuning (San Francisco, CA | New York City, NY | Seattle, WA)</title>
+      <title>[Bay] [Research] openai — Research Engineer / Research Scientist - Post Training, Memory (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b</guid>
+      <pubDate>Sun, 22 Nov 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] openai — Research Engineer / Research Scientist, Health (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948</guid>
+      <pubDate>Sun, 22 Nov 2026 23:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] openai — Research Engineer / Research Scientist, Human Flourishing (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef</guid>
+      <pubDate>Sun, 22 Nov 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] openai — Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals) (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281</guid>
+      <pubDate>Sun, 22 Nov 2026 23:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] openai — Research Engineer/Research Scientist- Post Training, Model Experience (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445</guid>
+      <pubDate>Sun, 22 Nov 2026 23:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] openai — Research Engineer/Research Scientist-Post Training, Proactivity (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa</guid>
+      <pubDate>Sun, 22 Nov 2026 23:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] Anthropic — Research Engineer, Finetuning (San Francisco, CA | New York City, NY | Seattle, WA)</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5489567008</link>
       <description>&lt;p&gt;Anthropic&lt;/p&gt;&lt;p&gt;San Francisco, CA | New York City, NY | Seattle, WA&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/anthropic/jobs/5489567008</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [LLM] harvey — Creative AI Engineer (New York)</title>
+      <link>https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060</link>
+      <description>&lt;p&gt;harvey&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;$168.4K – $252.6K • Offers Equity • Offers Bonus&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060</guid>
+      <pubDate>Sat, 21 Nov 2026 23:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] Apple — Senior Machine Learning Engineer - Matching, Apple Ads (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200644467/senior-machine-learning-engineer-matching-apple-ads</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Software and Services&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200644467/senior-machine-learning-engineer-matching-apple-ads</guid>
+      <pubDate>Fri, 20 Nov 2026 23:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] Apple — Data Science, Conversion Optimization, Apple Retail Online (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200696094/data-science-conversion-optimization-apple-retail-online</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200696094/data-science-conversion-optimization-apple-retail-online</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:58:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] Apple — Machine Learning Engineer: Computer Vision for People Understanding (Sunnyvale)</title>
       <link>https://jobs.apple.com/en-us/details/200696249/machine-learning-engineer-computer-vision-for-people-understanding</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Sunnyvale&lt;/p&gt;&lt;p&gt;Hardware&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200696249/machine-learning-engineer-computer-vision-for-people-understanding</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] Apple — On-Device ML Compiler Engineer, Model Compilation (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200696080/on-device-ml-compiler-engineer-model-compilation</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200696080/on-device-ml-compiler-engineer-model-compilation</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] Apple — Senior Computer Vision &amp; Machine Learning Engineer (Sunnyvale)</title>
       <link>https://jobs.apple.com/en-us/details/200696246/senior-computer-vision-machine-learning-engineer</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Sunnyvale&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200696246/senior-computer-vision-machine-learning-engineer</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:55:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Bay] [ML] Apple — Senior Machine Learning Engineer - Matching, Apple Ads (Cupertino)</title>
-      <link>https://jobs.apple.com/en-us/details/200644467/senior-machine-learning-engineer-matching-apple-ads</link>
-      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Software and Services&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200644467/senior-machine-learning-engineer-matching-apple-ads</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bay] [ML] baseten — Base Labs Research Scientist - RL Environments (San Francisco | New York)</title>
-      <link>https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3</link>
-      <description>&lt;p&gt;baseten&lt;/p&gt;&lt;p&gt;San Francisco | New York&lt;/p&gt;&lt;p&gt;$210K – $285K • Offers Equity&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[Bay] [ML] openai — Data Scientist, Integrity (San Francisco)</title>
+      <link>https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789</link>
+      <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$265K – $380K • Offers Equity&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789</guid>
+      <pubDate>Fri, 20 Nov 2026 23:54:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] suno — Senior/Staff Software Engineer, Bots + Fraud (San Francisco)</title>
       <link>https://jobs.ashbyhq.com/suno/84af340c-efff-42b6-9861-4baee60b7405</link>
       <description>&lt;p&gt;suno&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$228,960 – $363,510&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/suno/84af340c-efff-42b6-9861-4baee60b7405</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bay] [LLM] Anthropic — Research Engineer, Beneficial Deployments (San Francisco, CA)</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5485188008</link>
-      <description>&lt;p&gt;Anthropic&lt;/p&gt;&lt;p&gt;San Francisco, CA&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://job-boards.greenhouse.io/anthropic/jobs/5485188008</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] Apple — Sr Software Engineer - LLM Evaluation and Test Infrastructure (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200695921/sr-software-engineer-llm-evaluation-and-test-infrastructure</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Software and Services&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200695921/sr-software-engineer-llm-evaluation-and-test-infrastructure</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] Anthropic — Research Engineer, Beneficial Deployments (San Francisco, CA)</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5485188008</link>
+      <description>&lt;p&gt;Anthropic&lt;/p&gt;&lt;p&gt;San Francisco, CA&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://job-boards.greenhouse.io/anthropic/jobs/5485188008</guid>
+      <pubDate>Fri, 20 Nov 2026 23:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] baseten — Base Labs Research Scientist - RL Environments (San Francisco | New York)</title>
+      <link>https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3</link>
+      <description>&lt;p&gt;baseten&lt;/p&gt;&lt;p&gt;San Francisco | New York&lt;/p&gt;&lt;p&gt;$210K – $285K • Offers Equity&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3</guid>
+      <pubDate>Fri, 20 Nov 2026 23:50:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [ML] Airbnb — Staff Data Scientist - Martech Platform (ML/Algos) (Remote - USA)</title>
       <link>https://careers.airbnb.com/positions/8350696?gh_jid=8350696</link>
       <description>&lt;p&gt;Airbnb&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.airbnb.com/positions/8350696?gh_jid=8350696</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 23:49:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
