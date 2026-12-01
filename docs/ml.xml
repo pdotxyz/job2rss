@@ -6,7 +6,21 @@
     <description>ML / search / data jobs</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 23:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[Bay] [ML] Apple — Senior ML Engineer - Multi-Modal Agentic Engineering (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200695320/senior-ml-engineer-multi-modal-agentic-engineering</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200695320/senior-ml-engineer-multi-modal-agentic-engineering</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Data/SWE] Apple — Simulation Synthetic Data Engineer - Special Projects (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200697191/simulation-synthetic-data-engineer-special-projects</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Software and Services&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200697191/simulation-synthetic-data-engineer-special-projects</guid>
+      <pubDate>Tue, 01 Dec 2026 23:58:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Bay] [Search/Rec/Ads] Apple — Senior Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200696282/senior-machine-learning-engineer-ads-signals-intelligence-information-retrieval</link>
@@ -50,39 +64,109 @@
       <pubDate>Mon, 30 Nov 2026 23:54:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Bay] [Search/Rec/Ads] SpaceX — Sr. Machine Learning Engineer, Ads (Palo Alto, United States)</title>
+      <link>https://nlppeople.com/jobs/sr-machine-learning-engineer-ads-palo-alto</link>
+      <description>&lt;p&gt;SpaceX&lt;/p&gt;&lt;p&gt;Palo Alto, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/sr-machine-learning-engineer-ads-palo-alto</guid>
+      <pubDate>Mon, 30 Nov 2026 23:53:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] SpaceX — Sr. Machine Learning Engineer, Recommendation Systems (Palo Alto, United States)</title>
+      <link>https://nlppeople.com/jobs/sr-machine-learning-engineer-recommendation-systems-palo-alto</link>
+      <description>&lt;p&gt;SpaceX&lt;/p&gt;&lt;p&gt;Palo Alto, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/sr-machine-learning-engineer-recommendation-systems-palo-alto</guid>
+      <pubDate>Mon, 30 Nov 2026 23:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Search/Rec/Ads] SpaceX — Sr. Machine Learning Engineer, Search Ranking (Palo Alto, United States)</title>
+      <link>https://nlppeople.com/jobs/sr-machine-learning-engineer-search-ranking-palo-alto</link>
+      <description>&lt;p&gt;SpaceX&lt;/p&gt;&lt;p&gt;Palo Alto, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/sr-machine-learning-engineer-search-ranking-palo-alto</guid>
+      <pubDate>Mon, 30 Nov 2026 23:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] ALTEN Technology USA — Machine Learning Engineer, Perception Computer Vision (Foster City, United States)</title>
+      <link>https://nlppeople.com/jobs/machine-learning-engineer-perception-computer-vision-foster-city</link>
+      <description>&lt;p&gt;ALTEN Technology USA&lt;/p&gt;&lt;p&gt;Foster City, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/machine-learning-engineer-perception-computer-vision-foster-city</guid>
+      <pubDate>Mon, 30 Nov 2026 23:50:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Bay] [ML] Apple — Machine Learning Engineer- Gen AI (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Operations and Supply Chain&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai</guid>
-      <pubDate>Mon, 30 Nov 2026 23:53:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] Nuro — Machine Learning Engineer, Sensor Simulation (Mountain View, United States)</title>
+      <link>https://nlppeople.com/jobs/machine-learning-engineer-sensor-simulation-mountain-view</link>
+      <description>&lt;p&gt;Nuro&lt;/p&gt;&lt;p&gt;Mountain View, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/machine-learning-engineer-sensor-simulation-mountain-view</guid>
+      <pubDate>Mon, 30 Nov 2026 23:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] SpaceX — Sr. ML Infrastructure Engineer (Palo Alto, United States)</title>
+      <link>https://nlppeople.com/jobs/sr-ml-infrastructure-engineer-palo-alto</link>
+      <description>&lt;p&gt;SpaceX&lt;/p&gt;&lt;p&gt;Palo Alto, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/sr-ml-infrastructure-engineer-palo-alto</guid>
+      <pubDate>Mon, 30 Nov 2026 23:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] Uber — Sr Machine Learning Engineer- Delivery Marketplace (Sunnyvale, United States)</title>
+      <link>https://nlppeople.com/jobs/sr-machine-learning-engineer-delivery-marketplace-sunnyvale</link>
+      <description>&lt;p&gt;Uber&lt;/p&gt;&lt;p&gt;Sunnyvale, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/sr-machine-learning-engineer-delivery-marketplace-sunnyvale</guid>
+      <pubDate>Mon, 30 Nov 2026 23:46:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] abridge — Member of Technical Staff, Machine Learning Agent Platform (SF Office | NYC Office)</title>
       <link>https://jobs.ashbyhq.com/Abridge/bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca</link>
       <description>&lt;p&gt;abridge&lt;/p&gt;&lt;p&gt;SF Office | NYC Office&lt;/p&gt;&lt;p&gt;$221K – $260K&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/Abridge/bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca</guid>
-      <pubDate>Mon, 30 Nov 2026 23:52:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:45:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [ML] abridge — Member of Technical Staff, Machine Learning Evaluation Platform (SF Office | NYC Office)</title>
       <link>https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af</link>
       <description>&lt;p&gt;abridge&lt;/p&gt;&lt;p&gt;SF Office | NYC Office&lt;/p&gt;&lt;p&gt;$221K – $260K&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af</guid>
-      <pubDate>Mon, 30 Nov 2026 23:51:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:44:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] Apple — Software Development Engineer in Test - Siri AI Quality Engineering (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Software and Services&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering</guid>
-      <pubDate>Mon, 30 Nov 2026 23:50:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:43:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Data/SWE] Stripe — Analytics Engineer (New York or San Francisco)</title>
       <link>https://stripe.com/jobs/search?gh_jid=8430938</link>
       <description>&lt;p&gt;Stripe&lt;/p&gt;&lt;p&gt;New York or San Francisco&lt;/p&gt;</description>
       <guid isPermaLink="false">https://stripe.com/jobs/search?gh_jid=8430938</guid>
-      <pubDate>Mon, 30 Nov 2026 23:49:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Infra] Applied Compute — Inference Performance Engineer (San Francisco, United States)</title>
+      <link>https://nlppeople.com/jobs/inference-performance-engineer-san-francisco</link>
+      <description>&lt;p&gt;Applied Compute&lt;/p&gt;&lt;p&gt;San Francisco, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/inference-performance-engineer-san-francisco</guid>
+      <pubDate>Mon, 30 Nov 2026 23:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Infra] SpaceX — Software Engineer, Training/Inference (C++) (Palo Alto, United States)</title>
+      <link>https://nlppeople.com/jobs/software-engineer-training-inference-c-palo-alto</link>
+      <description>&lt;p&gt;SpaceX&lt;/p&gt;&lt;p&gt;Palo Alto, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/software-engineer-training-inference-c-palo-alto</guid>
+      <pubDate>Mon, 30 Nov 2026 23:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [ML] Avalara — Staff Machine Learning Engineer (Remote, United States, United States)</title>
+      <link>https://nlppeople.com/jobs/staff-machine-learning-engineer-remote-united-states</link>
+      <description>&lt;p&gt;Avalara&lt;/p&gt;&lt;p&gt;Remote, United States, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/staff-machine-learning-engineer-remote-united-states</guid>
+      <pubDate>Mon, 30 Nov 2026 23:39:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] Clarity — Applied AI Engineer (Remote, United States)</title>
