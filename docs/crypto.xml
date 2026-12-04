@@ -6,7 +6,42 @@
     <description>Crypto jobs (remote / Bay Area)</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[Remote] [ML] Coinbase — Senior Data Scientist, Platform (Remote - USA)</title>
+      <link>https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184</link>
+      <description>&lt;p&gt;Coinbase&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184</guid>
+      <pubDate>Thu, 03 Dec 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [Data/SWE] Coinbase — Cyber Defense &amp; Response Engineer (Remote - USA)</title>
+      <link>https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388</link>
+      <description>&lt;p&gt;Coinbase&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388</guid>
+      <pubDate>Thu, 03 Dec 2026 23:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [Data/SWE] Coinbase — Software Engineer (Remote - USA)</title>
+      <link>https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792</link>
+      <description>&lt;p&gt;Coinbase&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792</guid>
+      <pubDate>Thu, 03 Dec 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [Infra] Coinbase — Senior Software Engineer, Test Infrastructure (Remote - USA)</title>
+      <link>https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406</link>
+      <description>&lt;p&gt;Coinbase&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406</guid>
+      <pubDate>Thu, 03 Dec 2026 23:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [Infra] Coinbase — Staff Software Engineer, Security Platform (Remote - USA)</title>
+      <link>https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811</link>
+      <description>&lt;p&gt;Coinbase&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811</guid>
+      <pubDate>Thu, 03 Dec 2026 23:55:00 +0000</pubDate>
+    </item>
     <item>
       <title>[US] [Data/SWE] OKX — Chief Compliance Officer, OKX's Planned Trust Charter Bank (New York, United States)</title>
       <link>https://job-boards.greenhouse.io/okx/jobs/8206219003</link>
@@ -188,13 +223,6 @@
       <description>&lt;p&gt;Binance&lt;/p&gt;&lt;p&gt;Hong Kong; Singapore; Taiwan&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.eu.greenhouse.io/binance/jobs/5030531101</guid>
       <pubDate>Tue, 24 Nov 2026 23:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Remote] [Infra] opensea — Staff Security Engineer (Remote US or Remote EU)</title>
-      <link>https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235</link>
-      <description>&lt;p&gt;opensea&lt;/p&gt;&lt;p&gt;Remote US or Remote EU&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235</guid>
-      <pubDate>Mon, 23 Nov 2026 23:59:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
