@@ -6,7 +6,14 @@
     <description>Crypto jobs (remote / Bay Area)</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[US] [Infra] Gyld Finance — Platform &amp;amp; Security Engineer, RWA Tokenization (remote or can be based in Europe, Singapore, or United Kingdom)</title>
+      <link>https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/</link>
+      <description>&lt;p&gt;Gyld Finance&lt;/p&gt;&lt;p&gt;remote or can be based in Europe, Singapore, or United Kingdom&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:59:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Remote] [ML] Coinbase — Senior Data Scientist, Platform (Remote - USA)</title>
       <link>https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184</link>
@@ -78,18 +85,25 @@
       <pubDate>Tue, 01 Dec 2026 23:57:00 +0000</pubDate>
     </item>
     <item>
+      <title>[US] [ML] Ripple  — Senior Staff Data Scientist (New York, NY, United States)</title>
+      <link>https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397</link>
+      <description>&lt;p&gt;Ripple &lt;/p&gt;&lt;p&gt;New York, NY, United States&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397</guid>
+      <pubDate>Tue, 01 Dec 2026 23:56:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[US] [Data/SWE] Ripple  — Staff Software Engineer (New York, NY, United States)</title>
       <link>https://ripple.com/careers/all-jobs/job/8430432?gh_jid=8430432</link>
       <description>&lt;p&gt;Ripple &lt;/p&gt;&lt;p&gt;New York, NY, United States&lt;/p&gt;</description>
       <guid isPermaLink="false">https://ripple.com/careers/all-jobs/job/8430432?gh_jid=8430432</guid>
-      <pubDate>Tue, 01 Dec 2026 23:56:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 23:55:00 +0000</pubDate>
     </item>
     <item>
       <title>[China] [Infra] Binance — Platform Engineer (CI/CD &amp; Developer Productivity) - Fully Remote  (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)</title>
       <link>https://job-boards.eu.greenhouse.io/binance/jobs/5041039101</link>
       <description>&lt;p&gt;Binance&lt;/p&gt;&lt;p&gt;Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.eu.greenhouse.io/binance/jobs/5041039101</guid>
-      <pubDate>Tue, 01 Dec 2026 23:55:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 23:54:00 +0000</pubDate>
     </item>
     <item>
       <title>[US] [Data/SWE] Connext — Engineering Manager (US Time Zone)</title>
@@ -195,34 +209,6 @@
       <description>&lt;p&gt;Modern Treasury&lt;/p&gt;&lt;p&gt;100% remote with no geographical restrictions&lt;/p&gt;</description>
       <guid isPermaLink="false">https://cryptocurrencyjobs.co/engineering/modern-treasury-software-engineer-infrastructure/</guid>
       <pubDate>Wed, 25 Nov 2026 23:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Remote] [ML] Ondo Finance — Data Scientist (Remote (US))</title>
-      <link>https://job-boards.greenhouse.io/ondofinance/jobs/4520365009</link>
-      <description>&lt;p&gt;Ondo Finance&lt;/p&gt;&lt;p&gt;Remote (US)&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://job-boards.greenhouse.io/ondofinance/jobs/4520365009</guid>
-      <pubDate>Tue, 24 Nov 2026 23:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[China] [Search/Rec/Ads] Binance — Recommendation Engine &amp; Audio Backend Engineer (Golang) (APAC Remote) (Hong Kong; Singapore; Taiwan)</title>
-      <link>https://job-boards.eu.greenhouse.io/binance/jobs/5021408101</link>
-      <description>&lt;p&gt;Binance&lt;/p&gt;&lt;p&gt;Hong Kong; Singapore; Taiwan&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://job-boards.eu.greenhouse.io/binance/jobs/5021408101</guid>
-      <pubDate>Tue, 24 Nov 2026 23:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[China] [LLM] Binance — AI Engineer （internal tool) (Hong Kong; Singapore)</title>
-      <link>https://job-boards.eu.greenhouse.io/binance/jobs/5041060101</link>
-      <description>&lt;p&gt;Binance&lt;/p&gt;&lt;p&gt;Hong Kong; Singapore&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://job-boards.eu.greenhouse.io/binance/jobs/5041060101</guid>
-      <pubDate>Tue, 24 Nov 2026 23:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[China] [LLM] Binance — AI Security Engineer (APAC Remote) (Hong Kong; Singapore; Taiwan)</title>
-      <link>https://job-boards.eu.greenhouse.io/binance/jobs/5030531101</link>
-      <description>&lt;p&gt;Binance&lt;/p&gt;&lt;p&gt;Hong Kong; Singapore; Taiwan&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://job-boards.eu.greenhouse.io/binance/jobs/5030531101</guid>
-      <pubDate>Tue, 24 Nov 2026 23:56:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

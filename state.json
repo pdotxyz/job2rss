@@ -48,6 +48,14 @@
 "posted": "2026-11-20",
 "title": "[Remote] CleanSpark — Senior Director, Data Center Design &amp; Engineering – AI Data Centers (100% remote with no geographical restrictions)"
 },
+"https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/": {
+"desc": "<p>Gyld Finance</p><p>remote or can be based in Europe, Singapore, or United Kingdom</p>",
+"first_seen": "2026-12-04",
+"key": "gyldfinanceplatformampsecurityengineerrwatokenization",
+"link": "https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/",
+"posted": "2026-12-04",
+"title": "[US] Gyld Finance — Platform &amp; Security Engineer, RWA Tokenization (remote or can be based in Europe, Singapore, or United Kingdom)"
+},
 "https://cryptocurrencyjobs.co/engineering/modern-treasury-software-engineer-infrastructure/": {
 "desc": "<p>Modern Treasury</p><p>100% remote with no geographical restrictions</p>",
 "first_seen": "2026-11-25",
@@ -2248,6 +2256,14 @@
 "posted": "2026-12-01",
 "title": "[Bay] Ripple  — Staff Data Scientist (San Francisco, CA, United States)"
 },
+"https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397": {
+"desc": "<p>Ripple </p><p>New York, NY, United States</p>",
+"first_seen": "2026-12-01",
+"key": "rippleseniorstaffdatascientist",
+"link": "https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397",
+"posted": "2026-12-01",
+"title": "[US] Ripple  — Senior Staff Data Scientist (New York, NY, United States)"
+},
 "https://ripple.com/careers/all-jobs/job/8430432?gh_jid=8430432": {
 "desc": "<p>Ripple </p><p>New York, NY, United States</p>",
 "first_seen": "2026-12-01",
@@ -2583,14 +2599,6 @@
 "link": "https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500",
 "posted": "2026-10-20",
 "title": "[Remote] Coinbase — Staff Software Engineer, Developer Infrastructure (Remote - USA)"
-},
-"https://www.coinbase.com/careers/positions/8238630?gh_jid=8238630": {
-"desc": "<p>Coinbase</p><p>Remote - USA</p>",
-"first_seen": "2026-09-28",
-"key": "coinbaseseniorsoftwareengineerbackendoverseerplatform",
-"link": "https://www.coinbase.com/careers/positions/8238630?gh_jid=8238630",
-"posted": "2026-09-28",
-"title": "[Remote] Coinbase — Senior Software Engineer, Backend - Overseer (Platform) (Remote - USA)"
 },
 "https://www.coinbase.com/careers/positions/8238716?gh_jid=8238716": {
 "desc": "<p>Coinbase</p><p>Remote - USA</p>",
@@ -2944,14 +2952,6 @@
 "posted": "2026-03-23",
 "title": "[US] Jump Trading — Site Reliability Engineer  (Chicago or New York)"
 },
-"https://www.jumptrading.com/hr/job?gh_jid=7662486": {
-"desc": "<p>Jump Trading</p><p>Chicago</p>",
-"first_seen": "2026-07-15",
-"key": "jumptradingsoftwareengineergui",
-"link": "https://www.jumptrading.com/hr/job?gh_jid=7662486",
-"posted": "2026-07-15",
-"title": "[US] Jump Trading — Software Engineer | GUI (Chicago)"
-},
 "https://www.jumptrading.com/hr/job?gh_jid=7809758": {
 "desc": "<p>Jump Trading</p><p>Singapore, Hong Kong or Shanghai</p>",
 "first_seen": "2026-06-25",
@@ -2959,14 +2959,6 @@
 "link": "https://www.jumptrading.com/hr/job?gh_jid=7809758",
 "posted": "2026-06-25",
 "title": "[China] Jump Trading — Senior Software Engineer  | Core Development (Singapore, Hong Kong or Shanghai)"
-},
-"https://www.jumptrading.com/hr/job?gh_jid=7847009": {
-"desc": "<p>Jump Trading</p><p>Chicago</p>",
-"first_seen": "2026-07-16",
-"key": "jumptradingsoftwareengineermarketdatasystems",
-"link": "https://www.jumptrading.com/hr/job?gh_jid=7847009",
-"posted": "2026-07-16",
-"title": "[US] Jump Trading — Software Engineer | Market Data Systems (Chicago)"
 },
 "https://www.jumptrading.com/hr/job?gh_jid=7929540": {
 "desc": "<p>Jump Trading</p><p>Shanghai, Hong Kong or Singapore</p>",
@@ -3306,6 +3298,14 @@
 "posted": "2026-11-20",
 "title": "[Remote] Airbnb — Staff Data Scientist - Martech Platform (ML/Algos) (Remote - USA)"
 },
+"https://careers.airbnb.com/positions/8407159?gh_jid=8407159": {
+"desc": "<p>Airbnb</p><p>Remote - USA</p>",
+"first_seen": "2026-11-22",
+"key": "airbnbseniorstaffdatascientistcommunityengagementinference",
+"link": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159",
+"posted": "2026-11-22",
+"title": "[Remote] Airbnb — Senior Staff Data Scientist - Community Engagement (Inference) (Remote - USA)"
+},
 "https://careers.duolingo.com/jobs/8702288002?gh_jid=8702288002": {
 "desc": "<p>Duolingo</p><p>Beijing, China</p>",
 "first_seen": "2026-08-12",
@@ -3465,6 +3465,14 @@
 "link": "https://careers.roblox.com/jobs/8257625?gh_jid=8257625",
 "posted": "2026-11-03",
 "title": "[Bay] Roblox — Principal Machine Learning Engineer - Matchmaking (San Mateo, CA, United States)"
+},
+"https://careers.roblox.com/jobs/8262223?gh_jid=8262223": {
+"desc": "<p>Roblox</p><p>San Mateo, CA, United States</p>",
+"first_seen": "2026-10-09",
+"key": "robloxsoftwareengineerrosknowledgediscovery",
+"link": "https://careers.roblox.com/jobs/8262223?gh_jid=8262223",
+"posted": "2026-10-09",
+"title": "[Bay] Roblox — Software Engineer, ROS Knowledge Discovery (San Mateo, CA, United States)"
 },
 "https://careers.roblox.com/jobs/8268776?gh_jid=8268776": {
 "desc": "<p>Roblox</p><p>San Mateo, CA, United States</p>",
@@ -3713,6 +3721,14 @@
 "link": "https://coreweave.com/careers/job?4726973006&board=coreweave&gh_jid=4726973006",
 "posted": "2026-11-10",
 "title": "[Bay] CoreWeave — Product Strategy Lead - AI Developer Platform  (Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA)"
+},
+"https://coreweave.com/careers/job?4733505006&board=coreweave&gh_jid=4733505006": {
+"desc": "<p>CoreWeave</p><p>New York, NY / San Francisco, CA / Bellevue, WA</p>",
+"first_seen": "2026-12-04",
+"key": "coreweaveseniorsoftwareengineermlworkflowswb",
+"link": "https://coreweave.com/careers/job?4733505006&board=coreweave&gh_jid=4733505006",
+"posted": "2026-12-04",
+"title": "[Bay] CoreWeave — Senior Software Engineer, ML Workflows - W&B (New York, NY / San Francisco, CA / Bellevue, WA)"
 },
 "https://databricks.com/company/careers/open-positions/job?gh_jid=5507088002": {
 "desc": "<p>Databricks</p><p>San Francisco, California</p>",
@@ -5306,6 +5322,14 @@
 "posted": "2026-12-01",
 "title": "[Bay] Apple — Software Engineer, Apple Ads (Cupertino)"
 },
+"https://jobs.apple.com/en-us/details/200688031/senior-ml-researcher-multimodal-llm-post-training": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Software and Services</p>",
+"first_seen": "2026-12-04",
+"key": "appleseniormlresearchermultimodalllmposttraining",
+"link": "https://jobs.apple.com/en-us/details/200688031/senior-ml-researcher-multimodal-llm-post-training",
+"posted": "2026-12-04",
+"title": "[Bay] Apple — Senior ML Researcher: Multimodal LLM Post-Training (Cupertino)"
+},
 "https://jobs.apple.com/en-us/details/200689638/machine-learning-engineer-system-experience-proactive": {
 "desc": "<p>Apple</p><p>Cupertino</p><p>Machine Learning and AI</p>",
 "first_seen": "2026-12-03",
@@ -5498,6 +5522,22 @@
 "posted": "2026-12-03",
 "title": "[Bay] Apple — Machine Learning Engineer, NLP,  Personal Intelligence & Experiences (PIEx) (Cupertino)"
 },
+"https://jobs.apple.com/en-us/details/200697592/machine-learning-and-computer-vision-engineer": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Software and Services</p>",
+"first_seen": "2026-12-04",
+"key": "applemachinelearningandcomputervisionengineer",
+"link": "https://jobs.apple.com/en-us/details/200697592/machine-learning-and-computer-vision-engineer",
+"posted": "2026-12-04",
+"title": "[Bay] Apple — Machine Learning and Computer Vision Engineer (Cupertino)"
+},
+"https://jobs.apple.com/en-us/details/200697855/principal-ml-engineer-search-knowledge-applications": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Machine Learning and AI</p>",
+"first_seen": "2026-12-04",
+"key": "appleprincipalmlengineersearchknowledgeapplications",
+"link": "https://jobs.apple.com/en-us/details/200697855/principal-ml-engineer-search-knowledge-applications",
+"posted": "2026-12-04",
+"title": "[Bay] Apple — Principal ML Engineer, Search & Knowledge Applications (Cupertino)"
+},
 "https://jobs.apple.com/en-us/details/200697870/senior-site-reliability-engineer-cloud-platform-ml-infrastructure": {
 "desc": "<p>Apple</p><p>Sunnyvale</p><p>Corporate Functions</p>",
 "first_seen": "2026-12-04",
@@ -5505,6 +5545,14 @@
 "link": "https://jobs.apple.com/en-us/details/200697870/senior-site-reliability-engineer-cloud-platform-ml-infrastructure",
 "posted": "2026-12-04",
 "title": "[Bay] Apple — Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure (Sunnyvale)"
+},
+"https://jobs.apple.com/en-us/details/200697981/senior-staff-machine-learning-engineer-marketplace-optimization-apple-ads": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Machine Learning and AI</p>",
+"first_seen": "2026-12-04",
+"key": "appleseniorstaffmachinelearningengineermarketplaceoptimizationappleads",
+"link": "https://jobs.apple.com/en-us/details/200697981/senior-staff-machine-learning-engineer-marketplace-optimization-apple-ads",
+"posted": "2026-12-04",
+"title": "[Bay] Apple — Senior Staff Machine Learning Engineer - Marketplace Optimization, Apple Ads (Cupertino)"
 },
 "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2": {
 "desc": "<p>abridge</p><p>SF Office | NYC Office</p><p>$205K – $300K • Offers Equity</p>",
@@ -5873,6 +5921,14 @@
 "link": "https://jobs.ashbyhq.com/WRITER/761a70a7-672c-4069-a451-f8bab5921d4d",
 "posted": "2026-11-03",
 "title": "[Bay] writer — Senior AI adoption lead (West) (San Francisco, CA | Seattle, WA)"
+},
+"https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6": {
+"desc": "<p>writer</p><p>New York City, NY</p><p>$186K – $219K • Offers Equity • Offers Commission</p>",
+"first_seen": "2026-12-04",
+"key": "writersenioraiadoptionleadeast",
+"link": "https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6",
+"posted": "2026-12-04",
+"title": "[Remote] writer — Senior AI adoption lead (East) (New York City, NY)"
 },
 "https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98": {
 "desc": "<p>writer</p><p>San Francisco, CA | Seattle, WA</p><p>$142K – $185K • Offers Equity • Offers Commission • Multiple Ranges</p>",
@@ -7778,6 +7834,14 @@
 "posted": "2026-09-29",
 "title": "[Bay] snowflake — Software Engineer - SnowConvert AI (US-CA-Menlo Park | Sydney, Australia)"
 },
+"https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7": {
+"desc": "<p>snowflake</p><p>US-CA-Menlo Park</p><p>$236,000 – $339,250</p>",
+"first_seen": "2026-12-04",
+"key": "snowflakestaffforwarddeployedengineerfrontierengineeringappliedai",
+"link": "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7",
+"posted": "2026-12-04",
+"title": "[Bay] snowflake — Staff Forward Deployed Engineer, Frontier Engineering - Applied AI (US-CA-Menlo Park)"
+},
 "https://jobs.ashbyhq.com/snowflake/4acd9663-eeba-41d1-8bd9-6ee6a94e1bf4": {
 "desc": "<p>snowflake</p><p>US-CA-Menlo Park</p><p>$236K – $339.2K</p>",
 "first_seen": "2026-08-10",
@@ -8513,6 +8577,14 @@
 "link": "https://nlppeople.com/jobs/staff-machine-learning-engineer-remote-united-states",
 "posted": "2026-11-30",
 "title": "[Remote] Avalara — Staff Machine Learning Engineer (Remote, United States, United States)"
+},
+"https://stripe.com/jobs/search?gh_jid=7939868": {
+"desc": "<p>Stripe</p><p>San Francisco, Seattle, New York City</p>",
+"first_seen": "2026-06-02",
+"key": "stripestaffengineermlplatform",
+"link": "https://stripe.com/jobs/search?gh_jid=7939868",
+"posted": "2026-06-02",
+"title": "[Bay] Stripe — Staff Engineer, ML Platform (San Francisco, Seattle, New York City)"
 },
 "https://stripe.com/jobs/search?gh_jid=8103750": {
 "desc": "<p>Stripe</p><p>Seattle, San Francisco, New York</p>",
@@ -30054,14 +30126,6 @@
 "posted": "2026-11-30",
 "title": "[CN] 【志愿者发布】Agent 开发实习生（小镜）｜远程办公（实习）｜300–400 元/天"
 },
-"https://eleduck.com/posts/gYfYwK": {
-"desc": "<p>eleduck · 外包零活 产品 线上兼职 | About the Company Anyseals is an international company specializing in the distribution and resale of O-rings and industrial sealing products. We are launching a new distribution venture in China and </p>",
-"first_seen": "2026-11-04",
-"key": "kingdeeerpprojectmanagerremoteparttimeenglishmandarinrmb250450h",
-"link": "https://eleduck.com/posts/gYfYwK",
-"posted": "2026-11-04",
-"title": "[CN] Kingdee ERP Project Manager (Remote, Part-time) | English & Mandarin | RMB 250–450/h"
-},
 "https://eleduck.com/posts/laf5Y2": {
 "desc": "<p>eleduck · 企业直招 产品 AI/人工智能 其他 线上兼职 | 我们正在做一项 Agent UI 产品实验，探索 Agent 时代人与软件交互的新方式。当 Agent 能理解意图、记住前情并主动推进事情，过去围绕菜单、按钮和固定流程建立的交互方式，就有了重新设计的空间。我们希望人与 Agent 的配合能接近与真人共事的体验，让交流、操作和眼前的内容自然地联系起来。 我们希望产品有优秀游戏那样的沉浸感和操作手感。用户能进入其中，在互动中理解自己可以做什么，感受到</p>",
 "first_seen": "2026-11-23",
@@ -30230,6 +30294,14 @@
 "posted": "2026-11-29",
 "title": "[CN] 信实广州/深圳翻译公司|（储备！！）客家话标注项目招聘（远程兼职） ¥2K–4K /月 数据与人工智能 兼职／接单 经验不限 学历不限 中文 ¥2K – 4K /月"
 },
+"https://findremote.online/?job=12730144-67bd-4c81-a7c5-0d9b4a7cce76": {
+"desc": "<p>findremote · 后端工程师，源代码：代码库服务（Ruby） \n \n \n \n \n \n 薪资面议 \n 全球可申请 软件与 IT 后端开发 全职 英语 \n \n 薪资面议 来源: We Work Remotely · 2026/12/05 02:33 发布 \n \n \n&lt;svg aria-hidden=&quot;true&quot; data-icon=&quot;bolt&quot; class=&quot;bj-icon text-[14px] text-brand&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;</p>",
+"first_seen": "2026-12-05",
+"key": "ruby",
+"link": "https://findremote.online/?job=12730144-67bd-4c81-a7c5-0d9b4a7cce76",
+"posted": "2026-12-05",
+"title": "[Global] 后端工程师，源代码：代码库服务（Ruby）"
+},
 "https://findremote.online/?job=176d8020-b197-4b31-8552-9488c3d2094c": {
 "desc": "<p>findremote · 客户成功工程师 \n \n \n \n \n \n ¥62万–106万 · 原币 $93,600–158,400 USD \n 全球可申请 客户服务 客户成功 全职 英语 \n \n ¥62万 – 106万 原币种 $93,600 – 158,400 仅适用于美国居民；为底薪，不含奖金、股权及福利。 来源: We Work Remotely · 2026/12/02 14:03 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs fo</p>",
 "first_seen": "2026-12-02",
@@ -30278,13 +30350,21 @@
 "posted": "",
 "title": "[CN] NGS现场应用科学家"
 },
-"https://findremote.online/?job=596231b4-e23d-4ad9-b054-869b6d6e22ba": {
-"desc": "<p>findremote · 产品工程负责人，Keet \n \n \n \n \n \n 薪资面议 \n 全球可申请 软件与 IT 英语 \n \n 薪资面议 来源: HN Who is hiring · 2026/11/04 02:15 发布 \n \n \n 快速预览要求 \n&lt;a class=&quot;px-3.5 py-1.5 rounded-lg bg-brand ho</p>",
-"first_seen": "2026-11-04",
-"key": "keet",
-"link": "https://findremote.online/?job=596231b4-e23d-4ad9-b054-869b6d6e22ba",
-"posted": "2026-11-04",
-"title": "[Global] 产品工程负责人，Keet"
+"https://findremote.online/?job=5effa1c3-89d4-48a4-8e5e-f572fcf362dd": {
+"desc": "<p>findremote · 分析工程总监 \n \n \n \n \n \n ¥93万–190万 · 原币 $139,200–285,600 USD \n 全球可申请 数据与人工智能 全职 英语 \n \n ¥93万 – 190万 原币种 $139,200 – 285,600 仅适用于美国居民；为底薪，不含奖金、股权或福利 来源: We Work Remotely · 2026/12/04 14:02 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors border bord</p>",
+"first_seen": "2026-12-04",
+"key": "93190",
+"link": "https://findremote.online/?job=5effa1c3-89d4-48a4-8e5e-f572fcf362dd",
+"posted": "2026-12-04",
+"title": "[US/Global] 分析工程总监 ¥93万–190万"
+},
+"https://findremote.online/?job=90dc9842-ecfa-434d-9244-2083dc38687b": {
+"desc": "<p>findremote · 专业服务顾问 \n \n \n \n \n \n ¥90万–120万 · 原币 $135,400–180,000 USD \n 全球可申请 研究与咨询 全职 英语 \n \n ¥90万 – 120万 原币种 $135,400 – 180,000 薪资依工作地点及个人岗位相关知识、技能和经验确定。 来源: We Work Remotely · 2026/12/04 14:01 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors border bo</p>",
+"first_seen": "2026-12-04",
+"key": "90120",
+"link": "https://findremote.online/?job=90dc9842-ecfa-434d-9244-2083dc38687b",
+"posted": "2026-12-04",
+"title": "[Global] 专业服务顾问 ¥90万–120万"
 },
 "https://findremote.online/?job=92624d14-0209-4217-bbc9-16594a3a1fea": {
 "desc": "<p>findremote · 电商财务经理 \n \n \n \n \n \n 档位 1 ¥33K /月 共2档 ▾ 档位 1 ¥33K/月 档位 2 ¥67K+/月 \n 全球可申请 财务与会计 全职 英语 \n \n 档位 1 ¥33K /月 原币种 $5,000 &lt;button type=&quot;button&quot; class=&quot;salary-expand-btn&quot; data-toggle-salary-tiers=&quot;92624d14-0209-4217-bbc9-16594</p>",
@@ -30317,6 +30397,14 @@
 "link": "https://findremote.online/?job=a316778a-3704-4b1a-8a74-19aecaa5cdec",
 "posted": "",
 "title": "[Global] 机器学习工程师 ¥400–800 /时"
+},
+"https://findremote.online/?job=a71427a1-5d6b-4f99-a275-792e315edd6e": {
+"desc": "<p>findremote · 首席专业服务架构师 \n \n \n \n \n \n ¥121万–169万 · 原币 $182,200–253,000 USD \n 全球可申请 软件与 IT 全职 英语 \n \n ¥121万 – 169万 原币种 $182,200 – 253,000 底薪范围因地理位置及候选人的岗位相关知识、技能和经验而异。 来源: We Work Remotely · 2026/12/04 14:01 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-co</p>",
+"first_seen": "2026-12-04",
+"key": "121169",
+"link": "https://findremote.online/?job=a71427a1-5d6b-4f99-a275-792e315edd6e",
+"posted": "2026-12-04",
+"title": "[Global] 首席专业服务架构师 ¥121万–169万"
 },
 "https://findremote.online/?job=a85ce680-355a-4a7d-9a6c-a69cd78455e2": {
 "desc": "<p>findremote · 5轴与车铣复合加工CAM专家（Autodesk Fusion） \n \n \n \n \n \n ¥400–800 /时 · 原币 $60–120 USD/时 \n 全球可申请 工程与建筑 兼职／接单 英语 \n \n ¥400 – 800 /小时 原币种 $60 – 120 按符合项目规格与质量要求的任务付酬，任务供应量和完成时间可能不同。 来源: Himalayas \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs</p>",
@@ -30822,6 +30910,14 @@
 "posted": "2026-12-04",
 "title": "[US/Global] Global Escalations Specialist Zscaler"
 },
+"https://heyrole.ai/job/060f5102-bc35-4b29-b187-8944d871a8aa": {
+"desc": "<p>heyrole · Contracts Specialist (Part-time) US EDITED Sign in to see match score Remote Account Executive GDPR SaaS Full-time Dec 4 Apply</p>",
+"first_seen": "2026-12-04",
+"key": "contractsspecialistparttimeusedited",
+"link": "https://heyrole.ai/job/060f5102-bc35-4b29-b187-8944d871a8aa",
+"posted": "2026-12-04",
+"title": "[US] Contracts Specialist (Part-time) US EDITED"
+},
 "https://heyrole.ai/job/074e8a3c-2a7b-4ef2-8673-b6887faa8965": {
 "desc": "<p>heyrole · Senior People Business Partner, Go-to-Market Delinea Sign in to see match score U.S. Remote $125K – $150K United States HR Specialist Senior Full-time Nov 30 &lt;a class=&quot;job-apply-btn&quot; href=&quot;https://jobs.ashbyhq.com/delinea/05582844</p>",
 "first_seen": "2026-11-30",
@@ -30958,6 +31054,22 @@
 "posted": "2026-12-02",
 "title": "[US] Supplier Industrialization Engineer, Fabrication Panthalassa"
 },
+"https://heyrole.ai/job/25541edf-2d38-4e1a-921a-53825020883f": {
+"desc": "<p>heyrole · Senior Mechanical Design Engineer – Liquid Cooling Systems Armada Sign in to see match score United States (Remote) USD 137,040 – 188,430 (pay period not specified) United States Software Engineer Senior Design Systems Dec 4 &lt;/di</p>",
+"first_seen": "2026-12-04",
+"key": "seniormechanicaldesignengineerliquidcoolingsystemsarmada",
+"link": "https://heyrole.ai/job/25541edf-2d38-4e1a-921a-53825020883f",
+"posted": "2026-12-04",
+"title": "[US] Senior Mechanical Design Engineer – Liquid Cooling Systems Armada"
+},
+"https://heyrole.ai/job/276fbb65-0642-4f27-92f8-da0cbb19641a": {
+"desc": "<p>heyrole · Account Executive [Enterprise] Spare Sign in to see match score Remote - Canada or United States CA$128K – CA$357K Canada United States Account Executive Public Sector + 3 Forecasting Consultative Selling Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211</p>",
+"first_seen": "2026-12-04",
+"key": "accountexecutiveenterprisespare",
+"link": "https://heyrole.ai/job/276fbb65-0642-4f27-92f8-da0cbb19641a",
+"posted": "2026-12-04",
+"title": "[US] Account Executive [Enterprise] Spare"
+},
 "https://heyrole.ai/job/28af7766-89c2-4dcc-afd3-d8146b982ab8": {
 "desc": "<p>heyrole · Patient Engagement Associate II Imagine Pediatrics Sign in to see match score United States (Remote) United States Implementation Specialist CRM Systems Dec 4 Apply&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;14&quot; height=&quot;14&quot; fill=&quot;currentC</p>",
 "first_seen": "2026-12-04",
@@ -30965,6 +31077,14 @@
 "link": "https://heyrole.ai/job/28af7766-89c2-4dcc-afd3-d8146b982ab8",
 "posted": "2026-12-04",
 "title": "[US] Patient Engagement Associate II Imagine Pediatrics"
+},
+"https://heyrole.ai/job/2a026500-b21f-4573-bdbb-27cd55c0238b": {
+"desc": "<p>heyrole · Recruiting Coordinator (18-month contract) OpenTable Sign in to see match score USA (Remote) United States Recruiter Applicant Tracking Systems Interview Coordination + 2 Workday Contract Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.</p>",
+"first_seen": "2026-12-04",
+"key": "recruitingcoordinator18monthcontractopentable",
+"link": "https://heyrole.ai/job/2a026500-b21f-4573-bdbb-27cd55c0238b",
+"posted": "2026-12-04",
+"title": "[US] Recruiting Coordinator (18-month contract) OpenTable"
 },
 "https://heyrole.ai/job/2a479260-1720-4333-a4da-91061d07fa2a": {
 "desc": "<p>heyrole · Business Transformation Manager EPIC Brokers Sign in to see match score Remote US Based United States Implementation Specialist Lead / Manager Bachelor&#x27;s Degree + 2 Project Management Project Management Professional (PMP) Dec 2 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239</p>",
@@ -31053,6 +31173,14 @@
 "link": "https://heyrole.ai/job/419b48f2-c5e1-45e3-8201-ee7b65e9d612",
 "posted": "2026-12-04",
 "title": "[US] Software Engineer, Missions Software Planet"
+},
+"https://heyrole.ai/job/45af2b4e-5250-4559-8e26-3f8333aea2f2": {
+"desc": "<p>heyrole · Account Executive Transformation Specialist, GSO Product Enablement Rubrik Sign in to see match score United States - Remote (West Coast) United States Account Executive SaaS Sales Enablement + 1 Enterprise Sales Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.</p>",
+"first_seen": "2026-12-04",
+"key": "accountexecutivetransformationspecialistgsoproductenablementrubrik",
+"link": "https://heyrole.ai/job/45af2b4e-5250-4559-8e26-3f8333aea2f2",
+"posted": "2026-12-04",
+"title": "[US] Account Executive Transformation Specialist, GSO Product Enablement Rubrik"
 },
 "https://heyrole.ai/job/49158ea4-1d50-4597-bf66-9b09f56d64e8": {
 "desc": "<p>heyrole · Product Marketing Manager - Dressly SKELAR Sign in to see match score Global, Remote Worldwide Product Marketing Manager Lead / Manager Google Analytics + 3 Tableau Copywriting Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,</p>",
@@ -31158,6 +31286,14 @@
 "posted": "2026-12-03",
 "title": "[US/Global] Global Media Relations Director IonQ"
 },
+"https://heyrole.ai/job/70a3522d-6f07-4a8a-ad71-5ecdad925647": {
+"desc": "<p>heyrole · Manager, Consolidations &amp; Financial Reporting Wellhub Sign in to see match score US (Remote) USD 84,919 – 117,942 (pay period not specified) United States Accountant Lead / Manager Financial Reporting + 2 Accounting Certified Public Accountant (CPA) Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-1</p>",
+"first_seen": "2026-12-04",
+"key": "managerconsolidationsfinancialreportingwellhub",
+"link": "https://heyrole.ai/job/70a3522d-6f07-4a8a-ad71-5ecdad925647",
+"posted": "2026-12-04",
+"title": "[US] Manager, Consolidations & Financial Reporting Wellhub"
+},
 "https://heyrole.ai/job/723a58fd-e708-4d21-8fd1-c4b6a9011c74": {
 "desc": "<p>heyrole · Senior Staff Forward Deployed Engineer Fivetran Sign in to see match score Remote, California, United States, AMER USD 207,073 – 258,841.5 (pay period not specified) United States Americas AI Engineer Staff / Principal + 3 LLM SQL Product Roadmapping Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9</p>",
 "first_seen": "2026-12-04",
@@ -31230,6 +31366,14 @@
 "posted": "2026-12-01",
 "title": "[US] Senior Lifecycle Marketing Manager, Activation Upstart"
 },
+"https://heyrole.ai/job/8144d90e-6694-4aca-bc43-ad06c16d5740": {
+"desc": "<p>heyrole · Bi-lingual (English/Spanish) Support Specialist (US-Remote) Odyssey Sign in to see match score Remote, US · Georgia, US · Iowa, US +5 $16 – $18 per hour United States Customer Support Specialist Contract Dec 4 &lt;a class=&quot;job-apply-btn&quot; href=&quot;https://jobs.ashbyhq.com/odyssey/04a3d15b-f409-4265-9ee3-260c8baff262/application&quot; target</p>",
+"first_seen": "2026-12-04",
+"key": "bilingualenglishspanishsupportspecialistusremoteodyssey",
+"link": "https://heyrole.ai/job/8144d90e-6694-4aca-bc43-ad06c16d5740",
+"posted": "2026-12-04",
+"title": "[US] Bi-lingual (English/Spanish) Support Specialist (US-Remote) Odyssey"
+},
 "https://heyrole.ai/job/821717b6-f6c9-40a5-a329-545de4b113cb": {
 "desc": "<p>heyrole · Senior Corporate Development Associate Onebrief Sign in to see match score United States | Remote $160K – $200K United States Legal Counsel Senior Microsoft Excel + 3 Financial Modeling SaaS Full-time &lt;div class=&quot;job-card-trailing-me</p>",
 "first_seen": "2026-12-04",
@@ -31278,6 +31422,14 @@
 "posted": "2026-12-02",
 "title": "[US] Head of Commercial, Orlando Zipline"
 },
+"https://heyrole.ai/job/8ae0c250-b299-40e7-a59e-abf93f99e89c": {
+"desc": "<p>heyrole · Client Transition Specialist Savvy Sign in to see match score Remote - US $80K – $90K United States Customer Success Manager Salesforce Microsoft Excel + 2 Google Sheets Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.5</p>",
+"first_seen": "2026-12-04",
+"key": "clienttransitionspecialistsavvy",
+"link": "https://heyrole.ai/job/8ae0c250-b299-40e7-a59e-abf93f99e89c",
+"posted": "2026-12-04",
+"title": "[US] Client Transition Specialist Savvy"
+},
 "https://heyrole.ai/job/8c572002-afd5-4e3c-88cd-0fc3c4e2b1fa": {
 "desc": "<p>heyrole · Manager, Manufacturing &amp; Supply Chain AeroVect Sign in to see match score Detroit - Remote $100K – $140K United States Procurement and Supply Chain Specialist Lead / Manager Logistics + 1 Full-time Dec 3 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54</p>",
 "first_seen": "2026-12-03",
@@ -31293,6 +31445,22 @@
 "link": "https://heyrole.ai/job/8d1cdcb8-7175-4a2a-bf0b-f29c6bab0730",
 "posted": "2026-12-03",
 "title": "[US] Marketing Content Lead Bayesian Health, Inc."
+},
+"https://heyrole.ai/job/919ac5c3-5299-4af0-a5ca-a9c7a82475d3": {
+"desc": "<p>heyrole · Referral Quality Coordinator IVX Health Sign in to see match score Remote - US USD 20 – 22 (pay period not specified) United States QA Engineer Microsoft Excel Process Improvement + 1 Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-</p>",
+"first_seen": "2026-12-04",
+"key": "referralqualitycoordinatorivxhealth",
+"link": "https://heyrole.ai/job/919ac5c3-5299-4af0-a5ca-a9c7a82475d3",
+"posted": "2026-12-04",
+"title": "[US] Referral Quality Coordinator IVX Health"
+},
+"https://heyrole.ai/job/9436f674-3118-474f-826f-55478f9e1b10": {
+"desc": "<p>heyrole · Senior Staff Technical Program Manager, Observability Cribl Sign in to see match score Remote - United States USD 153,000 – 239,000 (pay period not specified) United States Program Manager Staff / Principal Dec 4 Appl</p>",
+"first_seen": "2026-12-04",
+"key": "seniorstafftechnicalprogrammanagerobservabilitycribl",
+"link": "https://heyrole.ai/job/9436f674-3118-474f-826f-55478f9e1b10",
+"posted": "2026-12-04",
+"title": "[US] Senior Staff Technical Program Manager, Observability Cribl"
 },
 "https://heyrole.ai/job/95e97039-97e9-4164-9cf8-29ea41ef392e": {
 "desc": "<p>heyrole · Senior Associate, Marketing Operations - Data &amp; Intelligence Toast Sign in to see match score Remote, US United States Data Engineer Senior SaaS + 1 Dashboard Development Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L</p>",
@@ -31325,6 +31493,14 @@
 "link": "https://heyrole.ai/job/a145b7d4-c607-4aa9-9418-59bbf1e84ac4",
 "posted": "2026-12-02",
 "title": "[US] Mainframe Systems Programmer - Hardware Ensono"
+},
+"https://heyrole.ai/job/ab6203cd-8764-4342-bd6f-11cbf85bb321": {
+"desc": "<p>heyrole · 💻 Staff Machine Learning Engineer Clubhouse Sign in to see match score Remote (US) $250K – $290K United States Machine Learning Engineer Staff / Principal Machine Learning + 3 A/B Testing Python Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38</p>",
+"first_seen": "2026-12-04",
+"key": "staffmachinelearningengineerclubhouse",
+"link": "https://heyrole.ai/job/ab6203cd-8764-4342-bd6f-11cbf85bb321",
+"posted": "2026-12-04",
+"title": "[US] 💻 Staff Machine Learning Engineer Clubhouse"
 },
 "https://heyrole.ai/job/acf6631d-e733-483c-8acf-d5d99a7a1a98": {
 "desc": "<p>heyrole · Senior Product Partnerships Manager Mercury Sign in to see match score San Francisco, CA, New York, NY, Portland, OR, or Remote within United States United States Product Manager Lead / Manager Contract Negotiation + 1 Account Management Dec 2 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.</p>",
@@ -31406,6 +31582,30 @@
 "posted": "2026-12-02",
 "title": "[US] Competitive Intelligence Specialist Fivetran"
 },
+"https://heyrole.ai/job/cbf192fc-d802-420a-8340-b0152f998a5b": {
+"desc": "<p>heyrole · Senior Associate, Network Strategy &amp; Launch DoorDash Sign in to see match score United States - Remote USD 87,000 – 128,000 (pay period not specified) United States Operations Manager Senior SQL + 1 Python Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.</p>",
+"first_seen": "2026-12-04",
+"key": "seniorassociatenetworkstrategylaunchdoordash",
+"link": "https://heyrole.ai/job/cbf192fc-d802-420a-8340-b0152f998a5b",
+"posted": "2026-12-04",
+"title": "[US] Senior Associate, Network Strategy & Launch DoorDash"
+},
+"https://heyrole.ai/job/ce686a72-68d9-4d9f-a0de-0df7feca1996": {
+"desc": "<p>heyrole · Senior Manager, Social Media Real Chemistry Sign in to see match score Remote - USA United States Social Media Manager Lead / Manager Paid Media Dec 4 &lt;s</p>",
+"first_seen": "2026-12-04",
+"key": "seniormanagersocialmediarealchemistry",
+"link": "https://heyrole.ai/job/ce686a72-68d9-4d9f-a0de-0df7feca1996",
+"posted": "2026-12-04",
+"title": "[US] Senior Manager, Social Media Real Chemistry"
+},
+"https://heyrole.ai/job/cf127d5a-4b83-4bfc-8122-b06cf548d2e2": {
+"desc": "<p>heyrole · Senior Financial Analyst, FP&amp;A Upstart Sign in to see match score United States | Remote USD 105,500 – 145,900 (pay period not specified) United States Financial Analyst Senior Forecasting + 2 Financial Modeling Microsoft Excel Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.2</p>",
+"first_seen": "2026-12-04",
+"key": "seniorfinancialanalystfpaupstart",
+"link": "https://heyrole.ai/job/cf127d5a-4b83-4bfc-8122-b06cf548d2e2",
+"posted": "2026-12-04",
+"title": "[US] Senior Financial Analyst, FP&A Upstart"
+},
 "https://heyrole.ai/job/d513677a-8b92-4de8-8a61-6a5e3055ee23": {
 "desc": "<p>heyrole · Member of Technical Staff - Product Engineering Prime Intellect Sign in to see match score San Francisco · Remote United States Software Engineer Staff / Principal Cloudflare + 2 Databricks Full-time Nov 30 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,</p>",
 "first_seen": "2026-11-30",
@@ -31421,6 +31621,14 @@
 "link": "https://heyrole.ai/job/da30dd6a-e73a-4bf3-b99f-b509a5d01a70",
 "posted": "2026-12-03",
 "title": "[US] Policy Analytics Lead Recidiviz"
+},
+"https://heyrole.ai/job/daa53c1d-800c-4cf6-a6a3-2f6a54ea910e": {
+"desc": "<p>heyrole · Cloud Engineer - FedRAMP Delinea Sign in to see match score U.S. Remote $125K – $140K United States DevOps Engineer AWS Azure + 2 Kubernetes Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8</p>",
+"first_seen": "2026-12-04",
+"key": "cloudengineerfedrampdelinea",
+"link": "https://heyrole.ai/job/daa53c1d-800c-4cf6-a6a3-2f6a54ea910e",
+"posted": "2026-12-04",
+"title": "[US] Cloud Engineer - FedRAMP Delinea"
 },
 "https://heyrole.ai/job/dfb680fd-c9d8-4edf-9c9c-d5ccf8313d3e": {
 "desc": "<p>heyrole · Senior z/OS Systems Programmer Ensono Sign in to see match score Remote - United States United States Systems Administrator Senior Dec 3 Apply &lt;path d=&quot;M200,64V</p>",
@@ -31477,6 +31685,14 @@
 "link": "https://heyrole.ai/job/fbf562cc-8c58-4c76-b0b5-fc83bf2fd0e9",
 "posted": "2026-12-01",
 "title": "[US] Sales Operations Manager Procurement Sciences"
+},
+"https://heyrole.ai/job/fc6da93c-e60e-4cb3-b909-afcd31c7ef9c": {
+"desc": "<p>heyrole · Solutions Architect Onebrief Sign in to see match score United States | Remote $180K – $220K United States Sales Engineer Staff / Principal Bachelor&#x27;s Degree + 1 Full-time Dec 4 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0</p>",
+"first_seen": "2026-12-04",
+"key": "solutionsarchitectonebrief",
+"link": "https://heyrole.ai/job/fc6da93c-e60e-4cb3-b909-afcd31c7ef9c",
+"posted": "2026-12-04",
+"title": "[US] Solutions Architect Onebrief"
 },
 "https://heyrole.ai/job/fe811266-74f0-4535-ae25-f1a5577abe8b": {
 "desc": "<p>heyrole · User Acquisition Manager (Meta) - Business Tools App SKELAR Sign in to see match score Global, Remote Worldwide Growth Marketer Lead / Manager Tableau + 1 Full-time Nov 30 &lt;path d=&quot;M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09</p>",
@@ -31574,6 +31790,22 @@
 "posted": "",
 "title": "[US] May Mobility Lead ML Engineer - Mapping USA - Remote"
 },
+"https://job-boards.greenhouse.io/mitratech/jobs/8355891": {
+"desc": "<p>cookllm · Mitratech Senior Director, AI Platform Remote US</p>",
+"first_seen": "2026-12-05",
+"key": "mitratechseniordirectoraiplatformremoteus",
+"link": "https://job-boards.greenhouse.io/mitratech/jobs/8355891",
+"posted": "",
+"title": "[US] Mitratech Senior Director, AI Platform Remote US"
+},
+"https://job-boards.greenhouse.io/mozilla/jobs/8356685": {
+"desc": "<p>cookllm · Mozilla AI Policy Manager Remote US</p>",
+"first_seen": "2026-12-05",
+"key": "mozillaaipolicymanagerremoteus",
+"link": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
+"posted": "",
+"title": "[US] Mozilla AI Policy Manager Remote US"
+},
 "https://job-boards.greenhouse.io/robotsandpencils/jobs/5497844008": {
 "desc": "<p>cookllm · Robots &amp; Pencils Data Engineer US Remote</p>",
 "first_seen": "2026-12-03",
@@ -31637,6 +31869,22 @@
 "link": "https://job.careers/job/1ed6168ffef80c6664605e734f8d78f0/",
 "posted": "2026-11-30",
 "title": "[US] Systems Engineer - Distributed Systems (Golang) Inngest"
+},
+"https://job.careers/job/2b2ae9f935e447e4665a8589c314f7ec/": {
+"desc": "<p>job.careers · Product Engineer Inngest · Mid-level Python Kubernetes AWS GCP Go +3 $170K – $245K/yr fulltime · Remote · US/San Francisco 04 Dec 2026 View job</p>",
+"first_seen": "2026-12-04",
+"key": "productengineerinngest",
+"link": "https://job.careers/job/2b2ae9f935e447e4665a8589c314f7ec/",
+"posted": "2026-12-04",
+"title": "[US] Product Engineer Inngest"
+},
+"https://job.careers/job/2e043a0b77e6eb7a982a90ab0d8b51dc/": {
+"desc": "<p>job.careers · Executive Partnerships &amp; Commercial Development Lead Commure · Lead Go-To-Market $150K – $150K/yr fulltime · Remote · United States 04 Dec 2026 View job</p>",
+"first_seen": "2026-12-04",
+"key": "executivepartnershipscommercialdevelopmentleadcommure",
+"link": "https://job.careers/job/2e043a0b77e6eb7a982a90ab0d8b51dc/",
+"posted": "2026-12-04",
+"title": "[US] Executive Partnerships & Commercial Development Lead Commure"
 },
 "https://job.careers/job/3da8f9fab104b959bf4097a3101d4f8f/": {
 "desc": "<p>job.careers · Senior Technical Program Manager - Data Center Infrastructure Delivery Lambda · Senior AI Product Operations &amp; People $214K – $284K/yr fulltime · Remote · Remote, USA 01 Dec 2026 View job</p>",
@@ -31774,6 +32022,14 @@
 "posted": "2026-11-30",
 "title": "[US] Senior Director, Accounting May Mobility"
 },
+"https://job.careers/job/ca187068bc51e7757ed15d025b75b0a8/": {
+"desc": "<p>job.careers · Sr. Site Reliability Engineer Serve Robotics · Senior Python Kubernetes GCP Go Computer Vision +2 $171K – $215K/yr fulltime · Remote · USA (remote) 04 Dec 2026 View job</p>",
+"first_seen": "2026-12-04",
+"key": "srsitereliabilityengineerserverobotics",
+"link": "https://job.careers/job/ca187068bc51e7757ed15d025b75b0a8/",
+"posted": "2026-12-04",
+"title": "[US] Sr. Site Reliability Engineer Serve Robotics"
+},
 "https://job.careers/job/d02db6859a5e2eca221d23b5db940a6d/": {
 "desc": "<p>job.careers · Marketing Operations Manager Skydio · Mid-level Go-To-Market Operations &amp; People fulltime · Remote · San Mateo, California, United States 01 Dec 2026 View job</p>",
 "first_seen": "2026-12-01",
@@ -31830,6 +32086,14 @@
 "posted": "",
 "title": "[US] Legora Strategic Account Manager United Kingdom EWOR GmbH AI Research Lab Co-Founder / CMO (100 % remote) (m/f/d) Anchor"
 },
+"https://jobs.ashbyhq.com/lumin-digital/0c08e68a-c544-4d74-9f8f-5c2b05f7d2c0/application": {
+"desc": "<p>cookllm · Lumin Digital Senior MLOps/Data Engineer Remote - United States</p>",
+"first_seen": "2026-12-05",
+"key": "lumindigitalseniormlopsdataengineerremoteunitedstates",
+"link": "https://jobs.ashbyhq.com/lumin-digital/0c08e68a-c544-4d74-9f8f-5c2b05f7d2c0/application",
+"posted": "",
+"title": "[US] Lumin Digital Senior MLOps/Data Engineer Remote - United States"
+},
 "https://jobs.ashbyhq.com/plumerai/b9a099eb-2296-489f-a6e5-846bdb2cfe04/application": {
 "desc": "<p>cookllm · Plumerai Account Executive - US - Remote US</p>",
 "first_seen": "2026-12-03",
@@ -31837,6 +32101,14 @@
 "link": "https://jobs.ashbyhq.com/plumerai/b9a099eb-2296-489f-a6e5-846bdb2cfe04/application",
 "posted": "",
 "title": "[US] Plumerai Account Executive - US - Remote US"
+},
+"https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54/application": {
+"desc": "<p>cookllm · Vanta Product Marketing Manager, Technical Remote U.S.</p>",
+"first_seen": "2026-12-05",
+"key": "vantaproductmarketingmanagertechnicalremoteus",
+"link": "https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54/application",
+"posted": "",
+"title": "[US] Vanta Product Marketing Manager, Technical Remote U.S."
 },
 "https://knowmadmood.teamtailor.com/jobs/8813539-consultor-a-senior-de-gobernanza-e-inteligencia-artificial": {
 "desc": "<p>cookllm · Knowmadmood Consultor/a Senior de Gobernanza e Inteligencia Artificial Madrid, Spain Nebius Senior Product Manager, Growth New York, United States Nebius Senior Technical Project Manager (Managed Kubernetes) Amsterdam, Netherlands Nebius Technical Project Manager (Managed Kubernetes) Remote - Europe</p>",
@@ -31973,6 +32245,14 @@
 "link": "https://libnomad.com/job/detail/4860/",
 "posted": "2026-12-04",
 "title": "[CN] 🌐 风控策略（CFD）"
+},
+"https://libnomad.com/job/detail/4896/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Tax Manager - C- Corp (US Clients) \n \n \n \n \n \n 🔥 新发布 \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 面议 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 3小时40分钟前 \n 3 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "taxmanagerccorpusclients",
+"link": "https://libnomad.com/job/detail/4896/",
+"posted": "2026-12-05",
+"title": "[US] 🌐 Tax Manager - C- Corp (US Clients)"
 },
 "https://remotecn.com/jobs/10071": {
 "desc": "<p>remotecn · C++ AI Training Specialist About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matt Rise Data Labs · 🌍 全球 · 兼职 AI 后端开发 ● 7 小时前</p>",
@@ -32685,6 +32965,62 @@
 "link": "https://remotecn.com/jobs/10172",
 "posted": "2026-12-03",
 "title": "[CN] Technical Support Engineer, APAC / Oceania"
+},
+"https://remotecn.com/jobs/10178": {
+"desc": "<p>remotecn · Senior Webflow Developer 该职位旨在招聘一位资深 Webflow 开发者，负责将设计概念转化为视觉吸引力强、交互性高且转化效果出色的响应式网站。核心职责包括端到端网站开发、CMS 管理、高级动画实现、数据分析集成以及技术 SEO 和 CRO 优化。 micro1 · 🌍 全球 · 兼职 前端开发 ● 2 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "seniorwebflowdeveloper",
+"link": "https://remotecn.com/jobs/10178",
+"posted": "2026-12-05",
+"title": "[Global] Senior Webflow Developer"
+},
+"https://remotecn.com/jobs/10179": {
+"desc": "<p>remotecn · Software Engineer, Web &amp; Marketing 该职位旨在招聘一名软件工程师，负责构建和扩展公司的营销网站基础设施，融合现代Web工程、AI原生开发和高质量数字体验。核心职责包括开发高性能网站、自动化营销工作流以及交付以转化为导向的沉浸式用户体验。 micro1 · 🌍 全球 · 全职 前端开发 后端开发 ● 2 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "softwareengineerwebmarketing",
+"link": "https://remotecn.com/jobs/10179",
+"posted": "2026-12-05",
+"title": "[Global] Software Engineer, Web & Marketing"
+},
+"https://remotecn.com/jobs/10180": {
+"desc": "<p>remotecn · Principal Security Architect – Lilly China 该职位旨在寻找一位资深安全架构师，负责在中国区域内担任技术领导者，确保公司在云和应用开发方面的安全策略与全球标准一致，并符合中国本地法规要求。核心职责包括主导安全评审、风险评估、威胁建模，并制定安全参考架构和指导方针。 Lifelancer · 🇨🇳 中国 · 全职 安全 ● 4 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "principalsecurityarchitectlillychina",
+"link": "https://remotecn.com/jobs/10180",
+"posted": "2026-12-05",
+"title": "[CN/Global] Principal Security Architect – Lilly China"
+},
+"https://remotecn.com/jobs/10181": {
+"desc": "<p>remotecn · Sr. Full-Stack Software Engineer | Remote - Contract 该职位旨在招聘全栈软件工程师，参与AI训练项目，负责软件开发、技术问题解决、调试、系统架构设计及代码评估。工作内容涵盖前后端系统的开发、修改、调试，以及跨语言的代码转换和AI生成解决方案的审查。 Xperteez Technology · 🌍 全球 · 兼职 全栈开发 ● 4 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "srfullstacksoftwareengineerremotecontract",
+"link": "https://remotecn.com/jobs/10181",
+"posted": "2026-12-05",
+"title": "[Global] Sr. Full-Stack Software Engineer | Remote - Contract"
+},
+"https://remotecn.com/jobs/10182": {
+"desc": "<p>remotecn · AI Video Evaluator 该职位旨在招募AI视频评估员，负责审查AI生成的机器人操作视频片段，判断其物理合理性，并提供详细的评估和反馈，以训练下一代机器人视频模型。 micro1 · 🌍 全球 · 兼职 AI ● 5 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "aivideoevaluator",
+"link": "https://remotecn.com/jobs/10182",
+"posted": "2026-12-05",
+"title": "[Global] AI Video Evaluator"
+},
+"https://remotecn.com/jobs/10183": {
+"desc": "<p>remotecn · Technician 该职位旨在为销售团队和客户提供售前技术支持，参与技术方案的制定与演示，并识别现有客户的潜在销售机会。同时，需要深入了解公司及竞品的产品和服务，以满足客户需求。 Solenis · 🇨🇳 中国 · 全职 ● 8 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "technician",
+"link": "https://remotecn.com/jobs/10183",
+"posted": "2026-12-05",
+"title": "[CN] Technician"
+},
+"https://remotecn.com/jobs/10184": {
+"desc": "<p>remotecn · 5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion) | Remote - Contract 该职位旨在寻找具备Autodesk Fusion实际操作经验的CAM编程专家，以协助改进先进AI系统项目。核心职责包括创建和评估复杂的CNC加工任务与CAM程序，识别潜在的制造风险，并为解决方案建立客观标准。 Xperteez Technology · 🌍 全球 · 兼职 ● 13 小时前</p>",
+"first_seen": "2026-12-05",
+"key": "5axismillturncamexpertautodeskfusionremotecontract",
+"link": "https://remotecn.com/jobs/10184",
+"posted": "2026-12-05",
+"title": "[Global] 5-Axis & Mill-Turn CAM Expert (Autodesk Fusion) | Remote - Contract"
 },
 "https://remotecn.com/jobs/9631": {
 "desc": "<p>remotecn · 【全球远程 远程办公 居家办公 FineStar】 高级运维工程师 SRE k8s 【各类开发 AI短剧剪辑 生成师 职能类】30-40k 该职位旨在招聘一名高级运维工程师（SRE），负责混合云架构的整合与资源调度，包括公有云（AWS）和私有数据中心。核心职责涵盖容器化运维（K8s）、GPU集群管理、自动化流水线建设、网络规划以及可观测性体系的搭建与维护，以保障全球业务的高可用性和效率。 各类开发 AI短剧剪辑 生成师 职能类 · 🌍 全球 · 全职 2026/11/9 已显示 20 / 291 个职位 加载更多职位 © 2025–2026 RemoteCN 网站导航 远程指南 数据洞察 关于 联系我们 隐私政策 热门方向 AI 后端开发 前端开发 全栈开发 DevOps 区块链 (self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null]) self.__next_f.push([1,&quot;1:HL[\\&quot;/_next/static/media/36966cca54120369-s.p.woff2\\&quot;,\\&quot;font\\&quot;,{\\&quot;crossOrigin\\&quot;:\\&quot;\\&quot;,\\&quot;type\\&quot;:\\&quot;font/woff2\\&quot;}]\\n2:HL[\\&quot;/_next/static/media/bb3ef058b751a6ad-s</p>",
@@ -33582,6 +33918,14 @@
 "posted": "2026-12-03",
 "title": "[CN] [远程工作] 广告策划+素材编辑，海外社媒运营，健康助理，小学录题老师，理科老师，sap开发工程师等9个职位"
 },
+"https://t.me/remote_cn/6289": {
+"desc": "<p>tg:remote_cn · [远程工作] 设计动画师，托福口语老师，中英晚班客服，居家老师，思辨教师，心内/呼吸医学联络官，中英晚班客服，猎头顾问等9个职位 \n https://mp.weixin.qq.com/s/3xnZ3tYxoQgS-jU_6eqGig \n\n分享最近的远程工作机会：设计动画师, 托福口语老师, 中英晚班客服, 居家老师, 思辨教师, 心内/呼吸医学联络官, 中英晚班客服, 猎头顾问, 英语单词课老师\n\n 微信公众号发布的远程工作机会可以付费不到 1 元钱解锁当日全部职位的原始链接</p>",
+"first_seen": "2026-12-04",
+"key": "9",
+"link": "https://t.me/remote_cn/6289",
+"posted": "2026-12-04",
+"title": "[CN] [远程工作] 设计动画师，托福口语老师，中英晚班客服，居家老师，思辨教师，心内/呼吸医学联络官，中英晚班客服，猎头顾问等9个职位"
+},
 "https://t.me/remote_job_cn/1250": {
 "desc": "<p>tg:remote_job_cn · 首席信息安全官（CISO） \n 🏢 Blockchain｜ 🌍 办公室为主·每年最多20天异地远程｜ 📍 伦敦\n• 曾任高增长科技或金融公司 CISO 或高级安全高管\n• 有美国上市公司或 IPO 安全领导经验，熟悉 SOX、SEC\n• 深厚加密货币、数字资产、区块链或金融科技经验\n #远程办公 #信息安全</p>",
 "first_seen": "2026-11-16",
@@ -33830,6 +34174,14 @@
 "posted": "2026-12-04",
 "title": "[US] 实施项目经理 – 支付与PCI"
 },
+"https://uscareers-rws.icims.com/jobs/8454/product-marketing-manager%2c-trainai/job": {
+"desc": "<p>cookllm · Uscareers Rws Product Marketing Manager, TrainAI Remote, US</p>",
+"first_seen": "2026-12-05",
+"key": "uscareersrwsproductmarketingmanagertrainairemoteus",
+"link": "https://uscareers-rws.icims.com/jobs/8454/product-marketing-manager%2c-trainai/job",
+"posted": "",
+"title": "[US] Uscareers Rws Product Marketing Manager, TrainAI Remote, US"
+},
 "https://uscareers-yelp.icims.com/jobs/15160/sales-engineer%2c-restaurants-%28remote---us%29/job": {
 "desc": "<p>cookllm · Uscareers Yelp Sales Engineer, Restaurants (Remote - US) US</p>",
 "first_seen": "2026-12-02",
@@ -33837,6 +34189,14 @@
 "link": "https://uscareers-yelp.icims.com/jobs/15160/sales-engineer%2c-restaurants-%28remote---us%29/job",
 "posted": "",
 "title": "[US] Uscareers Yelp Sales Engineer, Restaurants (Remote - US) US"
+},
+"https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008": {
+"desc": "<p>cookllm · Datavant2 Senior Machine Learning Platform Engineer Remote - United States Dropbox Strategic Account Executive, DBX Platform Remote - US: All locations</p>",
+"first_seen": "2026-12-05",
+"key": "datavant2seniormachinelearningplatformengineerremoteunitedstatesdropboxstrategicaccountexecutivedbxplat",
+"link": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008",
+"posted": "",
+"title": "[US] Datavant2 Senior Machine Learning Platform Engineer Remote - United States Dropbox Strategic Account Executive, DBX Plat"
 },
 "https://www.enterprisedb.com/careers/job-openings?gh_jid=8213996003": {
 "desc": "<p>cookllm · Edb Manager, SDR Remote - United States</p>",
@@ -34214,6 +34574,14 @@
 "posted": "2026-12-04",
 "title": "[CN] 远程全职 高级 Web 前端工程师 20K–24K/月 新媒体运营与宣发（国内&海外） 项目经理 内容运营（新媒体方向） 业务 HRBP"
 },
+"https://www.v2ex.com/t/1262280": {
+"desc": "<p>v2ex:tab/jobs · 岗位介绍 \n 我们专注于 AI for Science（AI4S）材料领域，致力于通过材料大模型与自动化实验相结合，加速材料研发与产业化落地。 \n 目前正在建设百卡规模的 AI 训练与推理基础设施。与传统大模型训练平台不同，我们的训练信号不仅来自仿真环境，还将部分来自真实实验室。实验结果可能需要数小时甚至数天才能返回，因此需要解决异步奖励反馈、任务编排、断点恢复及训练闭环等一系列底层工程问题。 \n 我们希望寻找真正具备大规模 GPU 集群、分布式训练及底层系统研发经验的 AI Infra 工程师，共同建设面向 AI4S 的新一代训练基础设施。 \n 一、岗位职责 \n \n 负责百卡规模 GPU 训练与推理平台的架构设计、核心研发及性能优化，支撑大模型后训练、强化学习（RL）及多模态模型训练。 \n 设计 RL 训练环境编排系统，支持仿真环境与真实实验室接入作为模型训练的验证器（Verifier），实现模型决策、实验执行与训练反馈的闭环。 \n 解决真实实验产生的小时级、天级异步奖励反馈问题，建设任务排队、状态管理、断点恢复、结果回流及训练任务编排机制。 \n 建设数据集、模型 Checkpoint、训练任务与评测系统之间的自动化流水线，确保训练过程可复现、可追溯。 \n 负责多机多卡分布式训练系统的研发与优化，根据模型规模设计数据并行、张量并行、流水线并行等训练策略，优化 GPU 显存利用率及</p>",
+"first_seen": "2026-12-04",
+"key": "aiinfragpurlinfra",
+"link": "https://www.v2ex.com/t/1262280",
+"posted": "2026-12-04",
+"title": "[CN] [上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra"
+},
 "https://www.wujiework.com/jobs/2d22b1e588385c8e412d298a/": {
 "desc": "<p>wujiework · 数据分析负责人 (Lead Data Analyst) \n 未公开 Animoca Brands \n \n 明确接受中国 \n 合同 \n 详情 › \n ☆ 收藏</p>",
 "first_seen": "2026-11-30",
@@ -34534,6 +34902,14 @@
 "posted": "2026-12-04",
 "title": "[US] 数据科学家 - 远程，美国 Calyxo"
 },
+"https://yuanchengdao.com/job/devops-engineer-remote-fdm-group-737407": {
+"desc": "<p>yuanchengdao · DevOps工程师-远程 \n FDM Group \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 8小时前 \n \n \n\n \n \n 8小时前\n \n \n \n\n \n \n 关于该职位\n\nFDM是一家全球业务和技术咨询公司，正在寻求一名DevOps工程师为我们在公共部门的客户工作。这是一个初始合同，持续到2027年3月底，优先考虑立即开始，并有很好的延长前景。这将是一个远程或混合的基于英国的角色。\n\n我们的客户正在寻求DevOps工程师来自动化云基础设施和部署管道，以支持政府开发者平台。您将使用Terraform和Bicep构建Azure基础设施，开发CI/CD管道和可重用的部署模式，并帮助确保软件可以在平台上可靠和安全地交付。提供高级和领导级别的机会，领导职位承担额外的工程标准和指导责任。\n\n职责：\n\n构建和维护使用Terraform和Bicep的Azure基础设施。\n设计、实施和操作使用GitHub… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row-head</p>",
+"first_seen": "2026-12-05",
+"key": "devopsfdmgroup",
+"link": "https://yuanchengdao.com/job/devops-engineer-remote-fdm-group-737407",
+"posted": "2026-12-05",
+"title": "[Global] DevOps工程师-远程 FDM Group"
+},
 "https://yuanchengdao.com/job/devops-engineer-remote-telecommute-jobs-wyetech-723768": {
 "desc": "<p>yuanchengdao · DevOps工程师远程/远程工作 \n Wyetech \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥4k - ¥7.9k/时 \n \n \n \n 12分钟前 \n \n \n\n \n \n 12分钟前\n \n \n \n\n \n \n Wyetech\n\nDevOps工程师\n\nHII - GA - 全职\n\nWyetech是一家成立于2007年6月的小型企业，建立在一个自创立以来没有改变的简单愿景上：雇佣优秀的人才，给予他们良好的报酬，并将他们的热情引导到让客户满意上。这种承诺体现在我们的福利中，包括一项最佳的退休计划：Wyetech为您的SEP IRA贡献相当于您薪水20%的金额，帮助您建立真正的长期财务安全。我们的使命是为员工提供最佳的环境，使他们能够蓬勃发展，同时为我们的客户及其使命提供卓越的服务和解决方案。我们称之为工程幸福：为我们的客户服务，并由使其成为可能的优秀团队共同分享。\n\nDevOps工程师 – AWS / Kubernetes / 云基础设施\n\n职… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n S</p>",
 "first_seen": "2026-12-01",
@@ -34742,6 +35118,14 @@
 "posted": "2026-12-02",
 "title": "[US] 商业分析师：AI响应评分 Rust Labs"
 },
+"https://yuanchengdao.com/job/remote-business-analyst-danish-and-english-opentrain-ai-738174": {
+"desc": "<p>yuanchengdao · 商业分析师（丹麦语和英语） \n OpenTrain AI \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 兼职 / 合同 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 工作支持通过分析性问答、内容审查、研究和结构化反馈来改善大型语言模型。阅读大量内容并将其总结为较小的逻辑块。在网上研究信息并验证书面材料中的主张。回答有关数据解释、趋势、逻辑推理和基本算术的问题。创建场景和推理示例，帮助语言模型学习。提供正确的答案、清晰的解释、建设性的反馈和详细的注释。审查涉及每月销售分布和基于规则的交付难题的问题。所需条件远程承包工作，面向全球开放。每周工作20小时以上。要求具备丹麦语和英语的专业流利度。需要强大的分析、研究、批判性思维和逻辑推理能力。清晰地解释决策，提供详细反馈，创造性和横向思维解决不熟悉的问题，并独立工作。需要可靠的台式机或笔记本电脑和良好的互联网连接。相关背景包括商业分析、研究分析、文案写作… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row b</p>",
+"first_seen": "2026-12-05",
+"key": "opentrainai",
+"link": "https://yuanchengdao.com/job/remote-business-analyst-danish-and-english-opentrain-ai-738174",
+"posted": "2026-12-05",
+"title": "[Global] 商业分析师（丹麦语和英语） OpenTrain AI"
+},
 "https://yuanchengdao.com/job/remote-business-analyst-k-12-education-sntial-technologies-inc-735665": {
 "desc": "<p>yuanchengdao · K-12教育业务分析师 \n SNtial Technologies, Inc. \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 职位名称：高级业务分析师 – K–12教育与流程文档\n地点：主要远程（根据需要偶尔前往芝加哥地区的客户现场）\n\n持续时间：3–6个月合同（可能延长）\n\n工作时间：每周20小时以上\n\n职位描述：\n\n我们的教育行业客户正在为学生信息系统现代化计划做准备，正在寻找一位经验丰富的顾问来记录跨州组织的当前业务流程。\n\n理想的候选人将具备强大的利益相关者参与、流程映射和文档编写技能，能够揭示学校、部门、系统、电子表格、表单和手动流程中实际执行工作的方式。\n\n职责：\n\n流程发现与文档编写\n\n· 进行利益相关者访谈和发现研讨会。\n\n· 记录当前工作流程、业务流程、依赖关系和交接。\n\n· 映射信息如何在系统、电子表格、表单和团队之间流动。\n\n· 识别… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
 "first_seen": "2026-12-04",
@@ -34749,6 +35133,22 @@
 "link": "https://yuanchengdao.com/job/remote-business-analyst-k-12-education-sntial-technologies-inc-735665",
 "posted": "2026-12-04",
 "title": "[US] K-12教育业务分析师 SNtial Technologies, Inc."
+},
+"https://yuanchengdao.com/job/remote-cloud-infrastructure-solutions-engineer-climb-global-solutions-737871": {
+"desc": "<p>yuanchengdao · 云与基础设施解决方案工程师 \n Climb Global Solutions \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n 💰 ¥49万 - ¥57万/年 \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 云与基础设施解决方案工程师\n\n关于该职位\n\n我们正在寻找一位熟练且积极主动的Microsoft Azure工程师，加入我们的专业服务解决方案团队。成功的候选人将负责交付涵盖设计、实施和向客户发布能力的Azure项目。该职位需要对Azure技术有深厚的技术专长、出色的问题解决能力和强大的客户服务技能。\n\n主要职责\n\n您将与我们的Azure解决方案团队合作；您的主要工作将包括与团队及客户直接合作，交付云基础设施和现代化项目，以及进行研讨会、健康检查，并为前线团队提供升级支持。这可能包括项目的所有阶段，从规划到设计、配置、交付和测试。\n\n您将与一个成熟的团队紧密合作，该团队将指导和协助您。我们还将提供您的发展计划的要求，以保持您在专业领域… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;</p>",
+"first_seen": "2026-12-05",
+"key": "climbglobalsolutions",
+"link": "https://yuanchengdao.com/job/remote-cloud-infrastructure-solutions-engineer-climb-global-solutions-737871",
+"posted": "2026-12-05",
+"title": "[Global] 云与基础设施解决方案工程师 Climb Global Solutions"
+},
+"https://yuanchengdao.com/job/remote-cloud-network-engineer-aws-system-one-737616": {
+"desc": "<p>yuanchengdao · 云网络工程师，AWS \n System One \n \n \n \n 🇺🇸 麦克莱恩, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 7小时前 \n \n \n\n \n \n 7小时前\n \n \n \n\n \n \n 职位名称：云网络工程师，AWS\n地点：麦克莱恩，弗吉尼亚州\n类型：合同\n工作模式：远程\n安全许可：符合HHS公共信任的资格\n\n职责\n\n防火墙与安全管理：配置、管理和优化Cisco Firepower Threat Defense (FTD)和Adaptive Security Appliance (ASA)防火墙。使用Cisco防火墙管理中心(FMC)监督安全政策和防火墙配置。站点到站点VPN：管理和排除站点到站点IPsec VPN隧道。云网络：部署、配置和支持AWS网络环境（VPC、子网、传输网关、Route 53等），并管理AWS Web应用防火墙（WAF）以保护面向外部的应用程序。基础设施自动化：利用Terraform安全可靠… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-05",
+"key": "awssystemone",
+"link": "https://yuanchengdao.com/job/remote-cloud-network-engineer-aws-system-one-737616",
+"posted": "2026-12-05",
+"title": "[US] 云网络工程师，AWS System One"
 },
 "https://yuanchengdao.com/job/remote-cloud-solutions-engineer-vultr-727747": {
 "desc": "<p>yuanchengdao · 云解决方案工程师 \n Vultr \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥100万 - ¥110万/年 \n \n \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 职位描述：\n\n与客户协作，了解他们的目标，为复杂的客户用例创建创新的解决方案和架构。在客户组织中独立建立与客户的关系，而不依赖于客户经理。教育客户了解Vultr的价值，扩展他们对可能解决方案的理解。参与深入的架构讨论和设计练习。与工程和产品管理团队合作，为产品和功能开发提供客户声音的反馈。领导复杂客户挑战的解决。与市场营销合作，创建参考架构、白皮书、研讨会和演示。出差20%。影响客户的采用和在Vultr全球云平台上的整体体验。与直接销售、客户成功、产品管理、工程和支持团队合作，将云工作负载投入生产。要求：\n\n高度积极/自我驱动，具有责任感，愿意学习，渴望成功。跨部门和不同级别的同事之间的合作和协作方式。擅长影响、引导和促进利益相关者… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Lumai</p>",
@@ -34781,6 +35181,14 @@
 "link": "https://yuanchengdao.com/job/remote-converting-automation-inspection-engineers-robots-cobots-autonomous-mobile-robot-723478",
 "posted": "2026-12-01",
 "title": "[US] 转换自动化/检测工程师-机器人/协作机器人，自动移动机器人（AMR） Envision Technology Solutions"
+},
+"https://yuanchengdao.com/job/remote-customer-success-tech-support-specialist-spmanchester-737734": {
+"desc": "<p>yuanchengdao · 远程客户成功与技术支持专员 \n SPManchester \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n 💰 ¥25.2万 - ¥38.4万/年 \n \n \n \n \n \n 查看人数 \n \n 7小时前 \n \n \n\n \n \n 7小时前\n \n \n \n\n \n \n SPManchester正在寻找一位客户成功与技术支持专员，提供远程工作选项，也可选择混合工作安排。您将管理客户关系，解决技术问题，并协调入职，同时记录解决方案并使用CRM工具。\n\n理想的候选人擅长沟通、解决问题，并能够适应不断发展的AI/技术栈。加入一个为英国和全球客户提供数字化转型的团队，享受灵活的、以绩效为驱动的增长。 \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id=&quot;44271&quot; data-desc-fu</p>",
+"first_seen": "2026-12-05",
+"key": "spmanchester",
+"link": "https://yuanchengdao.com/job/remote-customer-success-tech-support-specialist-spmanchester-737734",
+"posted": "2026-12-05",
+"title": "[Global] 远程客户成功与技术支持专员 SPManchester"
 },
 "https://yuanchengdao.com/job/remote-cybersecurity-ai-data-security-analyst-digital-and-technology-partners-re-733498": {
 "desc": "<p>yuanchengdao · [远程] 网络安全人工智能数据安全分析师 - 数字与技术合作伙伴 - 远程 \n Mount Sinai Morningside \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥93.3万 - ¥136.1万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 注意：该职位为远程工作，并向美国的候选人开放。Mount Sinai Health System正在为其网络安全运营团队招聘网络安全人工智能数据安全分析师。该角色利用人工智能、分析、威胁情报和安全技术来检测、调查、遏制和响应网络攻击，同时保护敏感的企业、临床和受监管数据。\n\n\n职责\n\n使用AI驱动的安全工具、SIEM、SOAR、EDR/XDR、UEBA、数据安全和威胁情报平台来监控、检测、优先处理、调查和响应网络威胁应用生成式人工智能和机器学习能力来加速SOC警报分类、丰富调查、关联安全遥测、总结事件、推荐响应行动，并在保持人工监督的同时提高分析师效率开发、测试和完善AI辅助检测逻辑、行为分析、风险评分、异常检测模型和自动响应工作流… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n &lt;button class=&quot;job-collapse p-2 rounded-full hover:bg-surface-1</p>",
@@ -34846,6 +35254,14 @@
 "posted": "2026-12-02",
 "title": "[US] 数据科学家 - AI/ML（中级和高级职位） Spade"
 },
+"https://yuanchengdao.com/job/remote-data-scientist-axiom-global-limited-738286": {
+"desc": "<p>yuanchengdao · 数据科学家 \n Axiom Global Limited \n \n \n \n 🇬🇧 贝尔法斯特, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 数据科学家\n\n地点：贝尔法斯特（远程工作）\n\n*截止日期：2026年11月30日*\n\n\n\n关于Axiom\n\nAxiom是法律业务领域的公认领导者，20多年前定义了替代法律服务类别。虽然不是一家律师事务所，但Axiom在雇佣律师人数上可排名前十。\n\nAxiom管理着一个多样化的全球法律专业人士网络，与Axiom的知名客户进行匹配，使用定制的技术平台。虽然Axiom在利用机器学习自动化这一匹配过程方面取得了一定进展，但绝大多数匹配仍然由Axiom员工手动完成。\n\n\n\n角色\n\nAxiom正在寻找一位数据科学家经理，以定义和构建创新的AI、机器学习和统计解决方案，优化我们的定制法律人才匹配平台。在一个快速变化的环境中，当前大多数匹配都是手动… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot;</p>",
+"first_seen": "2026-12-05",
+"key": "axiomgloballimited",
+"link": "https://yuanchengdao.com/job/remote-data-scientist-axiom-global-limited-738286",
+"posted": "2026-12-05",
+"title": "[Global] 数据科学家 Axiom Global Limited"
+},
 "https://yuanchengdao.com/job/remote-digital-business-analyst-nes-fircroft-720236": {
 "desc": "<p>yuanchengdao · 数字业务分析师 \n NES Fircroft \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 合同 \n 💰 ¥225/天 \n \n \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 我们目前正在招聘一名数字业务分析师，加入我们的客户，他们是一家领先的作物保护公司，支持其全球健康、安全和环境（HSE）职能。\n\n这是一个在全球数字团队中工作的机会，帮助改善和开发在整个业务中使用的数字产品和系统。\n\n该角色将专注于理解业务需求，收集要求，并与利益相关者和技术团队密切合作，以确保数字解决方案满足操作要求。\n\n我们正在寻找一位经验丰富的业务分析师，能够自信地与利益相关者沟通，理解业务流程，并将要求转化为清晰、实用的解决方案。\n\n这不是数据分析师、项目经理或敏捷教练的职位。我们特别寻找具有强大业务分析经验和数字系统或产品交付背景的人。\n\n主要职责\n\n与业务利益相关者和主题专家密切合作，理解他们的要求并识别业务需求。收集、分… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n E</p>",
 "first_seen": "2026-11-30",
@@ -34894,6 +35310,22 @@
 "posted": "2026-12-02",
 "title": "[US] 全栈网络平台工程师 Oxford Data Plan"
 },
+"https://yuanchengdao.com/job/remote-game-designer-kwalee-ltd-738464": {
+"desc": "<p>yuanchengdao · 游戏设计师 \n Kwalee Ltd \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 提升你的职业生涯！在Kwalee，你将加入一个拥有15亿次以上下载的移动游戏帝国的游戏强国，以及一个在Steam、主机和亚马逊上取得众多全球排行榜第一的蓬勃发展的PC和主机部门，推动数百万个愿望清单。最近发布的突破性热门游戏包括《The Precinct》和《Town to City》。这是一个独特的机会，将你的专业知识带入一个在移动和独立PC及主机领域占主导地位的全球工作室。在Kwalee，除了有竞争力的薪水，我们还提供：私人医疗保险、牙科保险、人寿保险、皇家伦敦养老金、免费的现场健身房、宠物友好的办公室、LinkedIn学习、25天假期加上银行假期，以及每年服务满一年额外增加一天假期，最多可达5天。\n\n加入团队！Kwalee正在… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row-hea</p>",
+"first_seen": "2026-12-05",
+"key": "kwaleeltd",
+"link": "https://yuanchengdao.com/job/remote-game-designer-kwalee-ltd-738464",
+"posted": "2026-12-05",
+"title": "[Global] 游戏设计师 Kwalee Ltd"
+},
+"https://yuanchengdao.com/job/remote-gcp-ai-cloud-engineer-infotron-737876": {
+"desc": "<p>yuanchengdao · GCP / AI云工程师 \n INFOTRON \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 地点：美国（远程）\n工作类型：[全职/合同]\n经验：1-3年\n清除：需要有效的美国秘密安全许可\n\n关于该角色\n我们正在寻找一位具有Google Cloud Platform、基础设施即代码和生成性AI技术实践经验的GCP AI / 云工程师。理想的候选人将具有使用GCP、Terraform、Vertex AI、RAG和LLM技术构建和部署基于云的解决方案的经验。此角色适合一位早期职业的云/AI工程师，他能够在遵循安全和合规要求的同时，跨云基础设施和新兴AI工作负载工作。\n\n主要职责\n\n\n使用Google Cloud Platform (GCP)设计、部署和维护云基础设施。使用Terraform和基础设施即代码(IaC)实践开发和管理… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n &lt;/di</p>",
+"first_seen": "2026-12-05",
+"key": "gcpaiinfotron",
+"link": "https://yuanchengdao.com/job/remote-gcp-ai-cloud-engineer-infotron-737876",
+"posted": "2026-12-05",
+"title": "[US] GCP / AI云工程师 INFOTRON"
+},
 "https://yuanchengdao.com/job/remote-golang-platform-engineer-cloud-security-altinity-735599": {
 "desc": "<p>yuanchengdao · Golang平台工程师（云与安全） \n Altinity \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n Altinity正在寻找一位优秀的Golang开发者/云工程师，来参与ClickHouse的开发，这是全球最热门的分析数据库。ClickHouse现在的贡献者人数超过了ElasticSearch，后者曾是GitHub上最大的分析项目。我们希望招聘更多的人。Altinity是一家分布式公司，重视员工、开源和为客户做正确的事情。\n作为Golang开发者/云工程师，您将帮助我们构建Altinity.Cloud，这是一个企业级的、用于管理ClickHouse的云服务。\n\n以下是判断您是否适合的标准：您对云计算的所有事物感兴趣，并理解使云应用程序正常工作的基础设施；您知道如何部署和操作面向公众的基于容器的服务；您能与远程工程师轻松合作；灵活并… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
 "first_seen": "2026-12-04",
@@ -34934,6 +35366,14 @@
 "posted": "2026-12-02",
 "title": "[Global] 初级嵌入式工程师 (RTOS) Lumai 🇩🇪 远程, 德国 ⏱ 全职 4小时前 4小时前 机会 Lumai正在重新定义世界计算的方式。我们是一家雄心勃勃的、获得风险投资的英国初创公司，正在为数据中心开创一种突破性的AI加速器，使用3D光"
 },
+"https://yuanchengdao.com/job/remote-lead-data-scientist-100-hr-begun-738278": {
+"desc": "<p>yuanchengdao · 首席数据科学家（$100/小时） \n Begun \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n 💰 ¥700/时 \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Ethos 已重新品牌为 Begun\n\n关于这个机会\n\n我们正在与一家领先的基础 AI 实验室合作，寻找经验丰富的数据科学家，帮助他们在专业任务上训练最新的语言模型。\n\n我们正在寻找数据科学家、应用科学家和分析负责人，他们选择分析方法并解释结果的含义，以审查、评估和改进 AI 生成的分析工作：A/B 测试结果、分析报告和发现文档、预测分析和模型评估报告。您将检查每一项工作是否符合其简报和数据，找出错误、缺乏支持或遗漏的部分，并判断决策者是否可以依赖它。您将加入一个小型、选择性强的高级从业者团队。\n\n薪酬：$100/小时。您工作每小时都将获得报酬。所有小时必须反映真实工作时间，并遵循我们的工作记录政策。\n\n承诺：可以与全职工作相结合。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;d</p>",
+"first_seen": "2026-12-05",
+"key": "100begun",
+"link": "https://yuanchengdao.com/job/remote-lead-data-scientist-100-hr-begun-738278",
+"posted": "2026-12-05",
+"title": "[US] 首席数据科学家（$100/小时） Begun"
+},
 "https://yuanchengdao.com/job/remote-lead-qa-engineer-enterprise-platform-keeper-security-735692": {
 "desc": "<p>yuanchengdao · 首席质量保证工程师，企业平台 \n Keeper Security \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 描述\n\nKeeper Security正在招聘一名首席质量保证工程师，加入我们的Keeper连接管理团队，帮助确保我们安全远程访问能力的质量、可靠性和安全性。这是一个100%远程的职位，对于位于加利福尼亚州埃尔多拉多山地区的候选人，有机会工作混合时间表。\n\nKeeper的网络安全软件受到全球数百万用户和数千个组织的信任。Keeper以23种语言发布，并在150多个国家销售。加入这个增长最快的网络安全公司之一，帮助为全球企业客户提供安全、可靠的远程访问体验。\n\n关于Keeper\n\nKeeper Security是增长最快的网络安全软件公司之一，保护着150多个国家的数千个组织和数百万用户。Keeper是零知识和零信任安全的先驱，适用于… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div</p>",
 "first_seen": "2026-12-04",
@@ -34941,6 +35381,14 @@
 "link": "https://yuanchengdao.com/job/remote-lead-qa-engineer-enterprise-platform-keeper-security-735692",
 "posted": "2026-12-04",
 "title": "[US/Global] 首席质量保证工程师，企业平台 Keeper Security"
+},
+"https://yuanchengdao.com/job/remote-lead-software-engineer-payments-orderyoyo-737835": {
+"desc": "<p>yuanchengdao · 首席软件工程师 – 支付 \n OrderYOYO \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 6小时前 \n \n \n\n \n \n 6小时前\n \n \n \n\n \n \n ORDERYOYO\n\n首席软件工程师 – 支付\n\n远程 · 每季度在我们全球办公室举行团队聚会 · 竞争力薪资\n\n\n\n关于这个角色\n\n在OrderYOYO，支付是我们所做一切的核心。每个订单的下达、每个餐厅的付款以及每个争议的解决都通过这个团队拥有和运营的系统进行。\n\n我们正在寻找一位首席软件工程师 – 支付，来负责我们支付平台演变的下一个阶段——作为一名动手的技术领导者，能够培养和管理一支支付工程师团队，为一个对业务至关重要的领域设定技术方向，并支持我们向更可扩展的在线订购和店内平台（POS、Kiosk和支付终端）运营模式的过渡。\n\n您将在塑造OrderYOYO如何处理资金方面发挥核心作用——从授权和结算到争议和商户开票，同时培养… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-05",
+"key": "orderyoyo",
+"link": "https://yuanchengdao.com/job/remote-lead-software-engineer-payments-orderyoyo-737835",
+"posted": "2026-12-05",
+"title": "[Global] 首席软件工程师 – 支付 OrderYOYO"
 },
 "https://yuanchengdao.com/job/remote-linkedin-social-media-specialist-b2b-shades-of-grey-hr-723556": {
 "desc": "<p>yuanchengdao · LinkedIn社交媒体专员 – B2B \n Shades of Grey HR \n \n \n \n 🇺🇸 美国 \n ⏱ 全职 \n 💰 ¥46万 - ¥57万/年 \n 🗺️ 仅限北美 \n \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 这是一个全远程的工作机会，提供给：北美、美国、加拿大\n\n职位名称：LinkedIn社交媒体专员 – B2B\n\n公司：专业B2B营销机构（客户）\n\n地点：远程 – 美国或加拿大\n\n雇佣类型：独立承包商；每周约40小时\n\n汇报对象：社交媒体负责人\n\n薪酬：根据经验，年薪67,000–82,000美元\n\n福利：在45天培训期后提供无限带薪休假和家庭办公室工作站津贴\n\n职位概述\n\n我们的客户，一家专业的B2B营销机构，正在招聘一名LinkedIn社交媒体专员，为软件和技术公司及其高管创建内容。您将管理5–7个客户账户，采访客户以了解他们的声音，撰写LinkedIn帖子，使用Canva创建图形，并保持内容日历的更新。\n\n这个角色适合喜欢创作并… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Digital</p>",
@@ -35014,6 +35462,14 @@
 "posted": "2026-11-30",
 "title": "[US] 首席游戏人工智能工程师 Take-Two Interactive Software, Inc."
 },
+"https://yuanchengdao.com/job/remote-principal-security-engineer-ctem-continuous-threat-exposure-management-idexx-737478": {
+"desc": "<p>yuanchengdao · 首席安全工程师，CTEM/持续威胁暴露管理 \n IDEXX \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥112万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 8小时前 \n \n \n\n \n \n 8小时前\n \n \n \n\n \n \n 我们在IDEXX的网络安全和信息安全团队为一个更具韧性、适应性和安全意识的企业做出贡献，使其能够应对当今不断变化的威胁环境。我们在整个组织中拥有复杂的多维程序，支持交付产品和解决方案所需的所有技术，使客户能够专注于提供高质量的患者护理。\n\n我们正在寻找一位首席安全工程师来领导我们漏洞管理团队的持续威胁暴露管理（CTEM）。您将负责我们如何发现、优先排序、验证和减少IDEXX的暴露。这意味着建立我们的暴露管理程序，完善漏洞管理，并建立持续的安全测试，以便我们知道攻击者实际上可以接触到什么，而不仅仅是扫描器报告的内容。\n\n您将设计该程序的关键部分，构建将漏洞和暴露数据从发现一路传递到需要采取行动的团队的集成和自动化。您之前已经构建过这种… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; stroke=&quot;cu</p>",
+"first_seen": "2026-12-05",
+"key": "ctemidexx",
+"link": "https://yuanchengdao.com/job/remote-principal-security-engineer-ctem-continuous-threat-exposure-management-idexx-737478",
+"posted": "2026-12-05",
+"title": "[US] 首席安全工程师，CTEM/持续威胁暴露管理 IDEXX"
+},
 "https://yuanchengdao.com/job/remote-product-manager-agent-product-hex-728124": {
 "desc": "<p>yuanchengdao · 产品经理，代理产品 \n HEX \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n 💰 ¥124万 - ¥158万/年 \n \n \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 关于Hex\nHex正在扩大我们的建设者团队，使命是让每个人都成为数据专家。我们的平台解决了当今数据和分析工具的关键痛点，使任何人都能使用自然语言探索数据，无论是否有代码，均在可信的上下文中。像Ramp、Figma、Stubhub、Anthropic和Gamma这样的成千上万的客户都喜欢Hex，因为我们的美丽用户界面、代理超能力和无限灵活性。\n\nHex已从领先投资者如Sequoia、a16z、Snowflake和Amplify那里筹集了超过1亿美元的资金。我们在旧金山和纽约设有办公室中心，同时在美国和英国有远程团队成员，我们是一个高自主性的团队，快速交付并乐在其中。查看我们的Hex介绍视频和员工手册，了解在Hex工作的感觉。\n\n你将做… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n SigNoz</p>",
 "first_seen": "2026-12-02",
@@ -35053,6 +35509,14 @@
 "link": "https://yuanchengdao.com/job/remote-product-manager-masterclass-735939",
 "posted": "2026-12-04",
 "title": "[US] 产品经理 MasterClass"
+},
+"https://yuanchengdao.com/job/remote-qa-analyst-nitka-technologies-738304": {
+"desc": "<p>yuanchengdao · 质量保证分析师 \n Nitka Technologies \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n 🗣️ 需英语中级 \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Nitka Technologies 为美国和欧洲的客户开发软件，汇聚了来自东欧、北美和南美、亚美尼亚、格鲁吉亚和哈萨克斯坦的约 300 名专业人士。\n我们正在寻找一位经验丰富的质量保证分析师，为一家美国客户的项目工作。该客户是一家市场研究和数据分析公司，专注于娱乐和媒体行业的机会评估和风险分析。\n质量保证专业人员将负责从头开始建立、构建和拥有客户的整个质量保证程序。\n我们需要一位积极主动、自我驱动的质量保证专业人员，能够全面负责应用程序的质量——从初步发现和测试策略开发到自动化、执行、报告和持续改进。\n\n\n我们正在寻找一位战略性的质量保证专业人员，能够独立定义和实施质量流程，利用人工智能最大化测试覆盖率，通过有意义的关键绩效指标衡… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row</p>",
+"first_seen": "2026-12-05",
+"key": "nitkatechnologies",
+"link": "https://yuanchengdao.com/job/remote-qa-analyst-nitka-technologies-738304",
+"posted": "2026-12-05",
+"title": "[US] 质量保证分析师 Nitka Technologies"
 },
 "https://yuanchengdao.com/job/remote-qa-automation-engineer-mobile-games-freelance-goodgame-studios-729379": {
 "desc": "<p>yuanchengdao · QA自动化工程师，移动游戏 - 自由职业 \n Goodgame Studios \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n \n \n \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 《帝国：四个王国》于2013年1月推出，是由一家德国公司制作的全球最高收入应用程序。它是我们帝国品牌的一部分，该品牌的收入已超过10亿欧元，注册玩家超过2.2亿。现在我们正在将游戏从Adobe AIR迁移到Unity。质量是这一转变的核心：Unity客户端必须与今天的客户端完全相同，1:1，包括其已知的怪癖，同时现场团队每月持续发布新内容。\n\n我们正在寻找一位QA自动化工程师，移动游戏 - 自由职业者，负责构建一个自动化的、AI辅助的测试设置：优先考虑自动化，AI代理负责繁琐的工作，人类负责判断，而不是无休止的手动测试。\n\n这是一个高级自由职业角色，您将独立工作，从2027年2月开始，直到2027年底，包括交接。该职位完全远程，工作… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n L</p>",
@@ -35134,6 +35598,14 @@
 "posted": "2026-12-02",
 "title": "[Global] 高级全栈工程师，北方管理 Cohere 🇨🇦 远程, 加拿大 ⏱ 全职 💰 ¥107.5万 - ¥147.5万/年 27分钟前 27分钟前 我们是谁？ Cohere 是领先的安全优先企业 AI 公司。我们构建尖端的基础 AI 模型和端到端产"
 },
+"https://yuanchengdao.com/job/remote-senior-information-security-engineer-nike-737482": {
+"desc": "<p>yuanchengdao · 高级信息安全工程师 \n Nike \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥74.6万 - ¥149.2万/年 \n \n \n \n \n \n 查看人数 \n \n 8小时前 \n \n \n\n \n \n 8小时前\n \n \n \n\n \n \n 该职位开放远程工作，南达科他州、佛蒙特州和西弗吉尼亚州除外。\n\n\n\n该职位的年薪范围从我们最低地理市场的107,700美元到我们最高地理市场的212,600美元。实际薪资将根据候选人的地点、资格、技能和经验而有所不同。\n\n有关福利的信息可以在这里找到。\n\n\n\n\n\n您将与谁合作\n\n \n\n您将向NEST（网络工程与安全技术）总监汇报，并将在公司信息安全（CIS）团队内以及Nike内部跨职能工作。您将定期与Nike业务和全球技术团队会面。\n\n \n\n我们在寻找谁\n\n \n\n我们正在寻找一位高级安全工程师。该角色为一个24x7的专职安全工程师团队提供实践技术和战术专业知识，专注于维护操作稳定性，同时降低风险，并且是一个多元化的跨职能团队的一部分… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-05",
+"key": "nike",
+"link": "https://yuanchengdao.com/job/remote-senior-information-security-engineer-nike-737482",
+"posted": "2026-12-05",
+"title": "[US/Global] 高级信息安全工程师 Nike"
+},
 "https://yuanchengdao.com/job/remote-senior-intrusion-analyst-crowdstrike-728430": {
 "desc": "<p>yuanchengdao · 高级入侵分析师 \n Crowdstrike \n \n \n \n 🇦🇺 任何地方, 澳大利亚 \n ⏱ 全职 \n \n 🗺️ 仅限亚太 \n \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 这是一个全远程的工作，提供的职位可在：大洋洲，亚太地区，澳大利亚\n\n作为网络安全领域的全球领导者，CrowdStrike 保护推动现代组织的人员、流程和技术。自 2011 年以来，我们的使命没有改变——我们在这里阻止数据泄露，并通过世界上最先进的 AI 原生平台重新定义现代安全。我们在大规模分布式系统上工作，每天处理近 3 万亿个事件，这一流量每天都在增长。我们的客户遍及各个行业，他们依赖 CrowdStrike 使其业务正常运转，社区安全以及生活不断向前推进。我们为能够在一家以使命为驱动的公司工作而感到自豪，该公司利用 AI 改变我们的工作方式。CrowdStrikers 通过灵活性和自主性推动他们的职业生涯，同时也被期望为负责任… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Apetan</p>",
 "first_seen": "2026-12-02",
@@ -35157,6 +35629,14 @@
 "link": "https://yuanchengdao.com/job/remote-senior-mlops-security-secret-management-engineer-for-ai-pods-accel-dna-725882",
 "posted": "2026-12-02",
 "title": "[US] 高级MLOps安全与秘密管理工程师（AI Pods） Accel DNA"
+},
+"https://yuanchengdao.com/job/remote-senior-mobile-engineering-native-ios-android-castillians-737912": {
+"desc": "<p>yuanchengdao · 高级移动工程师 - (原生IOS和Android) \n Castillians \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 这是一个远程职位。\n\n\n \n Castillian已经成功部署到一家IT解决方案公司，目前专注于以下任务：\n \n\n\n\n \n \n\n \n \n \n\n \n \n \n \n 设计和开发基于客户需求的移动应用程序，适用于Play Store和AppStore。\n \n\n \n \n \n \n\n \n \n 通过实施持续的应用程序增强，确保最佳性能和用户体验。\n \n\n \n \n \n \n\n \n \n 编写干净、可读和可测试的代码，并在测试期间始终支持团队，以确保所有发现的问题… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-05",
+"key": "iosandroidcastillians",
+"link": "https://yuanchengdao.com/job/remote-senior-mobile-engineering-native-ios-android-castillians-737912",
+"posted": "2026-12-05",
+"title": "[US] 高级移动工程师 - (原生IOS和Android) Castillians"
 },
 "https://yuanchengdao.com/job/remote-senior-product-manager-core-payroll-mercans-719488": {
 "desc": "<p>yuanchengdao · 高级产品经理（核心薪资） \n Mercans \n \n \n \n 🇩🇪 任意地点, 德国 \n ⏱ 全职 \n \n \n \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 职位概述 \nMercans的高级产品经理（SPM）在推动全球薪资SaaS平台关键模块的愿景、开发和交付方面发挥着关键作用。SPM负责战略产品规划、执行和持续改进，确保与业务目标、客户需求、合规要求和市场趋势的一致性。 \n \n在这一高级领导职位上，SPM将愿景转化为成果——拥有路线图，定义创新和差异化的产品特性，推动以产品为导向的增长，并与产品、工程、合规、运营、业务发展和支持等部门协作。该角色对于构建一个可扩展、安全和智能的平台至关重要，以支持Mercans的全球扩张和在薪资SaaS领域的行业领导地位。 \n职责和责任： \n产品战略、路线图和生命周期管理 \n \n 拥有所分配垂直领域的产品愿景、路线图和交付策略，确保与业务目标、客户优… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n State</p>",
@@ -35261,6 +35741,14 @@
 "link": "https://yuanchengdao.com/job/remote-software-engineer-turing-720632",
 "posted": "2026-12-01",
 "title": "[US/Global] 远程软件工程师 Turing"
+},
+"https://yuanchengdao.com/job/remote-solution-architect-developer-ledgent-technology-738365": {
+"desc": "<p>yuanchengdao · 解决方案架构师/开发者 \n Ledgent Technology \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥112万 - ¥113万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 我们正在寻找一位高技能的解决方案架构师/高级Power Platform开发者，帮助设计、构建和增强支持建筑行业的解决方案。这个角色结合了解决方案架构、动手开发和客户参与，非常适合那些喜欢将复杂的业务需求转化为可扩展的基于Microsoft的解决方案的人。\n\n成功的候选人将直接与客户和利益相关者合作，以理解业务挑战、架构解决方案，并积极参与开发生命周期。这是一个动手的角色，适合能够平衡技术领导与实际执行的人。\n\n主要职责：使用Microsoft Power Platform生态系统（包括Power Apps、Power Automate、Power BI和Dataverse）设计、架构和实施解决方案。配置和自定义Dynamics 3… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-li</p>",
+"first_seen": "2026-12-05",
+"key": "ledgenttechnology",
+"link": "https://yuanchengdao.com/job/remote-solution-architect-developer-ledgent-technology-738365",
+"posted": "2026-12-05",
+"title": "[US] 解决方案架构师/开发者 Ledgent Technology"
 },
 "https://yuanchengdao.com/job/remote-solution-architect-hpc-ai-sales-east-lenovo-733864": {
 "desc": "<p>yuanchengdao · 远程解决方案架构师 HPC 和 AI 销售（东部） \n Lenovo \n \n \n \n 🇺🇸 莫里斯维尔, 美国 \n ⏱ 全职 \n 💰 ¥102万 - ¥150万/年 \n \n \n \n \n \n 查看人数 \n \n 39分钟前 \n \n \n\n \n \n 39分钟前\n \n \n \n\n \n \n 一般信息\n\n\n\n需求编号\n\n\n\n\n WD00106879 \n\n\n\n职业领域：\n\n\n\n\n 销售 \n\n\n\n国家/地区：\n\n\n\n\n 美国 \n\n\n\n州：\n\n\n\n\n 北卡罗来纳州 \n\n\n\n城市：\n\n\n\n\n 莫里斯维尔 \n\n\n\n日期：\n\n\n\n\n 2026年10月16日，星期五 \n\n\n\n工作时间：\n\n\n\n\n 全职 \n\n\n\n附加地点： \n\n\n* 美国 - 北卡罗来纳州 - 莫里斯维尔 \n\n\n\n为什么选择联想工作\n\n\n\n\n我们是联想。我们言行一致。我们对自己的工作负责。我们让客户惊艳。 \n\n\n\n\n联想是一家年收入830亿美元的全球科技巨头，在《财富》全球500强中排名第153，每天在180个市场为数百万客户提供服务。联想专注于一个大胆的愿景，旨在为所… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2</p>",
@@ -35446,6 +35934,22 @@
 "posted": "2026-12-01",
 "title": "[US] 高级Azure网络工程师 - 100%远程 VGreen Technology Solutions (VGreenTEK)"
 },
+"https://yuanchengdao.com/job/senior-backend-software-engineer-remote-apollo-io-738723": {
+"desc": "<p>yuanchengdao · 高级后端软件工程师（远程） \n Apollo.io \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 公司\n\nApollo.io的使命是帮助每个企业实现其市场潜力，通过将公司与那些最需要他们的出色解决方案连接起来。我们建立了一个包含2.5亿商业联系人和1000万公司的数据库，我们的软件帮助销售和市场识别并转化他们最有可能的潜在客户。我们从硅谷投资者那里筹集了超过1000万美元的资金，如Y Combinator、Nexus Venture Partners、SV Angel和Social Capital，并且我们盈利并持续增长。我们总部位于加利福尼亚州旧金山，拥有一支出色的全球远程团队。\n\nApollo是您整个市场战略的基础。\n\n您的角色与使命\n\n作为高级后端工程师，您将成为我们不断成长的公司中的关键部分，参与跨职能团队，实施技术、架… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-05",
+"key": "apolloio",
+"link": "https://yuanchengdao.com/job/senior-backend-software-engineer-remote-apollo-io-738723",
+"posted": "2026-12-05",
+"title": "[US/Global] 高级后端软件工程师（远程） Apollo.io 新"
+},
+"https://yuanchengdao.com/job/senior-data-scientist-remote-240-280-hr-synthires-738277": {
+"desc": "<p>yuanchengdao · 高级数据科学家（远程 | 每小时240–280美元） \n Synthires \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n 💰 ¥1.7k - ¥2k/时 \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 数据科学家 – 统计分析、A/B 测试、预测与机器学习模型评估（远程 | 每小时240–280美元）\n\n\n\n\n职位：数据科学家\n\n\n\n\n组织：Synthires\n\n\n\n\n类型：独立承包商\n\n\n\n\n薪资：每小时240–280美元\n\n\n\n\n地点：远程\n\n\n\n\n关于机会\n\nSynthires正在寻找经验丰富的数据科学家、应用科学家和分析专业人士，以评估AI生成的专业文档、电子表格和演示文稿。这个机会非常适合在统计分析、实验、预测和机器学习模型评估方面具有强大专业知识的专业人士。\n\n您将运用您的数据科学和分析判断来评估AI生成的分析工作的准确性、方法论和质量。您将审查数据驱动的发现，评估是否使用了适当的分析方法，并提供清晰、可操作的反馈，以… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;/sv</p>",
+"first_seen": "2026-12-05",
+"key": "240280synthires",
+"link": "https://yuanchengdao.com/job/senior-data-scientist-remote-240-280-hr-synthires-738277",
+"posted": "2026-12-05",
+"title": "[US] 高级数据科学家（远程 | 每小时240–280美元） Synthires"
+},
 "https://yuanchengdao.com/job/senior-devops-engineer-100-remote-worldwide-tether-operations-limited-727559": {
 "desc": "<p>yuanchengdao · 高级DevOps工程师（100%远程，全球） \n Tether Operations Limited \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 全职 \n \n \n \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 加入Tether，塑造数字金融的未来\n\n在Tether，我们不仅仅是在构建产品，我们正在开创一场全球金融革命。我们的尖端解决方案使企业能够——从交易所和钱包到支付处理器和ATM——无缝地在区块链上集成以储备为支持的代币。通过利用区块链技术的力量，Tether使您能够即时、安全和全球地存储、发送和接收数字代币，所有这些都以极低的成本实现。透明性是我们所做一切的基石，确保每一笔交易的信任。\n\n创新与Tether\n\nTether金融：我们的创新产品套件拥有全球最受信任的稳定币USDT，受到全球数亿人的信赖，同时提供开创性的数字资产代币化服务。\n\n但这只是开始：\n\nTether能源：推动可持续增长，我们的能源解决方案利用环保实践优化比特币挖… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n P</p>",
 "first_seen": "2026-12-02",
@@ -35478,6 +35982,14 @@
 "posted": "2026-12-04",
 "title": "[US/Global] 高级网络工程师 - 远程 ApTask Global Workforce 新"
 },
+"https://yuanchengdao.com/job/senior-penetration-tester-aws-remote-offchain-labs-738824": {
+"desc": "<p>yuanchengdao · 高级渗透测试工程师 (AWS) - 远程 \n Offchain Labs \n 新 \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥860/时 \n \n \n \n \n \n 查看人数 \n \n 53分钟前 \n \n \n\n \n \n 53分钟前\n \n \n \n\n \n \n 在 Offchain，我们不仅仅是在构建产品：我们正在引领一场运动。\n\n作为区块链可扩展性和安全性的先锋，我们处于改变世界与去中心化应用程序互动的最前沿。我们正在奠定基础，定义下一代数字商务、治理和人类互动。这涉及到解决与扩展区块链技术相关的现实挑战，而不妥协其核心原则：去中心化、安全性和透明度。\n\n在这一愿景的中心是我们的人。我们的团队由思考者和实践者组成，他们拥抱新挑战，寻求推动现有边界的解决方案。如果您因解决前所未有的问题而感到振奋，并相信去中心化系统在创造更公平的数字未来中将发挥的作用，那么我们希望听到您的声音。\n\n为什么选择 Offchain？\n\nOffchain 正在为整个以太坊生态系统设定步伐。我们构建了 Arbitr… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-05",
+"key": "awsoffchainlabs",
+"link": "https://yuanchengdao.com/job/senior-penetration-tester-aws-remote-offchain-labs-738824",
+"posted": "2026-12-05",
+"title": "[US] 高级渗透测试工程师 (AWS) - 远程 Offchain Labs 新"
+},
 "https://yuanchengdao.com/job/senior-react-native-engineer-mobile-remote-kake-728634": {
 "desc": "<p>yuanchengdao · 高级 React Native 工程师（移动） - 远程 \n Kake \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 合同 \n \n \n \n \n 13分钟前 \n \n \n\n \n \n 13分钟前\n \n \n \n\n \n \n 高级 React Native 工程师（移动） - 远程\n\nKake 是一家以远程为主的公司，也是一个以人为本的全球高级工程师社区。Kake 的工程师参与了世界上一些最具创新性的产品（你听说过的品牌！），从财富 500 强到快速成长的公司。我们相信，重要的不是你的桌子在哪里，而是你带到桌子上的东西。我们的社区遍布 55 个国家，拥有超过 45,000 名工程师；加入一个优秀人才留存、成长和繁荣的文化（并且热爱吃 Kake！）。\n\n我们正在寻找高级 React Native 工程师，擅长构建支持数百万用户的高性能、可扩展的移动应用程序，并致力于良好的架构判断和工程最佳实践。这非常适合那些喜欢从头到尾掌控问题并与设计师、产品和后端团队紧… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Maven</p>",
 "first_seen": "2026-12-02",
@@ -35485,6 +35997,14 @@
 "link": "https://yuanchengdao.com/job/senior-react-native-engineer-mobile-remote-kake-728634",
 "posted": "2026-12-02",
 "title": "[Global] 高级 React Native 工程师（移动） - 远程 Kake"
+},
+"https://yuanchengdao.com/job/senior-software-engineer-distributed-systems-remote-friendly-but-us-only-mixpane-738100": {
+"desc": "<p>yuanchengdao · 高级软件工程师，分布式系统（远程友好，但仅限美国） \n Mixpanel \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥146万 - ¥172万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 关于Mixpanel：\n\nMixpanel是一家领先的产品分析软件公司，目前每年帮助世界回答8100万个产品问题。我们开创性的基于事件的跟踪解决方案使产品团队能够深入了解如何最好地获取、转化和留住他们的用户，涵盖网络和移动平台。\n\n强大、灵活且易于使用，Mixpanel使团队能够从用户数据中学习，并迅速创新，创造成功的产品。如今，我们通过全球七个办公室为近7000名付费客户提供服务，致力于提供每个人都可以使用和信任的最深入的产品分析。\n\n我们正在积极招聘多个级别的软件工程师！\n\n关于这个角色\n\nMixpanel由一个定制的分布式数据库驱动。该系统每月处理超过1万亿个用户生成的事件，同时确保端到端延迟低于一分钟，查询通常扫描超过1千万… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5</p>",
+"first_seen": "2026-12-05",
+"key": "mixpanel",
+"link": "https://yuanchengdao.com/job/senior-software-engineer-distributed-systems-remote-friendly-but-us-only-mixpane-738100",
+"posted": "2026-12-05",
+"title": "[US/Global] 高级软件工程师，分布式系统（远程友好，但仅限美国） Mixpanel"
 },
 "https://yuanchengdao.com/job/senior-technical-product-manager-keet-100-remote-job-tether-operations-limited-720345": {
 "desc": "<p>yuanchengdao · 高级技术产品经理 - Keet（100%远程） \n Job Tether Operations Limited \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 全职 \n \n \n 🗣️ 需英语流利 \n \n 50分钟前 \n \n \n\n \n \n 50分钟前\n \n \n \n\n \n \n 加入Tether，塑造数字金融的未来\n\n在Tether，我们不仅仅是在构建产品，我们正在开创全球金融革命。我们的尖端解决方案使企业能够无缝地将储备支持的代币集成到区块链中，从交易所和钱包到支付处理器和ATM。通过利用区块链技术的力量，Tether使您能够即时、安全和全球地存储、发送和接收数字代币，所有这些都以极低的成本实现。透明性是我们所做一切的基础，确保每笔交易的信任。\n\n\n\n与Tether一起创新\n\nTether Finance：我们的创新产品套件包括全球最受信任的稳定币USDT，数亿人依赖的稳定币，以及开创性的数字资产代币化服务。\n\n但这仅仅是个开始：\n\nTether Power：推动可持续增长，我们的能源解决方案利用生态友好… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Cyera</p>",
