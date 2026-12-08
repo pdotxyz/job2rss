@@ -2496,14 +2496,6 @@
 "posted": "2026-09-04",
 "title": "[Remote] Coinbase — Staff Software Engineer (Institutional, FCM) (Remote - USA)"
 },
-"https://www.coinbase.com/careers/positions/8155366?gh_jid=8155366": {
-"desc": "<p>Coinbase</p><p>Remote - USA</p>",
-"first_seen": "2026-09-09",
-"key": "coinbaseseniorstaffsoftwareengineerplatformiam",
-"link": "https://www.coinbase.com/careers/positions/8155366?gh_jid=8155366",
-"posted": "2026-09-09",
-"title": "[Remote] Coinbase — Senior Staff Software Engineer, Platform - IAM (Remote - USA)"
-},
 "https://www.coinbase.com/careers/positions/8160557?gh_jid=8160557": {
 "desc": "<p>Coinbase</p><p>Remote - USA</p>",
 "first_seen": "2026-08-26",
@@ -3562,6 +3554,14 @@
 "posted": "2026-11-13",
 "title": "[Bay] Roblox — Senior Software Engineer, Data Engineering (San Mateo, CA, United States)"
 },
+"https://careers.roblox.com/jobs/8407613?gh_jid=8407613": {
+"desc": "<p>Roblox</p><p>San Mateo, CA, United States</p>",
+"first_seen": "2026-12-07",
+"key": "robloxseniorprincipalaiplatformengineerfoundationai",
+"link": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613",
+"posted": "2026-12-07",
+"title": "[Bay] Roblox — Senior/Principal AI Platform Engineer, Foundation AI  (San Mateo, CA, United States)"
+},
 "https://careers.roblox.com/jobs/8412794?gh_jid=8412794": {
 "desc": "<p>Roblox</p><p>San Mateo, CA, United States</p>",
 "first_seen": "2026-11-30",
@@ -3569,6 +3569,14 @@
 "link": "https://careers.roblox.com/jobs/8412794?gh_jid=8412794",
 "posted": "2026-11-30",
 "title": "[Bay] Roblox — Senior Data Scientist, Ads Systems (San Mateo, CA, United States)"
+},
+"https://careers.roblox.com/jobs/8440674?gh_jid=8440674": {
+"desc": "<p>Roblox</p><p>San Mateo, CA, United States</p>",
+"first_seen": "2026-12-07",
+"key": "robloxseniornetworkengineeraiinfra",
+"link": "https://careers.roblox.com/jobs/8440674?gh_jid=8440674",
+"posted": "2026-12-07",
+"title": "[Bay] Roblox — Senior Network Engineer, AI Infra (San Mateo, CA, United States)"
 },
 "https://coreweave.com/careers/job?4412177006&board=coreweave&gh_jid=4412177006": {
 "desc": "<p>CoreWeave</p><p>Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA</p>",
@@ -4474,6 +4482,14 @@
 "posted": "2026-12-07",
 "title": "[Bay] Anthropic — Staff+ Software Engineer, ML Infrastructure (San Francisco, CA | New York City, NY | Seattle, WA)"
 },
+"https://job-boards.greenhouse.io/anthropic/jobs/5503602008": {
+"desc": "<p>Anthropic</p><p>New York City, NY; San Francisco, CA; Seattle, WA</p>",
+"first_seen": "2026-12-07",
+"key": "anthropicresearchengineervisualsafety",
+"link": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008",
+"posted": "2026-12-07",
+"title": "[Bay] Anthropic — Research Engineer, Visual Safety (New York City, NY; San Francisco, CA; Seattle, WA)"
+},
 "https://job-boards.greenhouse.io/assemblyai/jobs/4752669005": {
 "desc": "<p>AssemblyAI</p><p>San Francisco, New York, London</p>",
 "first_seen": "2026-11-09",
@@ -5346,6 +5362,14 @@
 "posted": "2026-12-03",
 "title": "[Bay] Apple — Machine Learning Engineer, System Experience - Proactive (Cupertino)"
 },
+"https://jobs.apple.com/en-us/details/200694136/genai-research-engineer": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Machine Learning and AI</p>",
+"first_seen": "2026-12-07",
+"key": "applegenairesearchengineer",
+"link": "https://jobs.apple.com/en-us/details/200694136/genai-research-engineer",
+"posted": "2026-12-07",
+"title": "[Bay] Apple — GenAI Research Engineer (Cupertino)"
+},
 "https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai": {
 "desc": "<p>Apple</p><p>Cupertino</p><p>Operations and Supply Chain</p>",
 "first_seen": "2026-11-30",
@@ -5561,6 +5585,14 @@
 "link": "https://jobs.apple.com/en-us/details/200697981/senior-staff-machine-learning-engineer-marketplace-optimization-apple-ads",
 "posted": "2026-12-04",
 "title": "[Bay] Apple — Senior Staff Machine Learning Engineer - Marketplace Optimization, Apple Ads (Cupertino)"
+},
+"https://jobs.apple.com/en-us/details/200698222/senior-machine-learning-engineer-ads-auction": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Machine Learning and AI</p>",
+"first_seen": "2026-12-07",
+"key": "appleseniormachinelearningengineeradsauction",
+"link": "https://jobs.apple.com/en-us/details/200698222/senior-machine-learning-engineer-ads-auction",
+"posted": "2026-12-07",
+"title": "[Bay] Apple — Senior Machine Learning Engineer - Ads Auction (Cupertino)"
 },
 "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2": {
 "desc": "<p>abridge</p><p>SF Office | NYC Office</p><p>$205K – $300K • Offers Equity</p>",
@@ -6922,6 +6954,14 @@
 "posted": "2026-06-09",
 "title": "[Bay] notion — Software Engineer, AI Product Security (San Francisco, California | New York, New York)"
 },
+"https://jobs.ashbyhq.com/notion/e9bf7ffa-9cf2-4360-a2e4-e9fa66859927": {
+"desc": "<p>notion</p><p>San Francisco, California</p>",
+"first_seen": "2026-09-21",
+"key": "notionsoftwareengineerdataplatformfoundationslead",
+"link": "https://jobs.ashbyhq.com/notion/e9bf7ffa-9cf2-4360-a2e4-e9fa66859927",
+"posted": "2026-09-21",
+"title": "[Bay] notion — Software Engineer, Data Platform Foundations Lead (San Francisco, California)"
+},
 "https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9": {
 "desc": "<p>openai</p><p>San Francisco | New York City | US - Remote</p><p>$251K – $278K • Offers Equity</p>",
 "first_seen": "2026-07-08",
@@ -7841,6 +7881,14 @@
 "link": "https://jobs.ashbyhq.com/snowflake/2a928b93-a5d4-4285-a92c-032fb389faa2",
 "posted": "2026-09-29",
 "title": "[Bay] snowflake — Software Engineer - SnowConvert AI (US-CA-Menlo Park | Sydney, Australia)"
+},
+"https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f": {
+"desc": "<p>snowflake</p><p>US-USA-Remote</p><p>$180,000 – $236,250</p>",
+"first_seen": "2026-12-07",
+"key": "snowflakeaiincubationplatformspecialist",
+"link": "https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f",
+"posted": "2026-12-07",
+"title": "[Remote] snowflake — AI Incubation & Platform Specialist (US-USA-Remote)"
 },
 "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7": {
 "desc": "<p>snowflake</p><p>US-CA-Menlo Park</p><p>$236,000 – $339,250</p>",
@@ -9316,14 +9364,6 @@
 "posted": "2026-10-28",
 "title": "[US] [risk_management] Arrowstreet Capital — Technology Risk and Governance (Boston)"
 },
-"https://bambusdev.my.site.com/s/details?jobReq=AI-Engineer--Multi-Asset-Arbitrage-_REQ8777": {
-"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, Rust, SQL, TypeScript</p>",
-"first_seen": "2026-11-07",
-"key": "balyasnyassetmanagementaiengineermultiassetarbitrage",
-"link": "https://bambusdev.my.site.com/s/details?jobReq=AI-Engineer--Multi-Asset-Arbitrage-_REQ8777",
-"posted": "2026-11-07",
-"title": "[US] [machine_learning] Balyasny Asset Management — AI Engineer, Multi-Asset Arbitrage (New York)"
-},
 "https://bambusdev.my.site.com/s/details?jobReq=AI-Engineer--Multi-Asset-Arbitrage_REQ8777": {
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, Rust, SQL, TypeScript</p>",
 "first_seen": "2026-12-04",
@@ -10108,14 +10148,6 @@
 "posted": "2026-08-28",
 "title": "[US] [quantitative_development] BlackRock — Associate, Software Engineer - SMA Solutions (Chicago)"
 },
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/Vice-President--Client-Portfolio-Manager_R266831": {
-"desc": "<p>BlackRock</p><p>Chicago</p><p>vp_director · hybrid · Python · $170,000</p>",
-"first_seen": "2026-10-15",
-"key": "blackrockportfoliomanagerderivativestradervicepresidentspiderrockadvisors",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/Vice-President--Client-Portfolio-Manager_R266831",
-"posted": "2026-10-15",
-"title": "[US] [portfolio_management] BlackRock — Portfolio Manager & Derivatives Trader, Vice President – SpiderRock Advisors (Chicago)"
-},
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/Vice-President--Quantitative-Developer---SpiderRock_R266804": {
 "desc": "<p>BlackRock</p><p>Chicago</p><p>vp_director · hybrid · Python · $185,000</p>",
 "first_seen": "2026-10-15",
@@ -10188,14 +10220,6 @@
 "posted": "2026-10-30",
 "title": "[US] [sales_trading] BlackRock — Aladdin Client Transformations, Private Credit, Director (New York)"
 },
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Aladdin-Product-Management-Whole-Portfolio-technology-Team--Director_R266252-1": {
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $245,000</p>",
-"first_seen": "2026-09-26",
-"key": "blackrockaladdinproductmanagementwholeportfoliotechnologyteamdirector",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Aladdin-Product-Management-Whole-Portfolio-technology-Team--Director_R266252-1",
-"posted": "2026-09-26",
-"title": "[US] [other] BlackRock — Aladdin Product Management Whole Portfolio technology Team, Director (New York)"
-},
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Aladdin-Product-Manager---Wealth-Management-Technology--Director_R267366": {
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $245,000</p>",
 "first_seen": "2026-12-02",
@@ -10227,6 +10251,14 @@
 "link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Data-Architecture---Engineering--Vice-President---ClientIQ_R267169-1",
 "posted": "2026-11-25",
 "title": "[US] [data_science] BlackRock — Data Architecture & Engineering, Vice President – ClientIQ (New York)"
+},
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Data-Platform-Architect--Architecture---Aladdin-Data_R266304": {
+"desc": "<p>BlackRock</p><p>New York</p><p>lead · hybrid · SQL, Python, Java · $245,000</p>",
+"first_seen": "2026-12-07",
+"key": "blackrockdataplatformarchitectarchitecturealaddindata",
+"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Data-Platform-Architect--Architecture---Aladdin-Data_R266304",
+"posted": "2026-12-07",
+"title": "[US] [software_engineering] BlackRock — Data Platform Architect, Architecture – Aladdin Data (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Java-Developer--Software-Engineering--Associate--Regulatory-Reporting_R267007": {
 "desc": "<p>BlackRock</p><p>New York</p><p>senior · hybrid · Java, SQL · $147,250</p>",
@@ -10267,14 +10299,6 @@
 "link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Vice-President--Modelling-Data-Scientist_R267314",
 "posted": "2026-11-24",
 "title": "[US] [machine_learning] BlackRock — Vice President, Modelling Data Scientist (New York)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/AI-Product-Solutions-Lead--Technology-Product-Management--Vice-President_R267009": {
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $188,750</p>",
-"first_seen": "2026-10-30",
-"key": "blackrockaiproductsolutionsleadtechnologyproductmanagementvicepresident",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/AI-Product-Solutions-Lead--Technology-Product-Management--Vice-President_R267009",
-"posted": "2026-10-30",
-"title": "[US] [other] BlackRock — AI Product Solutions Lead, Technology Product Management, Vice President (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/AI-Risk-Oversight--Director_R266962": {
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $240,000</p>",
@@ -10364,14 +10388,6 @@
 "posted": "2026-08-28",
 "title": "[US] [risk_management] BlackRock — Quantitative Risk Analyst - Fixed Income, Associate (New York)"
 },
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407": {
-"desc": "<p>BlackRock</p><p>New York</p><p>mid · hybrid · Python, SQL</p>",
-"first_seen": "2026-11-05",
-"key": "blackrockassociateliquidcreditportfolioanalyticsreportingpfsnewyork",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407",
-"posted": "2026-11-05",
-"title": "[US] [operations] BlackRock — Associate, Liquid Credit Portfolio Analytics & Reporting, PFS - New York (New York)"
-},
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Model-Portfolio-Solutions--MPS--Model-Portfolio-Strategist--Multi-Asset-Strategies---Solutions---MASS-_R266582": {
 "desc": "<p>BlackRock</p><p>New York</p><p>mid · hybrid · $130,000</p>",
 "first_seen": "2026-09-26",
@@ -10427,14 +10443,6 @@
 "link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate_R267203",
 "posted": "2026-11-15",
 "title": "[US] [quantitative_development] BlackRock — Associate (New York)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Business-Intelligence-Developer-Business-Analyst---PFS_R265901": {
-"desc": "<p>BlackRock</p><p>New York</p><p>senior · hybrid · SQL · $120,000</p>",
-"first_seen": "2026-08-06",
-"key": "blackrockassociatebusinessintelligencedeveloperbusinessanalystpfs",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Business-Intelligence-Developer-Business-Analyst---PFS_R265901",
-"posted": "2026-08-06",
-"title": "[US] [data_science] BlackRock — Associate, Business Intelligence Developer/Business Analyst - PFS (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Data-Product-Solutions-Lead---Aladdin-Data--ASO_R267206": {
 "desc": "<p>BlackRock</p><p>New York</p><p>mid · hybrid · $147,500</p>",
@@ -10515,6 +10523,14 @@
 "link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Global-Strategic-Sourcing-Manager_R267403",
 "posted": "2026-12-05",
 "title": "[US] [other] BlackRock — Director, Global Strategic Sourcing Manager (New York)"
+},
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Regional-Head-of-Security---Americas_R267412-1": {
+"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $235,000</p>",
+"first_seen": "2026-12-07",
+"key": "blackrockdirectorregionalheadofsecurityamericas",
+"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Regional-Head-of-Security---Americas_R267412-1",
+"posted": "2026-12-07",
+"title": "[US] [other] BlackRock — Director, Regional Head of Security - Americas (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Technology-Investment-Products---Economics_R266823": {
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · SQL · $245,000</p>",
@@ -10604,6 +10620,14 @@
 "posted": "2026-12-04",
 "title": "[US] [data_science] BlackRock — Innovation & Data Analytics, Associate – Liquidity & Financing (New York)"
 },
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Insurance-Solutions-Chief-Investment-Office--Associate_R266672": {
+"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $182,500</p>",
+"first_seen": "2026-12-07",
+"key": "blackrockinsurancesolutionschiefinvestmentofficevicepresident",
+"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Insurance-Solutions-Chief-Investment-Office--Associate_R266672",
+"posted": "2026-12-07",
+"title": "[US] [portfolio_management] BlackRock — Insurance Solutions Chief Investment Office, Vice President (New York)"
+},
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Java-Backend-Engineer--VP---Aladdin-Trader_R267341": {
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · Java, SQL · $186,000</p>",
 "first_seen": "2026-11-25",
@@ -10692,22 +10716,6 @@
 "posted": "2026-11-03",
 "title": "[US] [data_science] BlackRock — Vice President, Senior Data Warehouse Developer - PFS (New York)"
 },
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Product-Manager---AI-Investment-Operations--Vice-President_R263640": {
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · Python, SQL · $188,750</p>",
-"first_seen": "2026-10-01",
-"key": "blackrockseniorproductmanageraiinvestmentoperationsvicepresident",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Product-Manager---AI-Investment-Operations--Vice-President_R263640",
-"posted": "2026-10-01",
-"title": "[US] [operations] BlackRock — Senior Product Manager - AI Investment Operations, Vice President (New York)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Technical-Product-Manager---Private-Markets--Portfolio-Management--Vice-President_R262291": {
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $188,750</p>",
-"first_seen": "2026-11-07",
-"key": "blackrockseniorproductmanagerprivatemarketsprivatecreditvicepresident",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Technical-Product-Manager---Private-Markets--Portfolio-Management--Vice-President_R262291",
-"posted": "2026-11-07",
-"title": "[US] [operations] BlackRock — Senior Product Manager - Private Markets, Private Credit, Vice President (New York)"
-},
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Solutions-Engineer--Director_R263934-1": {
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $235,000</p>",
 "first_seen": "2026-11-11",
@@ -10763,14 +10771,6 @@
 "link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Capital-Markets-Liaison---ETF_R267118",
 "posted": "2026-11-20",
 "title": "[US] [sales_trading] BlackRock — Vice President, Capital Markets Liaison - ETF (New York)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Fund-Finance---GIP-Infrastructure-Credit_R266309": {
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · SQL, Python · $182,500</p>",
-"first_seen": "2026-11-07",
-"key": "blackrockvicepresidentgipinfrastructurecreditfundfinanceoperations",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Fund-Finance---GIP-Infrastructure-Credit_R266309",
-"posted": "2026-11-07",
-"title": "[US] [operations] BlackRock — Vice President, GIP Infrastructure Credit Fund Finance & Operations (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Implementation-Consultant_R267183": {
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · SQL · $185,000</p>",
@@ -10979,6 +10979,14 @@
 "link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Full-Stack-Engineer---SMA-Solutions_R266215",
 "posted": "2026-08-29",
 "title": "[US] [software_engineering] BlackRock — Associate, Full Stack Engineer - SMA Solutions (San Francisco)"
+},
+"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Director--Institutional---Defined-Benefit---Defined-Contribution-Plans_R266874": {
+"desc": "<p>BlackRock</p><p>San Francisco</p><p>vp_director · hybrid · $235,000</p>",
+"first_seen": "2026-12-07",
+"key": "blackrockdirectorinstitutionalsalesdefinedbenefitdefinedcontributionplans",
+"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Director--Institutional---Defined-Benefit---Defined-Contribution-Plans_R266874",
+"posted": "2026-12-07",
+"title": "[US] [sales_trading] BlackRock — Director, Institutional Sales - Defined Benefit / Defined Contribution Plans (San Francisco)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Director--Institutional---Healthcare_R264701": {
 "desc": "<p>BlackRock</p><p>San Francisco</p><p>vp_director · hybrid · $235,000</p>",
@@ -12684,14 +12692,6 @@
 "posted": "2026-11-12",
 "title": "[US] [software_engineering] Point72 — Endpoint Security Engineer, Technology (New York)"
 },
-"https://careers.point72.com/CSJobDetail?jobName=enterprise-applications-engineering-lead&jobCode=PIT-0015239&location=New%20York&locale=English&retURL=/CSCareerSearch": {
-"desc": "<p>Point72</p><p>New York</p><p>lead · not_specified · $212,500</p>",
-"first_seen": "2026-08-27",
-"key": "point72enterpriseapplicationsengineeringlead",
-"link": "https://careers.point72.com/CSJobDetail?jobName=enterprise-applications-engineering-lead&jobCode=PIT-0015239&location=New%20York&locale=English&retURL=/CSCareerSearch",
-"posted": "2026-08-27",
-"title": "[US] [software_engineering] Point72 — Enterprise Applications Engineering Lead (New York)"
-},
 "https://careers.point72.com/CSJobDetail?jobName=enterprise-messaging-platform-engineer&jobCode=PIT-0015094&location=New%20York%20%7C%20Stamford&locale=English&retURL=/CSCareerSearch": {
 "desc": "<p>Point72</p><p>New York, Stamford</p><p>senior · onsite · $225,000</p>",
 "first_seen": "2026-12-02",
@@ -13067,6 +13067,14 @@
 "link": "https://careers.point72.com/CSJobDetail?jobName=procurement-specialist&jobCode=IVS-0015258&location=New%20York%20%7C%20Stamford&locale=English&retURL=/CSCareerSearch",
 "posted": "2026-09-01",
 "title": "[US] [other] Point72 — Procurement Specialist (New York, Stamford)"
+},
+"https://careers.point72.com/CSJobDetail?jobName=product-manager-intelligence&jobCode=IVS-0015625&location=New%20York&locale=English&retURL=/CSCareerSearch": {
+"desc": "<p>Point72</p><p>New York</p><p>mid · not_specified · $200,000</p>",
+"first_seen": "2026-12-07",
+"key": "point72productmanagerintelligence",
+"link": "https://careers.point72.com/CSJobDetail?jobName=product-manager-intelligence&jobCode=IVS-0015625&location=New%20York&locale=English&retURL=/CSCareerSearch",
+"posted": "2026-12-07",
+"title": "[US] [compliance] Point72 — Product Manager, Intelligence (New York)"
 },
 "https://careers.point72.com/CSJobDetail?jobName=quant-library-developer-macro-technology&jobCode=PIT-0015267&location=New%20York%20%7C%20London&locale=English&retURL=/CSCareerSearch": {
 "desc": "<p>Point72</p><p>New York, London</p><p>senior · not_specified · Python, C++ · $250,000</p>",
@@ -15140,13 +15148,21 @@
 "posted": "",
 "title": "[US] [quantitative_research] Two Sigma — Quantitative Researcher - Intern [2027 Summer] (New York)"
 },
-"https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro-Fixed-Income/14298": {
+"https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Fixed-Income/14421": {
+"desc": "<p>Two Sigma</p><p>New York</p><p>mid · hybrid · Python · $207,500</p>",
+"first_seen": "2026-12-07",
+"key": "twosigmaquantitativeresearcherquantitativefixedincome",
+"link": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Fixed-Income/14421",
+"posted": "2026-12-07",
+"title": "[US] [quantitative_research] Two Sigma — Quantitative Researcher - Quantitative Fixed Income (New York)"
+},
+"https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro/14298": {
 "desc": "<p>Two Sigma</p><p>New York</p><p>mid · hybrid · Python · $232,500</p>",
-"first_seen": "1970-01-01",
-"key": "twosigmaquantitativeresearcherquantitativemacrofixedincome",
-"link": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro-Fixed-Income/14298",
-"posted": "",
-"title": "[US] [quantitative_research] Two Sigma — Quantitative Researcher - Quantitative Macro & Fixed Income (New York)"
+"first_seen": "2026-12-07",
+"key": "twosigmaquantitativeresearcherquantitativemacro",
+"link": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro/14298",
+"posted": "2026-12-07",
+"title": "[US] [quantitative_research] Two Sigma — Quantitative Researcher - Quantitative Macro (New York)"
 },
 "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Systematic-Risk-Associate/14323": {
 "desc": "<p>Two Sigma</p><p>New York</p><p>mid · hybrid · Python · $220,000</p>",
@@ -16875,14 +16891,6 @@
 "link": "https://job-boards.greenhouse.io/genevatrading/jobs/5242246007",
 "posted": "2026-09-24",
 "title": "[US] [other] Geneva Trading — Systems Support Analyst Intern (Chicago)"
-},
-"https://job-boards.greenhouse.io/genevatrading/jobs/5285019007": {
-"desc": "<p>Geneva Trading</p><p>Chicago</p><p>mid · not_specified · Python · $165,000</p>",
-"first_seen": "2026-11-07",
-"key": "genevatradingsystemsengineer",
-"link": "https://job-boards.greenhouse.io/genevatrading/jobs/5285019007",
-"posted": "2026-11-07",
-"title": "[US] [software_engineering] Geneva Trading — Systems Engineer (Chicago)"
 },
 "https://job-boards.greenhouse.io/genevatrading/jobs/5286447007": {
 "desc": "<p>Geneva Trading</p><p>Chicago</p><p>senior · not_specified · Python, SQL, KDB+/Q · $160,000</p>",
@@ -19548,6 +19556,14 @@
 "posted": "2026-08-31",
 "title": "[US] [quantitative_trading] Xantium Academy Fellow (London, New York)"
 },
+"https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/8226746003": {
+"desc": "<p>XTX Markets</p><p>New York</p><p>junior · not_specified · Python, SQL · $270,000</p>",
+"first_seen": "2026-12-07",
+"key": "xtxmarketstradinganalyst",
+"link": "https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/8226746003",
+"posted": "2026-12-07",
+"title": "[US] [quantitative_trading] XTX Markets — Trading Analyst (New York)"
+},
 "https://jobs.ashbyhq.com/quadrature/719eaa20-1147-44dc-a740-062cf6adf150": {
 "desc": "<p>Quadrature</p><p>New York</p><p>mid · not_specified · Go, Python</p>",
 "first_seen": "2026-06-25",
@@ -19972,14 +19988,6 @@
 "posted": "",
 "title": "[US] [portfolio_management] CFM — Equity research analyst - Hardware & Semiconductors sector (New York)"
 },
-"https://jobs.cfm.com/job/Shanghai-Data-Engineer-Associate/1372791055/": {
-"desc": "<p>CFM</p><p>Shanghai</p><p>mid · not_specified · Python</p>",
-"first_seen": "1970-01-01",
-"key": "cfmdataengineerassociate",
-"link": "https://jobs.cfm.com/job/Shanghai-Data-Engineer-Associate/1372791055/",
-"posted": "",
-"title": "[China] [data_science] CFM — Data Engineer - Associate (Shanghai)"
-},
 "https://jobs.lever.co/ansatzcapital/39609b59-4c21-44b8-bcaa-7209db6125cb": {
 "desc": "<p>Ansatz</p><p>New York</p><p>mid · not_specified · Python</p>",
 "first_seen": "2016-05-24",
@@ -20051,6 +20059,14 @@
 "link": "https://jobs.lever.co/belvederetrading/9f0c0e5c-403a-4383-a25a-f5ebd191fbc4",
 "posted": "2025-12-10",
 "title": "[US] [quantitative_trading] Belvedere Trading — Experienced Equity Options Trader (Chicago)"
+},
+"https://jobs.lever.co/belvederetrading/ba297a7e-eb44-4a9f-8f9d-56d9fdf85ac2": {
+"desc": "<p>Belvedere Trading</p><p>New York</p><p>junior · not_specified · Python, SQL</p>",
+"first_seen": "2026-12-07",
+"key": "belvederetradingetfnighttrader",
+"link": "https://jobs.lever.co/belvederetrading/ba297a7e-eb44-4a9f-8f9d-56d9fdf85ac2",
+"posted": "2026-12-07",
+"title": "[US] [quantitative_trading] Belvedere Trading — ETF Night Trader (New York)"
 },
 "https://jobs.lever.co/belvederetrading/be7ab7fc-03c2-4192-adbe-eaf85e9588fe": {
 "desc": "<p>Belvedere Trading</p><p>Chicago</p><p>senior · onsite · Python, R, SQL</p>",
@@ -21724,14 +21740,6 @@
 "posted": "2026-10-16",
 "title": "[US] [compliance] PIMCO — Senior Vice President, Compliance - Alternatives (Newport Beach)"
 },
-"https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Investment-Professional---CRE-Equity-Acquisitions_R106332": {
-"desc": "<p>PIMCO</p><p>Newport Beach</p><p>mid · not_specified</p>",
-"first_seen": "2026-08-01",
-"key": "pimcoinvestmentprofessionalcreequityacquisitions",
-"link": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Investment-Professional---CRE-Equity-Acquisitions_R106332",
-"posted": "2026-08-01",
-"title": "[US] [portfolio_management] PIMCO — Investment Professional - CRE Equity Acquisitions (Newport Beach)"
-},
 "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Manager--Fee-Strategy_R106567": {
 "desc": "<p>PIMCO</p><p>Newport Beach</p><p>mid · not_specified</p>",
 "first_seen": "2026-08-01",
@@ -21779,6 +21787,14 @@
 "link": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Performance-Operations-Associate--Senior-Associate_R107137",
 "posted": "2026-12-02",
 "title": "[US] [operations] PIMCO — Performance Operations Associate/ Senior Associate (Newport Beach)"
+},
+"https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Performance-Operations-Specialist--Alternatives_R107148": {
+"desc": "<p>PIMCO</p><p>Newport Beach</p><p>senior · not_specified · SQL, Python</p>",
+"first_seen": "2026-12-07",
+"key": "pimcoperformanceoperationsspecialistalternatives",
+"link": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Performance-Operations-Specialist--Alternatives_R107148",
+"posted": "2026-12-07",
+"title": "[US] [operations] PIMCO — Performance Operations Specialist, Alternatives (Newport Beach)"
 },
 "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Portfolio-Analyst-Associate---Credit-Desk_R107009": {
 "desc": "<p>PIMCO</p><p>Newport Beach</p><p>junior · not_specified</p>",
@@ -28052,14 +28068,6 @@
 "posted": "2026-10-06",
 "title": "[US] [quantitative_trading] Old Mission Capital — Quantitative Trader - 2027 Micro-Internship Program (January Start) (Chicago)"
 },
-"https://www.optiver.com/join-us/jobs/business-operations/austin/executive-assistant/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>senior · onsite</p>",
-"first_seen": "2026-08-21",
-"key": "optiverexecutiveassistant",
-"link": "https://www.optiver.com/join-us/jobs/business-operations/austin/executive-assistant/",
-"posted": "2026-08-21",
-"title": "[US] [other] Optiver — Executive Assistant (Austin)"
-},
 "https://www.optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": {
 "desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · $162,500</p>",
 "first_seen": "2026-12-02",
@@ -28075,46 +28083,6 @@
 "link": "https://www.optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/",
 "posted": "2026-12-05",
 "title": "[US] [quantitative_research] Optiver — QuantFocus: Performance Research (2027) (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/institutional-sales/new-york/us-options-sales-trader/": {
-"desc": "<p>Optiver</p><p>New York</p><p>senior · not_specified · $200,000</p>",
-"first_seen": "2025-03-21",
-"key": "optiverusoptionssalestrader",
-"link": "https://www.optiver.com/join-us/jobs/institutional-sales/new-york/us-options-sales-trader/",
-"posted": "2025-03-21",
-"title": "[US] [sales_trading] Optiver — US Options Sales Trader (New York)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/austin/graduate-quantitative-researcher-phd-2027-start/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>junior · not_specified</p>",
-"first_seen": "2026-07-01",
-"key": "optivergraduatequantitativeresearcherphd2027start",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/austin/graduate-quantitative-researcher-phd-2027-start/",
-"posted": "2026-07-01",
-"title": "[US] [quantitative_research] Optiver — Graduate Quantitative Researcher, PhD (2027 Start) (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/graduate-quantitative-researcher-phd-2027-start/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>junior · not_specified · $200,000</p>",
-"first_seen": "2026-07-01",
-"key": "optivergraduatequantitativeresearcherphd2027start",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/graduate-quantitative-researcher-phd-2027-start/",
-"posted": "2026-07-01",
-"title": "[US] [quantitative_research] Optiver — Graduate Quantitative Researcher, PhD (2027 Start) (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/quantitative-researcher-svt/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · Python, C++ · $200,000</p>",
-"first_seen": "2026-03-16",
-"key": "optiverquantitativeresearchersvt",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/quantitative-researcher-svt/",
-"posted": "2026-03-16",
-"title": "[US] [quantitative_research] Optiver — Quantitative Researcher - SVT (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/graduate-quantitative-researcher-phd-2027-start/": {
-"desc": "<p>Optiver</p><p>New York</p><p>junior · onsite · $200,000</p>",
-"first_seen": "2026-09-23",
-"key": "optivergraduatequantitativeresearcherphd2027start",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/graduate-quantitative-researcher-phd-2027-start/",
-"posted": "2026-09-23",
-"title": "[US] [quantitative_research] Optiver — Graduate Quantitative Researcher, PhD (2027 Start) (New York)"
 },
 "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/": {
 "desc": "<p>Optiver</p><p>New York</p><p>mid · not_specified · Python, SQL, C++ · $200,000</p>",
@@ -28132,142 +28100,6 @@
 "posted": "2026-12-02",
 "title": "[US] [quantitative_research] Optiver — Quantitative Strategist - Systematic US Treasuries (New York)"
 },
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified · C, C++, Python, Java</p>",
-"first_seen": "2026-10-20",
-"key": "optiverexpressionsofinterestquantitativeresearchinternshipbachelorormastersummer2028shanghai",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/",
-"posted": "2026-10-20",
-"title": "[China] [quantitative_research] Optiver — Expressions of Interest - Quantitative Research Internship, Bachelor or Master (Summer 2028 - Shanghai) (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-phd-summer-2028--shanghai/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified · C, C++, Python, Java</p>",
-"first_seen": "2026-10-20",
-"key": "optiverexpressionsofinterestquantitativeresearchinternshipphdsummer2028shanghai",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-phd-summer-2028--shanghai/",
-"posted": "2026-10-20",
-"title": "[China] [quantitative_research] Optiver — Expressions of Interest - Quantitative Research Internship, PhD (Summer 2028 -Shanghai) (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/quantitative-research-internship-bachelor-or-master-summer-2027-shanghai/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified · C, C++, Python, Java</p>",
-"first_seen": "2026-08-13",
-"key": "optiverquantitativeresearchinternshipbachelorormastersummer2027shanghai",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/quantitative-research-internship-bachelor-or-master-summer-2027-shanghai/",
-"posted": "2026-08-13",
-"title": "[China] [quantitative_research] Optiver — Quantitative Research Internship, Bachelor or Master (Summer 2027 - Shanghai) (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-performance-researcher/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified · Python, C++</p>",
-"first_seen": "2026-09-30",
-"key": "optiverseniorperformanceresearcher",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-performance-researcher/",
-"posted": "2026-09-30",
-"title": "[China] [quantitative_research] Optiver — Senior Performance Researcher (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-portfolio-manager-quantitative-researcher-intraday-trading-strategy/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified · Python, Java, C++</p>",
-"first_seen": "2026-04-27",
-"key": "optiverseniorportfoliomanagerquantitativeresearcherintradaytradingstrategy",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-portfolio-manager-quantitative-researcher-intraday-trading-strategy/",
-"posted": "2026-04-27",
-"title": "[China] [quantitative_research] Optiver — Senior Portfolio Manager / Quantitative Researcher – Intraday Trading Strategy (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-quantitative-researcher-equities/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2025-07-25",
-"key": "optiverseniorquantitativeresearcherequities",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-quantitative-researcher-equities/",
-"posted": "2025-07-25",
-"title": "[China] [quantitative_research] Optiver — Senior Quantitative Researcher - Equities (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-statarb-portfolio-manager-quantitative-researcher/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified · Python, Java, C++</p>",
-"first_seen": "2022-07-29",
-"key": "optiverseniorstatarbportfoliomanagerquantitativeresearcher",
-"link": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/senior-statarb-portfolio-manager-quantitative-researcher/",
-"posted": "2022-07-29",
-"title": "[China] [quantitative_research] Optiver — Senior Statarb Portfolio Manager/Quantitative Researcher  (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/financial-systems-specialist/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · $175,000</p>",
-"first_seen": "2026-07-30",
-"key": "optiverfinancialsystemsspecialist",
-"link": "https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/financial-systems-specialist/",
-"posted": "2026-07-30",
-"title": "[US] [other] Optiver — Financial Systems Specialist  (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/risk-analyst/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>junior · not_specified · Python · $109,500</p>",
-"first_seen": "2026-09-24",
-"key": "optiverriskanalyst",
-"link": "https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/risk-analyst/",
-"posted": "2026-09-24",
-"title": "[US] [risk_management] Optiver — Risk Analyst (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/senior-tax-manager/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>senior · not_specified · $325,000</p>",
-"first_seen": "2026-06-09",
-"key": "optiverseniortaxmanager",
-"link": "https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/senior-tax-manager/",
-"posted": "2026-06-09",
-"title": "[US] [other] Optiver — Senior Tax Manager (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/strategy/shanghai/senior-corporate-strategy-manager/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2026-06-10",
-"key": "optiverseniorcorporatestrategymanager",
-"link": "https://www.optiver.com/join-us/jobs/strategy/shanghai/senior-corporate-strategy-manager/",
-"posted": "2026-06-10",
-"title": "[China] [sales_trading] Optiver — Senior Corporate Strategy Manager (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/austin/fpga-engineer-intern-summer-2027-austin/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>intern · not_specified</p>",
-"first_seen": "2026-07-21",
-"key": "optiverfpgaengineerinternsummer2027austin",
-"link": "https://www.optiver.com/join-us/jobs/technology/austin/fpga-engineer-intern-summer-2027-austin/",
-"posted": "2026-07-21",
-"title": "[US] [hft_systems] Optiver — FPGA Engineer Intern (Summer 2027 - Austin) (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/technology/austin/fpga-engineer/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>mid · not_specified · C, C++</p>",
-"first_seen": "2026-01-15",
-"key": "optiverfpgaengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/austin/fpga-engineer/",
-"posted": "2026-01-15",
-"title": "[US] [hft_systems] Optiver — FPGA Engineer (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/technology/austin/rf-system-engineer/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>mid · onsite · Python</p>",
-"first_seen": "2026-05-28",
-"key": "optiverrfsystemengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/austin/rf-system-engineer/",
-"posted": "2026-05-28",
-"title": "[US] [hft_systems] Optiver — RF System Engineer (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/technology/austin/senior-software-engineer-c-plus-plus/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>senior · onsite · C++, C, Python</p>",
-"first_seen": "2026-04-23",
-"key": "optiverseniorsoftwareengineerc",
-"link": "https://www.optiver.com/join-us/jobs/technology/austin/senior-software-engineer-c-plus-plus/",
-"posted": "2026-04-23",
-"title": "[US] [hft_systems] Optiver — Senior Software Engineer C++ (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/technology/austin/senior-software-engineer-research-platform/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>senior · onsite · Python, Rust, C, C++</p>",
-"first_seen": "2025-09-25",
-"key": "optiversoftwareengineerresearchplatform",
-"link": "https://www.optiver.com/join-us/jobs/technology/austin/senior-software-engineer-research-platform/",
-"posted": "2025-09-25",
-"title": "[US] [software_engineering] Optiver — Software Engineer - Research Platform (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/technology/austin/software-engineer-2/": {
-"desc": "<p>Optiver</p><p>Austin</p><p>mid · onsite · C++, Python</p>",
-"first_seen": "2026-10-30",
-"key": "optiversoftwareengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/austin/software-engineer-2/",
-"posted": "2026-10-30",
-"title": "[US] [hft_systems] Optiver — Software Engineer (Austin)"
-},
 "https://www.optiver.com/join-us/jobs/technology/austin/supply-chain-specialist/": {
 "desc": "<p>Optiver</p><p>Austin</p><p>mid · not_specified</p>",
 "first_seen": "2026-11-02",
@@ -28275,38 +28107,6 @@
 "link": "https://www.optiver.com/join-us/jobs/technology/austin/supply-chain-specialist/",
 "posted": "2026-11-02",
 "title": "[US] [other] Optiver — Supply Chain Specialist  (Austin)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/category-manager-software/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>senior · not_specified · $123,500</p>",
-"first_seen": "2026-10-14",
-"key": "optivercategorymanagersoftware",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/category-manager-software/",
-"posted": "2026-10-14",
-"title": "[US] [other] Optiver — Category Manager, Software (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/enterprise-infrastructure-engineering-lead/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>lead · not_specified · Python · $215,000</p>",
-"first_seen": "2026-05-19",
-"key": "optiverenterpriseinfrastructureengineeringlead",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/enterprise-infrastructure-engineering-lead/",
-"posted": "2026-05-19",
-"title": "[US] [software_engineering] Optiver — Enterprise Infrastructure Engineering Lead (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/fpga-engineer-intern-summer-2027-chicago/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>intern · onsite · $80,000</p>",
-"first_seen": "2026-06-16",
-"key": "optiverfpgaengineerinternsummer2027chicago",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/fpga-engineer-intern-summer-2027-chicago/",
-"posted": "2026-06-16",
-"title": "[US] [hft_systems] Optiver — FPGA Engineer Intern (Summer 2027 - Chicago) (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/fpga-engineer/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · C, C++ · $200,000</p>",
-"first_seen": "2026-01-15",
-"key": "optiverfpgaengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/fpga-engineer/",
-"posted": "2026-01-15",
-"title": "[US] [hft_systems] Optiver — FPGA Engineer (Chicago)"
 },
 "https://www.optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": {
 "desc": "<p>Optiver</p><p>Chicago</p><p>intern · not_specified</p>",
@@ -28316,94 +28116,6 @@
 "posted": "2026-11-20",
 "title": "[US] [software_engineering] Optiver — FutureFocus: Tech 2027 (Chicago)"
 },
-"https://www.optiver.com/join-us/jobs/technology/chicago/global-observability-team-lead/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>lead · not_specified</p>",
-"first_seen": "2026-05-14",
-"key": "optiverglobalobservabilityteamlead",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/global-observability-team-lead/",
-"posted": "2026-05-14",
-"title": "[US] [software_engineering] Optiver — Global Observability Team Lead (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/graduate-fpga-engineer-2027-start-chicago/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>junior · not_specified · $200,000</p>",
-"first_seen": "2026-07-21",
-"key": "optivergraduatefpgaengineer2027startchicago",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/graduate-fpga-engineer-2027-start-chicago/",
-"posted": "2026-07-21",
-"title": "[US] [hft_systems] Optiver — Graduate FPGA Engineer (2027 Start - Chicago) (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/hpc-engineer/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · $200,000</p>",
-"first_seen": "2026-09-21",
-"key": "optiverhpcengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/hpc-engineer/",
-"posted": "2026-09-21",
-"title": "[US] [software_engineering] Optiver — HPC Engineer (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/network-engineer/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · Python · $200,000</p>",
-"first_seen": "2026-10-20",
-"key": "optivernetworkengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/network-engineer/",
-"posted": "2026-10-20",
-"title": "[US] [hft_systems] Optiver — Network Engineer (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/senior-microsoft-365-engineer/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>lead · not_specified</p>",
-"first_seen": "2026-07-27",
-"key": "optivermicrosoft365cloudtechlead",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/senior-microsoft-365-engineer/",
-"posted": "2026-07-27",
-"title": "[US] [software_engineering] Optiver — Microsoft 365 Cloud Tech Lead (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/senior-production-software-engineer/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>senior · not_specified · Python, Go, Rust · $200,000</p>",
-"first_seen": "2026-05-01",
-"key": "optiverseniorproductionsoftwareengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/senior-production-software-engineer/",
-"posted": "2026-05-01",
-"title": "[US] [software_engineering] Optiver — Senior Production Software Engineer (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/senior-software-engineer-research-platform/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>senior · not_specified · Python, Rust, C, C++ · $200,000</p>",
-"first_seen": "2026-01-22",
-"key": "optiversoftwareengineerresearchplatform",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/senior-software-engineer-research-platform/",
-"posted": "2026-01-22",
-"title": "[US] [software_engineering] Optiver — Software Engineer - Research Platform (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/senior-sourcing-lead-cloud-and-ai-inference/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>lead · not_specified · $215,000</p>",
-"first_seen": "2026-05-08",
-"key": "optiverseniorsourcingleadcloudaiinference",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/senior-sourcing-lead-cloud-and-ai-inference/",
-"posted": "2026-05-08",
-"title": "[US] [other] Optiver — Senior Sourcing Lead – Cloud & AI Inference (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/chicago/software-engineer-trading-strategies/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>senior · not_specified · C, C++ · $200,000</p>",
-"first_seen": "2026-06-26",
-"key": "optiversoftwareengineertradingstrategies",
-"link": "https://www.optiver.com/join-us/jobs/technology/chicago/software-engineer-trading-strategies/",
-"posted": "2026-06-26",
-"title": "[US] [hft_systems] Optiver — Software Engineer - Trading Strategies (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/technology/new-york/machine-learning-performance-engineer/": {
-"desc": "<p>Optiver</p><p>New York</p><p>mid · not_specified · C++, Python · $200,000</p>",
-"first_seen": "2026-02-05",
-"key": "optivermachinelearningperformanceengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/new-york/machine-learning-performance-engineer/",
-"posted": "2026-02-05",
-"title": "[US] [machine_learning] Optiver — Machine Learning Performance Engineer (New York)"
-},
-"https://www.optiver.com/join-us/jobs/technology/new-york/senior-sourcing-lead-cloud-and-ai-inference/": {
-"desc": "<p>Optiver</p><p>New York</p><p>lead · not_specified · $215,000</p>",
-"first_seen": "2026-05-15",
-"key": "optiverseniorsourcingleadcloudaiinference",
-"link": "https://www.optiver.com/join-us/jobs/technology/new-york/senior-sourcing-lead-cloud-and-ai-inference/",
-"posted": "2026-05-15",
-"title": "[US] [other] Optiver — Senior Sourcing Lead - Cloud & AI Inference (New York)"
-},
 "https://www.optiver.com/join-us/jobs/technology/new-york/software-engineer-ai-lab/": {
 "desc": "<p>Optiver</p><p>New York</p><p>mid · not_specified · Python, C++ · $200,000</p>",
 "first_seen": "2026-11-12",
@@ -28412,126 +28124,6 @@
 "posted": "2026-11-12",
 "title": "[US] [machine_learning] Optiver — Software Engineer - AI Lab (New York)"
 },
-"https://www.optiver.com/join-us/jobs/technology/new-york/software-engineer-c-plus-plus/": {
-"desc": "<p>Optiver</p><p>New York</p><p>mid · onsite · C++, C, Python · $200,000</p>",
-"first_seen": "2026-04-24",
-"key": "optiversoftwareengineerc",
-"link": "https://www.optiver.com/join-us/jobs/technology/new-york/software-engineer-c-plus-plus/",
-"posted": "2026-04-24",
-"title": "[US] [hft_systems] Optiver — Software Engineer - C++ (New York)"
-},
-"https://www.optiver.com/join-us/jobs/technology/new-york/software-engineer-equities-etfs/": {
-"desc": "<p>Optiver</p><p>New York</p><p>mid · not_specified · C++, C · $200,000</p>",
-"first_seen": "2026-04-24",
-"key": "optiversoftwareengineerequitiesetfs",
-"link": "https://www.optiver.com/join-us/jobs/technology/new-york/software-engineer-equities-etfs/",
-"posted": "2026-04-24",
-"title": "[US] [hft_systems] Optiver — Software Engineer - Equities/ETFs (New York)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/2027-shanghai-fpga-developer-summer-internship/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified · Python, C++</p>",
-"first_seen": "2026-08-12",
-"key": "optiver2027shanghaifpgadevelopersummerinternship",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/2027-shanghai-fpga-developer-summer-internship/",
-"posted": "2026-08-12",
-"title": "[China] [hft_systems] Optiver — 2027 Shanghai FPGA Developer Summer Internship (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/2027-shanghai-machine-learning-engineer-summer-internship/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified</p>",
-"first_seen": "2026-08-12",
-"key": "optiver2027shanghaimachinelearningengineersummerinternship",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/2027-shanghai-machine-learning-engineer-summer-internship/",
-"posted": "2026-08-12",
-"title": "[China] [machine_learning] Optiver — 2027 Shanghai Machine Learning Engineer Summer Internship (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/2027-shanghai-software-developer-summer-internship/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified · C++, C#, Python, Java</p>",
-"first_seen": "2026-08-12",
-"key": "optiver2027shanghaisoftwaredevelopersummerinternship",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/2027-shanghai-software-developer-summer-internship/",
-"posted": "2026-08-12",
-"title": "[China] [software_engineering] Optiver — 2027 Shanghai Software Developer Summer Internship (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/ai-engineer/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified · Python</p>",
-"first_seen": "2026-07-09",
-"key": "optiveraiengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/ai-engineer/",
-"posted": "2026-07-09",
-"title": "[China] [machine_learning] Optiver — AI Engineer (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/ai-researcher/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>lead · not_specified</p>",
-"first_seen": "2025-10-24",
-"key": "optiverairesearcher",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/ai-researcher/",
-"posted": "2025-10-24",
-"title": "[China] [machine_learning] Optiver — AI Researcher  (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/linux-systems-engineer/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
-"first_seen": "2026-05-04",
-"key": "optiverlinuxsystemsengineerbaremetalkubernetes",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/linux-systems-engineer/",
-"posted": "2026-05-04",
-"title": "[China] [software_engineering] Optiver — Linux Systems Engineer - Bare Metal & Kubernetes (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/network-engineer/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2026-06-18",
-"key": "optivernetworkengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/network-engineer/",
-"posted": "2026-06-18",
-"title": "[China] [hft_systems] Optiver — Network Engineer  (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/production-operations-engineer-trading-systems-sre-application-support/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified · Python</p>",
-"first_seen": "2026-07-21",
-"key": "optiverproductionoperationsengineertradingsystemssreapplicationsupport",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/production-operations-engineer-trading-systems-sre-application-support/",
-"posted": "2026-07-21",
-"title": "[China] [software_engineering] Optiver — Production Operations Engineer (Trading Systems / SRE / Application Support) (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/senior-machine-learning-engineer/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2026-01-13",
-"key": "optiverseniormachinelearningengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-machine-learning-engineer/",
-"posted": "2026-01-13",
-"title": "[China] [machine_learning] Optiver — Senior Machine Learning Engineer (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-5/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
-"first_seen": "2026-08-18",
-"key": "optiverseniorsoftwareengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-5/",
-"posted": "2026-08-18",
-"title": "[China] [hft_systems] Optiver — Senior Software Engineer (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-6/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
-"first_seen": "2026-08-18",
-"key": "optiverseniorsoftwareengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-6/",
-"posted": "2026-08-18",
-"title": "[China] [hft_systems] Optiver — Senior Software Engineer (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-7/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2026-08-20",
-"key": "optiverseniorsoftwareengineer",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-7/",
-"posted": "2026-08-20",
-"title": "[China] [hft_systems] Optiver — Senior Software Engineer (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-8/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2026-08-27",
-"key": "optiverseniorsoftwareengineerailab",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-8/",
-"posted": "2026-08-27",
-"title": "[China] [machine_learning] Optiver — Senior Software Engineer - AI Lab (Shanghai)"
-},
 "https://www.optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": {
 "desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
 "first_seen": "2026-11-30",
@@ -28539,14 +28131,6 @@
 "link": "https://www.optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/",
 "posted": "2026-11-30",
 "title": "[China] [hft_systems] Optiver — Solution Architect, Network Enablement & Optimisation (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/technology/shanghai/technology-operations-engineer-shanghai/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
-"first_seen": "2026-10-22",
-"key": "optivertechnologyoperationsengineershanghai",
-"link": "https://www.optiver.com/join-us/jobs/technology/shanghai/technology-operations-engineer-shanghai/",
-"posted": "2026-10-22",
-"title": "[China] [operations] Optiver — Technology Operations Engineer - Shanghai (Shanghai)"
 },
 "https://www.optiver.com/join-us/jobs/technology/shanghai/technology-procurement-sourcing-specialist/": {
 "desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
@@ -28564,38 +28148,6 @@
 "posted": "2026-11-20",
 "title": "[US] [quantitative_trading] Optiver — FutureFocus: Quants (Trading & Research) 2027 (Chicago)"
 },
-"https://www.optiver.com/join-us/jobs/trading/chicago/graduate-equity-analyst-2027-start-chicago/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>junior · not_specified · $187,500</p>",
-"first_seen": "2026-07-20",
-"key": "optivergraduateequityanalyst2027startchicago",
-"link": "https://www.optiver.com/join-us/jobs/trading/chicago/graduate-equity-analyst-2027-start-chicago/",
-"posted": "2026-07-20",
-"title": "[US] [quantitative_trading] Optiver — Graduate Equity Analyst (2027 Start - Chicago) (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/trading/chicago/institutional-trader/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · $200,000</p>",
-"first_seen": "2025-09-04",
-"key": "optiverinstitutionaltrader",
-"link": "https://www.optiver.com/join-us/jobs/trading/chicago/institutional-trader/",
-"posted": "2025-09-04",
-"title": "[US] [quantitative_trading] Optiver — Institutional Trader (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/trading/chicago/quantitative-trader-researcher-systematic-options-trading/": {
-"desc": "<p>Optiver</p><p>Chicago</p><p>mid · not_specified · Python, C++ · $200,000</p>",
-"first_seen": "2026-03-16",
-"key": "optiverquantitativetraderresearchersystematicoptionstrading",
-"link": "https://www.optiver.com/join-us/jobs/trading/chicago/quantitative-trader-researcher-systematic-options-trading/",
-"posted": "2026-03-16",
-"title": "[US] [quantitative_trading] Optiver — Quantitative Trader/Researcher – Systematic Options Trading  (Chicago)"
-},
-"https://www.optiver.com/join-us/jobs/trading/new-york/institutional-cash-equity-sales-trader/": {
-"desc": "<p>Optiver</p><p>New York</p><p>senior · not_specified · $200,000</p>",
-"first_seen": "2026-06-03",
-"key": "optiverinstitutionalcashequitysalestrader",
-"link": "https://www.optiver.com/join-us/jobs/trading/new-york/institutional-cash-equity-sales-trader/",
-"posted": "2026-06-03",
-"title": "[US] [sales_trading] Optiver — Institutional Cash Equity Sales Trader (New York)"
-},
 "https://www.optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": {
 "desc": "<p>Optiver</p><p>New York</p><p>mid · not_specified · $200,000</p>",
 "first_seen": "2026-12-02",
@@ -28603,30 +28155,6 @@
 "link": "https://www.optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/",
 "posted": "2026-12-02",
 "title": "[US] [quantitative_trading] Optiver — Positional Credit Trader (New York)"
-},
-"https://www.optiver.com/join-us/jobs/trading/shanghai/experienced-commodity-trader/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>mid · not_specified</p>",
-"first_seen": "2026-06-03",
-"key": "optiverexperiencedcommoditytrader",
-"link": "https://www.optiver.com/join-us/jobs/trading/shanghai/experienced-commodity-trader/",
-"posted": "2026-06-03",
-"title": "[China] [quantitative_trading] Optiver — Experienced Commodity Trader (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/trading/shanghai/experienced-options-trader/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>senior · not_specified</p>",
-"first_seen": "2025-12-03",
-"key": "optiverexperiencedoptionstrader",
-"link": "https://www.optiver.com/join-us/jobs/trading/shanghai/experienced-options-trader/",
-"posted": "2025-12-03",
-"title": "[China] [quantitative_trading] Optiver — Experienced Options Trader (Shanghai)"
-},
-"https://www.optiver.com/join-us/jobs/trading/shanghai/quantitative-trading-internship-summer-2027-shanghai/": {
-"desc": "<p>Optiver</p><p>Shanghai</p><p>intern · not_specified · Python</p>",
-"first_seen": "2026-08-12",
-"key": "optiverquantitativetradinginternshipsummer2027shanghai",
-"link": "https://www.optiver.com/join-us/jobs/trading/shanghai/quantitative-trading-internship-summer-2027-shanghai/",
-"posted": "2026-08-12",
-"title": "[China] [quantitative_trading] Optiver — Quantitative Trading Internship (Summer 2027 - Shanghai) (Shanghai)"
 },
 "https://www.panagora.com/careers/senior-analyst-equity-data-science/": {
 "desc": "<p>PanAgora</p><p>Boston</p><p>senior · hybrid · Python, R, SQL</p>",
@@ -31062,6 +30590,14 @@
 "posted": "2026-11-13",
 "title": "[Global] 高级产品营销经理（拓展创作者） ¥111万 /年"
 },
+"https://findremote.online/?job=b5654bc3-0dda-48e8-9967-0aff123f8a4a": {
+"desc": "<p>findremote · DeFi交易员 \n \n \n \n \n \n ¥294K–374K /年 · 原币 $44,000–56,000 USD/年 \n 全球可申请 财务与会计 全职 英语 \n \n ¥294K – 374K /年 原币种 $44,000 – 56,000 来源: Web3.career · 2026/12/07 15:11 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 tran</p>",
+"first_seen": "2026-12-07",
+"key": "defi294k374k",
+"link": "https://findremote.online/?job=b5654bc3-0dda-48e8-9967-0aff123f8a4a",
+"posted": "2026-12-07",
+"title": "[Global] DeFi交易员 ¥294K–374K /年"
+},
 "https://findremote.online/?job=ba33a536-01cb-4889-99ec-367349829b82": {
 "desc": "<p>findremote · 工业零件与报价专员 \n \n \n \n \n \n ¥133–400 /时 · 原币 $20–60 USD/时 \n 全球可申请 工程与建筑 兼职／接单 英语 \n \n ¥133 – 400 /小时 原币种 $20 – 60 来源: Himalayas \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors border border-slate-200 inline-flex items-center</p>",
 "first_seen": "2026-12-04",
@@ -31118,6 +30654,14 @@
 "posted": "2026-12-03",
 "title": "[Global] 数据工程师（高级 / 资深级） ¥510K–730K /年"
 },
+"https://findremote.online/?job=d70be1d3-90aa-47e3-b0f4-a90a96a514f5": {
+"desc": "<p>findremote · 用户运营（远程办公） \n \n \n \n \n \n ¥15K–30K /月 \n 运营与项目管理 深圳-南山区 3年以上 本科 招1人 12月4日更新 3年以上 本科 中文 \n \n ¥15K – 30K /月 按14薪发放 来源: 猎聘 · 2026/12/04 16:40 发布 \n \n \n 快速预览要求 \n&lt;a class=&quot;px-3.5 py-1.5 rounded-lg bg-brand hover:bg-brand-700 text-white text-x</p>",
+"first_seen": "2026-12-04",
+"key": "15k30k31124315k30k14",
+"link": "https://findremote.online/?job=d70be1d3-90aa-47e3-b0f4-a90a96a514f5",
+"posted": "2026-12-04",
+"title": "[CN] 用户运营（远程办公） ¥15K–30K /月 运营与项目管理 深圳-南山区 3年以上 本科 招1人 12月4日更新 3年以上 本科 中文 ¥15K – 30K /月 按14薪发放"
+},
 "https://findremote.online/?job=e197694c-3a6c-4f1f-8367-61f64f4a774c": {
 "desc": "<p>findremote · Bangla AI评估专员 \n \n \n \n \n \n 薪资面议 \n 全球可申请 数据与人工智能 兼职／接单 本科 英语 \n \n 薪资面议 来源: Himalayas \n \n \n &lt;path fill=&quot;currentColor&quot; d=&quot;m10.55 18.2l5.175-6.2h-4</p>",
 "first_seen": "2026-12-06",
@@ -31149,6 +30693,14 @@
 "link": "https://findremote.online/?job=f00c7e2c-98dc-4dfc-8af9-6a5700d9a8e4",
 "posted": "",
 "title": "[CN] Dassault Systèmes CATIA 专家"
+},
+"https://findremote.online/?job=f405808f-9db0-44f9-92c9-f0dda600f530": {
+"desc": "<p>findremote · APP移动端产品经理（远程办公） \n \n \n \n \n \n ¥35–65 /月 \n 产品 产品管理 深圳-南山区 5-10年 统招本科 招1人 11月28日更新 5–10年 本科 中文 \n \n ¥35 – 65 /月 来源: 猎聘 · 2026/11/28 13:48 发布 \n \n \n 快速预览要求 \n&lt;a class=&quot;px-3.5 py-1.5 rounded-</p>",
+"first_seen": "2026-11-28",
+"key": "app3565510111285103565",
+"link": "https://findremote.online/?job=f405808f-9db0-44f9-92c9-f0dda600f530",
+"posted": "2026-11-28",
+"title": "[CN] APP移动端产品经理（远程办公） ¥35–65 /月 产品 产品管理 深圳-南山区 5-10年 统招本科 招1人 11月28日更新 5–10年 本科 中文 ¥35 – 65 /月"
 },
 "https://findremote.online/?job=f8f86cd4-179c-4ded-ae03-c14dd9e22457": {
 "desc": "<p>findremote · 高级工程师 \n \n \n \n \n \n ¥333–1,000 /时 · 原币 $50–150 USD/时 \n 全球可申请 软件与 IT 全职 英语 \n \n ¥333 – 1,000 /小时 根据经验和所在地确定 原币种 $50 – 150 来源: Himalayas \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-c</p>",
@@ -31229,6 +30781,14 @@
 "link": "https://freshremoteroles.com/jobs/berlitz-freelance-french-instructor-remote-m79jr7ny63",
 "posted": "2026-12-01",
 "title": "[Global] Freelance French Instructor (Remote) Berlitz Â·"
+},
+"https://freshremoteroles.com/jobs/breakmark-product-and-business-owner-yta5prdeh3": {
+"desc": "<p>freshremoteroles · Product &amp; Business Owner Breakmark Â· Posted 7 December 2026 Remote Latin America Salary not stated Our client is a fast-growing global aviation technology company transforming how airlines unlock new revenue opportunities through artificial intelligence, machine learning, and innovative revenue...</p>",
+"first_seen": "2026-12-07",
+"key": "productbusinessownerbreakmark",
+"link": "https://freshremoteroles.com/jobs/breakmark-product-and-business-owner-yta5prdeh3",
+"posted": "2026-12-07",
+"title": "[Global] Product & Business Owner Breakmark Â·"
 },
 "https://freshremoteroles.com/jobs/cari-senior-product-marketer-dq3hhhnab1": {
 "desc": "<p>freshremoteroles · Senior Product Marketer Cari Â· Posted 5 December 2026 Remote United States $140,000 - $176,000 a year The Cari Network is building a blockchain-based payment system powering real-time, 24/7 movement of digital money across the traditional finance and digital asset ecosystems. A pre-launch startup...</p>",
@@ -31366,6 +30926,14 @@
 "posted": "2026-12-06",
 "title": "[US] People Operations Lead Leap Â·"
 },
+"https://freshremoteroles.com/jobs/leap-recruiting-coordinator-9paxy0ntpm": {
+"desc": "<p>freshremoteroles · Recruiting Coordinator Leap Â· Posted 7 December 2026 Remote United States $69,000 - $85,000 a year Leap is one of the fastest-growing benefits solutions and a category-defining pioneer in employer specialty pharmacy. We are reshaping how life-changing therapies are delivered and financed, ensuring...</p>",
+"first_seen": "2026-12-07",
+"key": "recruitingcoordinatorleap",
+"link": "https://freshremoteroles.com/jobs/leap-recruiting-coordinator-9paxy0ntpm",
+"posted": "2026-12-07",
+"title": "[US] Recruiting Coordinator Leap Â·"
+},
 "https://freshremoteroles.com/jobs/mach10-service-operations-lead-remote-south-africa-j20hc435hz": {
 "desc": "<p>freshremoteroles · Service Operations Lead (Remote, South Africa) MACH10 Â· Posted 6 December 2026 Remote South Africa $1,600 - $2,200 a month MACH10 Ceramic Coatings Â· Full-time contractor Â· Remote from South Africa Â· $1,600 to $2,200 USD per month (base plus performance bonus) MACH10 is a fast-growing US mobile ceramic coating company. Our...</p>",
 "first_seen": "2026-12-06",
@@ -31429,6 +30997,14 @@
 "link": "https://freshremoteroles.com/jobs/oktober-email-copywriter-gn-remote-czrsv9z846",
 "posted": "2026-12-04",
 "title": "[US] Email Copywriter | gn | Remote OKTOBER Â·"
+},
+"https://freshremoteroles.com/jobs/omnilex-legal-business-development-representative-j9g566nrzs": {
+"desc": "<p>freshremoteroles · Legal Business Development Representative Omnilex Â· Posted 7 December 2026 Remote United States Salary not stated Omnilex started by building the AI workspace lawyers actually want to use. In just one year, it became the daily tool of thousands of legal professionals across Switzerland, Germany and Liechtenstein...</p>",
+"first_seen": "2026-12-07",
+"key": "legalbusinessdevelopmentrepresentativeomnilex",
+"link": "https://freshremoteroles.com/jobs/omnilex-legal-business-development-representative-j9g566nrzs",
+"posted": "2026-12-07",
+"title": "[US] Legal Business Development Representative Omnilex Â·"
 },
 "https://freshremoteroles.com/jobs/ontra-senior-security-engineer-01v8t4xnct": {
 "desc": "<p>freshremoteroles · Senior Security Engineer Ontra Â· Posted 5 December 2026 Remote United States $158,000 - $220,000 a year Ontra is the leader in AI-powered solutions for the private markets. Powered by industry-leading AI, data from over 2 million contracts, and a global network of legal professionals, Ontra automates... Kubernetes , AWS , GuardDuty + 8 more technologies</p>",
@@ -31662,6 +31238,14 @@
 "posted": "2026-12-04",
 "title": "[US] Member of Technical Staff, Research Scientist True Talent Solutions Partners Â·"
 },
+"https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-auditor-public-accounting-93e1625gem": {
+"desc": "<p>freshremoteroles · Senior Auditor, Public Accounting True Talent Solutions Partners Â· Posted 7 December 2026 Remote United States $60,000 - $80,000 a year A growing public accounting firm is hiring a Senior Auditor to lead audit, review, and compilation engagements. You will work with clients and mentor junior associates while supporting accurate... T</p>",
+"first_seen": "2026-12-07",
+"key": "seniorauditorpublicaccountingtruetalentsolutionspartners",
+"link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-auditor-public-accounting-93e1625gem",
+"posted": "2026-12-07",
+"title": "[US] Senior Auditor, Public Accounting True Talent Solutions Partners Â·"
+},
 "https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-brand-and-identity-presentation-designer-wkze7nedj6": {
 "desc": "<p>freshremoteroles · Senior Brand &amp; Identity Presentation Designer True Talent Solutions Partners Â· Posted 6 December 2026 Remote United States $60 - $90 an hour Join a design-focused team at an early-stage AI infrastructure company, creating polished presentations and business documents. Your expertise in visual storytelling and presentation craft will help... PowerPoint , Figma , Canva + 1 more technologies T</p>",
 "first_seen": "2026-12-06",
@@ -31702,6 +31286,14 @@
 "posted": "2026-12-06",
 "title": "[US] Senior Software Engineer True Talent Solutions Partners Â·"
 },
+"https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-solutions-engineer-digital-native-and-mid-market-hsted2wg9d": {
+"desc": "<p>freshremoteroles · Senior Solutions Engineer, Digital Native and Mid-Market True Talent Solutions Partners Â· Posted 7 December 2026 Remote United States $147,000 - $175,000 a year Join a cybersecurity solutions engineering team supporting digital native and mid-market sales. You will bring strong engineering depth to customer conversations, helping teams integrate application... GitHub Actions , GitHub , GitLab + 3 more technologies</p>",
+"first_seen": "2026-12-07",
+"key": "seniorsolutionsengineerdigitalnativeandmidmarkettruetalentsolutionspartners",
+"link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-solutions-engineer-digital-native-and-mid-market-hsted2wg9d",
+"posted": "2026-12-07",
+"title": "[US] Senior Solutions Engineer, Digital Native and Mid-Market True Talent Solutions Partners Â·"
+},
 "https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-staff-software-engineer-ff1c7apj9z": {
 "desc": "<p>freshremoteroles · Senior/Staff Software Engineer True Talent Solutions Partners Â· Posted 6 December 2026 Remote United States $210,000 - $260,000 a year Join a cybersecurity team building tools for the U.S. federal defense industrial base. You can work on experimental products or foundational infrastructure, with ownership across the product... TypeScript , React , GraphQL + 3 more technologies T</p>",
 "first_seen": "2026-12-06",
@@ -31709,6 +31301,14 @@
 "link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-senior-staff-software-engineer-ff1c7apj9z",
 "posted": "2026-12-06",
 "title": "[US] Senior/Staff Software Engineer True Talent Solutions Partners Â·"
+},
+"https://freshremoteroles.com/jobs/true-talent-solutions-partners-software-engineer-security-bfaj9vvb04": {
+"desc": "<p>freshremoteroles · Software Engineer, Security True Talent Solutions Partners Â· Posted 7 December 2026 Remote United States $200,000 - $250,000 a year Join the security function at an early-stage enterprise identity and access management company as its first dedicated security engineer. You will build and own security systems across the product and... Go , Python , Kubernetes + 4 more technologies T</p>",
+"first_seen": "2026-12-07",
+"key": "softwareengineersecuritytruetalentsolutionspartners",
+"link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-software-engineer-security-bfaj9vvb04",
+"posted": "2026-12-07",
+"title": "[US] Software Engineer, Security True Talent Solutions Partners Â·"
 },
 "https://freshremoteroles.com/jobs/tyra-biosciences-clinical-trial-manager-oncology-ebn8gqsk3t": {
 "desc": "<p>freshremoteroles · Clinical Trial Manager (Oncology) Tyra Biosciences Â· Posted 3 December 2026 Remote United States $148,304 - $162,985 a year The Clinical Trial Manager will play a key contributor role in the strategic implementation and execution of the clinical trial from study start up to close-out. The position is responsible for the... Microsoft Office</p>",
@@ -32902,6 +32502,14 @@
 "posted": "",
 "title": "[US] Colabsoftware Customer Engineering Partner North America, Remote"
 },
+"https://job-boards.greenhouse.io/dlhcorporation/jobs/5307059007": {
+"desc": "<p>cookllm · Dlhcorporation Full Stack Software Developer (Job 1540) Fort Detrick, Maryland Dropbox Account Executive Remote - US: Select locations</p>",
+"first_seen": "2026-12-08",
+"key": "dlhcorporationfullstacksoftwaredeveloperjob1540fortdetrickmarylanddropboxaccountexecutiveremoteusse",
+"link": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5307059007",
+"posted": "",
+"title": "[US] Dlhcorporation Full Stack Software Developer (Job 1540) Fort Detrick, Maryland Dropbox Account Executive Remote - US: Se"
+},
 "https://job-boards.greenhouse.io/heraldapi/jobs/5497505008": {
 "desc": "<p>cookllm · Herald AI Engineer Remote (anywhere in the world) or on site in Brussels, New York or Boston</p>",
 "first_seen": "2026-12-03",
@@ -33053,6 +32661,14 @@
 "link": "https://job.careers/job/3f64e0fd3a28b53070fe73e89fb671bd/",
 "posted": "2026-12-03",
 "title": "[US] Software Engineer, Quality & Automation Fieldguide"
+},
+"https://job.careers/job/45b77844593ffce179f20e94c72fdd48/": {
+"desc": "<p>job.careers · Strategic Solutions Engineer, East Glean · Mid-level Go-To-Market fulltime · Remote · Remote - US 07 Dec 2026 View job</p>",
+"first_seen": "2026-12-07",
+"key": "strategicsolutionsengineereastglean",
+"link": "https://job.careers/job/45b77844593ffce179f20e94c72fdd48/",
+"posted": "2026-12-07",
+"title": "[US] Strategic Solutions Engineer, East Glean"
 },
 "https://job.careers/job/4642ea78bbaab1458b49b3b452f77ce3/": {
 "desc": "<p>job.careers · Staff Information Security Engineer Serve Robotics · Lead Python Computer Vision $210K – $250K/yr fulltime · Remote · USA (remote) 05 Dec 2026 View job</p>",
@@ -33246,6 +32862,22 @@
 "posted": "2026-12-07",
 "title": "[Global] Head of Global Safety & Security Baseten"
 },
+"https://job.careers/job/f89c04c02759796d7bce73b0c4285dbc/": {
+"desc": "<p>job.careers · Senior GTM Enablement Manager Roboflow · Senior Go-To-Market fulltime · Remote · NY, SF or Remote (US) 07 Dec 2026 View job</p>",
+"first_seen": "2026-12-07",
+"key": "seniorgtmenablementmanagerroboflow",
+"link": "https://job.careers/job/f89c04c02759796d7bce73b0c4285dbc/",
+"posted": "2026-12-07",
+"title": "[US] Senior GTM Enablement Manager Roboflow"
+},
+"https://jobs-childrensmercykc.icims.com/jobs/40654/post-doctoral-research-scholar/job": {
+"desc": "<p>cookllm · Jobs Childrensmercykc Post Doctoral Research Scholar Kansas City, MO, US In All Media Inc Senior Salesforce Developer (AI, Agentforce &amp; Data Cloud Focus) Costa Rica, Remote</p>",
+"first_seen": "2026-12-08",
+"key": "jobschildrensmercykcpostdoctoralresearchscholarkansascitymousinallmediaincseniorsalesforcedevelopera",
+"link": "https://jobs-childrensmercykc.icims.com/jobs/40654/post-doctoral-research-scholar/job",
+"posted": "",
+"title": "[US] Jobs Childrensmercykc Post Doctoral Research Scholar Kansas City, MO, US In All Media Inc Senior Salesforce Developer (A"
+},
 "https://jobs.ashbyhq.com/The%20Browser%20Company/6f496779-721b-4229-a123-273222007698/application": {
 "desc": "<p>cookllm · The Browser Company Senior Staff Security Engineer, AI Trust &amp; Safety Remote - North America</p>",
 "first_seen": "2026-12-02",
@@ -33293,6 +32925,14 @@
 "link": "https://jobs.ashbyhq.com/plumerai/b9a099eb-2296-489f-a6e5-846bdb2cfe04/application",
 "posted": "",
 "title": "[US] Plumerai Account Executive - US - Remote US"
+},
+"https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f/application": {
+"desc": "<p>cookllm · Snowflake AI Incubation &amp; Platform Specialist US-USA-Remote</p>",
+"first_seen": "2026-12-08",
+"key": "snowflakeaiincubationplatformspecialistususaremote",
+"link": "https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f/application",
+"posted": "",
+"title": "[US] Snowflake AI Incubation & Platform Specialist US-USA-Remote"
 },
 "https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54/application": {
 "desc": "<p>cookllm · Vanta Product Marketing Manager, Technical Remote U.S.</p>",
@@ -33469,6 +33109,14 @@
 "link": "https://libnomad.com/job/detail/5025/",
 "posted": "2026-12-07",
 "title": "[CN] 【全职远程】12K–18K/产品设计师（产品经理&UX设计）/跨境电商平台"
+},
+"https://libnomad.com/job/detail/5032/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Regional Marketing Associate | East or Central US | Remote \n \n \n \n \n \n 🔥 新发布 \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 $88,000 - $92,000 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 4小时35分钟前 \n 4 小时前</p>",
+"first_seen": "2026-12-08",
+"key": "regionalmarketingassociateeastorcentralusremote",
+"link": "https://libnomad.com/job/detail/5032/",
+"posted": "2026-12-08",
+"title": "[US] 🌐 Regional Marketing Associate | East or Central US | Remote"
 },
 "https://remotecn.com/jobs/10071": {
 "desc": "<p>remotecn · C++ AI Training Specialist About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matt Rise Data Labs · 🌍 全球 · 兼职 AI 后端开发 ● 7 小时前</p>",
@@ -34397,6 +34045,46 @@
 "link": "https://remotecn.com/jobs/10286",
 "posted": "2026-12-07",
 "title": "[CN/Global] [远程/香港] Web3、AI诚聘 Golang/链上数据/Evm路由/安全/C++开发薪水 5000-10000USD/月"
+},
+"https://remotecn.com/jobs/10287": {
+"desc": "<p>remotecn · Substrates Quality and Reliability Engineer 该职位旨在通过开发和维护质量管理体系，应用质量与可靠性标准，来提升供应商、设备、材料、服务及制造的质量和可靠性。核心职责包括解决工程问题、进行可靠性测试、风险评估、根本原因分析，并定义和发展下一代质量与可靠性方法论，以支持供应链的未来发展。 Flashpoint · 🇨🇳 中国 · 全职 测试 ● 46 分钟前</p>",
+"first_seen": "2026-12-08",
+"key": "substratesqualityandreliabilityengineer",
+"link": "https://remotecn.com/jobs/10287",
+"posted": "2026-12-08",
+"title": "[CN] Substrates Quality and Reliability Engineer"
+},
+"https://remotecn.com/jobs/10288": {
+"desc": "<p>remotecn · Domain Architect - AI Compute (Nvidia ecosystem) 该职位旨在寻找一位资深的领域架构师，负责高性能GPU计算集群的物理和逻辑生命周期管理。工作内容涵盖从架构设计到实际部署，为企业构建和交付大规模AI计算工厂，并提供售前技术支持。 REW Technology · 🌍 全球 · 兼职 后端开发 AI ● 58 分钟前</p>",
+"first_seen": "2026-12-08",
+"key": "domainarchitectaicomputenvidiaecosystem",
+"link": "https://remotecn.com/jobs/10288",
+"posted": "2026-12-08",
+"title": "[Global] Domain Architect - AI Compute (Nvidia ecosystem)"
+},
+"https://remotecn.com/jobs/10289": {
+"desc": "<p>remotecn · Network Software Developer 该职位旨在招聘一名网络软件开发者，负责扩展软件路由器的功能，重点在于实现高速VPN连接和跨平台安全增强。主要职责包括设计和实现网络新特性，优化路由器性能，并集成防火墙、VPN和加密等安全措施。 Аrctic7 · 🌍 全球 · 兼职 后端开发 ● 2 小时前</p>",
+"first_seen": "2026-12-08",
+"key": "networksoftwaredeveloper",
+"link": "https://remotecn.com/jobs/10289",
+"posted": "2026-12-08",
+"title": "[Global] Network Software Developer"
+},
+"https://remotecn.com/jobs/10290": {
+"desc": "<p>remotecn · Thai Validation Freelancer 该职位旨在确保交付报告的质量，通过校对和验证信息，使其符合公司标准后提交给客户。工作职责包括与评估员沟通以获取必要信息，并确保调查按时完成。 CXG · 🇨🇳 中国 · 兼职 ● 2 小时前</p>",
+"first_seen": "2026-12-08",
+"key": "thaivalidationfreelancer",
+"link": "https://remotecn.com/jobs/10290",
+"posted": "2026-12-08",
+"title": "[CN] Thai Validation Freelancer"
+},
+"https://remotecn.com/jobs/10291": {
+"desc": "<p>remotecn · General Job Inquiry 该职位旨在吸引各领域有才华的专业人士加入Arctic7团队，无论当前是否有具体职位空缺。公司致力于创新与协作文化，并提供职业发展机会，鼓励申请人展示其独特技能和热情。 Аrctic7 · 🌍 全球 · 全职 ● 6 小时前</p>",
+"first_seen": "2026-12-08",
+"key": "generaljobinquiry",
+"link": "https://remotecn.com/jobs/10291",
+"posted": "2026-12-08",
+"title": "[Global] General Job Inquiry"
 },
 "https://remotecn.com/jobs/9631": {
 "desc": "<p>remotecn · 【全球远程 远程办公 居家办公 FineStar】 高级运维工程师 SRE k8s 【各类开发 AI短剧剪辑 生成师 职能类】30-40k 该职位旨在招聘一名高级运维工程师（SRE），负责混合云架构的整合与资源调度，包括公有云（AWS）和私有数据中心。核心职责涵盖容器化运维（K8s）、GPU集群管理、自动化流水线建设、网络规划以及可观测性体系的搭建与维护，以保障全球业务的高可用性和效率。 各类开发 AI短剧剪辑 生成师 职能类 · 🌍 全球 · 全职 2026/11/9 已显示 20 / 291 个职位 加载更多职位 © 2025–2026 RemoteCN 网站导航 远程指南 数据洞察 关于 联系我们 隐私政策 热门方向 AI 后端开发 前端开发 全栈开发 DevOps 区块链 (self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null]) self.__next_f.push([1,&quot;1:HL[\\&quot;/_next/static/media/36966cca54120369-s.p.woff2\\&quot;,\\&quot;font\\&quot;,{\\&quot;crossOrigin\\&quot;:\\&quot;\\&quot;,\\&quot;type\\&quot;:\\&quot;font/woff2\\&quot;}]\\n2:HL[\\&quot;/_next/static/media/bb3ef058b751a6ad-s</p>",
@@ -35334,6 +35022,14 @@
 "posted": "2026-12-07",
 "title": "[CN/Global] Systems / Security Engineer | Evenstamp"
 },
+"https://t.me/RemoteJobsCN/2512": {
+"desc": "<p>tg:RemoteJobsCN · Founding Software Engineer / Founding Marketer | Matcha.fm \n\n 🌍 Remote: 全球远程（需与美国/欧洲时区部分重叠）\n 🇨🇳 中国候选人: 未明确（全球远程，但未明确说明是否接受中国候选人）\n 💼 类型: 全职\n 💰 薪资: 未明确（仅说明无论居住地薪资相同）\n 🗓 源发布日期: 2026-12-07\n\n ⚠️ 注意: 薪资未明确，公司背景信息有限，中国候选人接受度需自行确认；全球远程岗位存在时区协作要求。\n\n岗位职责:\n• 构建减少搜索噪音的智能体产品\n• 招聘创始软件工程师与创始市场人员\n\n岗位要求:\n• 优秀的构建者（创始软件工程师）\n• 优秀的市场人员\n• 需与美国/欧洲时区部分重叠\n\n 📌 来源: Hacker News Who is Hiring\n 🔗 申请: https://matcha.fm/apply/fse；https://matcha.fm/apply/marketing \n\n #RemoteJobs #hn #EngineeringMarketing</p>",
+"first_seen": "2026-12-07",
+"key": "foundingsoftwareengineerfoundingmarketermatchafm",
+"link": "https://t.me/RemoteJobsCN/2512",
+"posted": "2026-12-07",
+"title": "[US/CN/Global] Founding Software Engineer / Founding Marketer | Matcha.fm"
+},
 "https://t.me/remote_cn/6173": {
 "desc": "<p>tg:remote_cn · Python 开发 \n https://remote-china.com/jobs/2484 \n\n来源: 猎聘\n薪资: 17-30k\n摘要: 大数据行业，科研数据平台项目，后端开发，Python, 微服务，分布式，AWS，生成式 AI 应用开发\n\n #远程工作 #招聘 \n\n “远程工作者”不是招聘方，仅筛选整理网络信息，请自行甄别，投递请访问来源链接联系招聘方。</p>",
 "first_seen": "2026-11-20",
@@ -35485,6 +35181,14 @@
 "link": "https://t.me/remote_cn/6289",
 "posted": "2026-12-04",
 "title": "[CN] [远程工作] 设计动画师，托福口语老师，中英晚班客服，居家老师，思辨教师，心内/呼吸医学联络官，中英晚班客服，猎头顾问等9个职位"
+},
+"https://t.me/remote_cn/6302": {
+"desc": "<p>tg:remote_cn · [广告] 表格对账｜在浏览器里对比两份 CSV \n https://sharehtml.zhenjia.dev/s/9E3GsqoxGc \n\n账单和业务台账各有一张表时，可以按订单号对照金额，找出金额不同和只在一张表出现的订单。文件只在浏览器里处理，订单号前面的零会保留。页面自带示例，打开就能试。\n\n #独立开发者扶持广告</p>",
+"first_seen": "2026-12-07",
+"key": "csv",
+"link": "https://t.me/remote_cn/6302",
+"posted": "2026-12-07",
+"title": "[CN] [广告] 表格对账｜在浏览器里对比两份 CSV"
 },
 "https://t.me/remote_job_cn/1250": {
 "desc": "<p>tg:remote_job_cn · 首席信息安全官（CISO） \n 🏢 Blockchain｜ 🌍 办公室为主·每年最多20天异地远程｜ 📍 伦敦\n• 曾任高增长科技或金融公司 CISO 或高级安全高管\n• 有美国上市公司或 IPO 安全领导经验，熟悉 SOX、SEC\n• 深厚加密货币、数字资产、区块链或金融科技经验\n #远程办公 #信息安全</p>",
@@ -35773,6 +35477,14 @@
 "link": "https://www.enterprisedb.com/careers/job-openings?gh_jid=8213996003",
 "posted": "",
 "title": "[US] Edb Manager, SDR Remote - United States"
+},
+"https://www.samsara.com/company/careers/roles/8456509?gh_jid=8456509": {
+"desc": "<p>cookllm · Samsara Partner Operations &amp; Experience Lead - AI Remote - DC; Remote - NJ; Remote - NYC; Remote - SF Bay Area; Remote - VA Smartcatplatforminc Pre-Sales Engineer Armenia - Remote; Costa Rica - Remote; Georgia - Remote; Portugal - Remote; Spain - Remote; United Kingdom - Remote; United States - Remote</p>",
+"first_seen": "2026-12-08",
+"key": "samsarapartneroperationsexperienceleadairemotedcremotenjremotenycremotesfbayarearemote",
+"link": "https://www.samsara.com/company/careers/roles/8456509?gh_jid=8456509",
+"posted": "",
+"title": "[US] Samsara Partner Operations & Experience Lead - AI Remote - DC; Remote - NJ; Remote - NYC; Remote - SF Bay Area; Remote -"
 },
 "https://www.v2ex.com/t/1250078": {
 "desc": "<p>v2ex:remote · AI 应用 Golang 后端工程师 \n 20K - 30K \n 一、招聘要求 \n [硬性要求] \n 学历/经验：本科及以上学历，5 年以上后端开发经验，计算机相关专业优先。 \n 主力语言：Golang 为主（精通）； PHP 能读能改（能维护存量业务、参与迁移）。 \n AI 开发（核心）：有大模型（ LLM ）应用落地经验，包括接入 OpenAI / Claude 等大模型 API 、\nPrompt 工程、RAG （向量检索问答）、Function Calling / Agent 编排、流式输出（ SSE ）。\n能把模型能力工程化成稳定、可控成本的线上服务。 \n 框架能力：熟悉 Gin / Go-Zero / Kratos 等 Go 框架，理解框架设计原理；\nPHP 侧了解 Laravel / ThinkPHP 。 \n 数据库：精通 MySQL （表设计、索引优化、SQL 调优）；熟练 Redis （缓存 / 分布式锁 / 限流）；\n熟悉 Elasticsearch （索引设计、检索调优，向量检索加分）。 \n 容器与编排：熟练 Docker ；有生产级 Kubernetes （ k8s ）使用经验；了解 k3s （轻量 / 边缘集群）加分。 \n 架构能力：熟悉微服务架构、分布式系统设计，有高并发项目实战经验。 \n 工具链：熟练使用 Git 、Linux 环境，熟悉 CI/CD 流</p>",
@@ -36165,6 +35877,14 @@
 "link": "https://www.v2ex.com/t/1262864",
 "posted": "2026-12-07",
 "title": "[CN/Global] [寻海外增长合伙人] 国内 3 个月 5 万用户的 AI 看盘 SaaS 推国际版，底薪 $500/月 + 20% 持续分成"
+},
+"https://www.v2ex.com/t/1262903": {
+"desc": "<p>v2ex:tab/jobs · ZongZe Tang \n Golang 后端开发工程师｜7 年+ 经验｜云原生 / 微服务 \n \n 邮箱： koi_town@outlook.com \n Github: https://github.com/pigfall \n \n 工作经历 \n crafting.dev（远程）｜ Golang 开发工程师 \n 2022.06 – 2026.11 \n crafting.dev 是面向开发者的云端开发环境（Cloud Development Environment）。 \n \n 负责 K8s Interception 能力的平台侧集成，使用 Go 打通沙箱与用户 Kubernetes 集群之间的网络与流量链路。 \n 实现集群网络桥接与 API Server 代理：工作区可像集群内 Pod 一样，直接以 Pod IP / Service DNS 访问集群依赖，并可直接使用 kubectl，无需额外配置。 \n 实现流量拦截与重定向：按规则将集群 Pod 的入站流量转发至沙箱内运行的服务，以开发中的版本虚拟替换已部署服务，无需构建镜像或重新部署。 \n 支持基于 tracestate / baggage 及自定义 Header 的请求级过滤，使多名开发者可同时拦截同一服务而互不干扰，生产流量不受影响。 \n 实现 Pod 根文件系统与环境变量镜像，并将拦截配置抽象为可复用的 Intercept </p>",
+"first_seen": "2026-12-07",
+"key": "golang6",
+"link": "https://www.v2ex.com/t/1262903",
+"posted": "2026-12-07",
+"title": "[CN] [求职][远程]. 后端岗：Golang 后端开发工程师｜6 年+ 经验｜云原生 / 微服务"
 },
 "https://www.wujiework.com/jobs/2d22b1e588385c8e412d298a/": {
 "desc": "<p>wujiework · 数据分析负责人 (Lead Data Analyst) \n 未公开 Animoca Brands \n \n 明确接受中国 \n 合同 \n 详情 › \n ☆ 收藏</p>",
@@ -36670,6 +36390,14 @@
 "posted": "2026-12-07",
 "title": "[US/Global] 前端开发工程师，区块链（全球远程） Yeah! Global"
 },
+"https://yuanchengdao.com/job/full-remote-engineering-manager-enterprise-security-core-services-kraken-745954": {
+"desc": "<p>yuanchengdao · [全远程] 工程经理 - 企业安全 - 核心服务 \n Kraken \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n # **构建加密货币的未来**\n\n我们的 Krakenites 是一支世界级的团队，拥有对加密货币的信念，团结在一起，渴望发现和释放加密货币和区块链技术的潜力。\n\n**我们与众不同的地方是什么？**\nKraken 是一家以使命为导向的公司，根植于加密货币的价值观。作为一名 Krakenite，您将与我们一起加速全球对加密货币的采用，使每个人都能实现财务自由和包容性。十多年来，Kraken 对我们的使命和加密货币精神的专注吸引了世界上许多最优秀的加密货币专家。\n\n在您申请之前，请阅读 [Kraken 文化](http://example.com) 页面，以了解更多关于我们内部文化、价值观和使命的信息。我们还希望候选人熟悉 Kraken… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-sur</p>",
+"first_seen": "2026-12-08",
+"key": "kraken22krakenites",
+"link": "https://yuanchengdao.com/job/full-remote-engineering-manager-enterprise-security-core-services-kraken-745954",
+"posted": "2026-12-08",
+"title": "[Global] [全远程] 工程经理 - 企业安全 - 核心服务 Kraken 🇩🇪 远程, 德国 ⏱ 全职 查看人数 2小时前 2小时前 # **构建加密货币的未来** 我们的 Krakenites 是一支世界级的团队，拥有对加密货币的信念，团结在一起，"
+},
 "https://yuanchengdao.com/job/full-remote-senior-network-engineer-emea-kraken-745745": {
 "desc": "<p>yuanchengdao · [全远程] 高级网络工程师 - EMEA \n Kraken \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n # **构建加密货币的未来**\n\n我们的 Krakenites 是一支世界级的团队，拥有对加密货币的信念，团结在一起，渴望发现和释放加密货币和区块链技术的潜力。\n\n**我们与众不同的地方是什么？**\n\nKraken 是一家以使命为导向的公司，扎根于加密货币的价值观。作为一名 Krakenite，您将加入我们加速全球加密货币采用的使命，以便每个人都能实现财务自由和包容性。十多年来，Kraken 对我们的使命和加密货币理念的专注吸引了世界上许多最优秀的加密货币专家。\n\n在您申请之前，请阅读 [Kraken 文化](https://www.kraken.com/careers) 页面，以了解更多关于我们内部文化、价值观和使命的信息。我们还… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n &lt;d</p>",
 "first_seen": "2026-12-07",
@@ -36781,6 +36509,14 @@
 "link": "https://yuanchengdao.com/job/mobile-engineer-react-native-100-remote-worldwide-tether-operations-limited-721354",
 "posted": "2026-12-01",
 "title": "[Global] 移动工程师 - React Native (100% 远程) - 全球 Tether Operations Limited"
+},
+"https://yuanchengdao.com/job/motion-designer-creative-technologist-remote-us-only-braintrust-745926": {
+"desc": "<p>yuanchengdao · 动态设计师 / 创意技术专家（仅限美国远程） \n BrainTrust \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥2.1k - ¥3.6k/时 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 职位描述\n\n关于这个机会\n我们的客户是一家领先的人工智能研究机构，正在寻找经验丰富的动态设计师和创意技术专家来支持人工智能培训和评估项目。\n\n您将利用您的工作室或代理经验创建动画广告资产，开发基于代码的动态图形，并评估模型生成的动态内容。您的工作将帮助建立参考示例和质量标准，以评估人工智能动态设计能力。\n\n这个角色结合了强大的创意动态设计技能和实际编码经验。适合能够跨传统动画工作流程和基于代码的生产工作的高级动态设计师，理解动画系统的构建方式，并将创意判断转化为清晰、可操作的反馈。\n\n您将做什么\n\n创建专业的动态设计参考，包括动画广告叠加、结束卡和其他品牌资产。\n开发可控的代码到视频任务，展示不同的动画技术和动态设计能力。\n创建动感… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; s</p>",
+"first_seen": "2026-12-08",
+"key": "braintrust",
+"link": "https://yuanchengdao.com/job/motion-designer-creative-technologist-remote-us-only-braintrust-745926",
+"posted": "2026-12-08",
+"title": "[US] 动态设计师 / 创意技术专家（仅限美国远程） BrainTrust"
 },
 "https://yuanchengdao.com/job/network-engineer-remote-opportunity-veterans-ez-info-inc-745449": {
 "desc": "<p>yuanchengdao · 网络工程师远程机会 \n Veterans EZ Info Inc \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 我们正在寻找一位熟练的网络工程师，以支持大型联邦医疗保健项目的企业基础设施和网络操作。网络工程师将负责设计、实施和维护安全且具有弹性的网络解决方案，以确保高可用性、性能和可扩展性。此角色将与基础设施、云和安全团队密切合作，以集成本地和云环境，支持关键任务应用程序和服务。\n\n候选人必须居住在美国大陆。\n\n地点：远程（根据需要偶尔出差）\n\n职责：\n\n设计、配置和维护企业网络基础设施，包括路由器、交换机、防火墙和负载均衡器。支持跨混合本地和云环境的WAN、LAN和无线网络解决方案。实施和优化网络安全控制，包括防火墙规则、VPN、入侵检测/防御系统和分段策略。管理F5和其他负载均衡平台，以确保高可用性和应用程序交付。使用SolarWinds… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M</p>",
@@ -36965,6 +36701,14 @@
 "link": "https://yuanchengdao.com/job/remote-blender-specialist-english-for-ai-agent-training-opentrain-ai-740046",
 "posted": "2026-12-05",
 "title": "[US] AI代理训练的Blender专家（英语） OpenTrain AI"
+},
+"https://yuanchengdao.com/job/remote-blockchain-intelligence-analyst-transnationale-kriminelle-organisationen-trm-lab-745915": {
+"desc": "<p>yuanchengdao · 区块链情报分析师：跨国犯罪组织 \n TRM Labs \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 创造一个更安全的世界。\nTRM Labs 提供基于 AI 的情报解决方案，帮助公共和私人部门的机构调查和打击犯罪。TRM 的平台使调查人员能够追踪非法活动，建立案件，并创建对威胁网络的态势感知。全球领先的机构和公司依赖 TRM 来使世界变得更安全。\n\n关于这个角色\n我们正在寻找一位区块链情报分析师，作为一名高度判断力和独立工作的专业人士，专注于跨国犯罪组织。你将利用区块链分析、开放源和封闭源情报以及加密货币归属，追踪毒品交易的收益，识别转移这些资金的网络，并创建情报，帮助 TRM 和合作伙伴打击非法毒品交易。\n\n这不是一个有人员管理责任的领导角色。我们寻找一位经验丰富的分析师，能够独立领导复杂的调查，制定可靠的评估，揭示新的归属，并… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-08",
+"key": "trmlabs55trmlabsaitrm",
+"link": "https://yuanchengdao.com/job/remote-blockchain-intelligence-analyst-transnationale-kriminelle-organisationen-trm-lab-745915",
+"posted": "2026-12-08",
+"title": "[Global] 区块链情报分析师：跨国犯罪组织 TRM Labs 🇩🇪 远程, 德国 ⏱ 全职 查看人数 5小时前 5小时前 创造一个更安全的世界。 TRM Labs 提供基于 AI 的情报解决方案，帮助公共和私人部门的机构调查和打击犯罪。TRM 的平台使"
 },
 "https://yuanchengdao.com/job/remote-brand-and-social-creative-expert-micro1-723626": {
 "desc": "<p>yuanchengdao · 品牌和社交创意专家 \n micro1 \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n 52分钟前 \n \n \n\n \n \n 52分钟前\n \n \n \n\n \n \n 职位名称：品牌和社交创意专家\n\n职位类型：承包商\n\n地点：远程\n\n\n机会快照\n\n薪资：每小时55到100美元\n\n地点：完全远程，全球范围\n\n您需要：在公司、代理机构或客户中创建或指导品牌、营销或社交媒体创意的专业经验\n\n您的任务：审查创意作品和简报，判断质量、品牌适配性和平台适配性，并用书面形式解释您的决定\n\n\n\n\n您将审查营销和社交媒体创意作品，并判断：什么有效，什么无效，以及原因。这非常适合您作为品牌创意、创意策略师、艺术总监、社交媒体创意或内容负责人，并做出关于发布内容的决定。\n\n\n\n\n工作范围查看创意作品（帖子、广告、视频、活动创意），判断哪一项更适合特定目标和受众。检查作品是否符合简报和品牌的声音及规则。判断作品是否适合其… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Nova</p>",
@@ -37190,6 +36934,14 @@
 "posted": "2026-12-05",
 "title": "[Global] 数据科学家 Axiom Global Limited"
 },
+"https://yuanchengdao.com/job/remote-designer-ui-ux-demandflow-745929": {
+"desc": "<p>yuanchengdao · 设计师 (UI/UX) \n Demandflow \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 / 合同 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 设计使品牌独特、产品清晰、下一步感觉自然的B2B营销网站。\n\n地点：完全远程，全球范围内\n\n机会\n\n设计使品牌独特、产品清晰、下一步易于理解的B2B网站。您将从早期构思到详细的Figma设计塑造体验，然后与开发人员合作将思路转化为完成的网站。\n\n品牌和UI/UX是同一设计师角色的两个专业，要求达到相同的标准。此职位以网站UI/UX为主，适合中级或高级水平，您还将创建产品视觉和插图，贡献品牌形象，并使用动态效果使创意生动。如果品牌是您更强的一面，请申请设计师（品牌）职位。\n\n成功的标志是工作在第一次展示时被选中，按计划交付，并在网站上线时保持完整。您的奖金正是基于这一点。\n\n工作时间：能够在GMT和EST时区之间协作\n\n您的工作内容… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row-</p>",
+"first_seen": "2026-12-08",
+"key": "uiuxdemandflow",
+"link": "https://yuanchengdao.com/job/remote-designer-ui-ux-demandflow-745929",
+"posted": "2026-12-08",
+"title": "[US/Global] 设计师 (UI/UX) Demandflow"
+},
 "https://yuanchengdao.com/job/remote-digital-business-analyst-nes-fircroft-720236": {
 "desc": "<p>yuanchengdao · 数字业务分析师 \n NES Fircroft \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 合同 \n 💰 ¥225/天 \n \n \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 我们目前正在招聘一名数字业务分析师，加入我们的客户，他们是一家领先的作物保护公司，支持其全球健康、安全和环境（HSE）职能。\n\n这是一个在全球数字团队中工作的机会，帮助改善和开发在整个业务中使用的数字产品和系统。\n\n该角色将专注于理解业务需求，收集要求，并与利益相关者和技术团队密切合作，以确保数字解决方案满足操作要求。\n\n我们正在寻找一位经验丰富的业务分析师，能够自信地与利益相关者沟通，理解业务流程，并将要求转化为清晰、实用的解决方案。\n\n这不是数据分析师、项目经理或敏捷教练的职位。我们特别寻找具有强大业务分析经验和数字系统或产品交付背景的人。\n\n主要职责\n\n与业务利益相关者和主题专家密切合作，理解他们的要求并识别业务需求。收集、分… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n E</p>",
 "first_seen": "2026-11-30",
@@ -37262,6 +37014,14 @@
 "posted": "2026-12-05",
 "title": "[Global] 游戏设计师 Kwalee Ltd"
 },
+"https://yuanchengdao.com/job/remote-game-designer-online-outdoor-games-m-f-d-cluetivity-life-action-games-745974": {
+"desc": "<p>yuanchengdao · 远程游戏设计师 - 在线与户外游戏 (m/f/d) \n Cluetivity - Life Action Games \n \n \n \n 🇩🇪 任意地点, 德国 \n ⏱ 全职 \n \n 📍 仅限德国 \n \n \n \n \n 查看人数 \n \n 54分钟前 \n \n \n\n \n \n 54分钟前\n \n \n \n\n \n \n 🏡 远程检查：远程，柏林办公室可选 | 🌍 居住在德国 🇩🇪 | \n\nCluetivity 正在招聘一名远程游戏设计师，负责创建引人入胜的在线和户外逃脱游戏。该角色涉及从原型设计到完成独立开发游戏概念，重点关注设计、故事、谜题和流程。强大的游戏设计、谜题开发、英语沟通能力以及对 Adobe Suite 的熟悉程度将增强这些互动体验的影响力。\n\n您的职责：开发在线逃脱游戏和户外逃脱游戏；管理从原型到最终产品的游戏构思；监督设计、故事、谜题和游戏流程的整合；为全球 B2B 客户创建定制的游戏项目。\n\n资格要求：3年以上游戏设计师或相关经验的专业经验；在基于谜题的游戏开发方面的经验（理想）；结构化、解决问题的工作风格，具有设计敏感… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-lineca</p>",
+"first_seen": "2026-12-08",
+"key": "mfdcluetivitylifeactiongames5454",
+"link": "https://yuanchengdao.com/job/remote-game-designer-online-outdoor-games-m-f-d-cluetivity-life-action-games-745974",
+"posted": "2026-12-08",
+"title": "[Global] 远程游戏设计师 - 在线与户外游戏 (m/f/d) Cluetivity - Life Action Games 🇩🇪 任意地点, 德国 ⏱ 全职 📍 仅限德国 查看人数 54分钟前 54分钟前 🏡 远程检查：远程，柏林办公室可选 |"
+},
 "https://yuanchengdao.com/job/remote-gcp-ai-cloud-engineer-infotron-737876": {
 "desc": "<p>yuanchengdao · GCP / AI云工程师 \n INFOTRON \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 地点：美国（远程）\n工作类型：[全职/合同]\n经验：1-3年\n清除：需要有效的美国秘密安全许可\n\n关于该角色\n我们正在寻找一位具有Google Cloud Platform、基础设施即代码和生成性AI技术实践经验的GCP AI / 云工程师。理想的候选人将具有使用GCP、Terraform、Vertex AI、RAG和LLM技术构建和部署基于云的解决方案的经验。此角色适合一位早期职业的云/AI工程师，他能够在遵循安全和合规要求的同时，跨云基础设施和新兴AI工作负载工作。\n\n主要职责\n\n\n使用Google Cloud Platform (GCP)设计、部署和维护云基础设施。使用Terraform和基础设施即代码(IaC)实践开发和管理… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n &lt;/di</p>",
 "first_seen": "2026-12-05",
@@ -37269,6 +37029,14 @@
 "link": "https://yuanchengdao.com/job/remote-gcp-ai-cloud-engineer-infotron-737876",
 "posted": "2026-12-05",
 "title": "[US] GCP / AI云工程师 INFOTRON"
+},
+"https://yuanchengdao.com/job/remote-golang-blockchain-engineer-injective-labs-injective-745916": {
+"desc": "<p>yuanchengdao · Golang/区块链工程师 (Injective Labs) \n Injective \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 关于Injective Labs\n\nInjective Labs正在为Web3启用的金融开辟新的曙光。我们是Injective的核心贡献者，Injective是行业中增长最快的区块链之一。\n\nInjective提供一个可互操作的智能合约平台，优化用于构建去中心化金融应用程序。互操作性是Injective的核心，Injective与以太坊、Cosmos和Solana等链原生集成。开发人员可以利用Injective的基础设施和专门的DeFi原语，如全球首个完全链上订单簿，快速推出适合大众采用的优质金融应用程序。\n\n我们的团队拥有数十年的经验，曾在最大的金融机构和科技组织中担任领导职务。Injective由Binance孵化，并得到了Ju… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n &lt;/d</p>",
+"first_seen": "2026-12-08",
+"key": "golanginjectivelabsinjective55injectivelabsinjectivelabsweb3",
+"link": "https://yuanchengdao.com/job/remote-golang-blockchain-engineer-injective-labs-injective-745916",
+"posted": "2026-12-08",
+"title": "[Global] Golang/区块链工程师 (Injective Labs) Injective 🇩🇪 远程, 德国 ⏱ 全职 查看人数 5小时前 5小时前 关于Injective Labs Injective Labs正在为Web3启用的金融开辟新的曙光"
 },
 "https://yuanchengdao.com/job/remote-golang-platform-engineer-cloud-security-altinity-735599": {
 "desc": "<p>yuanchengdao · Golang平台工程师（云与安全） \n Altinity \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n Altinity正在寻找一位优秀的Golang开发者/云工程师，来参与ClickHouse的开发，这是全球最热门的分析数据库。ClickHouse现在的贡献者人数超过了ElasticSearch，后者曾是GitHub上最大的分析项目。我们希望招聘更多的人。Altinity是一家分布式公司，重视员工、开源和为客户做正确的事情。\n作为Golang开发者/云工程师，您将帮助我们构建Altinity.Cloud，这是一个企业级的、用于管理ClickHouse的云服务。\n\n以下是判断您是否适合的标准：您对云计算的所有事物感兴趣，并理解使云应用程序正常工作的基础设施；您知道如何部署和操作面向公众的基于容器的服务；您能与远程工程师轻松合作；灵活并… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -37285,6 +37053,14 @@
 "link": "https://yuanchengdao.com/job/remote-group-product-manager-core-wrike-720353",
 "posted": "2026-11-30",
 "title": "[Global] 集团产品经理（核心） Wrike"
+},
+"https://yuanchengdao.com/job/remote-guidewire-policy-center-tech-lead-ibridge-techsoft-llc-745977": {
+"desc": "<p>yuanchengdao · Guidewire Policy Center 技术负责人 \n iBridge Techsoft LLC \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 / 合同 \n \n \n \n \n \n \n 查看人数 \n \n 50分钟前 \n \n \n\n \n \n 50分钟前\n \n \n \n\n \n \n 职位描述：技术负责人 – Guidewire PolicyCenter &amp; 集成技术负责人 – Guidewire PolicyCenter &amp; 集成\n\n地点：美国/加拿大 - 远程\n\n职位数量：1\n\n经验开始日期：尽快\n\n工作经验：10年以上\n\n类型：全职员工\n\n角色技术负责人 – Guidewire PolicyCenter\n\n经验：10年以上（具有强大的 Guidewire 经验）\n\n领域：财产与意外（P&amp;C）保险\n\n工作模式：在岸领导与离岸团队协调\n\n职位概述我们正在寻找一位具有强大 Guidewire PolicyCenter (GWPC)、集成架构和企业应用开发专业知识的动手技术负责人。\n\n理想的候选人应具备强大的架构知… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; st</p>",
+"first_seen": "2026-12-08",
+"key": "guidewirepolicycenteribridgetechsoftllc",
+"link": "https://yuanchengdao.com/job/remote-guidewire-policy-center-tech-lead-ibridge-techsoft-llc-745977",
+"posted": "2026-12-08",
+"title": "[US] Guidewire Policy Center 技术负责人 iBridge Techsoft LLC 新"
 },
 "https://yuanchengdao.com/job/remote-healthcare-qa-automation-engineer-claims-edi-cognizant-743172": {
 "desc": "<p>yuanchengdao · 医疗质量保证自动化工程师 - 索赔与EDI \n Cognizant \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥49万 - ¥78万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 关于该职位\n作为医疗质量保证自动化工程师 - 索赔与EDI，您将通过设计、开发和优化自动化测试解决方案来确保医疗支付应用程序和索赔处理系统的质量、准确性和可靠性，从而产生影响。\n您将成为我们质量工程团队的重要成员，与开发人员、业务分析师、产品负责人和跨职能团队合作，通过持续测试和自动化交付高质量解决方案。\n\n在这个角色中，您将：\n• 使用Java、TestNG或JUnit、Maven和页面对象模型（POM）设计、开发和维护可扩展的Selenium WebDriver自动化框架，同时提高回归覆盖率、并行执行和测试效率。\n• 使用Jenkins、Azure DevOps或GitHub Actions开发和集成自动化测试管道，以实现持续测… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=</p>",
@@ -37486,6 +37262,14 @@
 "posted": "2026-12-07",
 "title": "[US] 支付业务分析师 Black Pearl Consult"
 },
+"https://yuanchengdao.com/job/remote-penetration-tester-ethical-hacker-ai-trainer-dataannotation-745965": {
+"desc": "<p>yuanchengdao · 渗透测试员（道德黑客） - AI培训师 \n DataAnnotation \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 / 兼职 / 合同 \n 💰 ¥525 - ¥875/时 \n 📍 仅限美国 \n 🗣️ 需英语母语 \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n DataAnnotation致力于创造优质的人工智能。帮助训练AI聊天机器人，同时获得远程工作的灵活性并选择自己的时间表。\n\n我们正在寻找一位现有的渗透测试员来帮助训练AI模型。网络安全平台越来越多地由AI驱动——但这些系统仍然需要具有实际经验的从业者来验证输出是否在实践中有效。这就是你的用武之地。\n\n你将与最先进的AI模型密切合作，进行评估AI生成的安全内容、解决技术安全问题，并提供直接影响这些系统如何推理现实世界威胁和防御的反馈。你可以将这项工作与全职角色结合，或将其作为你的主要工作，选择与您的可用性和目标相符的项目和时间表。\n\n要开始，一旦你注册了一个账户，你将进行一次简短的评估（这相当于我们的面试版本）。如果你通过，你将收到… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; str</p>",
+"first_seen": "2026-12-08",
+"key": "aidataannotation",
+"link": "https://yuanchengdao.com/job/remote-penetration-tester-ethical-hacker-ai-trainer-dataannotation-745965",
+"posted": "2026-12-08",
+"title": "[US] 渗透测试员（道德黑客） - AI培训师 DataAnnotation"
+},
 "https://yuanchengdao.com/job/remote-platform-architect-uk-cyera-720327": {
 "desc": "<p>yuanchengdao · 平台架构师 - 英国 \n Cyera \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n 58分钟前 \n \n \n\n \n \n 58分钟前\n \n \n \n\n \n \n 我们是谁\n\n来加入一家在全球如何安全采用人工智能的中心公司的团队。Cyera的使命是让企业有信心安全地拥抱人工智能——准确决定它可以看到和做什么，深入到业务中。我们首先解决了数据安全中最棘手的问题：比任何人想象的都更快、更准确地找到和保护数据。这个基础现在是财富1000强企业的基本人工智能信任基础设施。我们正在招聘以使命为驱动的人才，将这些领导者置于我们故事的中心。\n\n机会\n\n我们正在寻找一位平台架构师/前端部署工程师，加入Cyera的平台架构团队。这不是一个顾问或联络角色。您将亲自设计、部署和操作基于Kubernetes的基础设施，位于客户的云环境中——编写Terraform，配置网络，调试出现的生产问题——从销售周期中的第一次技… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Writer</p>",
 "first_seen": "2026-11-30",
@@ -37493,6 +37277,14 @@
 "link": "https://yuanchengdao.com/job/remote-platform-architect-uk-cyera-720327",
 "posted": "2026-11-30",
 "title": "[Global] 平台架构师 - 英国 Cyera"
+},
+"https://yuanchengdao.com/job/remote-platform-engineer-support-ai-engineer-centurion-consulting-group-745942": {
+"desc": "<p>yuanchengdao · 平台工程师支持 / 人工智能工程师 \n Centurion Consulting Group \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥70万 - ¥112万/年 \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 职位名称：平台工程师支持 / 人工智能工程师\n\n\n 职位 ID：6008\n\n\n 城市：远程\n\n\n 州：远程\n\n\n 职位类型：\n\n\n 薪酬：每年 $100000 到 $160000\n\n\n \n \n Centurion 正在寻找一位具有有效秘密安全许可的远程平台工程师支持 / 人工智能工程师。\n\n\n \n 日常职责： \n\n 支持首席人工智能工程师构建和维护整个堆栈的工作负载建模应用程序 - 参与 LLM 提示开发、RAG 管道测试、数据摄取工作流和 Foundry 代码工作簿维护。\n 在技术指导下负责离散、范围明确的构建任务，运行模型验证测试，调试应用程序层之间的集成问题，并维护系统组件、假设和已知限制的文档，… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5</p>",
+"first_seen": "2026-12-08",
+"key": "centurionconsultinggroup",
+"link": "https://yuanchengdao.com/job/remote-platform-engineer-support-ai-engineer-centurion-consulting-group-745942",
+"posted": "2026-12-08",
+"title": "[US] 平台工程师支持 / 人工智能工程师 Centurion Consulting Group"
 },
 "https://yuanchengdao.com/job/remote-principal-game-ai-engineer-take-two-interactive-software-inc-719550": {
 "desc": "<p>yuanchengdao · 首席游戏人工智能工程师 \n Take-Two Interactive Software, Inc. \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥126万 - ¥147万/年 \n \n \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 我们是谁：\nGhost Story Games是一家由Ken Levine（《系统震撼2》、《生化危机》和《生化危机无限》的创意总监）和前Irrational Games开发者创立的自出版游戏开发工作室。该工作室的使命是创造以叙事为驱动的体验，根植于沉浸式世界构建和游戏玩法。\n\n挑战\nGhost Story Games正在寻找一位才华横溢的远程首席游戏人工智能工程师，加入我们正在开发的备受期待的游戏《犹大》，该游戏由Ken Levine（《系统震撼2》、《生化危机》系列）领导。独特的大胆创意愿景使《犹大》与众不同，同时它还建立在新颖的技术基础上，通过这种技术，视觉世界、游戏玩法和故事以有意义和动态的方式展开。最终结果是一个重要而个人… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Pencil</p>",
@@ -37614,6 +37406,14 @@
 "posted": "2026-12-02",
 "title": "[Global] 远程 Rust 后端架构师与工程师 Synthires"
 },
+"https://yuanchengdao.com/job/remote-scrum-master-jira-workada-745925": {
+"desc": "<p>yuanchengdao · Scrum Master (Jira) \n Workada \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥171 - ¥342/时 \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 远程 | 合同 | 项目管理\n\n薪资：每小时 $25-50（美元）\n\n为您在 Jira 中已经完成的真实工作录制大约一个小时的内容并获得报酬。\n\n我们正在寻找经验丰富的项目经理、Scrum Master 和 Jira 管理员，录制他们在 Jira 中进行真实、专业工作的过程。每次提交大约是一个小时的屏幕录制，展示一个现实任务，以及您在此过程中生成的文件。您的录制将帮助教导 AI 系统如何让专业人士实际使用商业软件。\n\n您将做什么\n\n计划一个冲刺：整理待办事项，估算故事点，并开始冲刺构建 JQL 过滤器和带过滤器小工具的仪表板设置一个包含子问题、组件和发布版本的史诗配置一个工作流或自动化规则的端到端提交您构建的导出或截图以您正常的专业… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-08",
+"key": "scrummasterjiraworkada",
+"link": "https://yuanchengdao.com/job/remote-scrum-master-jira-workada-745925",
+"posted": "2026-12-08",
+"title": "[US] Scrum Master (Jira) Workada"
+},
 "https://yuanchengdao.com/job/remote-senior-backend-engineer-iii-net-m-kopa-745815": {
 "desc": "<p>yuanchengdao · 高级后端工程师 III (.NET) \n M Kopa \n 新 \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 14分钟前 \n \n \n\n \n \n 14分钟前\n \n \n \n\n \n \n 加入我们不断扩展的工程团队！\n\n我们正在招聘一名高级后端工程师 III，加入我们的资产销售团队，因为我们正在扩展 M-KOPA 金融科技平台中最重要的部分之一。构建分布式、事件驱动的微服务，并帮助塑造 M-KOPA 的 AI 原生工程。\n\n您可能现在在领导或首席工程师级别，或者您可能是一名准备晋升的高级工程师。无论如何，我们都希望听到您的消息。\n\n影响\n\n您的代码将直接驱动将智能手机和电动摩托车送到非洲每一个日常收入者手中的系统。我们已经帮助超过 1000 万客户获得超过 20 亿美元的信贷。您有机会成为改变整个大陆生活的一部分。\n\n机会\n\n以使命为驱动的工程：您构建的每个服务都有助于扩大对未充分银行化人群的金融包容性。\n\n全球认可… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b bo</p>",
 "first_seen": "2026-12-07",
@@ -37621,6 +37421,14 @@
 "link": "https://yuanchengdao.com/job/remote-senior-backend-engineer-iii-net-m-kopa-745815",
 "posted": "2026-12-07",
 "title": "[CN/Global] 高级后端工程师 III (.NET) M Kopa 新"
+},
+"https://yuanchengdao.com/job/remote-senior-backend-platform-engineer-finops-iam-blockchain-moonshot-745914": {
+"desc": "<p>yuanchengdao · 高级后端与平台工程师 – FinOps, IAM 和区块链 \n Moonshot \n \n \n \n 🇺🇸 纽约市, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 你的 Moonshot\n\nMoonshot 是一款基于 Solana 的 iOS 和 Android 应用，类似于 DeFi 的 Robinhood。我们于 2024 年成立，源于一个简单的需求：为数字资产经济提供一个直观的入口。从那时起，我们为超过 200 万交易者处理了超过 40 亿美元的交易量，我们才刚刚开始。\n\n我们的使命：让每个人都能实现月球任务。\n\n我们的愿景：创造一个每个人都能获得改变生活的财务结果的世界。\n\n我们是一个精简的团队，由充满激情的自我驱动者组成，享受自主带来的责任。我们团队中的每个人都是决策者和执行者，团结在紧迫感之下，坚信我们的工作可以改变全球金融。如果你热衷于好奇心，欢迎艰难的挑战，并渴望在世界上留下… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejo</p>",
+"first_seen": "2026-12-08",
+"key": "finopsiammoonshot",
+"link": "https://yuanchengdao.com/job/remote-senior-backend-platform-engineer-finops-iam-blockchain-moonshot-745914",
+"posted": "2026-12-08",
+"title": "[US/Global] 高级后端与平台工程师 – FinOps, IAM 和区块链 Moonshot"
 },
 "https://yuanchengdao.com/job/remote-senior-data-analyst-supply-chain-spreetail-720424": {
 "desc": "<p>yuanchengdao · 高级数据分析师，供应链 \n Spreetail \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n 33分钟前 \n \n \n\n \n \n 33分钟前\n \n \n \n\n \n \n Spreetail推动品牌在全球范围内增加其电子商务市场份额，同时降低运营成本。了解我们如何建立历史上增长最快的电子商务公司之一：www.spreetail.com。\n\nSpreetail正在寻找一位高级分析师，设计和扩展先进的分析模型和工具，以优化运输网络，降低运输成本，并推动EBITDA增长。在这个角色中，您将开发和增强关键工具，例如承运人绩效仪表板、路线和运输速度优化器、费用回扣和争议系统以及成本基准引擎。您还将推动自动化，提高数据准确性，并提供支持实时和前瞻性运输绩效管理的预测性洞察。\n\n您将如何取得成功：\n\n设计和开发分析模型和工具，以优化运输成本、速度和网络性能\n拥有和增强关键工具，包括承运人仪表板、路线优化器、费用回扣… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n N</p>",
@@ -37678,6 +37486,14 @@
 "posted": "2026-12-04",
 "title": "[US] 高级嵌入式软件工程师 SelektIT"
 },
+"https://yuanchengdao.com/job/remote-senior-engineering-manager-develocity-745952": {
+"desc": "<p>yuanchengdao · 高级工程经理 \n Develocity \n \n \n \n 🇩🇪 任意地点, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 我们是谁\n人工智能正在改变软件的构建方式。代码生产正变得像商品一样。关注点正在从编写代码转向指定、编排、验证和管理变更——工具链是新的约束。\n\n我们处于这一转变的中心。我们构建Develocity，一个工具链可观察性和智能平台，被一些世界领先的软件组织使用——Netflix、Airbnb、Spotify、SAP、主要全球银行以及数百个其他公司。Develocity通过深度可观察性、构建和测试加速以及跨整个工具链的AI驱动智能，帮助软件团队实现交付卓越——支持Gradle Build Tool、Apache Maven™、sbt、npm、Python、Bazel和Docker。\n\n我们是一家AI原生公司。AI不是我们附加的一个功能——… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-08",
+"key": "develocity22",
+"link": "https://yuanchengdao.com/job/remote-senior-engineering-manager-develocity-745952",
+"posted": "2026-12-08",
+"title": "[Global] 高级工程经理 Develocity 🇩🇪 任意地点, 德国 ⏱ 全职 查看人数 2小时前 2小时前 我们是谁 人工智能正在改变软件的构建方式。代码生产正变得像商品一样。关注点正在从编写代码转向指定、编排、验证和管理变更——工具链是新的约束。"
+},
 "https://yuanchengdao.com/job/remote-senior-engineering-manager-edge-delivery-fastly-742968": {
 "desc": "<p>yuanchengdao · 高级工程经理，边缘交付 \n Fastly \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥114万 - ¥138万/年 \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 关于该职位\n\nFastly正在招聘一名高级工程经理，领导其边缘交付团队，该团队负责Fastly全球平台核心的定制Varnish引擎。该团队构建和运营引擎、VCL编译器和边缘缓存系统，并致力于下一代分布式存储架构、VCL语言演进和源连接等项目。经理将与专注于战略和高管对齐的工程总监合作，并管理15名高级工程师，同时建立有效的团队结构并支持稳定的项目执行。\n\n该角色专注于直接人员管理、有效的团队运营和可靠的高性能基础设施交付。经理与产品经理和总监合作，将路线图转化为工程项目，解决技术问题，支持事件响应，并保持团队专注于平台指标。该职位要求在核心业务时间内可用，偶尔需要在晚上和周末进行值班。首选地点为纽约、丹佛和旧金山。Fastly更倾向… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n &lt;</p>",
 "first_seen": "2026-12-06",
@@ -37725,6 +37541,14 @@
 "link": "https://yuanchengdao.com/job/remote-senior-intrusion-analyst-crowdstrike-728430",
 "posted": "2026-12-02",
 "title": "[Global] 高级入侵分析师 Crowdstrike 🇦🇺 任何地方, 澳大利亚 ⏱ 全职 🗺️ 仅限亚太 1小时前 1小时前 这是一个全远程的工作，提供的职位可在：大洋洲，亚太地区，澳大利亚 作为网络安全领域的全球领导者，CrowdStrike 保护推"
+},
+"https://yuanchengdao.com/job/remote-senior-machine-learning-engineer-ml-recall-search-quality-constructor-745937": {
+"desc": "<p>yuanchengdao · 高级机器学习工程师：ML召回/搜索质量 \n Constructor \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 关于我们Constructor成立于2019年，是一个以AI为先的搜索和发现平台，帮助数亿购物者在合适的时间找到合适的产品，并使领先的全球电子商务公司推动有意义的收入和转化增长。\n\n团队：我们现在正在为两个不同的团队寻找几位中级和高级机器学习工程师：\n\n1. 搜索质量团队\n为全球零售商提供相关性支持——从时尚和杂货到电子产品和硬件。我们的使命是衡量搜索质量，提高其水平，并在用户发现之前捕捉到降级。任务：\n\n基于LLM的评估：我们微调自己的模型以评估相关性。这涉及教模型理解查询意图，从杂乱的目录数据中表示项目，并将模型判断与真实用户行为对齐。\n\n生产中的实时质量：重新排序、过滤和信号计算。延迟是严格要求，因此质量与速度的权衡是持续的。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n &lt;/d</p>",
+"first_seen": "2026-12-08",
+"key": "mlconstructor",
+"link": "https://yuanchengdao.com/job/remote-senior-machine-learning-engineer-ml-recall-search-quality-constructor-745937",
+"posted": "2026-12-08",
+"title": "[US/Global] 高级机器学习工程师：ML召回/搜索质量 Constructor"
 },
 "https://yuanchengdao.com/job/remote-senior-machine-learning-engineer-speechmatics-733595": {
 "desc": "<p>yuanchengdao · 高级机器学习工程师 \n Speechmatics \n \n \n \n 🇬🇧 远程, 英国 \n \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 我们正在招聘一名高级机器学习工程师，以贡献于尖端的研究与开发。作为语音技术的创新者，我们的使命是理解每一个声音——这一愿景使我们成为语音人工智能的全球领导者。我们以创新、包容和通过世界领先的语音人工智能创造全球影响的热情为动力，正在寻找一位经验丰富的高级机器学习工程师，以加速我们在卓越语音解决方案方面的努力。\n\n我们的建模团队训练多样化的模型，包括大型自监督模型，支持Speechmatics成为全球最准确的语音识别系统。它还确保这些模型的生产部署，利用机器学习的最新发展，同时遵循最佳的软件工程和模型服务工程实践。\n\n你将要做的事情：\n\n在复杂的研发项目中，与多样化的工程师团队合作，以实现雄心勃勃的目标。\n\n保持对机器学习最新发展的关… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row-</p>",
@@ -37950,6 +37774,14 @@
 "posted": "2026-12-01",
 "title": "[Global] 解决方案架构师 TechBiz Global GmbH 🇩🇪 远程, 德国 ⏱ 全职 1小时前 1小时前 在TechBiz Global，我们为我们的顶级客户提供招聘服务。我们目前正在寻找一位解决方案架构师加入我们客户的团队。如果您正在寻找"
 },
+"https://yuanchengdao.com/job/remote-specialist-software-engineer-ai-architect-developement-nice-745905": {
+"desc": "<p>yuanchengdao · 专业软件工程师（AI架构师，开发） \n NICE \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n 🗣️ 需英语流利 \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 在NiCE，我们不限制我们的挑战。我们挑战我们的极限。始终如此。我们雄心勃勃。我们是游戏改变者。我们全力以赴。我们设定最高标准并超越它们。如果你和我们一样，我们可以为你提供一个点燃你内心火焰的终极职业机会。\n\n高级技术AI架构师和构建者（SPARK）\n那么，这个角色到底是什么？\nNiCE正在建立SPARK，一个新的内部孵化团队，将来自CX国际的伟大想法转化为可工作的AI解决方案，然后转化为企业级工具，向全球同事推出。我们正在寻找核心的高级技术声音和动手构建者。\n\n作为高级技术AI架构师和构建者，你将为SPARK设定技术方向，并与团队一起构建。你将就技术栈提供建议，选择我们标准化的模式和工具，并亲自编写旗舰原型的代码。你还将就可行性、… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n &lt;/d</p>",
+"first_seen": "2026-12-08",
+"key": "ainice55nice",
+"link": "https://yuanchengdao.com/job/remote-specialist-software-engineer-ai-architect-developement-nice-745905",
+"posted": "2026-12-08",
+"title": "[Global] 专业软件工程师（AI架构师，开发） NICE 🇩🇪 远程, 德国 ⏱ 全职 🗣️ 需英语流利 查看人数 5小时前 5小时前 在NiCE，我们不限制我们的挑战。我们挑战我们的极限。始终如此。我们雄心勃勃。我们是游戏改变者。我们全力以赴。我们设"
+},
 "https://yuanchengdao.com/job/remote-sr-aws-cloud-engineer-cloud-implementation-lead-peraton-723360": {
 "desc": "<p>yuanchengdao · 高级AWS云工程师 / 云实施负责人 \n Peraton \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 所需资格\n\n要求美国公民身份；能够获得并维持最高机密安全许可至少8年的工作经验，计算机科学、信息系统或相关领域的学士学位（或同等经验）8年以上云基础设施角色的渐进经验5年以上AWS云工程或类似角色的经验深厚的AWS解决方案设计实践经验，包括VPC、IAM、EC2、S3、Lambda、RDS、网络/传输网关、KMS、组织、控制塔、PrivateLink、Direct Connect和站点到站点VPN5年以上脚本经验（Python、Bash、PowerShell）使用Python的云开发经验是高度优先的3年以上以代码形式开发AWS策略（JSON）的经验3年以上使用AWS CLI的经验2年以上使用AWS云原生安全服务（如GuardDuty… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Toptal</p>",
 "first_seen": "2026-12-01",
@@ -37998,6 +37830,14 @@
 "posted": "2026-12-04",
 "title": "[US/Global] 高级工程师，测试与质量保证 4B 1401 Genpact India Pvt. Ltd."
 },
+"https://yuanchengdao.com/job/remote-sr-engineering-manager-site-reliability-hybrid-london-crowdstrike-745953": {
+"desc": "<p>yuanchengdao · 高级工程经理 - 站点可靠性（混合，伦敦） \n Crowdstrike \n \n \n \n 🇬🇧 伦敦, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 作为网络安全领域的全球领导者，CrowdStrike 保护推动现代组织的人员、流程和技术。自 2011 年以来，我们的使命没有改变——我们在这里阻止数据泄露，并通过世界上最先进的 AI 原生平台重新定义现代安全。我们处理大规模分布式系统，每天处理近 3 万亿个事件，这一流量每天都在增长。我们的客户遍及各个行业，他们依赖 CrowdStrike 使其业务正常运转、社区安全和生活不断向前发展。我们为能够在一家以使命为驱动的公司工作而感到自豪，该公司利用 AI 改变我们的工作方式。CrowdStrikers 通过灵活性和自主性推动他们的职业生涯，同时也被期望为负责任的 AI 采用、实验和创新文化做出贡献。我们以 AI 为先的思维方式作为力… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n &lt;/div</p>",
+"first_seen": "2026-12-08",
+"key": "crowdstrike",
+"link": "https://yuanchengdao.com/job/remote-sr-engineering-manager-site-reliability-hybrid-london-crowdstrike-745953",
+"posted": "2026-12-08",
+"title": "[Global] 高级工程经理 - 站点可靠性（混合，伦敦） Crowdstrike"
+},
 "https://yuanchengdao.com/job/remote-sr-security-risk-management-analyst-kraken-745467": {
 "desc": "<p>yuanchengdao · 高级安全风险管理分析师 \n Kraken \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 构建开放金融的未来\n\nPayward - Kraken、NinjaTrader、Breakout、xStocks、Payward Services 和 CF Benchmarks 的母公司 - 在过去的 15 年里，构建了行业中最现代化和全球可访问的金融基础设施平台，旨在推进开放的全球金融系统。\n\n团队\n\nKraken 成立于 2011 年，是全球历史最悠久的加密平台之一，受到全球超过 1000 万个人和机构的信任。它提供现货交易、保证金、期货、质押和场外交易服务，产品面向个人投资者和机构客户。\n\nKraken 的世界级安全团队正在扩展。随着我们继续扩展和完善信息技术控制程序，我们正在寻找一位具有丰富风险管理背景的高级专业人士，以帮… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-i</p>",
 "first_seen": "2026-12-07",
@@ -38045,6 +37885,14 @@
 "link": "https://yuanchengdao.com/job/remote-staff-security-engineer-detection-response-maven-clinic-728547",
 "posted": "2026-12-02",
 "title": "[US/Global] 高级安全工程师，检测与响应 Maven Clinic"
+},
+"https://yuanchengdao.com/job/remote-talent-acquisition-data-engineering-analytics-specialist-contract-cube-hub-inc-745920": {
+"desc": "<p>yuanchengdao · 人才招聘数据工程与分析专家（合同） \n Cube Hub, Inc. \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 人才招聘数据工程与分析专家（合同）\n\n工作地点：加利福尼亚州兰乔科多瓦95670 – 远程\n\n\n\n\n职位概述\n\n在合同基础上构建和交付人才招聘的生产报告层。负责从原始招聘数据到自动化、面向领导的仪表板的完整路径——建立云数据仓库连接和自动刷新，设计和部署查询就绪的维度数据模型，并开发涵盖人才招聘指标框架的完整Power BI仪表板套件。\n\n作为数据工程、数据建模、仪表板开发和报告自动化的技术负责人。此角色不包括操作招聘活动。\n\n商业目的\n\n为人才招聘领导建立可扩展的、受管控的报告基础。自动化手动报告流程，提高数据完整性和可信度。交付文档化的分析解决方案和知识转移，以便内部团队能够独立操作和扩展解决方案。\n\n主要职责\n\n数据管道和基础… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;</p>",
+"first_seen": "2026-12-08",
+"key": "cubehubinc",
+"link": "https://yuanchengdao.com/job/remote-talent-acquisition-data-engineering-analytics-specialist-contract-cube-hub-inc-745920",
+"posted": "2026-12-08",
+"title": "[US] 人才招聘数据工程与分析专家（合同） Cube Hub, Inc."
 },
 "https://yuanchengdao.com/job/remote-technical-pm-apetan-consulting-729012": {
 "desc": "<p>yuanchengdao · 远程 - 技术项目经理 \n Apetan Consulting \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 合同 \n \n \n \n \n 10小时前 \n \n \n\n \n \n 10小时前\n \n \n \n\n \n \n 角色：技术项目经理\n\n100% 远程\n\n合同：6 个月 + 定期续签\n\n技术项目经理的主要职责包括管理战略数据管理项目，识别和管理程序问题和风险的解决方案，促进每日 Scrum 和状态会议，管理项目进度和交付，识别障碍并使用敏捷方法应对范围/预算的变化。该候选人还将负责与数据管理职能负责人密切合作，制定项目时间表和资源需求。\n\n职责\n\n以协作和战略的方式管理跨技术团队的战略数据管理项目。寻找具有多年经验的人，能够管理大量技术交付实施项目，并能够同时管理多个项目。\n\n处理问题和升级的经验\n识别、记录、解决、减轻和升级程序问题和风险。\n与外部供应商、项目团队和领导层进行会议和讨论，以消除障碍或解决范围、进度或预算的变化。\n使用敏捷方法管… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Axiom</p>",
@@ -38101,6 +37949,14 @@
 "link": "https://yuanchengdao.com/job/remote-technical-writer-for-clinical-software-documentation-children-s-oncology--740542",
 "posted": "2026-12-05",
 "title": "[US] 临床软件文档的远程技术写作员 Children's Oncology Group"
+},
+"https://yuanchengdao.com/job/remote-technical-writer-part-time-contract-upshift-745913": {
+"desc": "<p>yuanchengdao · 技术写作员（兼职合同） \n UpShift \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 关于Prove 随着世界向移动优先经济转变，企业需要现代化他们获取、与消费者互动和赋能的方式。Prove的以手机为中心的身份令牌化和被动加密认证解决方案减少摩擦，增强安全性和隐私，提升所有数字渠道的收入，同时降低运营成本和欺诈损失。超过1000家企业客户使用Prove的平台，每年处理200亿个客户请求，涵盖银行、借贷、医疗保健、游戏、加密货币、电子商务、市场和支付等行业。要获取Prove的最新动态，请在LinkedIn上关注我们。Prove正在推动数字身份的未来。我们正在寻找能够产生影响的Provers。我们在谈论的是那些能够自我启动的专业人士，他们在快节奏的环境中茁壮成长，快速处理信息，并做出明智的决策。工作具有挑战性，不仅需要聪… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id</p>",
+"first_seen": "2026-12-08",
+"key": "upshift",
+"link": "https://yuanchengdao.com/job/remote-technical-writer-part-time-contract-upshift-745913",
+"posted": "2026-12-08",
+"title": "[US] 技术写作员（兼职合同） UpShift"
 },
 "https://yuanchengdao.com/job/remote-tier-3-it-support-specialist-ntiva-745790": {
 "desc": "<p>yuanchengdao · 远程三级IT支持专家 \n Ntiva \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥49万 - ¥59万/年 \n \n \n \n \n \n 查看人数 \n \n 46分钟前 \n \n \n\n \n \n 46分钟前\n \n \n \n\n \n \n Ntiva正在寻找一名服务台技术员III，负责管理高级工单，进行高级故障排除，并以客户为中心推动事件解决。该职位强调快速响应、文档记录和主动的安全实践。\n\n这是一个远程职位，偶尔需要出差；工作时间为东部标准时间周一至周五的上午8点至下午5点。要求5至7年的IT经验和MSP背景，以及强大的Windows、云计算和安全知识。提供具有竞争力的福利。 \n\n \n \n \n \n 资格 \n \n 要求5至7年的IT经验和MSP背景，以及强大的Windows、云计算和安全知识 \n \n \n \n \n 职责 \n \n Ntiva正在寻找一名服务台技术员III，负责管理高级工单，进行高级故障排除，并以客户为中心推动事件解决 该职位强调快速响应、文档记录和主动的安全实践 这是一个远程职位，偶尔需要出差；工作时间为东部标准时间周一至周五的上午8点至下午5点 \n \n \n \n \n \n\n \n \n \n \n \n \n &lt;path d=&quot;M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074</p>",
@@ -38429,6 +38285,14 @@
 "link": "https://yuanchengdao.com/job/sr-ai-security-engineer-remote-crowdstrike-inc-743575",
 "posted": "2026-12-06",
 "title": "[US/Global] 高级人工智能安全工程师（远程） CrowdStrike Inc"
+},
+"https://yuanchengdao.com/job/staff-engineer-mobile-kotlin-remote-fanatics-betting-gaming-745980": {
+"desc": "<p>yuanchengdao · 高级工程师 - 移动/Kotlin（远程） \n Fanatics Betting &amp; Gaming \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥103.2万 - ¥157.8万/年 \n \n \n \n \n \n 查看人数 \n \n 40分钟前 \n \n \n\n \n \n 40分钟前\n \n \n \n\n \n \n 关于我们\n\nFanatics 是一个领先的全球体育平台，重新定义了粉丝与他们所爱的球队、球员和时刻的连接方式。我们的业务包括 Fanatics Commerce、Fanatics Collectibles、Fanatics Betting &amp; Gaming、Fanatics Events、Fanatics Advertising、Fanatics Markets 和 Fanatics Studios，最大化了数百个合作伙伴在全球的存在和影响力，并创造了一种一站式体验，让粉丝能够购买、投注、收藏和赚取，同时以更深层次和更沉浸的方式参与体育。这包括授权的粉丝装备和生活方式产品、体育博彩和 iGaming、实体和数字交易卡、现场活动、优质… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-line</p>",
+"first_seen": "2026-12-08",
+"key": "kotlinfanaticsbettinggaming",
+"link": "https://yuanchengdao.com/job/staff-engineer-mobile-kotlin-remote-fanatics-betting-gaming-745980",
+"posted": "2026-12-08",
+"title": "[US/Global] 高级工程师 - 移动/Kotlin（远程） Fanatics Betting & Gaming 新"
 },
 "https://yuanchengdao.com/job/staff-engineer-mobile-kotlin-remote-fanatics-holdings-inc-740404": {
 "desc": "<p>yuanchengdao · 高级工程师 - 移动/Kotlin 远程 \n Fanatics Holdings Inc \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥104万 - ¥156万/年 \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 关于我们\n\nFanatics 是一个领先的全球体育平台，重新定义了粉丝与他们喜爱的球队、球员和时刻的连接方式。我们的业务包括 Fanatics Commerce、Fanatics Collectibles、Fanatics Betting &amp; Gaming、Fanatics Events、Fanatics Advertising、Fanatics Markets 和 Fanatics Studios，最大化全球数百个合作伙伴的存在和影响力，创造一个一站式体验，让粉丝在更深层次、更沉浸的方式中购买、投注、收集和赚取，同时参与体育活动。这包括授权的粉丝装备和生活方式产品、体育博彩和在线游戏、实体和数字交易卡、现场活动、优质体育娱乐内容、… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-</p>",
