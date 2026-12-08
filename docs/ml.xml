@@ -6,7 +6,21 @@
     <description>ML / search / data jobs</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[Bay] [ML] Apple — Machine Learning Engineer - Proactive (Cupertino)</title>
+      <link>https://jobs.apple.com/en-us/details/200686466/machine-learning-engineer-proactive</link>
+      <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200686466/machine-learning-engineer-proactive</guid>
+      <pubDate>Tue, 08 Dec 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] snowflake — Senior Forward Deployed Engineer - AI/ML (US-CA-Menlo Park | US-NY-New York)</title>
+      <link>https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1</link>
+      <description>&lt;p&gt;snowflake&lt;/p&gt;&lt;p&gt;US-CA-Menlo Park | US-NY-New York&lt;/p&gt;&lt;p&gt;$200K – $287.5K&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1</guid>
+      <pubDate>Tue, 08 Dec 2026 23:58:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Bay] [Search/Rec/Ads] Apple — Senior Machine Learning Engineer - Ads Auction (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200698222/senior-machine-learning-engineer-ads-auction</link>
@@ -15,53 +29,88 @@
       <pubDate>Mon, 07 Dec 2026 23:59:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Bay] [ML] 1five — Machine Learning Tech Lead (San Francisco, United States)</title>
+      <link>https://nlppeople.com/jobs/machine-learning-tech-lead-san-francisco</link>
+      <description>&lt;p&gt;1five&lt;/p&gt;&lt;p&gt;San Francisco, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/machine-learning-tech-lead-san-francisco</guid>
+      <pubDate>Mon, 07 Dec 2026 23:58:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Bay] [ML] Anthropic — Staff+ Software Engineer, ML Infrastructure (San Francisco, CA | New York City, NY | Seattle, WA)</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5499347008</link>
       <description>&lt;p&gt;Anthropic&lt;/p&gt;&lt;p&gt;San Francisco, CA | New York City, NY | Seattle, WA&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/anthropic/jobs/5499347008</guid>
-      <pubDate>Mon, 07 Dec 2026 23:58:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [ML] Pinterest Job Advertisements — Sr. Machine Learning Engineer (San Francisco, United States)</title>
+      <link>https://nlppeople.com/jobs/sr-machine-learning-engineer-san-francisco-2</link>
+      <description>&lt;p&gt;Pinterest Job Advertisements&lt;/p&gt;&lt;p&gt;San Francisco, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/sr-machine-learning-engineer-san-francisco-2</guid>
+      <pubDate>Mon, 07 Dec 2026 23:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] Roblox — Senior Network Engineer, AI Infra (San Mateo, CA, United States)</title>
       <link>https://careers.roblox.com/jobs/8440674?gh_jid=8440674</link>
       <description>&lt;p&gt;Roblox&lt;/p&gt;&lt;p&gt;San Mateo, CA, United States&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.roblox.com/jobs/8440674?gh_jid=8440674</guid>
-      <pubDate>Mon, 07 Dec 2026 23:57:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:55:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] Roblox — Senior/Principal AI Platform Engineer, Foundation AI  (San Mateo, CA, United States)</title>
       <link>https://careers.roblox.com/jobs/8407613?gh_jid=8407613</link>
       <description>&lt;p&gt;Roblox&lt;/p&gt;&lt;p&gt;San Mateo, CA, United States&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.roblox.com/jobs/8407613?gh_jid=8407613</guid>
-      <pubDate>Mon, 07 Dec 2026 23:56:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Infra] 1five — Inference Engineer (San Francisco, United States)</title>
+      <link>https://nlppeople.com/jobs/inference-engineer-san-francisco</link>
+      <description>&lt;p&gt;1five&lt;/p&gt;&lt;p&gt;San Francisco, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/inference-engineer-san-francisco</guid>
+      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] 1five — Post-Training Research Scientist (San Francisco, United States)</title>
+      <link>https://nlppeople.com/jobs/post-training-research-scientist-san-francisco-2</link>
+      <description>&lt;p&gt;1five&lt;/p&gt;&lt;p&gt;San Francisco, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/post-training-research-scientist-san-francisco-2</guid>
+      <pubDate>Mon, 07 Dec 2026 23:52:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Research] Anthropic — Research Engineer, Visual Safety (New York City, NY; San Francisco, CA; Seattle, WA)</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5503602008</link>
       <description>&lt;p&gt;Anthropic&lt;/p&gt;&lt;p&gt;New York City, NY; San Francisco, CA; Seattle, WA&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/anthropic/jobs/5503602008</guid>
-      <pubDate>Mon, 07 Dec 2026 23:55:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Research] Apple — GenAI Research Engineer (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200694136/genai-research-engineer</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200694136/genai-research-engineer</guid>
-      <pubDate>Mon, 07 Dec 2026 23:54:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [ML] Armstrong World Industries — Machine Learning Engineer (Remote, Remote, US, United States)</title>
+      <link>https://nlppeople.com/jobs/machine-learning-engineer-remote-remote-us</link>
+      <description>&lt;p&gt;Armstrong World Industries&lt;/p&gt;&lt;p&gt;Remote, Remote, US, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/machine-learning-engineer-remote-remote-us</guid>
+      <pubDate>Mon, 07 Dec 2026 23:49:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai</title>
       <link>https://news.ycombinator.com/item?id=50791313</link>
       <description>&lt;p&gt;Straitly&lt;/p&gt;&lt;p&gt;Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr | https://straitly.ai&lt;/p&gt;&lt;p&gt;Straitly | Paid Market Research Tester | REMOTE (US/Canada) | Freelance/Contract | $30-40/hr |  https://straitly.ai  We run one API that gives developers access to many AI models at lower prices. We&amp;#x27;re doing paid market research and building a group of freelancers we can send studies to. The work: try a signup flow, make a few API calls, and tell us what&amp;#x27;s good and what&amp;#x27;s bad. You&amp;#x27;ll join a group chat with other freelancers. We post tasks there and whoever is free picks them up. Paid per completed task. About one hour at a time, whenever we have a study. Not full-time. Must have: located in the US or Canada, comfortable using a computer, and a Reddit account (X is optional). Preferred: active on Reddit or X, especially in tech, AI or startup communities; uses AI tools like ChatGPT, Claude or Cursor; interested in software, startups or entrepreneurship; open to sharing your honest experience with tools you test on your own socials. Everyone has a short video call with us before being hired. I&amp;#x27;m one of the founders and I read every application. Apply (about 3 minutes):  https://forms.gle/gn5JxUV9o1Y13RhL8 &lt;/p&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50791313</guid>
-      <pubDate>Mon, 07 Dec 2026 23:53:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:48:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] snowflake — AI Incubation &amp; Platform Specialist (US-USA-Remote)</title>
       <link>https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f</link>
       <description>&lt;p&gt;snowflake&lt;/p&gt;&lt;p&gt;US-USA-Remote&lt;/p&gt;&lt;p&gt;$180,000 – $236,250&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f</guid>
-      <pubDate>Mon, 07 Dec 2026 23:52:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:47:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [LLM] Creatify — Agent Engineer (Mountain View, United States)</title>
