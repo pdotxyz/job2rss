@@ -21,7 +21,7 @@ crypto.xml engineering/data/research roles from crypto ATS boards (companies.txt
 quant.xml jobs from kadoa-org/quant-jobs (89 quant firms) in the US, remote or China,
           prefixed [Remote|US|China] [roleCategory].
 remote.xml every job from the job channels listed in greatghoul/remote-working (Telegram,
-          V2EX, eleduck, remote boards) that is remote in the US, China or worldwide;
+          V2EX, eleduck, remote boards, We Work Remotely, Remote OK) that is remote in the US, China or worldwide;
           no role filter. Prefixed [US] / [CN] / [Global] (or combinations).
 
 state.json remembers every job already seen, so a job appears in the feed once,
@@ -294,6 +294,32 @@ def nlppeople(seen):
             )
 
 
+def workable(slug):
+    for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}").json().get("jobs", []):
+        yield dict(
+            guid=j["url"], title=j["title"], company=slug,
+            where=", ".join(filter(None, [j.get("city"), j.get("state"), j.get("country")])),
+            remote=bool(j.get("telecommuting")), date=(j.get("published_on") or "")[:10], extra="",
+        )
+
+
+def smartrecruiters(company):
+    offset = 0
+    while True:
+        data = get(f"https://api.smartrecruiters.com/v1/companies/{company}/postings",
+                   params={"limit": 100, "offset": offset}).json()
+        for j in data.get("content", []):
+            loc = j.get("location") or {}
+            yield dict(
+                guid=f"https://jobs.smartrecruiters.com/{company}/{j['id']}", title=j["name"],
+                company=company, where=loc.get("fullLocation") or "", remote=bool(loc.get("remote")),
+                date=(j.get("releasedDate") or "")[:10], extra="",
+            )
+        offset += 100
+        if offset >= data.get("totalFound", 0):
+            return
+
+
 def apple(pages=5):
     """Newest 'machine learning' postings in the US (sorted newest first)."""
     for page in range(1, pages + 1):
@@ -411,6 +437,22 @@ def eleduck(pages=4):
                              f"{tags} | {p.get('summary') or ''}", p["published_at"][:10])
 
 
+def weworkremotely():
+    """Region field ('Anywhere in the World', 'USA Only', ...) decides the tag."""
+    for it in ET.fromstring(get("https://weworkremotely.com/remote-jobs.rss").content).iter("item"):
+        region = " ".join(filter(None, [it.findtext("region"), it.findtext("country")]))
+        yield remote_job("weworkremotely", it.findtext("guid"), it.findtext("title") or "",
+                         f"{region} · {it.findtext('category') or ''}",
+                         parsedate_to_datetime(it.findtext("pubDate")).strftime("%Y-%m-%d"))
+
+
+def remoteok():
+    """Location field ('US Only', 'Worldwide', 'Europe', ...) decides the tag."""
+    for j in get("https://remoteok.com/api").json()[1:]:
+        yield remote_job("remoteok", j["url"], f"{j.get('company', '')}: {j.get('position', '')}",
+                         j.get("location") or "", (j.get("date") or "")[:10])
+
+
 # Boards without an API: each job is a card around a link matching the pattern.
 CARD_SITES = [  # (source, list page, base for relative links, job link pattern)
     ("remotecn", "https://remotecn.com/", "https://remotecn.com", r"/jobs/\d+"),
@@ -471,7 +513,8 @@ def guess_date(t):
 
 
 REMOTE_ONLY_SOURCES = {"tg:remote_cn", "tg:remote_job_cn", "tg:RemoteJobsCN", "v2ex:remote", "remotecn",
-                       "yuanchengdao", "remotejobscn", "wujiework", "freshremoteroles", "findremote"}
+                       "yuanchengdao", "remotejobscn", "wujiework", "freshremoteroles", "findremote",
+                       "weworkremotely", "remoteok"}
 R_REMOTE = re.compile(r"远程|居家|在家办公|remote|work from home|wfh|anywhere|全球|worldwide|distributed", re.I)
 R_ONSITE = re.compile(r"不支持远程|不接受远程|不可远程|非远程|无远程|不远程|需坐班|驻场|on-?site only|hybrid|混合办公", re.I)
 R_US = re.compile(r"United States|\bUSA\b|\bU\.S\.|\bUS\b|美国|北美|North America|Americas", re.I)
@@ -501,7 +544,7 @@ def remote_region(job):
 def collect_remote(seen):
     sources = [(f"tg:{c}", lambda c=c: telegram(c)) for c in ("remote_cn", "remote_job_cn", "RemoteJobsCN")]
     sources += [("v2ex:remote", lambda: v2ex("remote")), ("v2ex:jobs", lambda: v2ex("tab/jobs")),
-                ("eleduck", eleduck)]
+                ("eleduck", eleduck), ("weworkremotely", weworkremotely), ("remoteok", remoteok)]
     sources += [(s, lambda a=(s, u, b, p): cards(*a)) for s, u, b, p in CARD_SITES]
     items, alive, failed = {}, set(), []
     keys = {it.get("key") for it in seen.values()}
@@ -541,7 +584,8 @@ def job_key(job):
     return re.sub(r"[^a-z0-9]", "", f"{job['company']}|{job['title']}".lower())
 
 
-ATS = {"ashby": ashby, "greenhouse": greenhouse, "lever": lever}
+ATS = {"ashby": ashby, "greenhouse": greenhouse, "lever": lever,
+       "workable": workable, "smartrecruiters": smartrecruiters}
 
 
 def collect(feed, seen, sources, role, where_tag):
