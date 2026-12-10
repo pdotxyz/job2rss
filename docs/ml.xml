@@ -6,7 +6,21 @@
     <description>ML / search / data jobs</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[Bay] [Research] Google — Principal M-LLM Post-Training and Execution Software Engineer, XR (San Jose, United States)</title>
+      <link>https://nlppeople.com/jobs/principal-m-llm-post-training-and-execution-software-engineer-xr-san-jose</link>
+      <description>&lt;p&gt;Google&lt;/p&gt;&lt;p&gt;San Jose, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/principal-m-llm-post-training-and-execution-software-engineer-xr-san-jose</guid>
+      <pubDate>Thu, 10 Dec 2026 23:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Research] Google — Principal Multimodal LLM Research Scientist, XR (San Jose, United States)</title>
+      <link>https://nlppeople.com/jobs/principal-multimodal-llm-research-scientist-xr-san-jose</link>
+      <description>&lt;p&gt;Google&lt;/p&gt;&lt;p&gt;San Jose, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/principal-multimodal-llm-research-scientist-xr-san-jose</guid>
+      <pubDate>Thu, 10 Dec 2026 23:58:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Bay] [Search/Rec/Ads] Apple — Senior Software Engineer, Apple Ads (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200698188/senior-software-engineer-apple-ads</link>
@@ -22,74 +36,102 @@
       <pubDate>Wed, 09 Dec 2026 23:58:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Bay] [ML] SAP IT Business Systeme — Senior Data and Applied Scientist (Palo Alto, United States)</title>
+      <link>https://nlppeople.com/jobs/senior-data-and-applied-scientist-palo-alto</link>
+      <description>&lt;p&gt;SAP IT Business Systeme&lt;/p&gt;&lt;p&gt;Palo Alto, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/senior-data-and-applied-scientist-palo-alto</guid>
+      <pubDate>Wed, 09 Dec 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Bay] [LLM] Robinhood — Software Engineer, AI Security (Bellevue, WA; Menlo Park, CA)</title>
       <link>https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&amp;gh_jid=8458185</link>
       <description>&lt;p&gt;Robinhood&lt;/p&gt;&lt;p&gt;Bellevue, WA; Menlo Park, CA&lt;/p&gt;</description>
       <guid isPermaLink="false">https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&amp;gh_jid=8458185</guid>
-      <pubDate>Wed, 09 Dec 2026 23:57:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Data/SWE] lambda — Software Engineer - Fleet Orchestration Data Platform (San Francisco Office (Fremont St) | San Jose Office (First St) | Bellevue Office)</title>
       <link>https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd</link>
       <description>&lt;p&gt;lambda&lt;/p&gt;&lt;p&gt;San Francisco Office (Fremont St) | San Jose Office (First St) | Bellevue Office&lt;/p&gt;&lt;p&gt;$266K – $395K • Multiple Ranges&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd</guid>
-      <pubDate>Wed, 09 Dec 2026 23:56:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Infra] HCLTech — MLOps Technical Lead (Santa Clara, United States)</title>
+      <link>https://nlppeople.com/jobs/mlops-technical-lead-santa-clara</link>
+      <description>&lt;p&gt;HCLTech&lt;/p&gt;&lt;p&gt;Santa Clara, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/mlops-technical-lead-santa-clara</guid>
+      <pubDate>Wed, 09 Dec 2026 23:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bay] [Infra] Subquadratic — Member of Technical Staff - Inference (San Francisco, United States)</title>
+      <link>https://nlppeople.com/jobs/member-of-technical-staff-inference-san-francisco-2</link>
+      <description>&lt;p&gt;Subquadratic&lt;/p&gt;&lt;p&gt;San Francisco, United States&lt;/p&gt;&lt;p&gt;Machine Learning Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/member-of-technical-staff-inference-san-francisco-2</guid>
+      <pubDate>Wed, 09 Dec 2026 23:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Infra] openai — Principal Software Engineer, Model Serving Platform (Performance) (San Francisco)</title>
       <link>https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09</link>
       <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$401K – $510K&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09</guid>
-      <pubDate>Wed, 09 Dec 2026 23:55:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:52:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Research] Apple — AIML - Machine Learning Researcher, MLR (Cupertino)</title>
       <link>https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr</link>
       <description>&lt;p&gt;Apple&lt;/p&gt;&lt;p&gt;Cupertino&lt;/p&gt;&lt;p&gt;Machine Learning and AI&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr</guid>
-      <pubDate>Wed, 09 Dec 2026 23:54:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Research] notion — Research Engineer, Notion Labs (San Francisco, California | New York, New York)</title>
       <link>https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da</link>
       <description>&lt;p&gt;notion&lt;/p&gt;&lt;p&gt;San Francisco, California | New York, New York&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da</guid>
-      <pubDate>Wed, 09 Dec 2026 23:53:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:50:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Research] openai — Research Engineer/Research Scientist-Post Training, Consumer Agents (San Francisco)</title>
       <link>https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8</link>
       <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;$380K – $500K&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8</guid>
-      <pubDate>Wed, 09 Dec 2026 23:52:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:49:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [Search/Rec/Ads] GitLab — Staff Backend Engineer, Unified Search and Query API (Remote, United States)</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8965449002</link>
       <description>&lt;p&gt;GitLab&lt;/p&gt;&lt;p&gt;Remote, United States&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/gitlab/jobs/8965449002</guid>
-      <pubDate>Wed, 09 Dec 2026 23:51:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Remote] [ML] Diverse Lynx — AI/ML Engineer (Remote, US, United States)</title>
+      <link>https://nlppeople.com/jobs/ai-ml-engineer-remote-us-2</link>
+      <description>&lt;p&gt;Diverse Lynx&lt;/p&gt;&lt;p&gt;Remote, US, United States&lt;/p&gt;&lt;p&gt;AI and LLM Engineers&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://nlppeople.com/jobs/ai-ml-engineer-remote-us-2</guid>
+      <pubDate>Wed, 09 Dec 2026 23:47:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] Instacart — Applied AI Lead (United States - Remote)</title>
       <link>https://instacart.careers/job/?gh_jid=8469344</link>
       <description>&lt;p&gt;Instacart&lt;/p&gt;&lt;p&gt;United States - Remote&lt;/p&gt;</description>
       <guid isPermaLink="false">https://instacart.careers/job/?gh_jid=8469344</guid>
-      <pubDate>Wed, 09 Dec 2026 23:50:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:46:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [LLM] snowflake — Staff Software Engineer — AI, Developer Experience (US-WA-Bellevue)</title>
       <link>https://jobs.ashbyhq.com/snowflake/58937cf4-7faf-4c91-9004-8b68bcb6a733</link>
       <description>&lt;p&gt;snowflake&lt;/p&gt;&lt;p&gt;US-WA-Bellevue&lt;/p&gt;&lt;p&gt;$236K – $339.2K&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/snowflake/58937cf4-7faf-4c91-9004-8b68bcb6a733</guid>
-      <pubDate>Wed, 09 Dec 2026 23:49:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:45:00 +0000</pubDate>
     </item>
     <item>
       <title>[Remote] [Data/SWE] Coinbase — Staff Software Engineer, Data Platform (Remote - USA)</title>
       <link>https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697</link>
       <description>&lt;p&gt;Coinbase&lt;/p&gt;&lt;p&gt;Remote - USA&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697</guid>
-      <pubDate>Wed, 09 Dec 2026 23:48:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:44:00 +0000</pubDate>
     </item>
     <item>
       <title>[Bay] [Search/Rec/Ads] Google — Software Engineer III, AI/ML, Search (Mountain View, United States)</title>
