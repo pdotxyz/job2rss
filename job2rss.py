@@ -179,6 +179,78 @@ CATEGORIES = [
 ]
 CAT_RANK = {"Search/Rec/Ads": 0, "ML": 1, "LLM": 2, "Data/SWE": 3, "Infra": 4, "Research": 5}
 
+# CV keywords scored against title + job description: (label, weight, regex). ★ in the cv = 2, else 1.
+# (?-i:...) marks case-sensitive acronyms.
+SKILLS = [(label, w, re.compile(rx, re.I)) for label, w, rx in [
+    # Search / Ranking / Recommendation
+    ("Search Ranking", 2, r"search ranking|ranking (model|system|algorithm)s?|learning.to.rank"),
+    ("Relevance", 2, r"relevan(ce|cy)"),
+    ("Query Understanding", 2, r"query understanding|query (intent|rewrit|expansion)"),
+    ("Semantic Retrieval", 2, r"semantic (retrieval|search)"),
+    ("Information Retrieval", 2, r"information retrieval"),
+    ("Product Search", 2, r"product search"),
+    ("Vector Search", 2, r"vector (search|database|db|index)|\bANN\b|approximate nearest"),
+    ("Dense Retrieval", 2, r"dense retrieval"),
+    ("Hybrid Retrieval", 2, r"hybrid (retrieval|search)"),
+    ("Cross-encoder", 2, r"cross.?encoder"),
+    ("Dual-encoder", 2, r"(dual|two|bi).?(encoder|tower)"),
+    ("Personalization", 2, r"personali[sz]"),
+    ("Recommendation Systems", 1, r"recommend(ation|er) (system|engine|model)|recommenders?\b|recsys"),
+    ("p13n", 1, r"\bp13n\b"),
+    ("Cold-Start", 1, r"cold.?start"),
+    ("CTR/Conversion Prediction", 1, r"(?-i:\bCTR\b)|click.?through|conversion (rate )?predict|\bCVR\b"),
+    ("Multi-Task Learning", 1, r"multi.?task"),
+    ("Uplift Modeling", 1, r"uplift"),
+    ("Ad Relevance", 1, r"ads? relevance"),
+    ("Bidding", 1, r"\bbidding|auto.?bid"),
+    ("Entity Resolution", 1, r"entity (resolution|matching|linking)"),
+    ("Knowledge Graph", 1, r"knowledge graph"),
+    ("Item Understanding", 1, r"item understanding"),
+    ("Diversity-aware Ranking", 1, r"diversity.{0,30}(rank|recommend|retriev|result)|(rank|recommend)\w*.{0,30}diversity"),
+    # LLM / GenAI / Agents
+    ("LLM", 2, r"\bLLMs?\b|large language model"),
+    ("RAG", 2, r"(?-i:\bRAG\b)|retrieval.augmented"),
+    ("LLM-as-a-judge", 2, r"llm.as.a.judge|llm.judge"),
+    ("Prompting", 2, r"prompt(ing| engineering| design| tuning|s\b)"),
+    ("Fine-tuning", 2, r"fine.?tun"),
+    ("Knowledge Distillation", 2, r"distillation"),
+    ("Mixture of Experts", 1, r"mixture.of.experts|(?-i:\bMoE\b)"),
+    ("Golden Datasets", 1, r"golden (data|set)"),
+    ("LLM-Assisted Labeling", 1, r"(llm|ai|model).assisted (label|annotat)|auto.?label"),
+    # Multimodal / Models
+    ("Transformer", 2, r"transformer"),
+    ("Contrastive Learning", 2, r"contrastive"),
+    ("Embeddings", 2, r"embedding"),
+    ("Representation Learning", 2, r"representation learning"),
+    ("Multimodal", 2, r"multi.?modal"),
+    ("VLM", 1, r"\bVLMs?\b|vision.language"),
+    ("Gemma", 1, r"\bgemma\b"),
+    ("CLIP", 1, r"(?-i:\bCLIP\b)"),
+    ("GNN", 1, r"\bGNNs?\b|graph neural"),
+    # Infra / MLOps
+    ("Low-latency Serving", 2, r"low.?latency|(model|online) serving"),
+    ("Feature Pipelines", 2, r"feature (pipeline|store|engineering)"),
+    ("Drift Detection", 2, r"drift"),
+    # Statistics / Data Science
+    ("NDCG", 2, r"\bNDCG\b"),
+    ("Ph.D. Statistics", 2, r"ph\.?d\.?[^.]{0,40}statistic|statistic[^.]{0,40}ph\.?d"),
+    ("Statistical Modeling", 2, r"statistical model"),
+    ("Bayesian", 1, r"bayesian"),
+    ("Time-Series", 1, r"time.?series|forecasting"),
+    ("Causal", 1, r"causal"),
+    ("LTV", 1, r"(?-i:\bLTV\b)|lifetime value"),
+    ("R", 1, r"(?-i:\bR\b)(?![&/-])"),
+    # Safety / Fraud / Moderation
+    ("Fraud Detection", 2, r"fraud"),
+    ("Anomaly Detection", 2, r"anomal"),
+]]
+
+
+def skill_score(text):
+    """(score, [matched labels]) of the CV keywords found in text."""
+    hits = [(label, w) for label, w, rx in SKILLS if rx.search(text)]
+    return sum(w for _, w in hits), [label for label, _ in hits]
+
 
 def category(title):
     """title is the stored item title '[Region] Company — Role (where)'; classify the role part."""
@@ -220,16 +292,18 @@ def ashby(slug):
             where=" | ".join(filter(None, locs)), remote=bool(j.get("isRemote")),
             date=(j.get("publishedAt") or "")[:10],
             extra=((j.get("compensation") or {}).get("compensationTierSummary") or ""),
+            text=j.get("descriptionPlain") or "",
         )
 
 
 def greenhouse(slug):
-    data = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs").json()
+    data = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true").json()
     for j in data.get("jobs", []):
         yield dict(
             guid=j["absolute_url"], title=j["title"], company=j.get("company_name") or slug,
             where=(j.get("location") or {}).get("name", ""), remote=False,
             date=(j.get("first_published") or j.get("updated_at") or "")[:10], extra="",
+            text=strip_html(html.unescape(j.get("content") or "")),
         )
 
 
@@ -242,6 +316,8 @@ def lever(slug):
             where=" | ".join(filter(None, locs)), remote=j.get("workplaceType") == "remote",
             date=datetime.fromtimestamp(j["createdAt"] / 1000, timezone.utc).strftime("%Y-%m-%d"),
             extra=cat.get("team") or "",
+            text=" ".join([j.get("descriptionPlain") or "", j.get("additionalPlain") or ""]
+                          + [strip_html(x.get("content") or "") for x in j.get("lists") or []]),
         )
 
 
@@ -573,10 +649,13 @@ def item_from(job, tag):
         title = f"[{tag}] {job['company']} — {job['title']}"
     if job["where"] and job["where"] != job["title"]:
         title += f" ({job['where'][:80]})"
+    score, hits = skill_score(" ".join([job["title"], job["extra"], job.get("text", "")]))
     desc = "".join(
         f"<p>{html.escape(x)}</p>" for x in (job["company"], job["where"], job["extra"]) if x
     )
-    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job))
+    if hits:
+        desc += f"<p>CV match {score}: {html.escape(', '.join(hits))}</p>"
+    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job), score=score)
 
 
 def job_key(job):
@@ -670,16 +749,17 @@ def write_feed(name, title, state, today):
     rank = RANK.get(name)
 
     def shown(it):
-        """ml/crypto: '[Bay] [ML] Company — Role'; quant unchanged."""
+        """ml/crypto: '[12] [Bay] [ML] Company — Role' (CV score, if any); quant unchanged."""
         if not rank:
             return it["title"]
         region, rest = it["title"].split(" ", 1)
-        return f"{region} [{category(it['title'])}] {rest}"
+        score = f"[{it['score']}] " if it.get("score") else ""
+        return f"{score}{region} [{category(it['title'])}] {rest}"
 
     def order(x):
         if not rank:
             return (0, 0, x[1]["title"], x[0])
-        return (rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
+        return (-x[1].get("score", 0), rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
 
     recent = sorted(((g, it) for g, it in state.items() if it["first_seen"] >= cutoff), key=order)
     recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then region, then role
