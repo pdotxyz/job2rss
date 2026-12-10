@@ -1,4 +1,4 @@
-# feed ats slug   (from ../rebuild/ml-jobs-plan.md and crypto-jobs-plan.md Tier 1)
+# feed ats slug (ats: ashby|greenhouse|lever|workable|smartrecruiters)   (from ../rebuild/ml-jobs-plan.md and crypto-jobs-plan.md Tier 1)
 ml ashby snowflake
 ml ashby sierra
 ml ashby notion
@@ -101,3 +101,5 @@ ml ashby pathos
 ml greenhouse figureai
 ml greenhouse heygen
 ml greenhouse assemblyai
+ml workable huggingface
+ml smartrecruiters Canva
