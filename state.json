@@ -2240,14 +2240,6 @@
 "posted": "2026-08-05",
 "title": "[US] Ripple  — Senior Software Engineer (Chicago, Illinois, United States)"
 },
-"https://ripple.com/careers/all-jobs/job/8110122?gh_jid=8110122": {
-"desc": "<p>Ripple </p><p>San Francisco, CA, United States</p>",
-"first_seen": "2026-08-13",
-"key": "rippleseniorsoftwareengineerripplexplatform",
-"link": "https://ripple.com/careers/all-jobs/job/8110122?gh_jid=8110122",
-"posted": "2026-08-13",
-"title": "[Bay] Ripple  — Senior Software Engineer, RippleX (Platform) (San Francisco, CA, United States)"
-},
 "https://ripple.com/careers/all-jobs/job/8129139?gh_jid=8129139": {
 "desc": "<p>Ripple </p><p>Chicago, Illinois, United States</p>",
 "first_seen": "2026-08-14",
@@ -3122,6 +3114,33 @@
 "posted": "2026-10-22",
 "title": "[Bay] Lyft — Data Scientist, Algorithms - Pricing - Rider Engagement (San Francisco, CA)"
 },
+"https://apply.workable.com/j/19A136F8E2": {
+"desc": "<p>huggingface</p><p>New York, New York, United States</p>",
+"first_seen": "2026-05-29",
+"key": "huggingfaceopensourcemachinelearningengineerusremote",
+"link": "https://apply.workable.com/j/19A136F8E2",
+"posted": "2026-05-29",
+"score": 0,
+"title": "[Remote] huggingface — Open-Source Machine Learning Engineer - US Remote (New York, New York, United States)"
+},
+"https://apply.workable.com/j/D6D882F48F": {
+"desc": "<p>huggingface</p><p>New York, New York, United States</p>",
+"first_seen": "2026-11-20",
+"key": "huggingfaceseniorsoftwaredataengineerbotdetectionusremote",
+"link": "https://apply.workable.com/j/D6D882F48F",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[Remote] huggingface — Senior Software/Data Engineer, Bot Detection - US Remote (New York, New York, United States)"
+},
+"https://apply.workable.com/j/F88446C814": {
+"desc": "<p>huggingface</p><p>United States</p>",
+"first_seen": "2026-09-21",
+"key": "huggingfacesenioropensourcepythonengineermldevelopertoolsusremote",
+"link": "https://apply.workable.com/j/F88446C814",
+"posted": "2026-09-21",
+"score": 0,
+"title": "[Remote] huggingface — Senior Open-Source Python Engineer, ML Developer Tools - US Remote (United States)"
+},
 "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004": {
 "desc": "<p>Figma</p><p>San Francisco, CA • New York, NY • United States</p>",
 "first_seen": "2025-06-02",
@@ -3617,6 +3636,15 @@
 "link": "https://careers.roblox.com/jobs/8440674?gh_jid=8440674",
 "posted": "2026-12-07",
 "title": "[Bay] Roblox — Senior Network Engineer, AI Infra (San Mateo, CA, United States)"
+},
+"https://careers.roblox.com/jobs/8448432?gh_jid=8448432": {
+"desc": "<p>Roblox</p><p>San Mateo, CA, United States</p><p>CV match 5: LLM, Knowledge Distillation, LLM-Assisted Labeling</p>",
+"first_seen": "2026-12-10",
+"key": "robloxprincipalmachinelearningengineerreliability",
+"link": "https://careers.roblox.com/jobs/8448432?gh_jid=8448432",
+"posted": "2026-12-10",
+"score": 5,
+"title": "[Bay] Roblox — Principal Machine Learning Engineer, Reliability (San Mateo, CA, United States)"
 },
 "https://coreweave.com/careers/job?4412177006&board=coreweave&gh_jid=4412177006": {
 "desc": "<p>CoreWeave</p><p>Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA</p>",
@@ -5738,6 +5766,15 @@
 "posted": "2026-12-08",
 "title": "[Bay] Apple — Senior ML Data Engineer, MLO (Cupertino)"
 },
+"https://jobs.apple.com/en-us/details/200698920/data-engineer-apple-ads": {
+"desc": "<p>Apple</p><p>Cupertino</p><p>Software and Services</p>",
+"first_seen": "2026-12-10",
+"key": "appledataengineerappleads",
+"link": "https://jobs.apple.com/en-us/details/200698920/data-engineer-apple-ads",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] Apple — Data Engineer, Apple Ads (Cupertino)"
+},
 "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2": {
 "desc": "<p>abridge</p><p>SF Office | NYC Office</p><p>$205K – $300K • Offers Equity</p>",
 "first_seen": "2026-11-18",
@@ -7274,6 +7311,15 @@
 "posted": "2026-10-06",
 "title": "[Remote] openai — Data Engineer, Core Experimentation (Seattle)"
 },
+"https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencesproteindesign",
+"link": "https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Protein Design (San Francisco)"
+},
 "https://jobs.ashbyhq.com/openai/3254f6a7-6353-4a77-beec-f37b832c99ae": {
 "desc": "<p>openai</p><p>New York City</p><p>$251K – $278K • Offers Equity</p>",
 "first_seen": "2026-09-29",
@@ -7314,6 +7360,15 @@
 "posted": "2025-09-23",
 "title": "[Bay] openai — Datacenter Networking Technician, AI Compute Deployment - Stargate (San Francisco)"
 },
+"https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencessmallmoleculardesign",
+"link": "https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Small Molecular Design (San Francisco)"
+},
 "https://jobs.ashbyhq.com/openai/40ed6975-ef61-4807-b748-37c2fa2b76c7": {
 "desc": "<p>openai</p><p>San Francisco</p><p>$266K – $455K • Offers Equity</p>",
 "first_seen": "2026-04-14",
@@ -7353,6 +7408,15 @@
 "link": "https://jobs.ashbyhq.com/openai/4d7145cf-ef4e-4a39-b1ef-b58e4e5c06d2",
 "posted": "2026-10-06",
 "title": "[Bay] openai — Software Engineer, Shop/Feed Ads  (San Francisco)"
+},
+"https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencesmicrobiology",
+"link": "https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Microbiology (San Francisco)"
 },
 "https://jobs.ashbyhq.com/openai/552396f4-dc83-43de-9230-6301e5f461bd": {
 "desc": "<p>openai</p><p>San Francisco | New York City</p><p>$197K – $278K • Offers Equity</p>",
@@ -7538,6 +7602,15 @@
 "posted": "2026-05-15",
 "title": "[Bay] openai — Data Scientist, Safety (San Francisco)"
 },
+"https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencesgenomics",
+"link": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Genomics (San Francisco)"
+},
 "https://jobs.ashbyhq.com/openai/9248eab6-74e0-4940-98eb-ca09b17da532": {
 "desc": "<p>openai</p><p>San Francisco</p><p>$266K – $445K • Offers Equity</p>",
 "first_seen": "2026-08-24",
@@ -7545,6 +7618,15 @@
 "link": "https://jobs.ashbyhq.com/openai/9248eab6-74e0-4940-98eb-ca09b17da532",
 "posted": "2026-08-24",
 "title": "[Bay] openai — Software Engineer, AI accelerator Runtime (San Francisco)"
+},
+"https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencescomputationalchemistry",
+"link": "https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Computational Chemistry (San Francisco)"
 },
 "https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0": {
 "desc": "<p>openai</p><p>San Francisco | New York City</p><p>$197K – $278K • Offers Equity</p>",
@@ -7650,6 +7732,15 @@
 "posted": "2026-10-28",
 "title": "[Bay] openai — Lead Data Scientist, Cloud Distribution & Growth (San Francisco | Seattle)"
 },
+"https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencesmedicinalchemistry",
+"link": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Medicinal Chemistry (San Francisco)"
+},
 "https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445": {
 "desc": "<p>openai</p><p>San Francisco</p><p>$380K – $500K</p>",
 "first_seen": "2026-11-22",
@@ -7745,6 +7836,15 @@
 "link": "https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa",
 "posted": "2026-11-22",
 "title": "[Bay] openai — Research Engineer/Research Scientist-Post Training, Proactivity (San Francisco)"
+},
+"https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencescomputationalbiology",
+"link": "https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Computational Biology (San Francisco)"
 },
 "https://jobs.ashbyhq.com/openai/d4cd5172-d4bc-4f9e-956e-c6bcaef1c355": {
 "desc": "<p>openai</p><p>San Francisco</p><p>$266K – $445K • Offers Equity</p>",
@@ -7849,6 +7949,15 @@
 "link": "https://jobs.ashbyhq.com/openai/fc5bbc77-a30c-4e7a-9acc-8a2e748545b4",
 "posted": "2023-09-26",
 "title": "[Bay] openai — Data Engineer (San Francisco | Mountain View)"
+},
+"https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d": {
+"desc": "<p>openai</p><p>San Francisco</p><p>$163K – $347K • Offers Equity</p>",
+"first_seen": "2026-12-10",
+"key": "openaiappliedscientistlifesciencesmolecularbiology",
+"link": "https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] openai — Applied Scientist, Life Sciences - Molecular Biology (San Francisco)"
 },
 "https://jobs.ashbyhq.com/pathos/fbec38e7-d55b-4bb3-8c74-644d75626c82": {
 "desc": "<p>pathos</p><p>San Francisco</p>",
@@ -8681,6 +8790,24 @@
 "link": "https://news.ycombinator.com/item?id=50812696",
 "posted": "2026-12-08",
 "title": "[Bay] DataSF (City & County of San Francisco) | Data Engineer | Hybrid (in San Francisco) | Full-time | $143K - $180K"
+},
+"https://news.ycombinator.com/item?id=50838670": {
+"desc": "<p>Alternative Funding Group (AFG)</p><p>Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with guardrails the team trusts, and integrations across our CRM, email, and Google Workspace. Stack: Python and JS/TS (AI writes most of it, you direct and review it), Supabase, Vercel, AWS, OpenAI and Claude. You report to the co-founders, so no layers. We need 2+ years building with LLMs, working tools that real people use, and a strong habit of verifying AI output and managing context. You do not need to hand-write code. To apply, email roman@altfunding.com with your resume, 2 or 3 links to things you built, 3 to 5 sentences on one AI tool or automation you built and who used it, and a link or short screen recording of something you built with AI tools (name the tools). Fintech experience is a bonus, not required. Pay outside the US is adjusted for location and may be a contractor arrangement.</p><p>Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with guardrails the team trusts, and integrations across our CRM, email, and Google Workspace. Stack: Python and JS/TS (AI writes most of it, you direct and review it), Supabase, Vercel, AWS, OpenAI and Claude. You report to the co-founders, so no layers. We need 2+ years building with LLMs, working tools that real people use, and a strong habit of verifying AI output and managing context. You do not need to hand-write code. To apply, email roman@altfunding.com with your resume, 2 or 3 links to things you built, 3 to 5 sentences on one AI tool or automation you built and who used it, and a link or short screen recording of something you built with AI tools (name the tools). Fintech experience is a bonus, not required. Pay outside the US is adjusted for location and may be a contractor arrangement.</p><p>CV match 2: LLM</p>",
+"first_seen": "2026-12-10",
+"key": "alternativefundinggroupafgalternativefundinggroupafgappliedaiengineerfortlauderdaleflhybridoronsitepreferredremoteconsideredforexceptionalcandidateswith4",
+"link": "https://news.ycombinator.com/item?id=50838670",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Remote] Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+  (Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hyb)"
+},
+"https://news.ycombinator.com/item?id=50840520": {
+"desc": "<p>Stealth AI agents startup (Brazil)</p><p>Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6...</p><p>Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize |  https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6...  We&#x27;re building a team of AI agents for creators and companies: diagnosing a profile and its niche, predicting which scripts will perform before they&#x27;re posted, creating and editing content (image, carousel, video, digital twin) through conversation only, and publishing across platforms on autopilot or with an approval step. It should keep improving cycle after cycle. We&#x27;re choosing our technical co-founder through a contest. The eliminatory requirement is to have taken at least 1 creator profile and 1 company profile from zero to viral, 100% organic, no paid media, with a verifiable before/after. LinkedIn or portfolio is mandatory. You&#x27;d work alongside founders who have already founded a unicorn. The equity percentage and who we are are shared only with finalists, under NDA. Any technology you present stays yours until the partnership is formalized, and both sides sign an NDA before any full demo. To apply, use the page above. Applications close on 21/12/2026. Questions: 63dcx783@mail.grokbot.com</p><p>CV match 1: R</p>",
+"first_seen": "2026-12-10",
+"key": "stealthaiagentsstartupbrazilstealthaiagentsstartupbraziltechnicalcofounderremoteequityr30000us5280contestprizehttpsmuseaisconcursoagentesdeiapa",
+"link": "https://news.ycombinator.com/item?id=50840520",
+"posted": "2026-12-10",
+"score": 1,
+"title": "[Remote] Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa (Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$)"
 },
 "https://nlppeople.com/jobs/agent-engineer-mountain-view": {
 "desc": "<p>Creatify</p><p>Mountain View, United States</p><p>Machine Learning Engineers</p>",
@@ -34198,6 +34325,519 @@
 "posted": "2026-12-10",
 "title": "[CN] Remote跨境电商独立站运营/销售合伙人（长期稳定发展 可居家 可线下）EC-technology"
 },
+"https://libnomad.com/job/detail/5172/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Director, APJ Field Operations \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 面议 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 14小时35分钟前 \n 14 小时前</p>",
+"first_seen": "2026-12-10",
+"key": "directorapjfieldoperationsweworkremotely143514",
+"link": "https://libnomad.com/job/detail/5172/",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[CN] 🌐 Director, APJ Field Operations weworkremotely 💰 面议 远程 全职 14小时35分钟前 14 小时前"
+},
+"https://libnomad.com/job/detail/5173/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n BD（韩语） \n \n \n \n \n \n \n \n \n \n \n \n job3.co \n \n\n \n \n \n 💰 4-10K \n \n \n\n \n \n \n \n \n \n 远程 \n \n \n \n \n \n \n \n \n\n \n \n \n None, None \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 14小时15分钟前 \n 14 小时前</p>",
+"first_seen": "2026-12-10",
+"key": "bdjob3co410knonenone141514",
+"link": "https://libnomad.com/job/detail/5173/",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[CN] 🌐 BD（韩语） job3.co 💰 4-10K 远程 None, None 14小时15分钟前 14 小时前"
+},
+"https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-06",
+"key": "gravityglobalaccountdirector",
+"link": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+"posted": "2026-12-06",
+"score": 0,
+"title": "[US/Global] Gravity Global: Account Director"
+},
+"https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "badmarketingaccountmanagerlocalleadgeneration",
+"link": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] BAD Marketing: Account Manager, Local Lead Generation"
+},
+"https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "snowflakeaiincubationplatformspecialist",
+"link": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Snowflake: AI Incubation & Platform Specialist"
+},
+"https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "twilioarchitectsoftwareengineering",
+"link": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Twilio: Architect, Software Engineering"
+},
+"https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-06",
+"key": "meltzerhellrungllcassociateattorney",
+"link": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+"posted": "2026-12-06",
+"score": 0,
+"title": "[US] Meltzer Hellrung LLC: Associate Attorney"
+},
+"https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "valsoftcorporationbusinessdevelopmentmanageraccountexecutiveeastcoast",
+"link": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Valsoft Corporation: Business Development Manager (Account Executive) - East Coast"
+},
+"https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "elevenlabscontentoperationsaudiobooks",
+"link": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] ElevenLabs: Content Operations - Audiobooks"
+},
+"https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "intermediacoresystemsautomationengineer",
+"link": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Intermedia: Core Systems Automation Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "esendexcustomersuccessmanager",
+"link": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Esendex: Customer Success Manager"
+},
+"https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "ecpcustomersuccessmanagerstrategicaccounts",
+"link": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] ECP: Customer Success Manager, Strategic Accounts"
+},
+"https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "peoplegrovedirectorofpartnerengagement",
+"link": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] PeopleGrove: Director of Partner Engagement"
+},
+"https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "jitterbitengineeringmanagerbackend",
+"link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Jitterbit: Engineering Manager â Backend"
+},
+"https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "miratechfullstackjavaengineer",
+"link": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Miratech: Full Stack Java Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "stripegtmprogrammanagerpricingproductchanges",
+"link": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Stripe: GTM Program Manager, Pricing & Product Changes"
+},
+"https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "impruvonheadofproduct",
+"link": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Impruvon: Head of Product"
+},
+"https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-06",
+"key": "intermediaimplementationengineercontract",
+"link": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+"posted": "2026-12-06",
+"score": 0,
+"title": "[US] Intermedia: Implementation Engineer - Contract"
+},
+"https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "busrightimplementationspecialist",
+"link": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] BusRight: Implementation Specialist"
+},
+"https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "spiralyzejunioranalyticsspecialist",
+"link": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Spiralyze: Junior Analytics Specialist"
+},
+"https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "aecomlaborcompliancespecialistconstruction",
+"link": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] AECOM: Labor Compliance Specialist - Construction"
+},
+"https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "aecommineraleconomist",
+"link": "https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] AECOM: Mineral Economist"
+},
+"https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "mfilesorganizationalchangemanagementconsultantremoteusactetpreferred",
+"link": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] M-Files: Organizational Change Management Consultant (Remote USA, CT/ET Preferred)"
+},
+"https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733": {
+"desc": "<p>remoteok · Bangalore, India - Remote</p>",
+"first_seen": "2026-12-08",
+"key": "jumpcloudpartneraccountexecutivesmbnorthamericaregionindia",
+"link": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] JumpCloud: Partner Account Executive SMB North America Region India"
+},
+"https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "valsoftcorporationpayrollcompliancecoordinator",
+"link": "https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Valsoft Corporation: Payroll Compliance Coordinator"
+},
+"https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "veevasystemspeopleorganizationalresearcher",
+"link": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Veeva Systems: People & Organizational Researcher"
+},
+"https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "transperfectplayerexperiencecoordinator",
+"link": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] TransPerfect: Player Experience Coordinator"
+},
+"https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "salesloftprincipalrevenueenablementmanager",
+"link": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Salesloft: Principal Revenue Enablement Manager"
+},
+"https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "experianproductmanagerhealthcareplatformsintegrations",
+"link": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Experian: Product Manager, Healthcare Platforms & Integrations"
+},
+"https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "elevenlabsproductionmanagerenglishspeaking",
+"link": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] ElevenLabs: Production Manager (English Speaking)"
+},
+"https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "eversanaprogramspecialistii",
+"link": "https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] EVERSANA: Program Specialist II"
+},
+"https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "hardrockdigitalqaanalystsportsbook",
+"link": "https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Hard Rock Digital: QA Analyst - Sportsbook"
+},
+"https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "aecomrailsystemsdesignmanagersoutherncalifornia",
+"link": "https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] AECOM: Rail Systems Design Manager, Southern California"
+},
+"https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "lastpassregionalpartnermanagerreselleramer",
+"link": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] LastPass: Regional Partner Manager â Reseller, AMER"
+},
+"https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "nielseniqretailbusinessdevelopmentmanager",
+"link": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] NielsenIQ: Retail Business Development Manager"
+},
+"https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "ecpsalesdevelopmentrepresentative",
+"link": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] ECP: Sales Development Representative"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "informagroupplcseniorconsultantenterpriseconsulting",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Informa Group Plc.: Senior Consultant - Enterprise Consulting"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "mixpanelseniorcustomervaluearchitect",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Mixpanel: Senior Customer Value Architect"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "sgsseniorfipssecurityevaluator",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] SGS: Senior FIPS Security Evaluator"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "uraseniorintegrationengineer",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] ÅURA: Senior Integration Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "everpureseniorpresalessystemsengineercommercialrichmond",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Everpure: Senior Pre-Sales Systems Engineer, Commercial - Richmond"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "revinateseniorproductmarketingmanager",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Revinate: Senior Product Marketing Manager"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "gitlabseniorprogrammanagerenterprisetechnologyai",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] GitLab: Senior Program Manager, Enterprise Technology & AI"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-sales-analyst-deephealth-1138778": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "deephealthseniorsalesanalyst",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-sales-analyst-deephealth-1138778",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] DeepHealth: Senior Sales Analyst"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "snowflakeseniorsolutionengineerhealthcarelifescience",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Snowflake: Senior Solution Engineer, Healthcare & Life Science"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "grafanalabsseniorsolutionsengineeracquisitionwestcoastremote",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Grafana Labs: Senior Solutions Engineer, Acquisition | West Coast | Remote"
+},
+"https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "experiansoftwareandanalyticssolutionspecialist",
+"link": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Experian: Software and Analytics Solution Specialist"
+},
+"https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "zocdocspecialistcustomerexperience",
+"link": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] Zocdoc: Specialist, Customer Experience"
+},
+"https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "aecomsrcounsel",
+"link": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] AECOM: Sr Counsel"
+},
+"https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-06",
+"key": "tithelysrproductdesigner",
+"link": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+"posted": "2026-12-06",
+"score": 0,
+"title": "[US] Tithely: Sr. Product Designer"
+},
+"https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "everpuresrservicessolutionsconsultantadvancedservices",
+"link": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Everpure: Sr. Services Solutions Consultant, Advanced Services"
+},
+"https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-06",
+"key": "prophetxstaffdevopsengineer",
+"link": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+"posted": "2026-12-06",
+"score": 0,
+"title": "[US] ProphetX: Staff DevOps Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-07",
+"key": "urastaffintegrationengineer",
+"link": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] ÅURA: Staff Integration Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "gleanstrategicsolutionsengineereast",
+"link": "https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] Glean: Strategic Solutions Engineer, East"
+},
+"https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-08",
+"key": "jsheldllcsupervisorprojectcoordinationteampacifictimezone",
+"link": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] J.S. Held LLC: Supervisor, Project Coordination Team (Pacific Time Zone)"
+},
+"https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774": {
+"desc": "<p>remoteok · Worldwide</p>",
+"first_seen": "2026-12-08",
+"key": "duolingotelugulocalizationtranslatorlocalization",
+"link": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Duolingo: Telugu Localization Translator (Localization)"
+},
+"https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-09",
+"key": "onittransformationanalyst",
+"link": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Onit: Transformation Analyst"
+},
 "https://remotecn.com/jobs/10071": {
 "desc": "<p>remotecn · C++ AI Training Specialist About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matt Rise Data Labs · 🌍 全球 · 兼职 AI 后端开发 ● 7 小时前</p>",
 "first_seen": "2026-11-30",
@@ -36966,6 +37606,834 @@
 "posted": "",
 "title": "[US] Uscareers Yelp Sales Engineer, Restaurants (Remote - US) US"
 },
+"https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · Product</p>",
+"first_seen": "2026-12-08",
+"key": "6sensestaffproductmanageragenticactivation",
+"link": "https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US/Global] 6sense: Staff Product Manager - Agentic Activation"
+},
+"https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect": {
+"desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
+"first_seen": "2024-06-16",
+"key": "ateamseniorindependentaiengineerarchitect",
+"link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+"posted": "2024-06-16",
+"score": 0,
+"title": "[Global] A.Team: Senior Independent AI Engineer / Architect"
+},
+"https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr": {
+"desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
+"first_seen": "2024-06-16",
+"key": "ateamseniorindependentsoftwaredeveloper90170hr",
+"link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+"posted": "2024-06-16",
+"score": 0,
+"title": "[Global] A.Team: Senior Independent Software Developer ($90-$170/hr)"
+},
+"https://weworkremotely.com/remote-jobs/acera-defi-trader": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2026-12-08",
+"key": "aceradefitrader",
+"link": "https://weworkremotely.com/remote-jobs/acera-defi-trader",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Acera: DeFi Trader"
+},
+"https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us": {
+"desc": "<p>weworkremotely · USA Only · Design</p>",
+"first_seen": "2026-12-07",
+"key": "aecomictdesignerremoteus",
+"link": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[US] AECOM: ICT Designer, Remote (US)"
+},
+"https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "aegisnetincsarbanesoxleysoxtestingspecialist",
+"link": "https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] AEGIS.net, Inc.: Sarbanes-Oxley (SOX) Testing Specialist"
+},
+"https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-identity": {
+"desc": "<p>weworkremotely · Anywhere in the World · Product</p>",
+"first_seen": "2026-12-09",
+"key": "affirmmanagersoftwareengineeringidentity",
+"link": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-identity",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Affirm: Manager, Software Engineering (Identity)"
+},
+"https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketing-and-privacy-engineering": {
+"desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "affirmmanagersoftwareengineeringmarketingandprivacyengineering",
+"link": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketing-and-privacy-engineering",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Affirm: Manager, Software Engineering (Marketing and Privacy Engineering)"
+},
+"https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-09",
+"key": "affirmmanagersoftwareengineeringmarketplaceperformance",
+"link": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Affirm: Manager, Software Engineering (Marketplace Performance)"
+},
+"https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2026-12-08",
+"key": "alinatelehealthhrcompliancespecialist",
+"link": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Alina Telehealth: HR & Compliance Specialist"
+},
+"https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-09",
+"key": "anthropicstaffapplicationsecurityengineer",
+"link": "https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Anthropic: Staff+ Application Security Engineer"
+},
+"https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-09",
+"key": "anthropicstaffseniordatacentersecurityengineer",
+"link": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Anthropic: Staff / Senior Data Center Security Engineer"
+},
+"https://weworkremotely.com/remote-jobs/barn2-partnerships-outbound-growth-specialist": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇦🇹 Austria, 🇧🇪 Belgium, 🇧🇬 Bulgaria, 🇨🇦 Canada, 🇨🇭 Switzerland, 🇨🇾 Cyprus, 🇨🇿 Czechia, 🇩🇪 Germany, 🇩🇰 Denmark, 🇪🇪 Estonia, 🇪🇸 Spain, 🇫🇮 Finland, 🇫🇷 France, 🇬🇧 United Kingdom of Great Britain and Northern Ireland, 🇬🇷 Greece, 🇭🇷 Croatia, 🇭🇺 Hungary, 🇮🇪 Ireland, 🇮🇸 Iceland, 🇮🇹 Italy, 🇱🇹 Lithuania, 🇱🇺 Luxembourg, 🇱🇻 Latvia, 🇲🇹 Malta, 🇳🇱 Netherlands, 🇳🇴 Norway, 🇵🇱 Poland, 🇵🇹 Portugal, 🇷🇴 Romania, 🇸🇪 Sweden, 🇸🇮 Slovenia, 🇸🇰 Slovakia, and 🇺🇸 United States of America · Sales and Marketing</p>",
+"first_seen": "2026-12-04",
+"key": "barn2partnershipsoutboundgrowthspecialist",
+"link": "https://weworkremotely.com/remote-jobs/barn2-partnerships-outbound-growth-specialist",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[US/Global] Barn2: Partnerships & Outbound Growth Specialist"
+},
+"https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer": {
+"desc": "<p>weworkremotely · Anywhere in the World · Customer Support</p>",
+"first_seen": "2026-12-09",
+"key": "beyondtrusttechnicalsupportengineer",
+"link": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] BeyondTrust: Technical Support Engineer"
+},
+"https://weworkremotely.com/remote-jobs/c4media-inc-digital-marketing-specialist": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-12-01",
+"key": "c4mediaincdigitalmarketingspecialist",
+"link": "https://weworkremotely.com/remote-jobs/c4media-inc-digital-marketing-specialist",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Global] C4Media Inc.: Digital Marketing Specialist"
+},
+"https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-10-28",
+"key": "cambridgeinformationgroupincfrontenddeveloper",
+"link": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
+"posted": "2026-10-28",
+"score": 0,
+"title": "[Global] Cambridge Information Group Inc: Front-End Developer"
+},
+"https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · Design</p>",
+"first_seen": "2026-10-21",
+"key": "catakorgraphicdesigner",
+"link": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
+"posted": "2026-10-21",
+"score": 0,
+"title": "[US/Global] Cata-Kor: Graphic Designer"
+},
+"https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-02",
+"key": "cloverhealthseniorsoftwareengineerrd",
+"link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
+"posted": "2026-12-02",
+"score": 0,
+"title": "[Global] Clover Health: Senior Software Engineer (R&D)"
+},
+"https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "commercialrealtymortgageoriginatornoexperiencerequired",
+"link": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Commercial Realty: Mortgage Originator NO EXPERIENCE REQUIRED"
+},
+"https://weworkremotely.com/remote-jobs/contra-content-writer-2": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2026-12-01",
+"key": "contracontentwriter",
+"link": "https://weworkremotely.com/remote-jobs/contra-content-writer-2",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Global] Contra: Content writer"
+},
+"https://weworkremotely.com/remote-jobs/contra-copy-writer": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2026-12-01",
+"key": "contracopywriter",
+"link": "https://weworkremotely.com/remote-jobs/contra-copy-writer",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Global] Contra: Copy Writer"
+},
+"https://weworkremotely.com/remote-jobs/cosella-sales-closer": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-12-09",
+"key": "cosellasalescloser",
+"link": "https://weworkremotely.com/remote-jobs/cosella-sales-closer",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Cosella: Sales Closer"
+},
+"https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-04-13",
+"key": "creditwellnessllcinsidesalesaccountexecutive",
+"link": "https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive",
+"posted": "2026-04-13",
+"score": 0,
+"title": "[Global] Credit Wellness LLC: Inside Sales - Account Executive"
+},
+"https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-12-08",
+"key": "cvediamarketingmanagerremotefulltime",
+"link": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] CVEDIA: Marketing Manager - Remote - Full Time"
+},
+"https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train": {
+"desc": "<p>weworkremotely · USA Only · All Other Remote</p><p>CV match 2: Prompting</p>",
+"first_seen": "2023-06-21",
+"key": "dataannotationtechftptremoteaipromptengineeringevaluationwilltrain",
+"link": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train",
+"posted": "2023-06-21",
+"score": 2,
+"title": "[US] DataAnnotation.tech: FT/PT Remote AI Prompt Engineering & Evaluation - Will Train"
+},
+"https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇧🇷 Brazil · Front-End Programming</p>",
+"first_seen": "2026-12-04",
+"key": "databricksforwarddeployedengineer",
+"link": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Global] Databricks: Forward Deployed Engineer"
+},
+"https://weworkremotely.com/remote-jobs/docker-payroll-analyst": {
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-09",
+"key": "dockerpayrollanalyst",
+"link": "https://weworkremotely.com/remote-jobs/docker-payroll-analyst",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Docker: Payroll Analyst"
+},
+"https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design": {
+"desc": "<p>weworkremotely · Anywhere in the World · Design</p>",
+"first_seen": "2026-12-08",
+"key": "dropboxdirectorofproductdesign",
+"link": "https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Dropbox: Director of Product Design"
+},
+"https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience": {
+"desc": "<p>weworkremotely · Anywhere in the World · Product</p>",
+"first_seen": "2026-12-09",
+"key": "dropboxseniorproductmanagerwebexperience",
+"link": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Dropbox: Senior Product Manager, Web Experience"
+},
+"https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media": {
+"desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
+"first_seen": "2026-11-18",
+"key": "elvoroaicreativeengineersocialmedia",
+"link": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media",
+"posted": "2026-11-18",
+"score": 0,
+"title": "[Global] Elvoro: AI Creative Engineer (Social Media)"
+},
+"https://weworkremotely.com/remote-jobs/expensify-customer-success-manager": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · Customer Support</p>",
+"first_seen": "2026-11-18",
+"key": "expensifycustomersuccessmanager",
+"link": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
+"posted": "2026-11-18",
+"score": 0,
+"title": "[US/Global] Expensify: Customer Success Manager"
+},
+"https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇦🇩 Andorra, 🇦🇱 Albania, 🇦🇲 Armenia, 🇦🇹 Austria, 🇧🇦 Bosnia and Herzegovina, 🇧🇪 Belgium, 🇧🇬 Bulgaria, 🇧🇾 Belarus, 🇨🇭 Switzerland, 🇨🇾 Cyprus, 🇨🇿 Czechia, 🇩🇪 Germany, 🇩🇰 Denmark, 🇪🇪 Estonia, 🇪🇸 Spain, 🇫🇮 Finland, 🇫🇷 France, 🇬🇪 Georgia, 🇬🇬 Guernsey, 🇬🇷 Greece, 🇭🇷 Croatia, 🇭🇺 Hungary, 🇮🇪 Ireland, 🇮🇲 Isle of Man, 🇮🇸 Iceland, 🇮🇹 Italy, 🇱🇻 Latvia, 🇲🇩 Moldova (Republic of), 🇲🇪 Montenegro, 🇲🇰 North Macedonia, 🇲🇺 Mauritius, 🇳🇱 Netherlands, 🇳🇴 Norway, 🇵🇱 Poland, 🇵🇹 Portugal, 🇷🇴 Romania, 🇷🇸 Serbia, 🇸🇨 Seychelles, 🇸🇪 Sweden, 🇸🇰 Slovakia, 🇹🇷 Türkiye, and 🇺🇦 Ukraine · Customer Support</p>",
+"first_seen": "2026-10-28",
+"key": "flagtheorycustomeronboardingspecialistforcompanyincorporationsfulltime",
+"link": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
+"posted": "2026-10-28",
+"score": 0,
+"title": "[Global] Flag Theory: Customer Onboarding Specialist for Company Incorporations (Full Time)"
+},
+"https://weworkremotely.com/remote-jobs/folio-telehealth-therapist-remote-maryland-license": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · All Other Remote</p>",
+"first_seen": "2026-12-08",
+"key": "foliotelehealththerapistremotemarylandlicense",
+"link": "https://weworkremotely.com/remote-jobs/folio-telehealth-therapist-remote-maryland-license",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US/Global] Folio: Telehealth Therapist (Remote, Maryland license)"
+},
+"https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-12-01",
+"key": "forwardpushlawfirmmarketingvideoeditorfulltimeremote",
+"link": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Global] Forward Push Law Firm Marketing: Video Editor (Full Time, Remote)"
+},
+"https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇬🇧 United Kingdom of Great Britain and Northern Ireland · Back-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "gitlabassociatebackendengineer",
+"link": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] GitLab: Associate Backend Engineer"
+},
+"https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇬🇧 United Kingdom of Great Britain and Northern Ireland · Front-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "gitlabengineeringmanagerswitchboard",
+"link": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] GitLab: Engineering Manager, Switchboard"
+},
+"https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote": {
+"desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
+"first_seen": "2026-12-08",
+"key": "grafanalabsseniorbackendengineerdatabasesanalyticscanadaremote",
+"link": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Grafana Labs: Senior Backend Engineer - Databases - Analytics | Canada | Remote"
+},
+"https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote": {
+"desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "grafanalabsseniorbackendengineerdatabasesanalyticsusremote",
+"link": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US/Global] Grafana Labs: Senior Backend Engineer - Databases - Analytics | US | Remote"
+},
+"https://weworkremotely.com/remote-jobs/highlevel-sr-product-counsel": {
+"desc": "<p>weworkremotely · USA Only · Full-Stack Programming</p>",
+"first_seen": "2026-12-10",
+"key": "highlevelsrproductcounsel",
+"link": "https://weworkremotely.com/remote-jobs/highlevel-sr-product-counsel",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] HighLevel: Sr. Product Counsel"
+},
+"https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-10-27",
+"key": "ignitionincmspmachelpdeskguruworkfromhome",
+"link": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
+"posted": "2026-10-27",
+"score": 0,
+"title": "[Global] Ignition, Inc.: MSP Mac Help Desk Guru (work from home)"
+},
+"https://weworkremotely.com/remote-jobs/intermedia-technical-support-product-specialist-voice": {
+"desc": "<p>weworkremotely · USA Only · Product</p>",
+"first_seen": "2026-12-10",
+"key": "intermediatechnicalsupportproductspecialistvoice",
+"link": "https://weworkremotely.com/remote-jobs/intermedia-technical-support-product-specialist-voice",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] Intermedia: Technical Support Product Specialist (Voice)"
+},
+"https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇩🇪 Germany, 🇨🇾 Cyprus, 🇪🇸 Spain, 🇨🇿 Czechia, 🇵🇱 Poland, and 🇦🇲 Armenia · Back-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "jetbrainstechnicalprogrammanagerbusinesssystems",
+"link": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] JetBrains: Technical Program Manager - Business Systems"
+},
+"https://weworkremotely.com/remote-jobs/jfrog-vice-presentation-of-professional-services": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-09",
+"key": "jfrogvicepresentationofprofessionalservices",
+"link": "https://weworkremotely.com/remote-jobs/jfrog-vice-presentation-of-professional-services",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] JFrog: Vice Presentation of Professional Services"
+},
+"https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer": {
+"desc": "<p>weworkremotely · Anywhere in the World · Design</p>",
+"first_seen": "2026-12-07",
+"key": "keepersecurityseniorgraphicdesigner",
+"link": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Global] Keeper Security: Senior Graphic Designer"
+},
+"https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-09",
+"key": "keepersecurityseniorsalesengineeridentitysecurity",
+"link": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Keeper Security: Senior Sales Engineer, Identity Security"
+},
+"https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1": {
+"desc": "<p>weworkremotely · Anywhere in the World · DevOps and Sysadmin</p>",
+"first_seen": "2026-11-10",
+"key": "knackcloudengineer",
+"link": "https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1",
+"posted": "2026-11-10",
+"score": 0,
+"title": "[Global] Knack: Cloud Engineer"
+},
+"https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇦🇩 Andorra, 🇦🇪 United Arab Emirates, 🇦🇱 Albania, 🇦🇷 Argentina, 🇦🇹 Austria, 🇦🇺 Australia, 🇧🇦 Bosnia and Herzegovina, 🇧🇪 Belgium, 🇧🇬 Bulgaria, 🇧🇴 Bolivia (Plurinational State of), 🇧🇷 Brazil, 🇨🇦 Canada, 🇨🇭 Switzerland, 🇨🇱 Chile, 🇨🇴 Colombia, 🇨🇷 Costa Rica, 🇨🇾 Cyprus, 🇨🇿 Czechia, 🇩🇪 Germany, 🇩🇰 Denmark, 🇩🇴 Dominican Republic, 🇪🇨 Ecuador, 🇪🇪 Estonia, 🇪🇸 Spain, 🇫🇮 Finland, 🇫🇷 France, 🇬🇧 United Kingdom of Great Britain and Northern Ireland, 🇬🇷 Greece, 🇬🇹 Guatemala, 🇭🇳 Honduras, 🇭🇷 Croatia, 🇭🇹 Haiti, 🇮🇩 Indonesia, 🇮🇪 Ireland, 🇮🇱 Israel, 🇮🇸 Iceland, 🇮🇹 Italy, 🇯🇲 Jamaica, 🇯🇵 Japan,</p>",
+"first_seen": "2026-11-11",
+"key": "lemonioseniormagentodeveloper",
+"link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
+"posted": "2026-11-11",
+"score": 0,
+"title": "[US/Global] Lemon.io: Senior Magento Developer"
+},
+"https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇦🇩 Andorra, 🇦🇪 United Arab Emirates, 🇦🇱 Albania, 🇦🇷 Argentina, 🇦🇹 Austria, 🇦🇺 Australia, 🇧🇦 Bosnia and Herzegovina, 🇧🇪 Belgium, 🇧🇬 Bulgaria, 🇧🇴 Bolivia (Plurinational State of), 🇧🇷 Brazil, 🇧🇿 Belize, 🇨🇦 Canada, 🇨🇭 Switzerland, 🇨🇱 Chile, 🇨🇴 Colombia, 🇨🇷 Costa Rica, 🇨🇾 Cyprus, 🇨🇿 Czechia, 🇩🇪 Germany, 🇩🇰 Denmark, 🇩🇴 Dominican Republic, 🇪🇨 Ecuador, 🇪🇪 Estonia, 🇪🇸 Spain, 🇫🇮 Finland, 🇫🇷 France, 🇬🇧 United Kingdom of Great Britain and Northern Ireland, 🇬🇷 Greece, 🇬🇹 Guatemala, 🇭🇳 Honduras, 🇭🇷 Croatia, 🇭🇹 Haiti, 🇮🇩 Indonesia, 🇮🇪 Ireland, 🇮🇱 Israel, 🇮🇸 Iceland, 🇮🇹 Italy, 🇯🇲 Jamaica</p>",
+"first_seen": "2026-12-04",
+"key": "lemonioseniornetdeveloper",
+"link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[US/Global] Lemon.io: Senior .NET Developer"
+},
+"https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇦🇩 Andorra, 🇦🇪 United Arab Emirates, 🇦🇱 Albania, 🇦🇲 Armenia, 🇦🇷 Argentina, 🇦🇹 Austria, 🇦🇺 Australia, 🇧🇦 Bosnia and Herzegovina, 🇧🇪 Belgium, 🇧🇬 Bulgaria, 🇧🇴 Bolivia (Plurinational State of), 🇧🇷 Brazil, 🇧🇿 Belize, 🇨🇦 Canada, 🇨🇭 Switzerland, 🇨🇱 Chile, 🇨🇴 Colombia, 🇨🇷 Costa Rica, 🇨🇾 Cyprus, 🇨🇿 Czechia, 🇩🇪 Germany, 🇩🇰 Denmark, 🇩🇴 Dominican Republic, 🇪🇨 Ecuador, 🇪🇪 Estonia, 🇪🇸 Spain, 🇫🇮 Finland, 🇫🇷 France, 🇬🇧 United Kingdom of Great Britain and Northern Ireland, 🇬🇷 Greece, 🇬🇹 Guatemala, 🇭🇳 Honduras, 🇭🇷 Croatia, 🇭🇹 Haiti, 🇮🇩 Indonesia, 🇮🇪 Ireland, 🇮🇱 Israel, 🇮🇸 Iceland, 🇮🇹 Italy</p>",
+"first_seen": "2026-11-19",
+"key": "lemonioseniorreactfullstackdeveloper",
+"link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8",
+"posted": "2026-11-19",
+"score": 0,
+"title": "[US/Global] Lemon.io: Senior React Full-stack Developer"
+},
+"https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "localmarylandtitlecompanyseniortitleprocessorremote",
+"link": "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Local Maryland Title Company: Senior Title Processor - Remote"
+},
+"https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-12-07",
+"key": "lunaviaaidramavideoeditor25k3kmobaseofadspenduncappedbonusesfulltimeremote",
+"link": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Global] Lunavia: AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)"
+},
+"https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share": {
+"desc": "<p>weworkremotely · Anywhere in the World · Management and Finance</p>",
+"first_seen": "2026-12-08",
+"key": "maverickcurrenciesremoteforexcryptotraderfirmcapital11coachingprofitshare",
+"link": "https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Maverick Currencies: Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)"
+},
+"https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share": {
+"desc": "<p>weworkremotely · Anywhere in the World · Management and Finance</p>",
+"first_seen": "2026-12-08",
+"key": "mavericktradingremotestockoptionstraderfirmfundedaccountcoachingprofitshare",
+"link": "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Maverick Trading: Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)"
+},
+"https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇦🇷 Argentina, 🇧🇴 Bolivia (Plurinational State of), 🇧🇿 Belize, 🇨🇱 Chile, 🇨🇴 Colombia, 🇨🇷 Costa Rica, 🇪🇨 Ecuador, 🇬🇫 French Guiana, 🇬🇹 Guatemala, 🇬🇾 Guyana, 🇭🇳 Honduras, 🇲🇽 Mexico, 🇳🇮 Nicaragua, 🇵🇦 Panama, 🇵🇪 Peru, 🇵🇾 Paraguay, 🇸🇷 Suriname, 🇸🇻 El Salvador, and 🇺🇾 Uruguay · Customer Support</p>",
+"first_seen": "2026-12-01",
+"key": "meowtelcommunityspecialistsupportsocialmediaremote",
+"link": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Global] Meowtel: Community Specialist (Support & Social Media) - Remote"
+},
+"https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing": {
+"desc": "<p>weworkremotely · Anywhere in the World · Design</p>",
+"first_seen": "2026-12-09",
+"key": "mercuryseniorproductdesignerinvoicing",
+"link": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Mercury: Senior Product Designer - Invoicing"
+},
+"https://weworkremotely.com/remote-jobs/metamask-engineering-manager-rewards": {
+"desc": "<p>weworkremotely · Anywhere in the World · Product</p>",
+"first_seen": "2026-12-09",
+"key": "metamaskengineeringmanagerrewards",
+"link": "https://weworkremotely.com/remote-jobs/metamask-engineering-manager-rewards",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] MetaMask: Engineering Manager, Rewards"
+},
+"https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-branch-manager": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "mortgageandbeyondmortgagebranchmanager",
+"link": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-branch-manager",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Mortgage and Beyond: Mortgage Branch Manager"
+},
+"https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2026-10-29",
+"key": "nativecamponlineenglishteacher",
+"link": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
+"posted": "2026-10-29",
+"score": 0,
+"title": "[Global] Native Camp: Online English Teacher"
+},
+"https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4": {
+"desc": "<p>weworkremotely · Anywhere in the World · Customer Support</p>",
+"first_seen": "2026-05-20",
+"key": "nogigiddyentrylevelaccountmanager",
+"link": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4",
+"posted": "2026-05-20",
+"score": 0,
+"title": "[Global] NoGigiddy: Entry-Level Account Manager"
+},
+"https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2025-11-11",
+"key": "nogigiddyremotedataentryclerk",
+"link": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7",
+"posted": "2025-11-11",
+"score": 0,
+"title": "[Global] NoGigiddy: Remote Data Entry Clerk"
+},
+"https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-12-08",
+"key": "noventragroupeuropepaidmediaspecialist",
+"link": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Noventra Group Europe: Paid Media Specialist"
+},
+"https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-08",
+"key": "okxassistantviprelationshipmanagerwesterneurope",
+"link": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] OKX: Assistant VIP Relationship Manager - Western Europe"
+},
+"https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-07",
+"key": "okxinstitutiongrowthbusinessmanagementmanager",
+"link": "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Global] OKX: Institution Growth & Business Management Manager"
+},
+"https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-07",
+"key": "okxviprelationshipmanagernortheastasia",
+"link": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Global] OKX: VIP Relationship Manager, Northeast Asia"
+},
+"https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation": {
+"desc": "<p>weworkremotely · Anywhere in the World · Design</p>",
+"first_seen": "2026-12-08",
+"key": "pintereststaffmotiondesignerdesigninnovation",
+"link": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Pinterest: Staff Motion Designer, Design Innovation"
+},
+"https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6": {
+"desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
+"first_seen": "2026-11-19",
+"key": "proxifyabseniorfullstackdeveloperreactjsnodejs",
+"link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6",
+"posted": "2026-11-19",
+"score": 0,
+"title": "[Global] Proxify AB: Senior Fullstack Developer (React.js / Node.js)"
+},
+"https://weworkremotely.com/remote-jobs/quickmail-growth-marketer": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-11-29",
+"key": "quickmailgrowthmarketer",
+"link": "https://weworkremotely.com/remote-jobs/quickmail-growth-marketer",
+"posted": "2026-11-29",
+"score": 0,
+"title": "[Global] QuickMail: Growth Marketer"
+},
+"https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-04",
+"key": "redditfrontendsoftwareengineerconsumerengineering",
+"link": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Global] Reddit: Front End Software Engineer, Consumer Engineering"
+},
+"https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-07",
+"key": "redditseniorfrontendsoftwareengineerconsumerengineering",
+"link": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Global] Reddit: Senior Frontend Software Engineer, Consumer Engineering"
+},
+"https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1": {
+"desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
+"first_seen": "2026-11-16",
+"key": "sanctuarycomputerheadoftechnology",
+"link": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1",
+"posted": "2026-11-16",
+"score": 0,
+"title": "[Global] Sanctuary Computer: Head of Technology"
+},
+"https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · Design</p>",
+"first_seen": "2026-09-30",
+"key": "seatgeeksenioruxdesigner",
+"link": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
+"posted": "2026-09-30",
+"score": 0,
+"title": "[US/Global] Seat Geek: Senior UX Designer"
+},
+"https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇲🇽 Mexico · Back-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "sezzleseniorsoftwareengineermexico",
+"link": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Sezzle: Senior Software Engineer (Mexico)"
+},
+"https://weworkremotely.com/remote-jobs/shyftoff-remote-financial-services-agent-independent-contractor-inbound-card-account-support": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · Customer Support</p>",
+"first_seen": "2026-10-12",
+"key": "shyftoffremotefinancialservicesagentindependentcontractorinboundcardaccountsupport",
+"link": "https://weworkremotely.com/remote-jobs/shyftoff-remote-financial-services-agent-independent-contractor-inbound-card-account-support",
+"posted": "2026-10-12",
+"score": 0,
+"title": "[US/Global] ShyftOff: Remote Financial Services Agent (Independent Contractor) – Inbound Card & Account Support"
+},
+"https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc": {
+"desc": "<p>weworkremotely · Anywhere in the World · Customer Support</p>",
+"first_seen": "2026-12-09",
+"key": "smartsheettechnicalsupportspecialistii12monthftc",
+"link": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Smartsheet: Technical Support Specialist II (12 month FTC)"
+},
+"https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist": {
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-10",
+"key": "spotterdriversupportspecialist",
+"link": "https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] Spotter: Driver Support Specialist"
+},
+"https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "standardmortgagegroupllcmortgageloanoriginators",
+"link": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Standard Mortgage Group LLC: Mortgage Loan Originators"
+},
+"https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3": {
+"desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
+"first_seen": "2024-05-13",
+"key": "storetaskerseniorshopifydeveloperremoteflexible",
+"link": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+"posted": "2024-05-13",
+"score": 0,
+"title": "[Global] Storetasker: Senior Shopify Developer (Remote + Flexible)"
+},
+"https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist": {
+"desc": "<p>weworkremotely · Anywhere in the World · Design</p>",
+"first_seen": "2026-12-08",
+"key": "stripepeopleprocessoptimizationspecialist",
+"link": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Stripe: People Process Optimization Specialist"
+},
+"https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "tambridgefinancialgroupllctaxpreparation",
+"link": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] TAMBRIDGE FINANCIAL GROUP LLC: Tax Preparation"
+},
+"https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative": {
+"desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
+"first_seen": "2026-09-30",
+"key": "toptalenterprisesalesdevelopmentrepresentative",
+"link": "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative",
+"posted": "2026-09-30",
+"score": 0,
+"title": "[Global] Toptal: Enterprise Sales Development Representative"
+},
+"https://weworkremotely.com/remote-jobs/trm-labs-head-of-tax": {
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-10",
+"key": "trmlabsheadoftax",
+"link": "https://weworkremotely.com/remote-jobs/trm-labs-head-of-tax",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] TRM Labs: Head of Tax"
+},
+"https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations": {
+"desc": "<p>weworkremotely · USA Only · Product</p>",
+"first_seen": "2026-12-08",
+"key": "trmlabsseniorproductmanagerdataproductintegrations",
+"link": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[US] TRM Labs: Senior Product Manager, Data Product & Integrations"
+},
+"https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇨🇦 Canada · Customer Support</p>",
+"first_seen": "2026-11-03",
+"key": "turtlescustomerhappinessadvocateremotecanada",
+"link": "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada",
+"posted": "2026-11-03",
+"score": 0,
+"title": "[Global] Turtles: Customer Happiness Advocate (Remote - Canada)"
+},
+"https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning": {
+"desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
+"first_seen": "2026-12-08",
+"key": "upgradeseniorprincipalbackendsoftwareengineerdecisioning",
+"link": "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Global] Upgrade: Senior/Principal Backend Software Engineer (Decisioning)"
+},
+"https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇺🇸 United States of America · Product</p>",
+"first_seen": "2026-11-17",
+"key": "upstartproductqualitymanagerunsecuredlending",
+"link": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending",
+"posted": "2026-11-17",
+"score": 0,
+"title": "[US/Global] Upstart: Product Quality Manager, Unsecured Lending"
+},
+"https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-lifecycle": {
+"desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
+"first_seen": "2026-12-09",
+"key": "upstartseniorsoftwareengineerlifecycle",
+"link": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-lifecycle",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Global] Upstart: Senior Software Engineer, Lifecycle"
+},
+"https://weworkremotely.com/remote-jobs/veriforce-senior-data-scientist": {
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-10",
+"key": "veriforceseniordatascientist",
+"link": "https://weworkremotely.com/remote-jobs/veriforce-senior-data-scientist",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] Veriforce: Senior Data Scientist"
+},
+"https://weworkremotely.com/remote-jobs/visualutions-inc-credit-balance-analyst-100-work-from-home": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"key": "visualutionsinccreditbalanceanalyst100workfromhome",
+"link": "https://weworkremotely.com/remote-jobs/visualutions-inc-credit-balance-analyst-100-work-from-home",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Visualutions, Inc.: Credit Balance Analyst (100% Work from Home)"
+},
+"https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager": {
+"desc": "<p>weworkremotely · Anywhere in the World 🇬🇧 United Kingdom of Great Britain and Northern Ireland and 🇺🇸 United States of America · All Other Remote</p>",
+"first_seen": "2026-12-04",
+"key": "ynabrelentlesslycuriouslegaloperationscontractsmanager",
+"link": "https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[US/Global] YNAB: Relentlessly Curious Legal Operations & Contracts Manager"
+},
+"https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1": {
+"desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
+"first_seen": "2026-08-05",
+"key": "yoolifulltimesoftwareengineerpositionreactandrest",
+"link": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+"posted": "2026-08-05",
+"score": 0,
+"title": "[Global] Yooli: FULL TIME: Software Engineer Position - React and Rest"
+},
+"https://weworkremotely.com/remote-jobs/your-resource-group-llc-remote-inside-sales-1": {
+"desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
+"first_seen": "2026-05-06",
+"key": "yourresourcegroupllcremoteinsidesales",
+"link": "https://weworkremotely.com/remote-jobs/your-resource-group-llc-remote-inside-sales-1",
+"posted": "2026-05-06",
+"score": 0,
+"title": "[Global] Your Resource Group LLC: Remote Inside Sales"
+},
+"https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai": {
+"desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
+"first_seen": "2026-12-05",
+"key": "zoominfotechnologiesllcprincipalsoftwareengineerappliedai",
+"link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai",
+"posted": "2026-12-05",
+"score": 0,
+"title": "[Global] ZoomInfo Technologies LLC: Principal Software Engineer (Applied AI)"
+},
 "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008": {
 "desc": "<p>cookllm · Datavant2 Senior Machine Learning Platform Engineer Remote - United States Dropbox Strategic Account Executive, DBX Platform Remote - US: All locations</p>",
 "first_seen": "2026-12-05",
@@ -37486,6 +38954,24 @@
 "posted": "2026-12-10",
 "title": "[CN] 内推 | Oracle/ Java 软件开发工程师 | 苏州"
 },
+"https://www.v2ex.com/t/1263748": {
+"desc": "<p>v2ex:tab/jobs · *Web 开发工程师（前端/全栈通用） \n 18k-25k \n \n 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 \n 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 \n 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，解决长上下文渲染、断点续流、会话记忆、消息分片展示等业务难点。 \n 负责业务需求拆解、技术方案设计、功能开发、单元测试、线上问题排查修复，同步输出组件文档、接口文档、AI 交互流程规范，保障项目稳定迭代。 \n 落地 AI 辅助开发工作流，熟练运用各类 AI 开发工具提升编码、调试、重构、文档编写效率，沉淀团队专属 Prompt 库、AI 开发规范与最佳实践。 \n 跟进 Web 前沿技术、前端 AI、多模态交互等行业技术，参与团队技术预研、技术分享、组件库迭代，支撑 AI 创新产品落地。 \n 配合产品、UI、算法团队，完成 AI 知识</p><p>CV match 6: LLM, RAG, Transformer</p>",
+"first_seen": "2026-12-10",
+"key": "webspringbootai",
+"link": "https://www.v2ex.com/t/1263748",
+"posted": "2026-12-10",
+"score": 6,
+"title": "[CN] 远程办公（年前岗位不多了） Web 开发工程师（前端/全栈通用）/SpringBoot 后端开发工程师（AI 应用方向）/高级算法工程师/资深大数据开发工程师"
+},
+"https://www.wujiework.com/jobs/22d38f76934cdd1deea3d8d8/": {
+"desc": "<p>wujiework · 中文翻译 今日新增 \n 约 ¥53.36/小时 原价 8 美元/小时 \n Bellatrix: Japanese &gt; Simplified Chinese Lyric Translation Reviewer · Welo Global \n \n 明确接受中国 \n 未写明 \n 要求中文、日语 详情 › \n ☆ 收藏</p>",
+"first_seen": "2026-12-10",
+"key": "53368bellatrixjapanesesimplifiedchineselyrictranslationreviewer",
+"link": "https://www.wujiework.com/jobs/22d38f76934cdd1deea3d8d8/",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[CN/Global] 中文翻译 今日新增 约 ¥53.36/小时 原价 8 美元/小时 Bellatrix: Japanese > Simplified Chinese Lyric Translation Reviewer"
+},
 "https://www.wujiework.com/jobs/2d22b1e588385c8e412d298a/": {
 "desc": "<p>wujiework · 数据分析负责人 (Lead Data Analyst) \n 未公开 Animoca Brands \n \n 明确接受中国 \n 合同 \n 详情 › \n ☆ 收藏</p>",
 "first_seen": "2026-11-30",
@@ -37493,6 +38979,15 @@
 "link": "https://www.wujiework.com/jobs/2d22b1e588385c8e412d298a/",
 "posted": "",
 "title": "[CN] 数据分析负责人 (Lead Data Analyst) 未公开 Animoca Brands 明确接受中国 合同 详情 › ☆ 收藏"
+},
+"https://www.wujiework.com/jobs/4abd421ee5fa83c973bc49c3/": {
+"desc": "<p>wujiework · 日语翻译 今日新增 \n 约 ¥58.7/小时 原价 8.8 美元/小时 \n Bellatrix: Japanese &gt; Korean Lyric Translation Reviewer · Welo Global \n \n 明确接受中国 \n 未写明 \n 要求日语、韩语 详情 › \n ☆ 收藏</p>",
+"first_seen": "2026-12-10",
+"key": "58788bellatrixjapanesekoreanlyrictranslationreviewer",
+"link": "https://www.wujiework.com/jobs/4abd421ee5fa83c973bc49c3/",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[CN/Global] 日语翻译 今日新增 约 ¥58.7/小时 原价 8.8 美元/小时 Bellatrix: Japanese > Korean Lyric Translation Reviewer"
 },
 "https://www.wujiework.com/jobs/a1558893a09e9ec0c11a0720/": {
 "desc": "<p>wujiework · AI 基准测试工程师 - 汉语普通话 - 远程 \n 未公开 AI Benchmark Engineer | Native Language Specialist - Chinese Mandarin - Remote · LILT (Production) \n \n 明确接受中国 \n 合同 \n 要求中文 详情 › \n ☆ 收藏</p>",
@@ -37998,6 +39493,15 @@
 "posted": "2026-12-08",
 "title": "[US] 数据与洞察分析师 - 全职（远程） Contributor Development Partnership, PBC"
 },
+"https://yuanchengdao.com/job/data-science-specialist-fully-remote-up-to-150-hr-mercor-747092": {
+"desc": "<p>yuanchengdao · 数据科学专家 - 完全远程 | 每小时最高 $150 \n Mercor \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 兼职 \n 💰 ¥700 - ¥1.1k/时 \n \n 🗣️ 需英语母语 \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 关于这份工作\n\nMercor 将精英创意和技术人才与领先的人工智能研究实验室连接起来。公司总部位于旧金山，我们的投资者包括 Benchmark、General Catalyst、Peter Thiel、Adam D&#x27;Angelo、Larry Summers 和 Jack Dorsey。\n\n职位：数据科学专家\n\n类型：合同\n\n薪酬：每小时 $100–$150\n\n地点：远程\n\n角色职责\n\n评估 AI 生成的工件在数据科学环境中的可用性。识别和纠正事实、美学和展示错误。提供清晰、结构化的书面反馈，以改善 AI 模型输出。与 AI 研究团队合作，提高训练数据质量。独立且异步地工作以满足截止日期。\n\n\n资格\n\n必须具备\n\n在美国、英国、加拿大… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path str</p>",
+"first_seen": "2026-12-10",
+"key": "150mercor",
+"link": "https://yuanchengdao.com/job/data-science-specialist-fully-remote-up-to-150-hr-mercor-747092",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] 数据科学专家 - 完全远程 | 每小时最高 $150 Mercor"
+},
 "https://yuanchengdao.com/job/data-scientist-engineer-junior-remote-synergisticit-723761": {
 "desc": "<p>yuanchengdao · 数据科学家/工程师 - 初级 (远程) \n SynergisticIT \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥61.2万 - ¥105万/年 \n \n \n \n 15分钟前 \n \n \n\n \n \n 15分钟前\n \n \n \n\n \n \n 你的简历不是问题，你的定位才是\n没有面试或没有录用并不是缺乏经验。\n\n而是缺乏相关的更新技术栈！\n大多数求职者在没有获得面试时会责怪自己的简历，但真正的问题在于定位。雇主希望候选人展示实际技能、自信和准备。SynergisticIT通过实践培训、真实项目和个性化面试辅导帮助你建立这样的个人资料。该项目还将你的简历直接推向财富500强公司，确保你的个人资料能够到达真正的决策者。无论你是应届毕业生、职业空档者，还是被裁员的开发者，我们帮助你将自己呈现为一个强大且有能力的候选人。当你正确定位时，机会就会出现。\n\n如果你正在获得面试但没有录用，你离成功更近了，这也是最令人沮丧的阶段。你已经证明自己足够有能力获得筛选，但在技术面试中出现了问题… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Genl</p>",
 "first_seen": "2026-12-01",
@@ -38061,6 +39565,15 @@
 "link": "https://yuanchengdao.com/job/devops-engineer-u-s-remote-rxdiet-745771",
 "posted": "2026-12-07",
 "title": "[US] DevOps工程师 - 美国远程 RxDiet"
+},
+"https://yuanchengdao.com/job/engineer-iii-platform-data-engineer-remote-crowdstrike-747101": {
+"desc": "<p>yuanchengdao · 工程师 III - 平台数据工程师 (远程) \n Crowdstrike \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥82万 - ¥126万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 作为网络安全领域的全球领导者，CrowdStrike 保护推动现代组织的人员、流程和技术。自 2011 年以来，我们的使命没有改变——我们致力于阻止数据泄露，并通过世界上最先进的 AI 原生平台重新定义现代安全。我们在大规模分布式系统上工作，每天处理近 3 万亿个事件，这一流量每天都在增长。我们的客户遍及各个行业，他们依赖 CrowdStrike 使其业务正常运转、社区安全以及生活不断向前。我们自豪地为一家以使命为驱动的公司工作，利用 AI 改变我们的工作方式。CrowdStrikers 通过灵活性和自主性推动自己的职业生涯，同时也被期望为负责任的 AI 采用、实验和创新文化做出贡献。我们使用 AI 优先的思维方式作为力量倍增器，主… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; viewBox=&quot;0 0 24</p>",
+"first_seen": "2026-12-10",
+"key": "iiicrowdstrike",
+"link": "https://yuanchengdao.com/job/engineer-iii-platform-data-engineer-remote-crowdstrike-747101",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US/Global] 工程师 III - 平台数据工程师 (远程) Crowdstrike"
 },
 "https://yuanchengdao.com/job/engineering-manager-affnook-remote-trackier-719577": {
 "desc": "<p>yuanchengdao · 工程经理 - Affnook (远程) \n Trackier \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n Affnook 通过其尖端的联盟营销软件，赋能 iGaming 品牌和运营商的联盟营销成功。我们的订阅平台结合了联盟管理解决方案、归因跟踪工具、活动管理平台和反欺诈工具的功能。除此之外，Affnook 的联盟营销软件支持与所有领先的第三方工具进行双向 API 集成，这些工具是 iGaming 营销人员构建、跟踪和扩展其营销活动所需的。\n\nAffnook 帮助全球巨头实现了创纪录的增长，同时也赋能初创企业找到自己的细分市场。从拉斯维加斯繁忙的赌场到非洲的新兴市场，我们自豪地赋能超过 100 家 iGaming 客户在多样化和动态的环境中蓬勃发展。\n\nAffnook 的社交媒体存在：\nLinkedin - https://www.lin… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n T</p>",
@@ -38181,6 +39694,15 @@
 "link": "https://yuanchengdao.com/job/it-support-specialist-remote-part-time-or-full-time-contract-abc-education-747029",
 "posted": "2026-12-10",
 "title": "[US/Global] IT支持专家（远程，兼职或全职合同） ABC Education"
+},
+"https://yuanchengdao.com/job/it-support-technician-26-ctc-remote-current-wi-resident-chandra-technologies-inc-747083": {
+"desc": "<p>yuanchengdao · IT支持技术员 - $26 CTC - 远程（当前威斯康星州居民） \n Chandra Technologies, Inc. \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 职位描述：\n\n***接受Crop to Crop简历\n\n地点要求：现场或远程？候选人必须是当前威斯康星州居民。禁止搬迁。此职位可以远程工作（在威斯康星州内）或在办公室工作，并可能被要求前往各个DA办公室安装设备。DOA将报销差旅费用。\n\n技术员II角色为客户面对的应用程序、网络连接、安全配置和DAIT分布式环境中的基础设施提供多层次的技术支持。此角色需要与客户和团队成员频繁互动，并需要技术知识、高效的问题解决能力以及出色的客户服务和沟通技巧。此职位要求了解桌面和应用程序支持技术及实践、网络连接、信息安全实践的知识，以及维护和保护州系统在当地DA办公室所需的基础设施组件。此职位要求成功完成指纹和犯罪背景检查。\n\n知识、技能和能力：… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap</p>",
+"first_seen": "2026-12-10",
+"key": "it26ctcchandratechnologiesinc",
+"link": "https://yuanchengdao.com/job/it-support-technician-26-ctc-remote-current-wi-resident-chandra-technologies-inc-747083",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] IT支持技术员 - $26 CTC - 远程（当前威斯康星州居民） Chandra Technologies, Inc."
 },
 "https://yuanchengdao.com/job/junior-qa-analyst-remote-no-experience-necessary-testers-remote-747046": {
 "desc": "<p>yuanchengdao · 初级QA分析师 - 远程，无需经验 \n Testers Remote \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 / 合同 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 49分钟前 \n \n \n\n \n \n 49分钟前\n \n \n \n\n \n \n 角色：初级QA分析师\n\n这是一个真正的入门级QA角色，非常适合最近毕业的学生和首次进入科技行业的任何人。提供全面培训，无需先前的专业QA经验。\n\n你将做什么帮助测试基于网络的应用程序并发现软件问题。调查报告的缺陷并记录你的测试观察。运行手动测试用例并检查预期的应用程序行为。使用项目跟踪工具创建和维护缺陷报告。支持功能、回归和用户验收测试。重现报告的错误并在修复后进行验证。保持测试执行记录和应用程序问题文档的最新状态。与团队成员分享测试结果并参加团队会议。所需技能/背景0-1年的专业QA或IT经验。欢迎学术项目、实习或基本软件测试经验。愿意学习测试概念并遵循明确的步骤。可靠的互联网和每周几个灵活的小时。强烈的细节关注和清晰的书面沟通。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -38310,6 +39832,15 @@
 "posted": "2026-12-06",
 "title": "[US] 产品与工程经理（远程） CareFirst BlueCross BlueShield"
 },
+"https://yuanchengdao.com/job/product-manager-paid-remote-us-only-100-hr-talentbysam-747114": {
+"desc": "<p>yuanchengdao · 产品经理（有偿，远程，仅限美国）· 每小时100美元 \n TalentBySam \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 这是一个有偿的小时项目（每小时100美元），开始时进行30分钟的产品评估。一旦获得批准，您将把您的真实产品工作转化为用于AI训练的结构化问题，详细说明您撰写规格、优先排序功能、定义成功指标和做出发布决策的方法。该职位是远程和异步的，每周承诺20小时或更多。\n\n适合人群：拥有2年以上实际经验（技术、增长或核心产品）的产品经理。\n\n仅限美国居民：您必须目前居住在美国（在付款前会验证身份；不支持H-1B和STEM OPT）。\n\n不接受F-1或J-1签证持有者。如果您持有奖学金或助教职位，请在申请前检查其外部工作规则。\n\n如何申请：https://terac.com/refer/8e8229ca\n\n通过该链接注册（LinkedIn是最快的）… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-10",
+"key": "100talentbysam",
+"link": "https://yuanchengdao.com/job/product-manager-paid-remote-us-only-100-hr-talentbysam-747114",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] 产品经理（有偿，远程，仅限美国）· 每小时100美元 TalentBySam"
+},
 "https://yuanchengdao.com/job/product-manager-product-innovation-remote-csaa-insurance-services-inc-733720": {
 "desc": "<p>yuanchengdao · 产品经理，产品创新 - 远程 \n CSAA Insurance Services, Inc. \n \n \n \n 🇺🇸 亚利桑那, 美国 \n ⏱ 全职 \n 💰 ¥93.6万 - ¥124.8万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 外部候选人：为了正确处理您的申请，请在申请之前登录。\n\n内部候选人：请访问Workday并点击“查找工作”链接。\n\n感谢您考虑与我们合作的机会！\n\n职位名称\n\n产品经理，产品创新 - 远程\n\n招聘编号\n\nR8117 产品经理，产品创新 - 远程（开放）\n\n地点\n\n亚利桑那州 - 家庭远程工作者\n\n其他地点\n\n阿拉巴马州 - 家庭远程工作者，阿拉巴马州 - 家庭远程工作者，阿肯色州 - 家庭远程工作者，加利福尼亚州 - 家庭远程工作者，科罗拉多州 - 家庭远程工作者，康涅狄格州 - 家庭远程工作者，特拉华州 - 家庭远程工作者，哥伦比亚特区 - 家庭远程工作者，佛罗里达州 - 家庭远程工作者，乔治亚州 - 家庭远程工作者，爱达荷州 -… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;</p>",
 "first_seen": "2026-12-04",
@@ -38349,6 +39880,15 @@
 "link": "https://yuanchengdao.com/job/quality-assurance-qa-analyst-100-remote-apetan-consulting-741168",
 "posted": "2026-12-05",
 "title": "[US] 质量保证 (QA) 分析师 100% 远程 Apetan Consulting"
+},
+"https://yuanchengdao.com/job/remote-ai-agent-ops-lead-developer-e-commerce-collections-747142": {
+"desc": "<p>yuanchengdao · AI代理运营首席开发者 \n E-Commerce Collections \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥2.9k - ¥3.7k/月 \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 关于我们\n\n我们是一家创业工厂，从零开始建立一个微型企业组合：电子商务商店、B2B服务、治疗实践管理和数字媒体。我们研究机会，构建精益MVP，并扩展有效的业务。我们是一个小型、快速增长的远程团队。如果你想从零开始构建东西，这里就是正确的地方。\n\n关于这个角色\n\n我们正在构建能够独立运行业务任务的AI驱动操作，包括市场研究、内容生成、数据分析、商店管理等。你将领导团队构建、测试和运行这些自主代理系统，团队由AI代理开发人员、广泛的开发团队和实习生组成。你将负责技术方向，设定标准，并对这些代理在每个业务中的可靠运行负责。这是一个动手的领导角色。你仍然会编写代码，但你的主要工作是让团队和代理变得更好。\n\n你将要做的事情\n\n你将领导AI代理… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-10",
+"key": "aiecommercecollections",
+"link": "https://yuanchengdao.com/job/remote-ai-agent-ops-lead-developer-e-commerce-collections-747142",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] AI代理运营首席开发者 E-Commerce Collections"
 },
 "https://yuanchengdao.com/job/remote-ai-and-cloud-security-analyst-td-synnex-729256": {
 "desc": "<p>yuanchengdao · 人工智能与云安全分析师 \n TD SYNNEX \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 全职 \n \n \n \n \n 9小时前 \n \n \n\n \n \n 9小时前\n \n \n \n\n \n \n TD SYNNEX（纽约证券交易所代码：SNX）是全球最大的IT分销商，快速采用Azure AI Foundry、AWS Bedrock、Copilot Studio、Databricks和自托管代理环境中的人工智能。我们的安全模型是以运行时为中心：我们不是通过缓慢的审批来阻止人工智能的采用，而是在执行时拦截、分析和执行——这意味着高质量的监控、分类、分析和报告使系统保持诚实。\n\n作为我们的人工智能与云安全分析师，您提供日常的L2覆盖，负责人工智能安全检测框架——对运行时防御、行为/意图监控、模型安全和对抗测试平台的人工智能特定检测进行分类和支持调查。您通过数据分析将这些遥测转化为洞察，并生成OCR（运营、合规和风险）报告，为领导层… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Apetan</p>",
@@ -38477,6 +40017,15 @@
 "link": "https://yuanchengdao.com/job/remote-backend-engineer-java-trading-binance-720582",
 "posted": "2026-12-01",
 "title": "[Global] 后端工程师 – Java, 交易 Binance 🇩🇪 远程, 德国 ⏱ 全职 🇨🇳 中文优先 4小时前 4小时前 职位描述： 与利益相关者合作，将业务需求转化为具有稳固代码和有意义测试的服务。启动性能调优并排除故障。编写和维护高质量的技术"
+},
+"https://yuanchengdao.com/job/remote-bilingual-business-analyst-techbiz-global-gmbh-747123": {
+"desc": "<p>yuanchengdao · 双语业务分析师 \n TechBiz Global GmbH \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n \n 🕐 限美东时区 \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 在TechBiz Global，我们为我们的顶级客户提供招聘服务。我们目前正在寻找一名双语业务分析师，加入我们客户的团队。如果您正在寻找一个在创新环境中成长的激动人心的机会，这可能是您完美的选择。\n\n\n地点：远程（必须在东部时间的工作时间内可用）\n行业：保险 / Insurtech\n类型：全职\n语言要求：双语 – 英语和西班牙语\n\n\n\n职责\n\n与客户和技术团队合作，分析业务问题并提出解决方案\n\n规划和设计简单到中等复杂的业务流程和系统修改\n\n收集、分析和记录业务需求\n\n创建测试用例场景并支持业务应用测试\n\n起草用户故事和业务需求文档\n\n支持项目的QA、UAT和发布阶段\n\n参与时间估算和程序文档\n\n帮助理解移动/网络应用的技术方面… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n &lt;/di</p>",
+"first_seen": "2026-12-10",
+"key": "techbizglobalgmbh",
+"link": "https://yuanchengdao.com/job/remote-bilingual-business-analyst-techbiz-global-gmbh-747123",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US/Global] 双语业务分析师 TechBiz Global GmbH"
 },
 "https://yuanchengdao.com/job/remote-bilingual-social-media-content-specialist-english-french-dentsu-741352": {
 "desc": "<p>yuanchengdao · 双语社交媒体内容专家 - 英语 / 法语 \n dentsu \n \n \n \n 🇨🇦 任何地方, 加拿大 \n ⏱ 全职 \n 💰 ¥60 - ¥80/时 \n \n 🗣️ 需英语C1 \n \n \n \n 查看人数 \n \n 11小时前 \n \n \n\n \n \n 11小时前\n \n \n \n\n \n \n 职位描述：\n\nICUC在社交媒体解决方案领域已经成为全球领导者超过20年。到目前为止，ICUC团队由350多名成员组成，遍布35个国家，支持50种语言，全天候服务。在一个唯一不变的环境中，我们在品牌与受众之间创造共同点，跨越社区和社交媒体。我们以一种建立在功绩基础上的独特文化为动力，带来激情、专业知识和必要的平衡，以维持我们设定的航向：要成为最好的，我们必须雇佣最优秀的人。你准备好成为ICUC团队的一员吗？\n\n如果你喜欢社交媒体，热爱写作，并且知道如何在线与人们建立联系，我们期待你的来信。\n\n我们一直在寻找有才华的人加入我们的团队。\n\n关于这个角色\n\n我们是一个快速发展的团队，正在寻找双语（英语和法语）社交媒体专业人士，他们喜欢参与… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;</p>",
@@ -38910,6 +40459,15 @@
 "posted": "2026-12-08",
 "title": "[Global] 远程游戏设计师 - 在线与户外游戏 (m/f/d) Cluetivity - Life Action Games 🇩🇪 任意地点, 德国 ⏱ 全职 📍 仅限德国 查看人数 54分钟前 54分钟前 🏡 远程检查：远程，柏林办公室可选 |"
 },
+"https://yuanchengdao.com/job/remote-game-developer-ar-vr-specialist-mercor-747108": {
+"desc": "<p>yuanchengdao · 游戏开发者 - AR/VR 专家 \n Mercor \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 兼职 \n 💰 ¥55.2万 - ¥241.2万/年 \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 关于这份工作\nMercor 连接精英创意和技术人才与领先的 AI 研究实验室。总部位于旧金山，我们的投资者包括 Benchmark、General Catalyst、Peter Thiel、Adam D&#x27;Angelo、Larry Summers 和 Jack Dorsey。\n职位：\n游戏开发、NFT/AR/VR 和游戏艺术（必须拥有 MacBook）\n类型：\n合同\n薪酬：\n每小时 $40–$140\n地点：\n远程\n承诺：\n每周 10–20 小时\n角色职责\n在您的 Mac 上完成和叙述真实的游戏开发任务。构建游戏玩法和关卡，创建和绑定资产，并原型化 AR/VR，以为先进的 AI 模型创建高质量的训练数据。\n创建和管理数字资产，以支持 A… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;d</p>",
+"first_seen": "2026-12-10",
+"key": "arvrmercor",
+"link": "https://yuanchengdao.com/job/remote-game-developer-ar-vr-specialist-mercor-747108",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] 游戏开发者 - AR/VR 专家 Mercor"
+},
 "https://yuanchengdao.com/job/remote-gcp-ai-cloud-engineer-infotron-737876": {
 "desc": "<p>yuanchengdao · GCP / AI云工程师 \n INFOTRON \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 地点：美国（远程）\n工作类型：[全职/合同]\n经验：1-3年\n清除：需要有效的美国秘密安全许可\n\n关于该角色\n我们正在寻找一位具有Google Cloud Platform、基础设施即代码和生成性AI技术实践经验的GCP AI / 云工程师。理想的候选人将具有使用GCP、Terraform、Vertex AI、RAG和LLM技术构建和部署基于云的解决方案的经验。此角色适合一位早期职业的云/AI工程师，他能够在遵循安全和合规要求的同时，跨云基础设施和新兴AI工作负载工作。\n\n主要职责\n\n\n使用Google Cloud Platform (GCP)设计、部署和维护云基础设施。使用Terraform和基础设施即代码(IaC)实践开发和管理… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n &lt;/di</p>",
 "first_seen": "2026-12-05",
@@ -38997,6 +40555,15 @@
 "link": "https://yuanchengdao.com/job/remote-junior-embedded-engineer-rtos-lumai-727666",
 "posted": "2026-12-02",
 "title": "[Global] 初级嵌入式工程师 (RTOS) Lumai 🇩🇪 远程, 德国 ⏱ 全职 4小时前 4小时前 机会 Lumai正在重新定义世界计算的方式。我们是一家雄心勃勃的、获得风险投资的英国初创公司，正在为数据中心开创一种突破性的AI加速器，使用3D光"
+},
+"https://yuanchengdao.com/job/remote-junior-technical-writer-work-from-home-beginner-welcome-with-full-training-writi-747140": {
+"desc": "<p>yuanchengdao · 初级技术写作员 - 在家工作，欢迎初学者，提供全面培训 \n Writing Work Global \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 / 合同 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 角色：我们正在寻找一位适合初学者的技术写作员，为软件产品创建清晰且有帮助的文档。这是一个完全远程的在家工作角色，不需要先前的经验。\n\n您将做什么：撰写和更新用户指南、帮助文章和故障排除常见问题解答。与产品和设计团队合作，了解功能的工作原理。保持文档简单、准确，并易于在在线帮助中心找到。参与用户测试并分享反馈以改善文档。\n\n所需技能/背景：不需要经验。提供全面培训。您应该具备良好的写作和校对技能，愿意学习新工具和技术，并能与团队良好合作。基本使用Google Docs和Microsoft Word是有帮助的。\n\n合同期限：灵活的合同，提供兼职或全职时间表。\n\n薪资：具有竞争力的入门级薪资，具体细节在申请时分享。\n\n地点：全球远程工作（… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stro</p>",
+"first_seen": "2026-12-10",
+"key": "writingworkglobal",
+"link": "https://yuanchengdao.com/job/remote-junior-technical-writer-work-from-home-beginner-welcome-with-full-training-writi-747140",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US/Global] 初级技术写作员 - 在家工作，欢迎初学者，提供全面培训 Writing Work Global"
 },
 "https://yuanchengdao.com/job/remote-juniper-network-engineer-usc-or-gc-only-calance-746220": {
 "desc": "<p>yuanchengdao · Juniper网络工程师- 仅限美国公民或绿卡持有者 \n Calance \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 10小时前 \n \n \n\n \n \n 10小时前\n \n \n \n\n \n \n 职位名称：Juniper网络工程师- 现场或远程EST工作时间\n\n持续时间：6 - 12个月\n\n地点：加利福尼亚州旧金山伊利诺伊街499号，邮政编码94158或远程\n\n工作时间：周一至周五，上午8点至下午5点PST，混合工作（4天现场），10%的出差到邻近城市，每4周轮流一次的值班要求\n\n必须在最近1-5年内具有Juniper路由和ISP经验。例如，AT&amp;T、Tmobile、Verizon或其他较小的ISP\n\n通常需要3-6年的企业网络工程经验，具有操作/支持能力。扎实的、可证明的Juniper经验：EX和/或QFX交换、Junos CLI，以及日常配置和故障排除。对leaf/spine（Clos）结构和EVPN-VXLAN覆盖的工… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -39278,6 +40845,15 @@
 "posted": "2026-12-05",
 "title": "[US] 首席安全工程师，CTEM/持续威胁暴露管理 IDEXX"
 },
+"https://yuanchengdao.com/job/remote-product-manager-360learning-747098": {
+"desc": "<p>yuanchengdao · 产品经理 \n 360Learning \n \n \n \n 🇫🇷 远程, 法国 \n ⏱ 全职 \n \n 🗺️ 仅限EMEA \n 🗣️ 需英语B2+ \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 这是一个全远程的工作，职位开放于：欧洲、欧盟、EMEA、法国\n\n我们的产品团队由集团产品经理和产品经理组成。在一个产品小组内，产品经理与产品设计师和4到6名软件工程师一起工作，制定雄心勃勃的路线图。产品经理致力于保持我们在协作学习方面的领先地位。\n\n为了确保我们新功能和解决方案的交付，我们正在招聘一名产品经理，他将负责小组的功能和技术范围。他们将识别问题，定义解决方案并管理交付。他们确保他们的路线图与产品愿景保持一致。\n\n在一个月内，您将：\n通过我们的入职流程成为Trello专家\n通过培训了解我们的产品提供\n通过虚拟咖啡会和欢乐时光与全球团队见面\n\n在三个月内，您将：\n撰写功能规格和用户故事\n管理您小组的路线图和产品待办事项\n确保新… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-10",
+"key": "360learningemeab233emea",
+"link": "https://yuanchengdao.com/job/remote-product-manager-360learning-747098",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Global] 产品经理 360Learning 🇫🇷 远程, 法国 ⏱ 全职 🗺️ 仅限EMEA 🗣️ 需英语B2+ 查看人数 3小时前 3小时前 这是一个全远程的工作，职位开放于：欧洲、欧盟、EMEA、法国 我们的产品团队由集团产品经理和产品经理组成。"
+},
 "https://yuanchengdao.com/job/remote-product-manager-agent-product-hex-728124": {
 "desc": "<p>yuanchengdao · 产品经理，代理产品 \n HEX \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n 💰 ¥124万 - ¥158万/年 \n \n \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 关于Hex\nHex正在扩大我们的建设者团队，使命是让每个人都成为数据专家。我们的平台解决了当今数据和分析工具的关键痛点，使任何人都能使用自然语言探索数据，无论是否有代码，均在可信的上下文中。像Ramp、Figma、Stubhub、Anthropic和Gamma这样的成千上万的客户都喜欢Hex，因为我们的美丽用户界面、代理超能力和无限灵活性。\n\nHex已从领先投资者如Sequoia、a16z、Snowflake和Amplify那里筹集了超过1亿美元的资金。我们在旧金山和纽约设有办公室中心，同时在美国和英国有远程团队成员，我们是一个高自主性的团队，快速交付并乐在其中。查看我们的Hex介绍视频和员工手册，了解在Hex工作的感觉。\n\n你将做… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n SigNoz</p>",
 "first_seen": "2026-12-02",
@@ -39341,6 +40917,15 @@
 "link": "https://yuanchengdao.com/job/remote-project-manager-gpac-739391",
 "posted": "2026-12-05",
 "title": "[US] 远程项目经理 Gpac"
+},
+"https://yuanchengdao.com/job/remote-project-manager-project-management-in-servicenow-infinity-outsourcing-747128": {
+"desc": "<p>yuanchengdao · 项目经理（ServiceNow项目管理） \n Infinity Outsourcing \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 职位角色：项目经理（ServiceNow项目管理）\n薪资：$115,000 C2C﻿\n\n\n﻿地点：（远程）\n\n\n\nIT项目经理负责管理多方面的IT项目，确保按时、按预算和质量标准交付范围。IT项目经理管理企业范围内的战略项目，具有复杂的范围和规模，并直接向高级和执行领导报告项目进展或矩阵报告。IT项目经理制定项目计划，建立项目时间表，管理项目会议，沟通进展和状态，执行质量管理，识别、响应和管理风险、问题和变更，并管理所有信息技术项目活动，确保所有项目阶段得到适当记录。IT项目经理还担任其他IT项目经理的导师。\n\n主要职责：\n\n 提供专业知识和领导技能，以指导项目团队，确保项目和组织的目标、理念和目标得到信息技术的最佳支持。\n 创建和… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-10",
+"key": "servicenowinfinityoutsourcing",
+"link": "https://yuanchengdao.com/job/remote-project-manager-project-management-in-servicenow-infinity-outsourcing-747128",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] 项目经理（ServiceNow项目管理） Infinity Outsourcing"
 },
 "https://yuanchengdao.com/job/remote-qa-analyst-nitka-technologies-738304": {
 "desc": "<p>yuanchengdao · 质量保证分析师 \n Nitka Technologies \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n 🗣️ 需英语中级 \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Nitka Technologies 为美国和欧洲的客户开发软件，汇聚了来自东欧、北美和南美、亚美尼亚、格鲁吉亚和哈萨克斯坦的约 300 名专业人士。\n我们正在寻找一位经验丰富的质量保证分析师，为一家美国客户的项目工作。该客户是一家市场研究和数据分析公司，专注于娱乐和媒体行业的机会评估和风险分析。\n质量保证专业人员将负责从头开始建立、构建和拥有客户的整个质量保证程序。\n我们需要一位积极主动、自我驱动的质量保证专业人员，能够全面负责应用程序的质量——从初步发现和测试策略开发到自动化、执行、报告和持续改进。\n\n\n我们正在寻找一位战略性的质量保证专业人员，能够独立定义和实施质量流程，利用人工智能最大化测试覆盖率，通过有意义的关键绩效指标衡… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row</p>",
@@ -39774,6 +41359,15 @@
 "posted": "2026-12-06",
 "title": "[US] 社交媒体专员 Digital Shift 🇨🇦 任何地方, 加拿大 ⏱ 全职 💰 ¥22.5万 - ¥30万/年 查看人数 11小时前 11小时前 拥有渠道：创造性直觉与真实绩效数据的结合！ 如果你在过去的几年里一直在为一个能够真正掌控社交"
 },
+"https://yuanchengdao.com/job/remote-social-media-specialist-multi-brand-growth-remote-raven-747102": {
+"desc": "<p>yuanchengdao · 远程社交媒体专员 — 多品牌增长 \n Remote Raven \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Remote Raven正在寻找一位创意营销专员，负责美国多个B2B和B2C品牌的社交媒体。这一角色需要主动和战略性思维，要求您提出创意并随着时间的推移成长为更高级的合作伙伴。\n\n您将管理Instagram、Facebook、Substack、LinkedIn和TikTok的日常活动，使用Canva和CapCut进行内容创作，以及进行Substack维护和趋势驱动的活动。\n\n资格要求\n\n在多个平台上有社交媒体营销的经验。熟练使用Canva进行图形设计。具备CapCut或类似视频编辑工具的经验。对平台格式、算法和最佳实践有深入理解。具备TikTok和Substack或类似新闻通讯的经验。主动沟通者，能够在没有提示的情况下提出创意。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;di</p>",
+"first_seen": "2026-12-10",
+"key": "remoteraven",
+"link": "https://yuanchengdao.com/job/remote-social-media-specialist-multi-brand-growth-remote-raven-747102",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] 远程社交媒体专员 — 多品牌增长 Remote Raven"
+},
 "https://yuanchengdao.com/job/remote-software-architect-shi-international-corp-725698": {
 "desc": "<p>yuanchengdao · 软件架构师 \n SHI International Corp. \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥105万 - ¥140万/年 \n \n \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 关于我们\n\n自1989年以来，SHI International Corp.帮助组织通过技术改变世界。我们每年都在增长，今天我们自豪地成为一家160亿美元的全球IT解决方案和服务提供商。\n\n全球超过17,000个组织依赖SHI的礼宾式服务来帮助他们解决未来的问题。但SHI的核心是我们的员工——所有7,000名员工。如果您加入我们的团队，您将享受：\n\n我们对多样性的承诺，作为美国最大的少数族裔和女性拥有的企业。\n\n持续的职业成长和领导机会。\n\n健康、福利和财务福利，为您和您的家人提供安心。\n\n世界级的设施和您在办公室或家中茁壮成长所需的技术。\n\n职位概述\n\n软件架构师负责设计和发展满足业务、产品和技术要求的软件解决方案。该角色将功能和… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Wayve</p>",
 "first_seen": "2026-12-02",
@@ -40158,6 +41752,15 @@
 "posted": "2026-12-08",
 "title": "[US] UI/UX 设计师 Pretty With Purpose Inc."
 },
+"https://yuanchengdao.com/job/remote-ui-ux-designer-workada-747158": {
+"desc": "<p>yuanchengdao · UI/UX 设计师 \n Workada \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 远程 | 合同 | 设计与图形\n\n为您在 Adobe Photoshop、Adobe Lightroom、Canva、Figma 或 Adobe Substance 3D 中所做的真实工作录制大约一个小时的工作并获得报酬。\n\n我们正在寻找经验丰富的图形设计师、照片编辑、UI/UX 设计师和 3D 纹理艺术家，记录他们在 Adobe Photoshop、Adobe Lightroom、Canva、Figma 或 Adobe Substance 3D 中进行真实、专业工作的过程。每次提交大约是一个小时的屏幕录制，展示一个真实的任务，以及您在此过程中制作的文件。您的录音帮助教导 AI 系统如何让专业人士实际使用商业软件。\n\n您将做什么… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b</p>",
+"first_seen": "2026-12-10",
+"key": "uiuxworkada",
+"link": "https://yuanchengdao.com/job/remote-ui-ux-designer-workada-747158",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] UI/UX 设计师 Workada 新"
+},
 "https://yuanchengdao.com/job/remote-unmanned-aircraft-system-uas-embedded-software-engineer-airbus-733712": {
 "desc": "<p>yuanchengdao · 无人机系统 (UAS) 嵌入式软件工程师 \n Airbus \n \n \n \n 🇺🇸 宾根, 美国 \n ⏱ 全职 \n 💰 ¥55万 - ¥79万/年 \n 📋 需美国工作许可 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 空客致力于为残疾申请者提供合理的便利，作为平等机会雇主。如果您需要帮助或便利以完成申请，请通过以下方式与我们联系：注意：了解您的权利：工作场所歧视是非法的。注意：薪酬透明度反歧视（英语）。通知：薪酬透明度反歧视（西班牙语）。职位描述：空客/ Aerovel正在寻找一位积极主动且注重细节的嵌入式软件工程师，加入我们位于华盛顿州宾根的团队。在这个角色中，您将构建尖端的无人驾驶飞行器 (UAV) 系统。您将参与嵌入式飞行软件和地面控制站 (GCS) 软件的设计、开发和部署，这些软件共同实现智能和自主飞行。这个角色非常适合具有扎实嵌入式系统基础和2年以上经验的工程师，他们渴望扩大自己的影响力。您将与硬件、系统和软件团队密切合作，参与飞行控制… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; viewBox=&quot;0</p>",
 "first_seen": "2026-12-04",
@@ -40325,6 +41928,15 @@
 "link": "https://yuanchengdao.com/job/senior-product-manager-east-coast-remote-proximie-743950",
 "posted": "2026-12-06",
 "title": "[US/Global] 高级产品经理 - 东海岸远程 Proximie"
+},
+"https://yuanchengdao.com/job/senior-product-manager-in-employer-of-record-remotepass-747097": {
+"desc": "<p>yuanchengdao · 高级产品经理：雇主记录 \n RemotePass \n \n \n \n 🇩🇪 任意地点, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 关于RemotePass\n\nRemotePass是一个全球性的就业、薪资和费用管理平台。它帮助公司在150多个国家招聘、支付和支持人才。RemotePass被G2评选为100个增长最快的软件产品之一。我们希望打破地理界限，创造一个优秀人才可以在任何地方发挥潜力的世界。\n\n从招聘和入职到薪资、合规和金融服务，我们为公司提供建立高效全球团队所需的一切。同时，全球的劳动者也获得了以前无法获得的机会。\n\n我们的顶级投资者包括EBRD风险投资、500 Global、Endeavor Catalyst、BECO Capital、Wamda Capital、212 VC、Oraseya Capital、Khwarizmi Ventures和Acc… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row bo</p>",
+"first_seen": "2026-12-10",
+"key": "remotepass33remotepassremotepass150",
+"link": "https://yuanchengdao.com/job/senior-product-manager-in-employer-of-record-remotepass-747097",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Global] 高级产品经理：雇主记录 RemotePass 🇩🇪 任意地点, 德国 ⏱ 全职 查看人数 3小时前 3小时前 关于RemotePass RemotePass是一个全球性的就业、薪资和费用管理平台。它帮助公司在150多个国家招聘、支付和支持人"
 },
 "https://yuanchengdao.com/job/senior-project-manager-remote-part-time-1099-metasource-llc-745451": {
 "desc": "<p>yuanchengdao · 高级项目经理（远程，兼职，1099） \n MetaSource, LLC \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n 💰 ¥276 - ¥345/时 \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 申请\n\n工作类型\n\n合同\n\n描述\n\nMetaSource正在寻找一位经验丰富的高级项目经理，以支持客户实施和战略计划，作为一名完全远程的兼职独立承包商（1099）。根据定义的任务，该职位将计划、协调并推动项目按时、按范围完成，通过清晰的状态报告和准确的项目记录保持客户和内部团队的对齐。这种灵活的逐月参与适合一位经验丰富的项目经理，他能够在批准的工作时间和授权范围内高效、独立地交付可衡量的结果。\n\n薪资：每小时$40-$50，具体视经验而定每周工作时间：最多20小时，除非提前批准额外工作时间地点：完全远程（美国境内）；不预期有旅行职责：\n\n按时、按范围交付分配的项目。计划、执行、监控和关闭授权项目，以确保里程碑和客户承诺得到满足。保持… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;</p>",
@@ -40549,6 +42161,15 @@
 "link": "https://yuanchengdao.com/job/staff-security-engineer-proactive-security-ai-remote-us-doordash-741541",
 "posted": "2026-12-06",
 "title": "[US] 员工安全工程师，主动安全，人工智能（美国远程） DoorDash"
+},
+"https://yuanchengdao.com/job/systems-engineer-5878-boulder-co-able-to-obtain-secret-remote-telecommute-jobs-s-747163": {
+"desc": "<p>yuanchengdao · 系统工程师 (5878) (博尔德, 科罗拉多州) (能够获得秘密级别) 远程/远程工作 \n Smartronix, LLC \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥91万 - ¥103.5万/年 \n \n \n \n \n \n 查看人数 \n \n 44分钟前 \n \n \n\n \n \n 44分钟前\n \n \n \n\n \n \n 您对下一代太空部队远程传感能力感兴趣吗？SMX太空与情报(S&amp;I)业务单位正在为所有轨道区域(低地球轨道、 中地球轨道、高地球轨道和地球静止轨道)的未来远程传感生态系统奠定基础。我们构建、集成并运营支持客户的新兴太空-地面系统，包括实时数据处理框架、传感器数据处理和数据可视化。我们与行业中最热情的公司合作，致力于提供最佳能力，以满足客户最紧迫的需求。\n\n我们有一个立即的机会，寻找一位系统工程师，他对将自己的才能应用于客户的挑战性项目感到兴奋，并且能够在协作环境中茁壮成长。\n\n职位地点为每周4天在科罗拉多州博尔德的现场。\n\n基本职责和责任\n\n提供支持SOW和软件开发活动的系统工程产品、视图、报告和文档。包括：系统/子系统需求用例，具有… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;</p>",
+"first_seen": "2026-12-10",
+"key": "5878smartronixllc",
+"link": "https://yuanchengdao.com/job/systems-engineer-5878-boulder-co-able-to-obtain-secret-remote-telecommute-jobs-s-747163",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] 系统工程师 (5878) (博尔德, 科罗拉多州) (能够获得秘密级别) 远程/远程工作 Smartronix, LLC 新"
 },
 "https://yuanchengdao.com/job/technical-business-analyst-remote-est-cst-based-candidate-only-dms-vision-inc-746195": {
 "desc": "<p>yuanchengdao · 技术业务分析师（远程） \n DMS Vision Inc \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 47分钟前 \n \n \n\n \n \n 47分钟前\n \n \n \n\n \n \n 嗨，\n\n希望你一切都好，\n\n请查看下面的职位描述，并告诉我你的兴趣。\n\n职位：技术业务分析师（远程）\n\n地点：100% 远程\n\n持续时间：6 个月以上\n\n职位描述：\n技术业务分析师角色概述：该职位在数字支付网络团队，支持客户的所有支付交易形式。我们正在寻找一位强大的技术业务分析师，能够在前端和后端应用程序开发之间自如工作，包括 React 单页面应用程序（SPA）和基于 AWS 的 Python API。\n\n我们希望找到一位技术能力强、积极主动、并且能够与开发人员合作以理解端到端业务需求和技术解决方案的人。\n\n要求：\n\nAWS 云和 API 集成\nPostman\n屏幕阅读器\nAI 工具\nJira 和敏捷开发环境\n\n如果你感兴趣，请分… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n &lt;/button</p>",
