@@ -1184,14 +1184,6 @@
 "posted": "2026-06-29",
 "title": "[US] BitGo — Trust Officer (Sioux Falls, South Dakota, United States)"
 },
-"https://job-boards.greenhouse.io/bitgo/jobs/8857516002": {
-"desc": "<p>BitGo</p><p>Palo Alto, California, United States</p>",
-"first_seen": "2026-09-29",
-"key": "bitgoseniorsoftwareengineeraccountingledgersystems",
-"link": "https://job-boards.greenhouse.io/bitgo/jobs/8857516002",
-"posted": "2026-09-29",
-"title": "[Bay] BitGo — Senior Software Engineer - Accounting & Ledger Systems (Palo Alto, California, United States)"
-},
 "https://job-boards.greenhouse.io/bitgo/jobs/8880855002": {
 "desc": "<p>BitGo</p><p>Palo Alto, California, United States</p>",
 "first_seen": "2026-10-09",
@@ -8871,6 +8863,16 @@
 "posted": "2026-12-10",
 "score": 1,
 "title": "[Remote] Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa (Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$)"
+},
+"https://news.ycombinator.com/item?id=50846955": {
+"desc": "<p>Navi AI</p><p>Navi AI | San Francisco | Full-Time | On-Site</p><p>Navi AI | San Francisco | Full-Time | On-Site What we do: we capture everything a pilot sees and hears and turns it into automated debrief intelligence — sortie-level awareness that has never existed before. Currently, we are live at Embry-Riddle, Purdue, UND, Sling Pilot Academy, and the United States Air Force. We are looking for a founding software engineer to join the rest of our lovely team of engineers! Here is a small description of what you&#x27;ll be doing, but more information is on our website:\n- Build and scale the backend and data infrastructure that powers Navi&#x27;s AI platform. \n- Ship code that goes live in aircraft — then iterate on real operator feedback. \n- Integrate flight dynamics, telemetry, and cockpit audio into intelligent debrief and training systems We also are hiring for these roles: Forward Deployed Engineer, Defense: \nForward Deployed Engineer, Commercial Aviation\nHardware Engineer (electrical) Here&#x27;s what we offer: \n- Early-stage equity — real ownership in a category-defining company\n- Flight training — earn your pilot&#x27;s license and build with true domain expertise\n- Impact you can see — your work will be used by pilots, flight schools, airlines, and the U.S. Air Force\n- A role that scales into technical leadership as we grow  https://jobs.ashbyhq.com/navi  * Mention in application you came from HN!</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "naviainaviaisanfranciscofulltimeonsite",
+"link": "https://news.ycombinator.com/item?id=50846955",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Bay] Navi AI | San Francisco | Full-Time | On-Site"
 },
 "https://nlppeople.com/jobs/agent-engineer-mountain-view": {
 "desc": "<p>Creatify</p><p>Mountain View, United States</p><p>Machine Learning Engineers</p>",
@@ -35261,6 +35263,16 @@
 "score": 0,
 "title": "[US] Onit: Transformation Analyst"
 },
+"https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-10",
+"hits": 0,
+"key": "includedhealthvirtualcareadvocatetier1februarycohort",
+"link": "https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[US] Included Health: Virtual Care Advocate, Tier 1 (February Cohort)"
+},
 "https://remotecn.com/jobs/10071": {
 "desc": "<p>remotecn · C++ AI Training Specialist About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matt Rise Data Labs · 🌍 全球 · 兼职 AI 后端开发 ● 7 小时前</p>",
 "first_seen": "2026-11-30",
@@ -37653,6 +37665,16 @@
 "score": 0,
 "title": "[CN/Global] Forward Deployed Product Manager New Verticals | Midstream Health"
 },
+"https://t.me/RemoteJobsCN/2549": {
+"desc": "<p>tg:RemoteJobsCN · New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consumer products | ALBERT\n\n 🌍 Remote: 全球远程（REMOTE, ALMOST ANYWHERE）\n 🇨🇳 中国候选人: yes\n 💼 类型: 未明确（全职推测）\n 💰 薪资: senior track up to ~$750k cash plus meaningful equity\n 🗓 源发布日期: 2026-12-10\n\n ⚠️ 注意: 岗位面向全球远程，但未明确说明是否支持中国候选人签约与薪酬发放；薪资以美元现金加股权形式给出，实际结构需与招聘方确认；消费金融行业存在监管与合规风险。\n\n岗位职责:\n• 应届/初级方向：与首席工程师直接合作，入职数周内为 2000 万级用户交付产品\n• 需要已用 LLM 做出真实用户使用过的作品，并能提供作品链接\n• 首席/杰出工程师方向：从零构建全新消费级产品，端到端负责 0 到 1\n• 周末自驱做原型，拥有创始工程师经历是强信号\n\n岗位要求:\n• 应届方向：毕业 0 到 2 年，已交付过真实用户使用的 LLM 功能并能展示作品\n• 首席/杰出工程师方向：手艺处于顶尖水平，具备从 </p><p>CV match 2: LLM</p>",
+"first_seen": "2026-12-11",
+"hits": 1,
+"key": "newgradswhoveshippedaifeaturesmax2yearsoutofschoolprincipaldistinguishedengineersfornetnewconsume",
+"link": "https://t.me/RemoteJobsCN/2549",
+"posted": "2026-12-11",
+"score": 2,
+"title": "[CN/Global] New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consume"
+},
 "https://t.me/remote_cn/6173": {
 "desc": "<p>tg:remote_cn · Python 开发 \n https://remote-china.com/jobs/2484 \n\n来源: 猎聘\n薪资: 17-30k\n摘要: 大数据行业，科研数据平台项目，后端开发，Python, 微服务，分布式，AWS，生成式 AI 应用开发\n\n #远程工作 #招聘 \n\n “远程工作者”不是招聘方，仅筛选整理网络信息，请自行甄别，投递请访问来源链接联系招聘方。</p>",
 "first_seen": "2026-11-20",
@@ -38308,6 +38330,16 @@
 "score": 0,
 "title": "[US] Commercial Realty: Mortgage Originator NO EXPERIENCE REQUIRED"
 },
+"https://weworkremotely.com/remote-jobs/conduent-benefits-administration-services-associate-ii": {
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "conduentbenefitsadministrationservicesassociateii",
+"link": "https://weworkremotely.com/remote-jobs/conduent-benefits-administration-services-associate-ii",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[US] Conduent: Benefits Administration Services Associate II"
+},
 "https://weworkremotely.com/remote-jobs/contra-content-writer-2": {
 "desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
 "first_seen": "2026-12-01",
@@ -38874,6 +38906,16 @@
 "posted": "2026-12-10",
 "score": 0,
 "title": "[Global] Reddit: Senior Privacy Engineer, Compliance Engineering"
+},
+"https://weworkremotely.com/remote-jobs/revco-solutions-collection-specialist": {
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "revcosolutionscollectionspecialist",
+"link": "https://weworkremotely.com/remote-jobs/revco-solutions-collection-specialist",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[US] REVCO SOLUTIONS: Collection Specialist"
 },
 "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1": {
 "desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
@@ -40129,6 +40171,16 @@
 "posted": "2026-12-07",
 "title": "[US] 云安全工程师 (AWS, Azure, Cloudflare) - 100% 远程 - 6 个月合同 (960 小时) Dexperts Inc"
 },
+"https://yuanchengdao.com/job/cmdb-platform-engineer-remote-matlen-silver-747335": {
+"desc": "<p>yuanchengdao · CMDB平台工程师 - {远程} \n Matlen Silver \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 44分钟前 \n \n \n\n \n \n 44分钟前\n \n \n \n\n \n \n 职位名称：CMDB平台工程师\n\n持续时间：3个月\n\n地点：远程\n\n职位概述：\n\n我们正在寻找一位经验丰富的CMDB平台工程师，负责设计、开发和维护平台原生工作流、自动化和治理能力。理想的候选人将具备工作流自动化、业务规则、脚本编写和CMDB生命周期管理的强大专业知识。此角色将专注于通过可扩展、可靠和安全升级的平台解决方案来提高配置数据质量、服务可见性、治理和运营效率。\n\n主要职责\n\n设计和实施CMDB治理、服务入驻、生命周期管理和所有权验证的自动化工作流。开发业务规则、脚本和平台自动化，以强制执行数据质量和治理标准。构建和增强表单、仪表板、工作区和平台组件，以改善用户体验。实施审批工作流和控制，以防止不完整或不合规的数据更新。通过减… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "cmdbmatlensilver",
+"link": "https://yuanchengdao.com/job/cmdb-platform-engineer-remote-matlen-silver-747335",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[US] CMDB平台工程师 - {远程} Matlen Silver 新"
+},
 "https://yuanchengdao.com/job/contractor-pmso-project-management-services-hybrid-or-remote-est-vertex-pharmace-747027": {
 "desc": "<p>yuanchengdao · 承包商，PMSO项目管理服务（混合或远程EST） \n Vertex Pharmaceuticals \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n 💰 ¥585 - ¥630/时 \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 职位描述：\n\n*为期6个月的合同，可能延长，可以在波士顿混合工作或远程工作EST时间*\n\n\n总结：\n\n承包商，PMSO项目管理服务是项目管理与战略运营（PMSO）团队中的一个角色，直接向技术投资组合管理的高级总监汇报。承包商，PMSO项目管理服务将负责实施项目的执行交付，重点是将企业时间捕获和国际薪资重新平台化到ADP的生态系统中，用合规的时间和国际薪资数据源替换Vertex当前分散的遗留系统。承包商，PMSO项目管理服务将负责所有项目管理活动的直接管理，并确保实施工作流的准确状态报告和推动项目成果。\n\n承包商将与各种内部和外部信息技术（数据、技术和工程）合作伙伴以及我们财务业务职能的业务团队成员密切合作。承包商将确保项目与其他相互… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot;</p>",
 "first_seen": "2026-12-10",
@@ -40509,6 +40561,16 @@
 "link": "https://yuanchengdao.com/job/nvidia-solutions-architect-retail-cpg-remote-softserve-746701",
 "posted": "2026-12-10",
 "title": "[US] NVIDIA解决方案架构师（零售/消费品）- 远程 SoftServe"
+},
+"https://yuanchengdao.com/job/penetration-tester-remote-telecommute-jobs-dark-wolf-solutions-747337": {
+"desc": "<p>yuanchengdao · 渗透测试员远程/远程工作 \n Dark Wolf Solutions \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥91万 - ¥100万/年 \n \n \n \n \n \n 查看人数 \n \n 7分钟前 \n \n \n\n \n \n 7分钟前\n \n \n \n\n \n \n 渗透测试员\n\n科罗拉多斯普林斯，科罗拉多州\n\n申请\n\nDark Wolf 正在积极寻找一位经验丰富的渗透测试员加入我们的创新团队。此人将在评估和增强各种产品的安全性方面发挥关键作用，包括硬件、软件和嵌入式系统。此角色要求对渗透测试方法论和高级漏洞开发有深入理解，重点是识别和减轻各种技术中的漏洞。作为初级产品和硬件安全渗透测试员，您将有机会参与尖端技术的工作，并为增强各种产品的安全性做出贡献。如果您在渗透测试方面有扎实的背景，并对网络安全充满热情，我们鼓励您申请这一关键角色。该职位将在华盛顿特区大都会区的混合工作环境中支持。主要职责包括但不限于：\n\n\n\n\n对硬件、软件和网络组件进行全面的渗透测试。\n\n对所有组件进行高级漏洞扫描和评估。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "darkwolfsolutions",
+"link": "https://yuanchengdao.com/job/penetration-tester-remote-telecommute-jobs-dark-wolf-solutions-747337",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[US] 渗透测试员远程/远程工作 Dark Wolf Solutions 新"
 },
 "https://yuanchengdao.com/job/platform-engineer-remote-situsamc-736281": {
 "desc": "<p>yuanchengdao · 平台工程师 - 远程 \n SitusAMC \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥91.8万 - ¥110.9万/年 \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 远程\n\n\n远程\n\n\n全职\n\n\nJR02900\n\n\nSitusAMC 是最优秀和最热情的人们聚集的地方，来转变我们客户的业务和他们自己的职业生涯。无论您是房地产行业的老兵、热情的技术专家，还是希望开始新职业的人，加入我们，共同实现每个人的机会，我们自豪地服务。\n\n\n在 SitusAMC，我们希望将您的独特经验与我们其中一个令人惊叹的职业相匹配，以帮助您在房地产行业内实现您的潜力和职业成长。如果您是一个能够做自己、为他人辩护、保持灵活、梦想大、拥有每一个结果并思考全球但行动本地的人——欢迎加入我们的团队！\n\n\n我们正在寻找一位高级 Azure DevOps 管理员，负责管理、治理、安全、集成和持续改进我们的 Microsoft Azur… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -43027,6 +43089,16 @@
 "link": "https://yuanchengdao.com/job/technical-writer-iii-remote-telecommute-jobs-actionet-inc-746766",
 "posted": "2026-12-10",
 "title": "[US] 技术写作员 III 远程/远程工作 ActioNet, Inc. 新"
+},
+"https://yuanchengdao.com/job/urgent-need-qa-automation-engineer-remote-drevol-llc-747336": {
+"desc": "<p>yuanchengdao · 紧急需求：QA自动化工程师 - 远程 \n Drevol LLC \n 新 \n \n \n 🇺🇸 纽约, 美国 \n ⏱ 合同 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 33分钟前 \n \n \n\n \n \n 33分钟前\n \n \n \n\n \n \n 嗨，\n希望你一切都好。\n \n我是Drevol LLC的Tahir。请查看以下职位描述，如果您对该职位感兴趣，请告诉我。\n \n职位名称：QA自动化工程师 - 集成与性能\n地点：100%远程（必须在纽约州纽约市）\n持续时间：12个月\n\n主要职责与成果\n设计和开发所有类型测试的测试用例和场景，包括可用性、回归、功能、集成、性能、用户验收测试和单元测试。\n支持测试负责人编写测试计划，并审查Edge系统所有者和业务团队准备的SIT和UAT测试计划和测试用例，以确保覆盖和时效性。\n分析业务需求，并与测试负责人和项目团队沟通可能影响可测试解决方案设计的问题。\n执行手动测试用例，并开发和维护测试用例的自动化脚本，包括冒烟测试。根据需要执行脚本并排除… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "qadrevolllc",
+"link": "https://yuanchengdao.com/job/urgent-need-qa-automation-engineer-remote-drevol-llc-747336",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[US] 紧急需求：QA自动化工程师 - 远程 Drevol LLC 新"
 },
 "https://yuanchengdao.com/job/web-engineer-iii-remote-onx-742890": {
 "desc": "<p>yuanchengdao · 网络工程师 III [远程] \n onX \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥90万 - ¥102万/年 \n \n \n \n \n \n 查看人数 \n \n 6小时前 \n \n \n\n \n \n 6小时前\n \n \n \n\n \n \n 关于 onX 我们是一支建设者、冒险者和冒险者的团队，利用技术帮助人们自信地探索户外。我们的使命是唤醒每个人内心的冒险者，我们构建的产品优化每一次户外体验，并激励人们走出去，走得更远。\n\n我们是一家高速增长的科技公司。节奏很快，工作需要毅力，模糊性是工作的一部分。随着世界的变化，我们不断适应——持续演变我们的构建、优先级和交付方式。\n\n我们的业务发展迅速，真正有机会塑造我们接下来构建的内容。我们的每个垂直领域——狩猎、越野、后山和钓鱼——都处于不同的成熟阶段，这意味着您所遇到的挑战和您所产生的影响将根据您所在的位置和业务的需求而有所不同。\n\n我们以实验的心态运作，不断迭代和改进我们解决问题的方式。我们期望我们的员工明智而负责任地使用… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b</p>",
