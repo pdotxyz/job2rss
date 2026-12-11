@@ -653,8 +653,6 @@ def item_from(job, tag):
     desc = "".join(
         f"<p>{html.escape(x)}</p>" for x in (job["company"], job["where"], job["extra"]) if x
     )
-    if hits:
-        desc += f"<p>CV match {score}: {html.escape(', '.join(hits))}</p>"
     return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job), score=score, hits=len(hits))
 
 
@@ -731,7 +729,9 @@ def collect_quant():
 def merge(state, items, alive, today, first_run, prune=True):
     """Add new jobs to state, drop vanished old ones (skipped if a source failed)."""
     for guid, item in items.items():
-        if guid not in state:
+        if guid in state:  # rescore jobs stored before CV scoring existed / after SKILLS edits
+            state[guid].update(score=item["score"], hits=item["hits"])
+        else:
             # Date by posting date, so the backlog of a first run or a newly added
             # company does not flood the feed; only undated jobs count as today.
             posted = item["posted"][:10] or ("1970-01-01" if first_run else today)
