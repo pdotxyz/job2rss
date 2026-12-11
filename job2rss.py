@@ -655,7 +655,7 @@ def item_from(job, tag):
     )
     if hits:
         desc += f"<p>CV match {score}: {html.escape(', '.join(hits))}</p>"
-    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job), score=score)
+    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job), score=score, hits=len(hits))
 
 
 def job_key(job):
@@ -749,20 +749,21 @@ def write_feed(name, title, state, today):
     rank = RANK.get(name)
 
     def shown(it):
-        """ml/crypto: '[12] [Bay] [ML] Company — Role' (CV score, if any); quant unchanged."""
+        """'[3] ' (CV keywords hit, if any) + ml/crypto: '[Bay] [ML] Company — Role'; others unchanged."""
+        hits = f"[{it['hits']}] " if it.get("hits") else ""
         if not rank:
-            return it["title"]
+            return hits + it["title"]
         region, rest = it["title"].split(" ", 1)
-        score = f"[{it['score']}] " if it.get("score") else ""
-        return f"{score}{region} [{category(it['title'])}] {rest}"
+        return f"{hits}{region} [{category(it['title'])}] {rest}"
 
     def order(x):
+        fit = (-x[1].get("hits", 0), -x[1].get("score", 0))  # most CV keywords hit first, ★ weight breaks ties
         if not rank:
-            return (0, 0, x[1]["title"], x[0])
-        return (-x[1].get("score", 0), rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
+            return (*fit, 0, 0, x[1]["title"], x[0])
+        return (*fit, rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
 
     recent = sorted(((g, it) for g, it in state.items() if it["first_seen"] >= cutoff), key=order)
-    recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then region, then role
+    recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then CV fit, region, role
     feed = FeedGenerator()
     feed.title(title)
     feed.link(href="https://github.com/")
