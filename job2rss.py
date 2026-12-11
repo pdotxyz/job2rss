@@ -367,15 +367,17 @@ def nlppeople(seen):
                 where=f"{addr.get('addressLocality', '')}, {addr.get('addressCountry', '')}",
                 remote=d.get("jobLocationType") == "TELECOMMUTE",
                 date=(d.get("datePosted") or "")[:10], extra=cat,
+                text=strip_html(d.get("description") or ""),
             )
 
 
 def workable(slug):
-    for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}").json().get("jobs", []):
+    for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true").json().get("jobs", []):
         yield dict(
             guid=j["url"], title=j["title"], company=slug,
             where=", ".join(filter(None, [j.get("city"), j.get("state"), j.get("country")])),
             remote=bool(j.get("telecommuting")), date=(j.get("published_on") or "")[:10], extra="",
+            text=strip_html(j.get("description") or ""),
         )
 
 
@@ -390,6 +392,10 @@ def smartrecruiters(company):
                 guid=f"https://jobs.smartrecruiters.com/{company}/{j['id']}", title=j["name"],
                 company=company, where=loc.get("fullLocation") or "", remote=bool(loc.get("remote")),
                 date=(j.get("releasedDate") or "")[:10], extra="",
+                fetch_jd=lambda i=j["id"]: " ".join(
+                    strip_html(x.get("text") or "") for x in get(
+                        f"https://api.smartrecruiters.com/v1/companies/{company}/postings/{i}"
+                    ).json()["jobAd"]["sections"].values()),
             )
         offset += 100
         if offset >= data.get("totalFound", 0):
@@ -409,8 +415,27 @@ def apple(pages=5):
                 title=j["postingTitle"], company="Apple",
                 where=" | ".join(loc.get("name", "") for loc in j.get("locations") or []),
                 remote=bool(j.get("homeOffice")), date=(j.get("postDateInGMT") or "")[:10],
-                extra=(j.get("team") or {}).get("teamName", ""),
+                extra=(j.get("team") or {}).get("teamName", ""), text=j.get("jobSummary") or "",
+                fetch_jd=lambda u=f"https://jobs.apple.com/en-us/details/{j['positionId']}/"
+                                  f"{j['transformedPostingTitle']}": apple_jd(u),
             )
+
+
+def apple_jd(url):
+    m = re.search(r'window\.__staticRouterHydrationData = JSON\.parse\("(.*?)"\);', get(url).text, re.S)
+    d = json.loads(json.loads(f'"{m.group(1)}"'))["loaderData"]["jobDetails"]["jobsData"]
+    return " ".join(strip_html(str(d.get(k) or "")) for k in
+                    ("description", "minimumQualifications", "preferredQualifications"))
+
+
+def ld_description(url):
+    """description of the schema.org JobPosting embedded in a job page."""
+    for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', get(url).text, re.S):
+        d = json.loads(block)
+        for x in d if isinstance(d, list) else d.get("@graph", [d]):
+            if x.get("@type") == "JobPosting":
+                return strip_html(x.get("description") or "")
+    return ""
 
 
 def rss_jobs(url):
@@ -427,6 +452,7 @@ def rss_jobs(url):
             guid=it.findtext("guid") or it.findtext("link"), title=title or it.findtext("title"),
             company=company, where=where, remote=False,
             date=parsedate_to_datetime(date).strftime("%Y-%m-%d") if date else "", extra="",
+            fetch_jd=lambda u=it.findtext("link"): ld_description(u),
         )
 
 
@@ -460,6 +486,8 @@ def kadoa_quant():
             where=", ".join(j.get("locations") or []), remote=j.get("workMode") == "remote",
             date=j.get("dateAdded") or j.get("datePosted") or "", extra=extra,
             tag=j.get("roleCategory") or "other",
+            text=" ".join(str(x) for k in ("technologies", "skills", "programmingLanguages", "aiTools")
+                          for x in j.get(k) or []),
         )
 
 
@@ -471,10 +499,11 @@ def strip_html(s):
     return re.sub(r"[ \t\r\f\v]+", " ", html.unescape(s)).strip()
 
 
-def remote_job(source, url, title, text, date=""):
+def remote_job(source, url, title, text, date="", jd=""):
+    """text decides the region (remote_region); jd is extra job text used only for CV scoring."""
     title = re.sub(r"\s+", " ", title).strip()
     return dict(guid=url, title=title[:120], company="", where="", remote=True,
-                date=date, extra=f"{source} · {text[:600]}", text=f"{title} {text}", source=source)
+                date=date, extra=f"{source} · {text[:600]}", text=f"{title} {text}", source=source, jd=jd)
 
 
 def telegram(channel, days=10):
@@ -506,11 +535,16 @@ def v2ex(feed):
 
 
 def eleduck(pages=4):
-    for page in range(1, pages + 1):
-        for p in get("https://svc.eleduck.com/api/v1/posts", params={"category": 5, "page": page}).json()["posts"]:
-            tags = " ".join(t["name"] for t in p.get("tags", []))
-            yield remote_job("eleduck", f"https://eleduck.com/posts/{p['id']}", p["title"],
-                             f"{tags} | {p.get('summary') or ''}", p["published_at"][:10])
+    # all list pages first: the per-post JD requests made later (add_jd) can trip its rate limit
+    posts = [p for page in range(1, pages + 1)
+             for p in get("https://svc.eleduck.com/api/v1/posts", params={"category": 5, "page": page}).json()["posts"]]
+    for p in posts:
+        tags = " ".join(t["name"] for t in p.get("tags", []))
+        job = remote_job("eleduck", f"https://eleduck.com/posts/{p['id']}", p["title"],
+                         f"{tags} | {p.get('summary') or ''}", p["published_at"][:10])
+        job["fetch_jd"] = lambda i=p["id"]: time.sleep(1) or strip_html(
+            get(f"https://svc.eleduck.com/api/v1/posts/{i}").json()["post"].get("content") or "")
+        yield job
 
 
 def weworkremotely():
@@ -519,14 +553,16 @@ def weworkremotely():
         region = " ".join(filter(None, [it.findtext("region"), it.findtext("country")]))
         yield remote_job("weworkremotely", it.findtext("guid"), it.findtext("title") or "",
                          f"{region} · {it.findtext('category') or ''}",
-                         parsedate_to_datetime(it.findtext("pubDate")).strftime("%Y-%m-%d"))
+                         parsedate_to_datetime(it.findtext("pubDate")).strftime("%Y-%m-%d"),
+                         jd=strip_html(it.findtext("description") or ""))
 
 
 def remoteok():
     """Location field ('US Only', 'Worldwide', 'Europe', ...) decides the tag."""
     for j in get("https://remoteok.com/api").json()[1:]:
         yield remote_job("remoteok", j["url"], f"{j.get('company', '')}: {j.get('position', '')}",
-                         j.get("location") or "", (j.get("date") or "")[:10])
+                         j.get("location") or "", (j.get("date") or "")[:10],
+                         jd=strip_html(j.get("description") or ""))
 
 
 # Boards without an API: each job is a card around a link matching the pattern.
@@ -633,6 +669,8 @@ def collect_remote(seen):
                 if not tag or (job["guid"] not in seen and key in keys):
                     continue  # same title already posted by another channel
                 keys.add(key)
+                if not add_jd(job, seen):
+                    continue
                 items[job["guid"]] = item_from(job, tag)
         except Exception as error:
             failed.append(name)
@@ -643,13 +681,27 @@ def collect_remote(seen):
 # --- feed ---
 
 
+def add_jd(job, seen):
+    """Fetch the JD of sources that need one request per job (fetch_jd), new jobs only.
+    False for already stored ones: their score was set with the JD, so skip rescoring them."""
+    if "fetch_jd" not in job:
+        return True
+    if job["guid"] in seen:
+        return False
+    try:
+        job["jd"] = job["fetch_jd"]()
+    except Exception as error:
+        print(f"jd {job['guid']}: {error}", file=sys.stderr)
+    return True
+
+
 def item_from(job, tag):
     title = f"[{tag}] {job['title']}"
     if job["company"] and not job["title"].startswith(job["company"]):
         title = f"[{tag}] {job['company']} — {job['title']}"
     if job["where"] and job["where"] != job["title"]:
         title += f" ({job['where'][:80]})"
-    score, hits = skill_score(" ".join([job["title"], job["extra"], job.get("text", "")]))
+    score, hits = skill_score(" ".join([job["title"], job["extra"], job.get("text", ""), job.get("jd", "")]))
     desc = "".join(
         f"<p>{html.escape(x)}</p>" for x in (job["company"], job["where"], job["extra"]) if x
     )
@@ -693,6 +745,8 @@ def collect(feed, seen, sources, role, where_tag):
                 if job["guid"] not in seen and job_key(job) in keys:
                     continue
                 keys.add(job_key(job))
+                if not add_jd(job, seen):
+                    continue
                 items[job["guid"]] = item_from(job, tag)
         except Exception as error:
             failed.append(name)
