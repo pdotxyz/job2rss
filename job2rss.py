@@ -804,7 +804,7 @@ def write_feed(name, title, state, today):
 
     def shown(it):
         """'[3] ' (CV keywords hit, if any) + ml/crypto: '[Bay] [ML] Company — Role'; others unchanged."""
-        hits = f"[{it['hits']}] " if it.get("hits") else ""
+        hits = f"[{it['hits']}] " if "hits" in it else ""  # [0] too: scored, no CV keyword
         if not rank:
             return hits + it["title"]
         region, rest = it["title"].split(" ", 1)
