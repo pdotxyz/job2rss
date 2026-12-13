@@ -1174,16 +1174,6 @@
 "score": 6,
 "title": "[China] Binance — LLM Data Scientist/Algorithm Engineer (Top Talent Program) (Australia; Hong Kong; New Zealand; Singapore; Taiwan)"
 },
-"https://job-boards.eu.greenhouse.io/binance/jobs/5013528101": {
-"desc": "<p>Binance</p><p>Hong Kong; Singapore; Taiwan</p>",
-"first_seen": "2026-10-26",
-"hits": 3,
-"key": "binancebinanceaccelerationprogramproductdataanalyst",
-"link": "https://job-boards.eu.greenhouse.io/binance/jobs/5013528101",
-"posted": "2026-10-26",
-"score": 3,
-"title": "[China] Binance Acceleration Program - Product Data Analyst  (Hong Kong; Singapore; Taiwan)"
-},
 "https://job-boards.eu.greenhouse.io/binance/jobs/5014488101": {
 "desc": "<p>Binance</p><p>Australia; Hong Kong; Singapore; Taiwan</p>",
 "first_seen": "2026-10-23",
@@ -4021,6 +4011,1576 @@
 "posted": "2026-12-09",
 "score": 0,
 "title": "[Bay] Robinhood — Software Engineer, AI Security (Bellevue, WA; Menlo Park, CA)"
+},
+"https://builtin.com/job/actuarial-data-scientist-insurance-analytics/12820277": {
+"desc": "<p>EPIC Insurance Brokers &amp; Consultants</p><p>Basel, KS, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 0,
+"key": "epicinsurancebrokersconsultantsactuarialdatascientistinsuranceanalytics",
+"link": "https://builtin.com/job/actuarial-data-scientist-insurance-analytics/12820277",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Remote] EPIC Insurance Brokers & Consultants — Actuarial Data Scientist – Insurance Analytics (Basel, KS, USA)"
+},
+"https://builtin.com/job/ai-engineer-data-scientist-ai-senior-associate/13024282": {
+"desc": "<p>PwC</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "pwcaiengineerdatascientistaiseniorassociate",
+"link": "https://builtin.com/job/ai-engineer-data-scientist-ai-senior-associate/13024282",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] PwC — AI Engineer / Data Scientist, AI Senior Associate (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/ai-genai-data-scientist-senior-associate/13085142": {
+"desc": "<p>PwC</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "pwcaigenaidatascientistseniorassociate",
+"link": "https://builtin.com/job/ai-genai-data-scientist-senior-associate/13085142",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Bay] PwC — AI & GenAI Data Scientist-Senior Associate (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/ai-governance-sr-associate/12948701": {
+"desc": "<p>PwC</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 1,
+"key": "pwcaigovernancesrassociate",
+"link": "https://builtin.com/job/ai-governance-sr-associate/12948701",
+"posted": "2026-12-08",
+"score": 2,
+"title": "[Bay] PwC — AI Governance Sr Associate (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/ai-machine-learning-engineering-sr-e3/12446188": {
+"desc": "<p>Lockheed Martin</p><p>PA, USA | Marietta, GA, USA | Pa, Chongqing, CHN | Fort Worth, TX, USA | New York, NY, USA | Moorestown, NJ, USA | King of Prussia, PA, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-24",
+"hits": 0,
+"key": "lockheedmartinaaimachinelearningengineeringsre3",
+"link": "https://builtin.com/job/ai-machine-learning-engineering-sr-e3/12446188",
+"posted": "2026-11-24",
+"score": 0,
+"title": "[Remote] Lockheed Martin — A/AI Machine Learning Engineering Sr - E3 (PA, USA | Marietta, GA, USA | Pa, Chongqing, CHN | Fort Worth, TX, USA | New Yor)"
+},
+"https://builtin.com/job/ai-ml-engineer/13207025": {
+"desc": "<p>Amivero</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 3,
+"key": "amiveroaimlengineer",
+"link": "https://builtin.com/job/ai-ml-engineer/13207025",
+"posted": "2026-12-12",
+"score": 6,
+"title": "[Remote] Amivero — AI/ML Engineer (United States)"
+},
+"https://builtin.com/job/ai-residence/13099964": {
+"desc": "<p>Xaira Therapeutics</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "xairatherapeuticsaiinresidence",
+"link": "https://builtin.com/job/ai-residence/13099964",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Bay] Xaira Therapeutics — AI in Residence (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/applied-machine-learning-engineer-consultant-ii-software-engineering-emphasis/13092274": {
+"desc": "<p>Allstate</p><p>GA, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 0,
+"key": "allstateappliedmachinelearningengineerconsultantiisoftwareengineeringemphasis",
+"link": "https://builtin.com/job/applied-machine-learning-engineer-consultant-ii-software-engineering-emphasis/13092274",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Remote] Allstate — Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (GA, USA)"
+},
+"https://builtin.com/job/applied-ml-engineer-model-r-d/12872840": {
+"desc": "<p>Nascent</p><p>Canada | United States</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 2,
+"key": "nascentappliedmlengineermodelrd",
+"link": "https://builtin.com/job/applied-ml-engineer-model-r-d/12872840",
+"posted": "2026-12-04",
+"score": 4,
+"title": "[Remote] Nascent — Applied ML Engineer - Model R&D (Canada | United States)"
+},
+"https://builtin.com/job/applied-scientist/12752201": {
+"desc": "<p>OnePay</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-02",
+"hits": 2,
+"key": "onepayappliedscientist",
+"link": "https://builtin.com/job/applied-scientist/12752201",
+"posted": "2026-12-02",
+"score": 4,
+"title": "[Remote] OnePay — Applied Scientist (United States)"
+},
+"https://builtin.com/job/associate-data-scientist-pro-intelligence/12779469": {
+"desc": "<p>The Home Depot</p><p>Georgia, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 1,
+"key": "thehomedepotassociatedatascientistprointelligence",
+"link": "https://builtin.com/job/associate-data-scientist-pro-intelligence/12779469",
+"posted": "2026-12-03",
+"score": 1,
+"title": "[Remote] The Home Depot — Associate Data Scientist - Pro Intelligence (Georgia, USA)"
+},
+"https://builtin.com/job/chemical-data-scientist/12572599": {
+"desc": "<p>Valdera</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-27",
+"hits": 1,
+"key": "valderachemicaldatascientist",
+"link": "https://builtin.com/job/chemical-data-scientist/12572599",
+"posted": "2026-11-27",
+"score": 2,
+"title": "[Bay] Valdera — Chemical Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/clinical-data-scientist-remote/12955577": {
+"desc": "<p>Latica</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 2,
+"key": "laticaclinicaldatascientistremote",
+"link": "https://builtin.com/job/clinical-data-scientist-remote/12955577",
+"posted": "2026-12-08",
+"score": 4,
+"title": "[Remote] Latica — Clinical Data Scientist (Remote) (United States)"
+},
+"https://builtin.com/job/ctio-ai-engineer-sr-associate/11293917": {
+"desc": "<p>PwC</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-16",
+"hits": 3,
+"key": "pwcctioaiengineersrassociate",
+"link": "https://builtin.com/job/ctio-ai-engineer-sr-associate/11293917",
+"posted": "2026-11-16",
+"score": 6,
+"title": "[Bay] PwC — CTIO-AI Engineer-Sr Associate (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-1/13160693": {
+"desc": "<p>Shipt</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "shiptdatascientist1",
+"link": "https://builtin.com/job/data-scientist-1/13160693",
+"posted": "2026-12-10",
+"score": 1,
+"title": "[Bay] Shipt — Data Scientist-1 (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-15-52/12934208": {
+"desc": "<p>OCT Consulting, LLC</p><p>Washington, DC, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 1,
+"key": "octconsultingllcdatascientist1552",
+"link": "https://builtin.com/job/data-scientist-15-52/12934208",
+"posted": "2026-12-07",
+"score": 2,
+"title": "[Remote] OCT Consulting, LLC — Data Scientist (15.52) (Washington, DC, USA)"
+},
+"https://builtin.com/job/data-scientist-ads-marketplace/13057686": {
+"desc": "<p>Unity</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "unitydatascientistadsmarketplace",
+"link": "https://builtin.com/job/data-scientist-ads-marketplace/13057686",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] Unity — Data Scientist, Ads Marketplace (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-bedrock-intelligence/12484587": {
+"desc": "<p>Bedrock Robotics</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-25",
+"hits": 1,
+"key": "bedrockroboticsdatascientistbedrockintelligence",
+"link": "https://builtin.com/job/data-scientist-bedrock-intelligence/12484587",
+"posted": "2026-11-25",
+"score": 1,
+"title": "[Bay] Bedrock Robotics — Data Scientist, Bedrock Intelligence (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-cancer-informatics-and-ai-ml-remote-grant-funded/13196119": {
+"desc": "<p>Northwell Health</p><p>Lake Success, NY, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 2,
+"key": "northwellhealthdatascientistcancerinformaticsandaimlremotegrantfunded",
+"link": "https://builtin.com/job/data-scientist-cancer-informatics-and-ai-ml-remote-grant-funded/13196119",
+"posted": "2026-12-11",
+"score": 4,
+"title": "[Remote] Northwell Health — Data Scientist, Cancer Informatics and AI/ML, Remote, Grant Funded (Lake Success, NY, USA)"
+},
+"https://builtin.com/job/data-scientist-corporate/10101743": {
+"desc": "<p>YipitData</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "yipitdatadatascientistcorporate",
+"link": "https://builtin.com/job/data-scientist-corporate/10101743",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Remote] YipitData — Data Scientist, Corporate (US)"
+},
+"https://builtin.com/job/data-scientist-data-understanding/12716585": {
+"desc": "<p>Bedrock Robotics</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 1,
+"key": "bedrockroboticsdatascientistdataunderstanding",
+"link": "https://builtin.com/job/data-scientist-data-understanding/12716585",
+"posted": "2026-12-01",
+"score": 1,
+"title": "[Bay] Bedrock Robotics — Data Scientist, Data Understanding (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-discovery-recommendations/12455670": {
+"desc": "<p>Twitch</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-25",
+"hits": 2,
+"key": "twitchdatascientistdiscoveryrecommendations",
+"link": "https://builtin.com/job/data-scientist-discovery-recommendations/12455670",
+"posted": "2026-11-25",
+"score": 2,
+"title": "[Bay] Twitch — Data Scientist, Discovery & Recommendations (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-fleet-orchestration-algorithms/12675086": {
+"desc": "<p>Zoox</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 1,
+"key": "zooxdatascientistfleetorchestrationalgorithms",
+"link": "https://builtin.com/job/data-scientist-fleet-orchestration-algorithms/12675086",
+"posted": "2026-12-01",
+"score": 1,
+"title": "[Bay] Zoox — Data Scientist, Fleet Orchestration Algorithms (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-growth/12307703": {
+"desc": "<p>Rox</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-26",
+"hits": 1,
+"key": "roxdatascientistgrowth",
+"link": "https://builtin.com/job/data-scientist-growth/12307703",
+"posted": "2026-11-26",
+"score": 1,
+"title": "[Bay] Rox — Data Scientist, Growth (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-growth/12359466": {
+"desc": "<p>Superhuman</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "superhumandatascientistgrowth",
+"link": "https://builtin.com/job/data-scientist-growth/12359466",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[Bay] Superhuman — Data Scientist, Growth (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-growth/12408488": {
+"desc": "<p>E2B</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-23",
+"hits": 0,
+"key": "e2bdatascientistgrowth",
+"link": "https://builtin.com/job/data-scientist-growth/12408488",
+"posted": "2026-11-23",
+"score": 0,
+"title": "[Bay] E2B — Data Scientist, Growth (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-i/11769113": {
+"desc": "<p>Preferred Travel Group</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "preferredtravelgroupdatascientisti",
+"link": "https://builtin.com/job/data-scientist-i/11769113",
+"posted": "2026-12-10",
+"score": 1,
+"title": "[Remote] Preferred Travel Group — Data Scientist I (United States)"
+},
+"https://builtin.com/job/data-scientist-ii/12339213": {
+"desc": "<p>Crunchyroll</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-19",
+"hits": 2,
+"key": "crunchyrolldatascientistii",
+"link": "https://builtin.com/job/data-scientist-ii/12339213",
+"posted": "2026-11-19",
+"score": 3,
+"title": "[Bay] Crunchyroll — Data Scientist II (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-machine-learning-engineer-req-328/12788994": {
+"desc": "<p>Cathexis</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 0,
+"key": "cathexisdatascientistmachinelearningengineerreq328",
+"link": "https://builtin.com/job/data-scientist-machine-learning-engineer-req-328/12788994",
+"posted": "2026-12-03",
+"score": 0,
+"title": "[Bay] Cathexis — Data Scientist/Machine Learning Engineer (req-328) (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-medical-imaging/12878722": {
+"desc": "<p>Axle Informatics</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 1,
+"key": "axleinformaticsdatascientistmedicalimaging",
+"link": "https://builtin.com/job/data-scientist-medical-imaging/12878722",
+"posted": "2026-12-04",
+"score": 2,
+"title": "[Remote] Axle Informatics — Data Scientist, Medical Imaging (USA)"
+},
+"https://builtin.com/job/data-scientist-modeling-retention-churn-clv/13076058": {
+"desc": "<p>Mercury Insurance</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "mercuryinsurancedatascientistmodelingretentionchurnclv",
+"link": "https://builtin.com/job/data-scientist-modeling-retention-churn-clv/13076058",
+"posted": "2026-12-09",
+"score": 1,
+"title": "[Remote] Mercury Insurance — Data Scientist - Modeling(Retention, Churn, CLV) (US)"
+},
+"https://builtin.com/job/data-scientist-mts/13079610": {
+"desc": "<p>Salesforce</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "salesforcedatascientistmts",
+"link": "https://builtin.com/job/data-scientist-mts/13079610",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Bay] Salesforce — Data Scientist - MTS (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-pharmacy-benefits/11679179": {
+"desc": "<p>CVS Health</p><p>New Jersey, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "cvshealthdatascientistpharmacybenefits",
+"link": "https://builtin.com/job/data-scientist-pharmacy-benefits/11679179",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Remote] CVS Health — Data Scientist - Pharmacy Benefits (New Jersey, USA)"
+},
+"https://builtin.com/job/data-scientist-pricing-modeling/12991540": {
+"desc": "<p>Citizens</p><p>United States | Shelton, CT, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 1,
+"key": "citizensdatascientistpricingmodeling",
+"link": "https://builtin.com/job/data-scientist-pricing-modeling/12991540",
+"posted": "2026-12-08",
+"score": 1,
+"title": "[Remote] Citizens — Data Scientist- Pricing Modeling (United States | Shelton, CT, USA)"
+},
+"https://builtin.com/job/data-scientist-remote/13219790": {
+"desc": "<p>Varting</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 2,
+"key": "vartingdatascientistremote",
+"link": "https://builtin.com/job/data-scientist-remote/13219790",
+"posted": "2026-12-12",
+"score": 3,
+"title": "[Remote] Varting — Data Scientist Remote (United States)"
+},
+"https://builtin.com/job/data-scientist-safety/12752742": {
+"desc": "<p>Bedrock Robotics</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-02",
+"hits": 0,
+"key": "bedrockroboticsdatascientistsafety",
+"link": "https://builtin.com/job/data-scientist-safety/12752742",
+"posted": "2026-12-02",
+"score": 0,
+"title": "[Bay] Bedrock Robotics — Data Scientist, Safety (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-seller-merchant/12315246": {
+"desc": "<p>Whatnot</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 1,
+"key": "whatnotdatascientistsellermerchant",
+"link": "https://builtin.com/job/data-scientist-seller-merchant/12315246",
+"posted": "2026-12-03",
+"score": 1,
+"title": "[Bay] Whatnot — Data Scientist, Seller Merchant (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist-simulation/12484590": {
+"desc": "<p>Bedrock Robotics</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-25",
+"hits": 1,
+"key": "bedrockroboticsdatascientistsimulation",
+"link": "https://builtin.com/job/data-scientist-simulation/12484590",
+"posted": "2026-11-25",
+"score": 1,
+"title": "[Bay] Bedrock Robotics — Data Scientist, Simulation (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/11485680": {
+"desc": "<p>Ophelia</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 2,
+"key": "opheliadatascientist",
+"link": "https://builtin.com/job/data-scientist/11485680",
+"posted": "2026-12-08",
+"score": 2,
+"title": "[Remote] Ophelia — Data Scientist (United States)"
+},
+"https://builtin.com/job/data-scientist/11638401": {
+"desc": "<p>SYSO</p><p>Boston, MA, United States</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 0,
+"key": "sysodatascientist",
+"link": "https://builtin.com/job/data-scientist/11638401",
+"posted": "2026-12-03",
+"score": 0,
+"title": "[Remote] SYSO — Data Scientist (Boston, MA, United States)"
+},
+"https://builtin.com/job/data-scientist/11936164": {
+"desc": "<p>Phillips &amp; Cohen Associates</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 2,
+"key": "phillipscohenassociatesdatascientist",
+"link": "https://builtin.com/job/data-scientist/11936164",
+"posted": "2026-12-09",
+"score": 2,
+"title": "[Remote] Phillips & Cohen Associates — Data Scientist (United States)"
+},
+"https://builtin.com/job/data-scientist/12179415": {
+"desc": "<p>Conviva</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 2,
+"key": "convivadatascientist",
+"link": "https://builtin.com/job/data-scientist/12179415",
+"posted": "2026-11-13",
+"score": 3,
+"title": "[Bay] Conviva — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/12303987": {
+"desc": "<p>Doppel</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-18",
+"hits": 0,
+"key": "doppeldatascientist",
+"link": "https://builtin.com/job/data-scientist/12303987",
+"posted": "2026-11-18",
+"score": 0,
+"title": "[Bay] Doppel — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/12304277": {
+"desc": "<p>AstroForge</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-18",
+"hits": 2,
+"key": "astroforgedatascientist",
+"link": "https://builtin.com/job/data-scientist/12304277",
+"posted": "2026-11-18",
+"score": 4,
+"title": "[Bay] AstroForge — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/12341685": {
+"desc": "<p>Rocket</p><p>Michigan, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-19",
+"hits": 1,
+"key": "rocketdatascientist",
+"link": "https://builtin.com/job/data-scientist/12341685",
+"posted": "2026-11-19",
+"score": 2,
+"title": "[Remote] Rocket — Data Scientist (Michigan, USA)"
+},
+"https://builtin.com/job/data-scientist/12383568": {
+"desc": "<p>Hammerhead AI</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-20",
+"hits": 1,
+"key": "hammerheadaidatascientist",
+"link": "https://builtin.com/job/data-scientist/12383568",
+"posted": "2026-11-20",
+"score": 1,
+"title": "[Bay] Hammerhead AI — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/12593427": {
+"desc": "<p>AArete</p><p>United States | Chicago, IL, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-28",
+"hits": 1,
+"key": "aaretedatascientist",
+"link": "https://builtin.com/job/data-scientist/12593427",
+"posted": "2026-11-28",
+"score": 2,
+"title": "[Remote] AArete — Data Scientist (United States | Chicago, IL, USA)"
+},
+"https://builtin.com/job/data-scientist/12623039": {
+"desc": "<p>EDO</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 0,
+"key": "edodatascientist",
+"link": "https://builtin.com/job/data-scientist/12623039",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Bay] EDO — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/12712924": {
+"desc": "<p>Redhorse</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 1,
+"key": "redhorsedatascientist",
+"link": "https://builtin.com/job/data-scientist/12712924",
+"posted": "2026-12-01",
+"score": 2,
+"title": "[Remote] Redhorse — Data Scientist (USA)"
+},
+"https://builtin.com/job/data-scientist/12763922": {
+"desc": "<p>Applied Systems</p><p>Canada | US</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 2,
+"key": "appliedsystemsdatascientist",
+"link": "https://builtin.com/job/data-scientist/12763922",
+"posted": "2026-12-03",
+"score": 4,
+"title": "[Remote] Applied Systems — Data Scientist (Canada | US)"
+},
+"https://builtin.com/job/data-scientist/12910220": {
+"desc": "<p>Suited Connector</p><p>Denver, CO, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "suitedconnectordatascientist",
+"link": "https://builtin.com/job/data-scientist/12910220",
+"posted": "2026-12-10",
+"score": 1,
+"title": "[Remote] Suited Connector — Data Scientist (Denver, CO, USA)"
+},
+"https://builtin.com/job/data-scientist/12955652": {
+"desc": "<p>DecisionPoint Corporation</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 3,
+"key": "decisionpointcorporationdatascientist",
+"link": "https://builtin.com/job/data-scientist/12955652",
+"posted": "2026-12-08",
+"score": 5,
+"title": "[Remote] DecisionPoint Corporation — Data Scientist (United States)"
+},
+"https://builtin.com/job/data-scientist/13062725": {
+"desc": "<p>Southern New Hampshire University</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "southernnewhampshireuniversitydatascientist",
+"link": "https://builtin.com/job/data-scientist/13062725",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Remote] Southern New Hampshire University — Data Scientist (USA)"
+},
+"https://builtin.com/job/data-scientist/13073268": {
+"desc": "<p>Pluralsight</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 3,
+"key": "pluralsightdatascientist",
+"link": "https://builtin.com/job/data-scientist/13073268",
+"posted": "2026-12-09",
+"score": 5,
+"title": "[Bay] Pluralsight — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/13073800": {
+"desc": "<p>Prologis</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "prologisdatascientist",
+"link": "https://builtin.com/job/data-scientist/13073800",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] Prologis — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/13073942": {
+"desc": "<p>Shipt</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 2,
+"key": "shiptdatascientist",
+"link": "https://builtin.com/job/data-scientist/13073942",
+"posted": "2026-12-09",
+"score": 4,
+"title": "[Bay] Shipt — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/13075910": {
+"desc": "<p>Grow Financial Federal Credit Union</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "growfinancialfederalcredituniondatascientist",
+"link": "https://builtin.com/job/data-scientist/13075910",
+"posted": "2026-12-09",
+"score": 2,
+"title": "[Remote] Grow Financial Federal Credit Union — Data Scientist (US)"
+},
+"https://builtin.com/job/data-scientist/13186915": {
+"desc": "<p>Rainfall Health</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 1,
+"key": "rainfallhealthdatascientist",
+"link": "https://builtin.com/job/data-scientist/13186915",
+"posted": "2026-12-11",
+"score": 1,
+"title": "[Bay] Rainfall Health — Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/data-scientist/13213689": {
+"desc": "<p>Acuity, Inc.</p><p>VA, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 2,
+"key": "acuityincdatascientist",
+"link": "https://builtin.com/job/data-scientist/13213689",
+"posted": "2026-12-12",
+"score": 4,
+"title": "[Remote] Acuity, Inc. — Data Scientist (VA, USA)"
+},
+"https://builtin.com/job/em-data-scientist/13090284": {
+"desc": "<p>AiGent</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 3,
+"key": "aigentemdatascientist",
+"link": "https://builtin.com/job/em-data-scientist/13090284",
+"posted": "2026-12-10",
+"score": 4,
+"title": "[Remote] AiGent — EM Data Scientist (United States)"
+},
+"https://builtin.com/job/engineer-6-machine-learning/12405439": {
+"desc": "<p>Comcast</p><p>Pennsylvania, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "comcastseniorprincipalmachinelearningengineer",
+"link": "https://builtin.com/job/engineer-6-machine-learning/12405439",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Remote] Comcast — Senior Principal Machine Learning Engineer (Pennsylvania, USA)"
+},
+"https://builtin.com/job/forward-deployed-data-scientist/13223102": {
+"desc": "<p>Empirical Security</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "empiricalsecurityforwarddeployeddatascientist",
+"link": "https://builtin.com/job/forward-deployed-data-scientist/13223102",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[Remote] Empirical Security — Forward Deployed Data Scientist (USA)"
+},
+"https://builtin.com/job/forward-deployed-engineer-applied-ml-and-data/12363207": {
+"desc": "<p>Hopper</p><p>US | Austin, TX, USA | Dallas, TX, USA | Miami, FL, USA | New Jersey, USA | Boston, MA, USA | New York, NY, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "hopperforwarddeployedengineerappliedmlanddata",
+"link": "https://builtin.com/job/forward-deployed-engineer-applied-ml-and-data/12363207",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[Remote] Hopper — Forward Deployed Engineer, Applied ML and Data (US | Austin, TX, USA | Dallas, TX, USA | Miami, FL, USA | New Jersey, USA | Bost)"
+},
+"https://builtin.com/job/founding-data-scientist/12274023": {
+"desc": "<p>Greptile</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-16",
+"hits": 0,
+"key": "greptilefoundingdatascientist",
+"link": "https://builtin.com/job/founding-data-scientist/12274023",
+"posted": "2026-11-16",
+"score": 0,
+"title": "[Bay] Greptile — Founding Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/founding-data-scientist/12793148": {
+"desc": "<p>Sela AI</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 1,
+"key": "selaaifoundingdatascientist",
+"link": "https://builtin.com/job/founding-data-scientist/12793148",
+"posted": "2026-12-03",
+"score": 2,
+"title": "[Bay] Sela AI — Founding Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/founding-research-scientist-human-simulation/13092179": {
+"desc": "<p>Listen Labs</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "listenlabsmemberoftechnicalstaffhumansimulationsresearchscientist",
+"link": "https://builtin.com/job/founding-research-scientist-human-simulation/13092179",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Bay] Listen Labs — Member of Technical Staff, Human Simulations Research Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/healthcare-data-scientist-remote-international/12598428": {
+"desc": "<p>John Snow Labs</p><p>Remote, OR, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-30",
+"hits": 3,
+"key": "johnsnowlabshealthcaredatascientistremoteinternational",
+"link": "https://builtin.com/job/healthcare-data-scientist-remote-international/12598428",
+"posted": "2026-11-30",
+"score": 6,
+"title": "[Remote] John Snow Labs — Healthcare Data Scientist (Remote, International) (Remote, OR, USA)"
+},
+"https://builtin.com/job/lead-ai-ml-applied-scientist-remote/12869698": {
+"desc": "<p>Optum</p><p>Eden Prairie, MN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 0,
+"key": "optumleadaimlappliedscientistremote",
+"link": "https://builtin.com/job/lead-ai-ml-applied-scientist-remote/12869698",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Remote] Optum — Lead AI/ML Applied Scientist - Remote (Eden Prairie, MN, USA)"
+},
+"https://builtin.com/job/lead-ai-ml-engineer-minneapolis-or-chicago-preferred-remote-considered/12869568": {
+"desc": "<p>Optum</p><p>Minneapolis, MN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 0,
+"key": "optumleadaimlengineerminneapolisorchicagopreferredremoteconsidered",
+"link": "https://builtin.com/job/lead-ai-ml-engineer-minneapolis-or-chicago-preferred-remote-considered/12869568",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Remote] Optum — Lead AI/ML Engineer - Minneapolis or Chicago Preferred, Remote Considered (Minneapolis, MN, USA)"
+},
+"https://builtin.com/job/lead-ai-ml-engineer-remote/12794313": {
+"desc": "<p>Optum</p><p>Eden Prairie, MN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 1,
+"key": "optumleadaimlengineermachinelearningoptimizationremote",
+"link": "https://builtin.com/job/lead-ai-ml-engineer-remote/12794313",
+"posted": "2026-12-03",
+"score": 2,
+"title": "[Remote] Optum — Lead AI/ML Engineer - Machine Learning & Optimization - Remote (Eden Prairie, MN, USA)"
+},
+"https://builtin.com/job/lead-applied-data-scientist/12419999": {
+"desc": "<p>Civis Analytics</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-11-23",
+"hits": 0,
+"key": "civisanalyticsleadapplieddatascientist",
+"link": "https://builtin.com/job/lead-applied-data-scientist/12419999",
+"posted": "2026-11-23",
+"score": 0,
+"title": "[Remote] Civis Analytics — Lead, Applied Data Scientist (USA)"
+},
+"https://builtin.com/job/lead-data-scientist/10147793": {
+"desc": "<p>Onos Health</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 0,
+"key": "onoshealthleaddatascientist",
+"link": "https://builtin.com/job/lead-data-scientist/10147793",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] Onos Health — Lead Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/lead-data-scientist/12857537": {
+"desc": "<p>Brigit</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 1,
+"key": "brigitleaddatascientist",
+"link": "https://builtin.com/job/lead-data-scientist/12857537",
+"posted": "2026-12-04",
+"score": 2,
+"title": "[Bay] Brigit — Lead Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/machine-learning-ai-engineer/12025848": {
+"desc": "<p>Bose</p><p>Massachusetts, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "bosemachinelearningaiengineerevergreen",
+"link": "https://builtin.com/job/machine-learning-ai-engineer/12025848",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Remote] Bose — Machine Learning / AI Engineer (Evergreen) (Massachusetts, USA)"
+},
+"https://builtin.com/job/machine-learning-engineer-4-machine-learning-experiences-mlx/11864288": {
+"desc": "<p>Capital One</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "capitalonemachinelearningengineer4machinelearningexperiencesmlx",
+"link": "https://builtin.com/job/machine-learning-engineer-4-machine-learning-experiences-mlx/11864288",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] Capital One — Machine Learning Engineer 4 - Machine Learning Experiences (MLX) (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/machine-learning-engineer-applied-ai/12628129": {
+"desc": "<p>Whatnot</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 0,
+"key": "whatnotmachinelearningengineerappliedai",
+"link": "https://builtin.com/job/machine-learning-engineer-applied-ai/12628129",
+"posted": "2026-12-03",
+"score": 0,
+"title": "[Bay] Whatnot — Machine Learning Engineer, Applied AI (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/machine-learning-engineer-applied-product-lead-staff/13214090": {
+"desc": "<p>Yobi AI</p><p>Only, TN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 2,
+"key": "yobiaimachinelearningengineerappliedproductleadstaff",
+"link": "https://builtin.com/job/machine-learning-engineer-applied-product-lead-staff/13214090",
+"posted": "2026-12-12",
+"score": 3,
+"title": "[Remote] Yobi AI — Machine Learning Engineer - Applied / Product (Lead / Staff+) (Only, TN, USA)"
+},
+"https://builtin.com/job/machine-learning-engineer-core-machine-learning/13081087": {
+"desc": "<p>Atlassian</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 4,
+"key": "atlassianmachinelearningengineercoremachinelearning",
+"link": "https://builtin.com/job/machine-learning-engineer-core-machine-learning/13081087",
+"posted": "2026-12-10",
+"score": 7,
+"title": "[Bay] Atlassian — Machine Learning Engineer - Core Machine Learning (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/machine-learning-engineer-ii-applied-research-model-development/12877746": {
+"desc": "<p>PathAI</p><p>IN, USA | Boston, NY, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 0,
+"key": "pathaimachinelearningengineeriiappliedresearchmodeldevelopment",
+"link": "https://builtin.com/job/machine-learning-engineer-ii-applied-research-model-development/12877746",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Remote] PathAI — Machine Learning Engineer II (Applied Research & Model Development) (IN, USA | Boston, NY, USA)"
+},
+"https://builtin.com/job/machine-learning-engineer-l3/13223313": {
+"desc": "<p>Twilio</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-13",
+"hits": 1,
+"key": "twiliomachinelearningengineerl3",
+"link": "https://builtin.com/job/machine-learning-engineer-l3/13223313",
+"posted": "2026-12-13",
+"score": 2,
+"title": "[Remote] Twilio — Machine Learning Engineer L3 (United States)"
+},
+"https://builtin.com/job/machine-learning-engineer/13073270": {
+"desc": "<p>Pluralsight</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 3,
+"key": "pluralsightmachinelearningengineer",
+"link": "https://builtin.com/job/machine-learning-engineer/13073270",
+"posted": "2026-12-09",
+"score": 5,
+"title": "[Remote] Pluralsight — Machine Learning Engineer (USA)"
+},
+"https://builtin.com/job/machine-learning-engineer/13160641": {
+"desc": "<p>Shipt</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 3,
+"key": "shiptmachinelearningengineer",
+"link": "https://builtin.com/job/machine-learning-engineer/13160641",
+"posted": "2026-12-10",
+"score": 4,
+"title": "[Bay] Shipt — Machine Learning Engineer (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/machine-learning-engineer/13216545": {
+"desc": "<p>Base Operations</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 3,
+"key": "baseoperationsmachinelearningengineer",
+"link": "https://builtin.com/job/machine-learning-engineer/13216545",
+"posted": "2026-12-12",
+"score": 4,
+"title": "[Remote] Base Operations — Machine Learning Engineer (United States)"
+},
+"https://builtin.com/job/machine-learning-system-engineer-central-ai/13081089": {
+"desc": "<p>Atlassian</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 0,
+"key": "atlassianmachinelearningsystemengineercentralai",
+"link": "https://builtin.com/job/machine-learning-system-engineer-central-ai/13081089",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] Atlassian — Machine Learning System Engineer - Central AI (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/medical-research-data-scientist/12935322": {
+"desc": "<p>University of California, San Francisco</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 1,
+"key": "universityofcaliforniasanfranciscomedicalresearchdatascientist",
+"link": "https://builtin.com/job/medical-research-data-scientist/12935322",
+"posted": "2026-12-07",
+"score": 2,
+"title": "[Bay] University of California, San Francisco — Medical Research Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/member-technical-staff-data-science/13214234": {
+"desc": "<p>Profound</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 2,
+"key": "profoundmemberoftechnicalstaffdatascience",
+"link": "https://builtin.com/job/member-technical-staff-data-science/13214234",
+"posted": "2026-12-12",
+"score": 3,
+"title": "[Bay] Profound — Member of Technical Staff, Data Science (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/member-technical-staff-machine-learning-research-engineer-i/12847216": {
+"desc": "<p>NTT DATA AIVista, Inc.</p><p>CA | Fremont, CA, USA | Oakland, CA, USA | Berkeley, CA, USA | San Jose, CA, USA | Santa Clara, CA, USA | San Francisco, CA, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 0,
+"key": "nttdataaivistaincmemberoftechnicalstaffmachinelearningresearchengineeri",
+"link": "https://builtin.com/job/member-technical-staff-machine-learning-research-engineer-i/12847216",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Bay] NTT DATA AIVista, Inc. — Member of Technical Staff - Machine Learning Research Engineer I (CA | Fremont, CA, USA | Oakland, CA, USA | Berkeley, CA, USA | San Jose, CA, USA)"
+},
+"https://builtin.com/job/member-technical-staff-machine-learning/13214239": {
+"desc": "<p>Profound</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 2,
+"key": "profoundmemberoftechnicalstaffmachinelearning",
+"link": "https://builtin.com/job/member-technical-staff-machine-learning/13214239",
+"posted": "2026-12-12",
+"score": 4,
+"title": "[Bay] Profound — Member of Technical Staff, Machine Learning (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/ml-engineer-part-time-ai-training-and-inference-tasks/13062754": {
+"desc": "<p>OpenTrain AI</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "opentrainaimlengineerparttimeaitrainingandinferencetasks",
+"link": "https://builtin.com/job/ml-engineer-part-time-ai-training-and-inference-tasks/13062754",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Remote] OpenTrain AI — ML Engineer, Part-Time AI Training and Inference Tasks (United States)"
+},
+"https://builtin.com/job/physionet-competitor-biomedical-signal-processing-ml/13039828": {
+"desc": "<p>Weekday, Inc.</p><p>India | United States</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 2,
+"key": "weekdayincphysionetcompetitorbiomedicalsignalprocessingml",
+"link": "https://builtin.com/job/physionet-competitor-biomedical-signal-processing-ml/13039828",
+"posted": "2026-12-09",
+"score": 3,
+"title": "[Remote] Weekday, Inc. — PhysioNet Competitor (Biomedical Signal Processing & ML) (India | United States)"
+},
+"https://builtin.com/job/principal-ai-data-scientist/13025404": {
+"desc": "<p>HP</p><p>VA, USA | Spring, TX, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "hpprincipalaidatascientist",
+"link": "https://builtin.com/job/principal-ai-data-scientist/13025404",
+"posted": "2026-12-09",
+"score": 2,
+"title": "[Remote] HP — Principal AI Data Scientist (VA, USA | Spring, TX, USA)"
+},
+"https://builtin.com/job/principal-applied-scientist/12397874": {
+"desc": "<p>G2</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-11-21",
+"hits": 3,
+"key": "g2principalappliedscientist",
+"link": "https://builtin.com/job/principal-applied-scientist/12397874",
+"posted": "2026-11-21",
+"score": 4,
+"title": "[Remote] G2 — Principal Applied Scientist (US)"
+},
+"https://builtin.com/job/principal-data-scientist/13091488": {
+"desc": "<p>Chaos Industries</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 0,
+"key": "chaosindustriesprincipaldatascientist",
+"link": "https://builtin.com/job/principal-data-scientist/13091488",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] Chaos Industries — Principal Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/principal-labor-market-data-scientist/12801269": {
+"desc": "<p>UKG</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 0,
+"key": "ukgprincipallabormarketdatascientist",
+"link": "https://builtin.com/job/principal-labor-market-data-scientist/12801269",
+"posted": "2026-12-03",
+"score": 0,
+"title": "[Remote] UKG — Principal Labor Market Data Scientist (United States)"
+},
+"https://builtin.com/job/remote-sensing-geospatial-data-scientist-levels-ii-iv/12764245": {
+"desc": "<p>E Source</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 1,
+"key": "esourceremotesensinggeospatialdatascientistlevelsiiiv",
+"link": "https://builtin.com/job/remote-sensing-geospatial-data-scientist-levels-ii-iv/12764245",
+"posted": "2026-12-03",
+"score": 2,
+"title": "[Remote] E Source — Remote Sensing & Geospatial Data Scientist (Levels II-IV) (United States)"
+},
+"https://builtin.com/job/research-scientist-springtail/13206995": {
+"desc": "<p>Astera</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "asteraresearchscientistspringtail",
+"link": "https://builtin.com/job/research-scientist-springtail/13206995",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[Bay] Astera — Research Scientist - Springtail (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-ai-ml-engineer-remote/13195410": {
+"desc": "<p>Optum</p><p>Eden Prairie, MN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "optumsenioraimlengineerremote",
+"link": "https://builtin.com/job/senior-ai-ml-engineer-remote/13195410",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Remote] Optum — Senior AI/ML Engineer - Remote (Eden Prairie, MN, USA)"
+},
+"https://builtin.com/job/senior-ai-ml-engineer/12251252": {
+"desc": "<p>Dragos</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 2,
+"key": "dragossenioraimlengineer",
+"link": "https://builtin.com/job/senior-ai-ml-engineer/12251252",
+"posted": "2026-11-13",
+"score": 4,
+"title": "[Remote] Dragos — Senior AI/ML Engineer (United States)"
+},
+"https://builtin.com/job/senior-analyst-ii-data-scientist/12489477": {
+"desc": "<p>Circana</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-11-26",
+"hits": 1,
+"key": "circanasenioranalystiidatascientist",
+"link": "https://builtin.com/job/senior-analyst-ii-data-scientist/12489477",
+"posted": "2026-11-26",
+"score": 1,
+"title": "[Remote] Circana — Senior Analyst II, Data Scientist (United States)"
+},
+"https://builtin.com/job/senior-applied-data-scientist-fleet-intelligence/12690092": {
+"desc": "<p>Fleetio</p><p>Canmer, KY, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 0,
+"key": "fleetioseniorapplieddatascientistfleetintelligence",
+"link": "https://builtin.com/job/senior-applied-data-scientist-fleet-intelligence/12690092",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Remote] Fleetio — Senior Applied Data Scientist, Fleet Intelligence (Canmer, KY, USA)"
+},
+"https://builtin.com/job/senior-applied-scientist/12762315": {
+"desc": "<p>Microsoft</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 4,
+"key": "microsoftseniorappliedscientist",
+"link": "https://builtin.com/job/senior-applied-scientist/12762315",
+"posted": "2026-12-03",
+"score": 8,
+"title": "[Remote] Microsoft — Senior Applied Scientist (United States)"
+},
+"https://builtin.com/job/senior-data-and-applied-scientist/12791145": {
+"desc": "<p>SAP</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 2,
+"key": "sapseniordataandappliedscientist",
+"link": "https://builtin.com/job/senior-data-and-applied-scientist/12791145",
+"posted": "2026-12-03",
+"score": 3,
+"title": "[Bay] SAP — Senior Data and Applied Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist-growth-stage-startup/13022464": {
+"desc": "<p>Jerry</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "jerryseniordatascientistgrowthstagestartup",
+"link": "https://builtin.com/job/senior-data-scientist-growth-stage-startup/13022464",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] Jerry — Senior Data Scientist (growth-stage startup) (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist-growth/12872238": {
+"desc": "<p>Apollo.io</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 3,
+"key": "apolloioseniordatascientistgrowth",
+"link": "https://builtin.com/job/senior-data-scientist-growth/12872238",
+"posted": "2026-12-04",
+"score": 3,
+"title": "[Remote] Apollo.io — Senior Data Scientist, Growth (US)"
+},
+"https://builtin.com/job/senior-data-scientist-ii/13073952": {
+"desc": "<p>Shipt</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "shiptseniordatascientistii",
+"link": "https://builtin.com/job/senior-data-scientist-ii/13073952",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] Shipt — Senior Data Scientist II (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist-medical-imaging/12837724": {
+"desc": "<p>Heartflow</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 0,
+"key": "heartflowseniordatascientistmedicalimaging",
+"link": "https://builtin.com/job/senior-data-scientist-medical-imaging/12837724",
+"posted": "2026-12-04",
+"score": 0,
+"title": "[Bay] Heartflow — Senior Data Scientist, Medical Imaging (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist-pharma/13008929": {
+"desc": "<p>Tiger Analytics</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "tigeranalyticsseniordatascientistpharma",
+"link": "https://builtin.com/job/senior-data-scientist-pharma/13008929",
+"posted": "2026-12-09",
+"score": 1,
+"title": "[Bay] Tiger Analytics — Senior Data Scientist - Pharma (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist-remote/12986111": {
+"desc": "<p>Optum</p><p>Eden Prairie, MN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 2,
+"key": "optumseniordatascientistremote",
+"link": "https://builtin.com/job/senior-data-scientist-remote/12986111",
+"posted": "2026-12-08",
+"score": 4,
+"title": "[Remote] Optum — Senior Data Scientist - Remote (Eden Prairie, MN, USA)"
+},
+"https://builtin.com/job/senior-data-scientist-remote/13080222": {
+"desc": "<p>inPowered AI</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "inpoweredaiseniordatascientistremote",
+"link": "https://builtin.com/job/senior-data-scientist-remote/13080222",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Bay] inPowered AI — Senior Data Scientist (Remote) (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist/11865358": {
+"desc": "<p>Circle</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 2,
+"key": "circleseniordatascientist",
+"link": "https://builtin.com/job/senior-data-scientist/11865358",
+"posted": "2026-11-13",
+"score": 4,
+"title": "[Bay] Circle — Senior Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist/12629189": {
+"desc": "<p>15Five</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 1,
+"key": "15fiveseniordatascientist",
+"link": "https://builtin.com/job/senior-data-scientist/12629189",
+"posted": "2026-12-01",
+"score": 2,
+"title": "[Remote] 15Five — Senior Data Scientist (US)"
+},
+"https://builtin.com/job/senior-data-scientist/12857532": {
+"desc": "<p>Brigit</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 1,
+"key": "brigitseniordatascientist",
+"link": "https://builtin.com/job/senior-data-scientist/12857532",
+"posted": "2026-12-04",
+"score": 2,
+"title": "[Bay] Brigit — Senior Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-data-scientist/13198892": {
+"desc": "<p>Zeta Global</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 1,
+"key": "zetaglobalseniordatascientist",
+"link": "https://builtin.com/job/senior-data-scientist/13198892",
+"posted": "2026-12-11",
+"score": 1,
+"title": "[Bay] Zeta Global — Senior Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-lead-software-engineer-ai-ml-databricks-python/13090062": {
+"desc": "<p>JPMorganChase</p><p>GA, USA | Plano, TX, USA | Atlanta, GA, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "jpmorganchaseseniorleadsoftwareengineeraimldatabrickspython",
+"link": "https://builtin.com/job/senior-lead-software-engineer-ai-ml-databricks-python/13090062",
+"posted": "2026-12-10",
+"score": 2,
+"title": "[Remote] JPMorganChase — Senior Lead Software Engineer - AI/ML/Databricks/Python (GA, USA | Plano, TX, USA | Atlanta, GA, USA)"
+},
+"https://builtin.com/job/senior-machine-learning-engineer-ai-safety-evaluations/12109436": {
+"desc": "<p>NVIDIA</p><p>Santa Clara, CA, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-24",
+"hits": 1,
+"key": "nvidiaseniordeeplearningscientistaisafetyevaluations",
+"link": "https://builtin.com/job/senior-machine-learning-engineer-ai-safety-evaluations/12109436",
+"posted": "2026-11-24",
+"score": 2,
+"title": "[Bay] NVIDIA — Senior Deep Learning Scientist, AI Safety Evaluations (Santa Clara, CA, USA)"
+},
+"https://builtin.com/job/senior-machine-learning-engineer-english-msc-or-phd/12003220": {
+"desc": "<p>OpenTrain AI</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-11-27",
+"hits": 0,
+"key": "opentrainaiseniormachinelearningengineerenglishmscorphd",
+"link": "https://builtin.com/job/senior-machine-learning-engineer-english-msc-or-phd/12003220",
+"posted": "2026-11-27",
+"score": 0,
+"title": "[Remote] OpenTrain AI — Senior Machine Learning Engineer (English, MSc or PhD) (United States)"
+},
+"https://builtin.com/job/senior-machine-learning-engineer-maritime-systems-secret-clearance-eligible/12298388": {
+"desc": "<p>Striveworks</p><p>IN, USA | Austin, TX, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-17",
+"hits": 1,
+"key": "striveworksseniormachinelearningengineermaritimesystemssecretclearanceeligible",
+"link": "https://builtin.com/job/senior-machine-learning-engineer-maritime-systems-secret-clearance-eligible/12298388",
+"posted": "2026-11-17",
+"score": 1,
+"title": "[Remote] Striveworks — Senior Machine Learning Engineer, Maritime Systems (Secret Clearance Eligible) (IN, USA | Austin, TX, USA)"
+},
+"https://builtin.com/job/senior-machine-learning-engineer-platform/12254111": {
+"desc": "<p>Block</p><p>CA | CA, USA | Fremont, CA, USA | Oakland, CA, USA | Berkeley, CA, USA | San Jose, CA, USA | Santa Clara, CA, USA | San Francisco, CA, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-14",
+"hits": 1,
+"key": "blockseniormachinelearningengineerplatform",
+"link": "https://builtin.com/job/senior-machine-learning-engineer-platform/12254111",
+"posted": "2026-11-14",
+"score": 2,
+"title": "[Bay] Block — Senior Machine Learning Engineer, Platform (CA | CA, USA | Fremont, CA, USA | Oakland, CA, USA | Berkeley, CA, USA | San Jos)"
+},
+"https://builtin.com/job/senior-machine-learning-engineer-search/12324017": {
+"desc": "<p>Nextdoor</p><p>US</p><p>via Built In</p>",
+"first_seen": "2026-11-18",
+"hits": 2,
+"key": "nextdoorseniormachinelearningengineersearch",
+"link": "https://builtin.com/job/senior-machine-learning-engineer-search/12324017",
+"posted": "2026-11-18",
+"score": 4,
+"title": "[Remote] Nextdoor — Senior Machine Learning Engineer - Search (US)"
+},
+"https://builtin.com/job/senior-machine-learning-engineer/12067062": {
+"desc": "<p>Step</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 1,
+"key": "stepseniormachinelearningengineer",
+"link": "https://builtin.com/job/senior-machine-learning-engineer/12067062",
+"posted": "2026-12-08",
+"score": 2,
+"title": "[Remote] Step — Senior Machine Learning Engineer (USA)"
+},
+"https://builtin.com/job/senior-ml-systems-engineer-inference/11379265": {
+"desc": "<p>Runpod</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-11-25",
+"hits": 1,
+"key": "runpodseniormlsystemsengineerinference",
+"link": "https://builtin.com/job/senior-ml-systems-engineer-inference/11379265",
+"posted": "2026-11-25",
+"score": 2,
+"title": "[Remote] Runpod — Senior ML Systems Engineer, Inference (USA)"
+},
+"https://builtin.com/job/senior-model-risk-analyst-ai-model-risk/12488577": {
+"desc": "<p>Block</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-26",
+"hits": 1,
+"key": "blockseniormodelriskanalystaimodelrisk",
+"link": "https://builtin.com/job/senior-model-risk-analyst-ai-model-risk/12488577",
+"posted": "2026-11-26",
+"score": 1,
+"title": "[Bay] Block — Senior Model Risk Analyst, AI & Model Risk (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/senior-principal-data-scientist-remote/11032382": {
+"desc": "<p>Optum</p><p>Eden Prairie, MN, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "optumaigovernancedatascientistremote",
+"link": "https://builtin.com/job/senior-principal-data-scientist-remote/11032382",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Remote] Optum — AI Governance Data Scientist - Remote (Eden Prairie, MN, USA)"
+},
+"https://builtin.com/job/senior-staff-applied-scientist/12616285": {
+"desc": "<p>Credit Acceptance Corporation</p><p>CA | Fremont, CA, USA | Oakland, CA, USA | Berkeley, CA, USA | San Jose, CA, USA | Bellevue, WA, USA | Santa Clara, CA, USA | San Francisco, CA, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-30",
+"hits": 4,
+"key": "creditacceptancecorporationseniorstaffappliedscientist",
+"link": "https://builtin.com/job/senior-staff-applied-scientist/12616285",
+"posted": "2026-11-30",
+"score": 7,
+"title": "[Bay] Credit Acceptance Corporation — Senior Staff Applied Scientist (CA | Fremont, CA, USA | Oakland, CA, USA | Berkeley, CA, USA | San Jose, CA, USA)"
+},
+"https://builtin.com/job/senior-staff-machine-learning-engineer-voice-ai/12978813": {
+"desc": "<p>ServiceNow</p><p>United States of America | Kirkland, QC, CAN | San Diego, CA, USA | Santa Clara, CA, USA | Birmingham, West Midlands, England, GBR</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 1,
+"key": "servicenowvoiceaiseniorstaffmachinelearningengineerremotehybrid",
+"link": "https://builtin.com/job/senior-staff-machine-learning-engineer-voice-ai/12978813",
+"posted": "2026-12-08",
+"score": 2,
+"title": "[Bay] ServiceNow — Voice AI Senior Staff Machine Learning Engineer - Remote/Hybrid (United States of America | Kirkland, QC, CAN | San Diego, CA, USA | Santa Clara,)"
+},
+"https://builtin.com/job/sr-ai-ml-engineer-remote-nationwide-or-office-based-mn-dc/13195571": {
+"desc": "<p>Optum</p><p>Tempe, AZ, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "optumsraimlengineerremotenationwideorofficebasedinmndc",
+"link": "https://builtin.com/job/sr-ai-ml-engineer-remote-nationwide-or-office-based-mn-dc/13195571",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Remote] Optum — Sr AI/ML Engineer Remote Nationwide or Office-Based in MN/DC (Tempe, AZ, USA)"
+},
+"https://builtin.com/job/sr-ai-ml-engineer-remote/11467986": {
+"desc": "<p>Optum</p><p>Richardson, TX, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-02",
+"hits": 0,
+"key": "optumsraimlengineerremote",
+"link": "https://builtin.com/job/sr-ai-ml-engineer-remote/11467986",
+"posted": "2026-12-02",
+"score": 0,
+"title": "[Remote] Optum — Sr. AI/ML Engineer - Remote (Richardson, TX, USA)"
+},
+"https://builtin.com/job/sr-data-scientist/12940064": {
+"desc": "<p>Basis</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 1,
+"key": "basissrdatascientist",
+"link": "https://builtin.com/job/sr-data-scientist/12940064",
+"posted": "2026-12-07",
+"score": 1,
+"title": "[Bay] Basis — Sr Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/sr-data-scientist/13069158": {
+"desc": "<p>LiveRamp</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "liverampsrdatascientist",
+"link": "https://builtin.com/job/sr-data-scientist/13069158",
+"posted": "2026-12-09",
+"score": 2,
+"title": "[Bay] LiveRamp — Sr. Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/sr-machine-learning-engineer-adtech-remote-international/12719782": {
+"desc": "<p>PulsePoint</p><p>Newark, NJ, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 4,
+"key": "pulsepointsrmachinelearningengineeradtechremoteinternational",
+"link": "https://builtin.com/job/sr-machine-learning-engineer-adtech-remote-international/12719782",
+"posted": "2026-12-01",
+"score": 7,
+"title": "[Remote] PulsePoint — (Sr.) Machine Learning Engineer, AdTech (Remote, International) (Newark, NJ, USA)"
+},
+"https://builtin.com/job/sr-software-engineer-graph-ai-platform-engineering-onsite/12621372": {
+"desc": "<p>Photon</p><p>United States | Bangalore, Bengaluru Urban, Karnataka, IND</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 5,
+"key": "photonsrsoftwareengineergraphaiplatformengineeringonsite",
+"link": "https://builtin.com/job/sr-software-engineer-graph-ai-platform-engineering-onsite/12621372",
+"posted": "2026-12-01",
+"score": 7,
+"title": "[Remote] Photon — Sr Software Engineer – Graph AI Platform Engineering | Onsite (United States | Bangalore, Bengaluru Urban, Karnataka, IND)"
+},
+"https://builtin.com/job/staff-ai-engineer-remote-eligible/12376120": {
+"desc": "<p>Capital One</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "capitalonestaffaiengineerremoteeligible",
+"link": "https://builtin.com/job/staff-ai-engineer-remote-eligible/12376120",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[Bay] Capital One — Staff AI Engineer (Remote Eligible) (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-ai-ml-engineer/12455761": {
+"desc": "<p>General Motors</p><p>Sunnyvale, CA, USA</p><p>via Built In</p>",
+"first_seen": "2026-11-25",
+"hits": 0,
+"key": "generalmotorsstaffaimlengineer",
+"link": "https://builtin.com/job/staff-ai-ml-engineer/12455761",
+"posted": "2026-11-25",
+"score": 0,
+"title": "[Bay] General Motors — Staff AI/ML Engineer (Sunnyvale, CA, USA)"
+},
+"https://builtin.com/job/staff-applied-scientist-property-analytics/13131088": {
+"desc": "<p>Figure</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 1,
+"key": "figurestaffappliedscientistpropertyanalytics",
+"link": "https://builtin.com/job/staff-applied-scientist-property-analytics/13131088",
+"posted": "2026-12-10",
+"score": 1,
+"title": "[Remote] Figure — Staff Applied Scientist, Property Analytics (USA)"
+},
+"https://builtin.com/job/staff-data-scientist-algorithm-growth/11612691": {
+"desc": "<p>Airwallex</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-10-14",
+"hits": 4,
+"key": "airwallexstaffdatascientistalgorithmgrowth",
+"link": "https://builtin.com/job/staff-data-scientist-algorithm-growth/11612691",
+"posted": "2026-10-14",
+"score": 6,
+"title": "[Bay] Airwallex — Staff Data Scientist, Algorithm, Growth (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist-experimentation-measurement/10370814": {
+"desc": "<p>PlayStation</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 1,
+"key": "playstationstaffdatascientistexperimentationmeasurement",
+"link": "https://builtin.com/job/staff-data-scientist-experimentation-measurement/10370814",
+"posted": "2026-11-13",
+"score": 1,
+"title": "[Bay] PlayStation — Staff Data Scientist -  Experimentation & Measurement (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist-growth-stage-startup/13022460": {
+"desc": "<p>Jerry</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "jerrystaffdatascientistgrowthstagestartup",
+"link": "https://builtin.com/job/staff-data-scientist-growth-stage-startup/13022460",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[Bay] Jerry — Staff Data Scientist (growth-stage startup) (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist-healthcare-economics/11914945": {
+"desc": "<p>Pomelo Care</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-11-17",
+"hits": 0,
+"key": "pomelocarestaffdatascientisthealthcareeconomics",
+"link": "https://builtin.com/job/staff-data-scientist-healthcare-economics/11914945",
+"posted": "2026-11-17",
+"score": 0,
+"title": "[Remote] Pomelo Care — Staff Data Scientist, Healthcare Economics (United States)"
+},
+"https://builtin.com/job/staff-data-scientist-pricing/12944430": {
+"desc": "<p>SoFi</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 1,
+"key": "sofistaffdatascientistpricing",
+"link": "https://builtin.com/job/staff-data-scientist-pricing/12944430",
+"posted": "2026-12-07",
+"score": 1,
+"title": "[Bay] SoFi — Staff Data Scientist - Pricing (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist-seo-aeo/12021101": {
+"desc": "<p>Headway</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 1,
+"key": "headwaystaffdatascientistseoaeo",
+"link": "https://builtin.com/job/staff-data-scientist-seo-aeo/12021101",
+"posted": "2026-11-13",
+"score": 1,
+"title": "[Bay] Headway — Staff Data Scientist, SEO & AEO (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist/12146646": {
+"desc": "<p>GoFundMe</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 3,
+"key": "gofundmestaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/12146646",
+"posted": "2026-11-13",
+"score": 4,
+"title": "[Bay] GoFundMe — Staff Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist/12195312": {
+"desc": "<p>Earnest</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-13",
+"hits": 2,
+"key": "earneststaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/12195312",
+"posted": "2026-11-13",
+"score": 3,
+"title": "[Bay] Earnest — Staff Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist/12763920": {
+"desc": "<p>Applied Systems</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-03",
+"hits": 1,
+"key": "appliedsystemsstaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/12763920",
+"posted": "2026-12-03",
+"score": 2,
+"title": "[Remote] Applied Systems — Staff Data Scientist (United States)"
+},
+"https://builtin.com/job/staff-data-scientist/12870585": {
+"desc": "<p>DuckDuckGo</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-04",
+"hits": 3,
+"key": "duckduckgostaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/12870585",
+"posted": "2026-12-04",
+"score": 6,
+"title": "[Bay] DuckDuckGo — Staff Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist/12944287": {
+"desc": "<p>Flex</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 0,
+"key": "flexstaffdatascientistnewverticals",
+"link": "https://builtin.com/job/staff-data-scientist/12944287",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Bay] Flex — Staff Data Scientist, New Verticals (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-data-scientist/13035977": {
+"desc": "<p>Kaseya</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "kaseyastaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/13035977",
+"posted": "2026-12-09",
+"score": 1,
+"title": "[Remote] Kaseya — Staff Data Scientist (United States)"
+},
+"https://builtin.com/job/staff-data-scientist/13213116": {
+"desc": "<p>General Motors</p><p>Warren, MI, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "generalmotorsstaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/13213116",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[Remote] General Motors — Staff Data Scientist (Warren, MI, USA)"
+},
+"https://builtin.com/job/staff-data-scientist/13218819": {
+"desc": "<p>Imprint</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-12",
+"hits": 2,
+"key": "imprintstaffdatascientist",
+"link": "https://builtin.com/job/staff-data-scientist/13218819",
+"posted": "2026-12-12",
+"score": 2,
+"title": "[Bay] Imprint — Staff Data Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-machine-learning-engineer-voice-ai-engineer/12978535": {
+"desc": "<p>ServiceNow</p><p>United States of America | Kirkland, QC, CAN | San Diego, CA, USA | Santa Clara, CA, USA | Birmingham, West Midlands, England, GBR</p><p>via Built In</p>",
+"first_seen": "2026-12-08",
+"hits": 1,
+"key": "servicenowvoiceaistaffmachinelearningengineerremotehybrid",
+"link": "https://builtin.com/job/staff-machine-learning-engineer-voice-ai-engineer/12978535",
+"posted": "2026-12-08",
+"score": 2,
+"title": "[Bay] ServiceNow — Voice AI Staff Machine Learning Engineer - Remote/Hybrid (United States of America | Kirkland, QC, CAN | San Diego, CA, USA | Santa Clara,)"
+},
+"https://builtin.com/job/staff-machine-learning-engineer/11480863": {
+"desc": "<p>Babylist</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 4,
+"key": "babyliststaffmachinelearningengineer",
+"link": "https://builtin.com/job/staff-machine-learning-engineer/11480863",
+"posted": "2026-12-01",
+"score": 7,
+"title": "[Remote] Babylist — Staff Machine Learning Engineer (United States)"
+},
+"https://builtin.com/job/staff-marketing-data-scientist/12488980": {
+"desc": "<p>Mozilla</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-11-26",
+"hits": 2,
+"key": "mozillastaffdatascientistfirefox",
+"link": "https://builtin.com/job/staff-marketing-data-scientist/12488980",
+"posted": "2026-11-26",
+"score": 2,
+"title": "[Remote] Mozilla — Staff Data Scientist, Firefox (USA)"
+},
+"https://builtin.com/job/staff-product-data-scientist-expansion/13077792": {
+"desc": "<p>Waymo</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-10",
+"hits": 0,
+"key": "waymostaffproductdatascientistexpansion",
+"link": "https://builtin.com/job/staff-product-data-scientist-expansion/13077792",
+"posted": "2026-12-10",
+"score": 0,
+"title": "[Bay] Waymo — Staff Product Data Scientist, Expansion (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-product-data-scientist-infrastructure/9987682": {
+"desc": "<p>Waymo</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-01",
+"hits": 0,
+"key": "waymostaffproductdatascientistfleetinfrastructure",
+"link": "https://builtin.com/job/staff-product-data-scientist-infrastructure/9987682",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[Bay] Waymo — Staff Product Data Scientist, Fleet Infrastructure (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-research-scientist-research/12322948": {
+"desc": "<p>Snap Inc.</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-11-18",
+"hits": 1,
+"key": "snapincstaffresearchscientistresearch",
+"link": "https://builtin.com/job/staff-research-scientist-research/12322948",
+"posted": "2026-11-18",
+"score": 2,
+"title": "[Bay] Snap Inc. — Staff Research Scientist, Research (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/staff-senior-machine-learning-scientist/12940023": {
+"desc": "<p>Tempus AI</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 1,
+"key": "tempusaistaffseniormachinelearningengineer",
+"link": "https://builtin.com/job/staff-senior-machine-learning-scientist/12940023",
+"posted": "2026-12-07",
+"score": 2,
+"title": "[Bay] Tempus AI — (Staff) Senior Machine Learning Engineer (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/statistician-data-scientist/12944702": {
+"desc": "<p>Goldbelt Apex</p><p>District of Columbia, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-07",
+"hits": 0,
+"key": "goldbeltapexstatisticiandatascientist",
+"link": "https://builtin.com/job/statistician-data-scientist/12944702",
+"posted": "2026-12-07",
+"score": 0,
+"title": "[Remote] Goldbelt Apex — Statistician (Data Scientist) (District of Columbia, USA)"
+},
+"https://builtin.com/job/strategy-data-scientist/12452467": {
+"desc": "<p>BILL</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-11-24",
+"hits": 1,
+"key": "billstrategydatascientist",
+"link": "https://builtin.com/job/strategy-data-scientist/12452467",
+"posted": "2026-11-24",
+"score": 2,
+"title": "[Remote] BILL — Strategy Data Scientist (United States)"
 },
 "https://careers.airbnb.com/positions/7107054?gh_jid=7107054": {
 "desc": "<p>Airbnb</p><p>Remote</p>",
@@ -10926,6 +12486,16 @@
 "posted": "2026-12-01",
 "title": "[Bay] Emonics LLC — Machine Learning Engineer – I (San Francisco, CA, United States)"
 },
+"https://nlppeople.com/jobs/machine-learning-engineer-l2-remote-us": {
+"desc": "<p>Twilio</p><p>Remote - US, United States</p><p>AI and LLM Engineers</p>",
+"first_seen": "2026-12-12",
+"hits": 7,
+"key": "twiliomachinelearningengineerl2",
+"link": "https://nlppeople.com/jobs/machine-learning-engineer-l2-remote-us",
+"posted": "2026-12-12",
+"score": 14,
+"title": "[Remote] Twilio — Machine Learning Engineer L2 (Remote - US, United States)"
+},
 "https://nlppeople.com/jobs/machine-learning-engineer-perception-computer-vision-foster-city": {
 "desc": "<p>ALTEN Technology USA</p><p>Foster City, United States</p><p>Machine Learning Engineers</p>",
 "first_seen": "2026-11-30",
@@ -14303,16 +15873,6 @@
 "posted": "2026-10-01",
 "score": 0,
 "title": "[US] [quantitative_development] Graham Capital — Quantitative Research Developer (West Palm Beach)"
-},
-"https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4741577005?gh_jid=4741577005": {
-"desc": "<p>Graham Capital</p><p>Norwalk</p><p>junior · not_specified · Python, R, MATLAB, SQL · $107,500</p>",
-"first_seen": "2026-10-07",
-"hits": 1,
-"key": "grahamcapitalquantitativetradingandresearchoperationsdeveloper",
-"link": "https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4741577005?gh_jid=4741577005",
-"posted": "2026-10-07",
-"score": 1,
-"title": "[US] [quantitative_development] Graham Capital — Quantitative Trading and Research Operations Developer (Norwalk)"
 },
 "https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4745292005?gh_jid=4745292005": {
 "desc": "<p>Graham Capital</p><p>Norwalk</p><p>mid · not_specified · C#, Java, Python, SQL · $130,000</p>",
@@ -38482,6 +40042,16 @@
 "posted": "2026-12-06",
 "title": "[US/Global] 招聘（AI/Web3/Quant）：AI Lab（C++），C++ 交易系统专家，C++ 低延迟交易系统工程师，做市系统后端 – Go职位 字节/阿里/腾讯皆可（交易 / 对冲 / 撮合引擎）"
 },
+"https://eleduck.com/posts/Ygf2dG": {
+"desc": "<p>eleduck · 全职远程 企业直招 其它 | ⚠️ ⚠️⚠️   此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。   联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间；   互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：）   如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "secvibe1015k",
+"link": "https://eleduck.com/posts/Ygf2dG",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 【志愿者发布】国内信息流广告优化师（SecVibe）｜远程办公｜10–15K/月＋绩效奖金"
+},
 "https://eleduck.com/posts/Ygf2n2": {
 "desc": "<p>eleduck · 线上兼职 企业直招 运营 电商/消费 | 我们运营一家越南本地配送商城，希望找一位在中国远程协作的资深运营。按月合作，人民币3,000–5,000元/月，时间灵活，日常用中文邮件和文档沟通。 你会负责安排促销、新品和复购活动，与当地团队一起选商品、核对进价和毛利，确认库存与配送能力，再把活动落实到页面、文案和人员分工。每周结合订单和客户反馈做复盘，把有效做法教给当地同事。 希望你独立经营过实物商城，有社区团购、小程序商城或本地零售经验更好</p>",
 "first_seen": "2026-11-18",
@@ -38631,6 +40201,16 @@
 "link": "https://eleduck.com/posts/pqfAq0",
 "posted": "2026-11-19",
 "title": "[CN] 【用户举报，涉游戏灰产，公开警示⚠️】长期项目招 Windows 底层 + dma上位机全栈工程师，远程，预算充足"
+},
+"https://eleduck.com/posts/rdf32p": {
+"desc": "<p>eleduck · 全职远程 企业直招 其它 | ⚠️ ⚠️⚠️   此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。   联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间；   互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：）   如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "secvibe1218k",
+"link": "https://eleduck.com/posts/rdf32p",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 【志愿者发布】海外广告投放优化师（SecVibe）｜远程办公｜12–18K/月＋绩效奖金"
 },
 "https://eleduck.com/posts/rdf37V": {
 "desc": "<p>eleduck · 线上兼职 企业直招 AI工程师 深圳 | 我们是深圳的智能硬件团队，产品即将在住宅小区安装。现找一位常住深圳的开发者，接手现有微信小程序和物业管理后台，长期按月合作。 日常主要维护 NFC 打卡、积分排行，以及 OneNET 设备数据在物业后台的展示。希望你有接手已有项目、排查线上故障和独立部署的经验。平时远程协作，首次交接希望在深圳宝安面谈，项目上线时提前约时间联调。 稳定期预计每月约 8 小时，维护预算约 1,500 元/月。首次代码</p>",
@@ -38828,6 +40408,16 @@
 "posted": "2026-11-29",
 "title": "[CN] 信实广州/深圳翻译公司|（储备！！）客家话标注项目招聘（远程兼职） ¥2K–4K /月 数据与人工智能 兼职／接单 经验不限 学历不限 中文 ¥2K – 4K /月"
 },
+"https://findremote.online/?job=11375ab3-c22c-4e60-8be1-561b45071cc9": {
+"desc": "<p>findremote · 远程/深圳-上市外企-正大集团-高级全栈开发 \n \n \n \n \n \n ¥25K–50K /月 \n 软件与 IT 全栈开发 全职 5–10年 本科 英语 \n \n ¥25K – 50K /月 按15薪发放 来源: BOSS直聘 \n \n \n 快速预览要求 \n&lt;a class=&quot;px-3.5 py-1.5 rounded-lg bg-bran</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "25k50kit51025k50k15",
+"link": "https://findremote.online/?job=11375ab3-c22c-4e60-8be1-561b45071cc9",
+"posted": "",
+"score": 0,
+"title": "[CN] 远程/深圳-上市外企-正大集团-高级全栈开发 ¥25K–50K /月 软件与 IT 全栈开发 全职 5–10年 本科 英语 ¥25K – 50K /月 按15薪发放"
+},
 "https://findremote.online/?job=12730144-67bd-4c81-a7c5-0d9b4a7cce76": {
 "desc": "<p>findremote · 后端工程师，源代码：代码库服务（Ruby） \n \n \n \n \n \n 薪资面议 \n 全球可申请 软件与 IT 后端开发 全职 英语 \n \n 薪资面议 来源: We Work Remotely · 2026/12/05 02:33 发布 \n \n \n&lt;svg aria-hidden=&quot;true&quot; data-icon=&quot;bolt&quot; class=&quot;bj-icon text-[14px] text-brand&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;</p>",
 "first_seen": "2026-12-05",
@@ -38889,6 +40479,16 @@
 "posted": "2026-10-27",
 "score": 0,
 "title": "[Global] 数据工程师 ¥120万–133万"
+},
+"https://findremote.online/?job=23c8a25d-0ab3-4faf-b265-5d8c2935e88a": {
+"desc": "<p>findremote · 高级智能合约工程师 \n \n \n \n \n \n ¥117万–187万 /年 · 原币 $175,000–280,000 USD/年 \n 全球可申请 软件与 IT 全职 硕士 英语 \n \n ¥117万 – 187万 /年 原币种 $175,000 – 280,000 来源: RemoteYeah · 2026/12/11 18:03 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "117187",
+"link": "https://findremote.online/?job=23c8a25d-0ab3-4faf-b265-5d8c2935e88a",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Global] 高级智能合约工程师 ¥117万–187万 /年"
 },
 "https://findremote.online/?job=25ca0747-1886-49b3-9d21-a68bfbb81fcf": {
 "desc": "<p>findremote · MCP工程师 &amp; AI交互设计师 \n \n \n \n \n \n ¥133–500 /时 · 原币 $20–75 USD/时 \n 全球可申请 软件与 IT 兼职 英语 \n \n ¥133 – 500 /小时 时薪依经验而定 原币种 $20 – 75 来源: Upwork · 2026/12/01 08:29 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hov</p>",
@@ -38968,6 +40568,16 @@
 "posted": "",
 "title": "[CN] Event Manager, China (Shanghai based) 活动经理"
 },
+"https://findremote.online/?job=494977f4-0a06-45f4-9561-e412de903d18": {
+"desc": "<p>findremote · 在线聊天客服专员 \n \n \n \n \n \n ¥167K–234K /年 · 原币 $25,000–35,000 USD/年 \n 全球可申请 客户服务 客服 全职 英语 \n \n ¥167K – 234K /年 原币种 $25,000 – 35,000 来源: Himalayas \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-60</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "167k234k",
+"link": "https://findremote.online/?job=494977f4-0a06-45f4-9561-e412de903d18",
+"posted": "",
+"score": 0,
+"title": "[Global] 在线聊天客服专员 ¥167K–234K /年"
+},
 "https://findremote.online/?job=49978334-3788-4a6f-95f5-24644288286b": {
 "desc": "<p>findremote · 产品负责人 - AdTech \n \n \n \n \n \n 薪资面议 \n 全球可申请 产品 全职 5年以上 英语 \n \n 薪资面议 来源: Himalayas \n \n \n &lt;path fill=&quot;currentColor&quot; d=&quot;m10.55 18.2l5.175-6.2h-4l.725</p>",
 "first_seen": "2026-12-03",
@@ -39037,6 +40647,16 @@
 "link": "https://findremote.online/?job=61fd9920-05ae-4a7d-87fc-58450159e1a0",
 "posted": "2026-12-09",
 "title": "[US/Global] 美国市场营销经理 ¥83万–165万 /年"
+},
+"https://findremote.online/?job=6728a27a-2a6a-4d3b-ae2e-fc3db47930a1": {
+"desc": "<p>findremote · 远程办公：C端销售顾问 \n \n \n \n \n \n ¥5K–20K /月 \n 全球可申请 销售与商务 全职 2–5年 本科 中文 \n \n ¥5K – 20K /月 来源: BOSS直聘 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors border border-slate-200 inline-flex items-center gap-1&quot; d</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "c5k20k255k20k",
+"link": "https://findremote.online/?job=6728a27a-2a6a-4d3b-ae2e-fc3db47930a1",
+"posted": "",
+"score": 0,
+"title": "[Global] 远程办公：C端销售顾问 ¥5K–20K /月 全球可申请 销售与商务 全职 2–5年 本科 中文 ¥5K – 20K /月"
 },
 "https://findremote.online/?job=68ff272a-1e44-45e3-a079-500096739165": {
 "desc": "<p>findremote · 客户生命周期工程总监 \n \n \n \n \n \n ¥154万–180万 /年 · 原币 $230,000–270,000 USD/年 \n 全球可申请 软件与 IT 全职 英语 \n \n ¥154万 – 180万 /年 原币种 $230,000 – 270,000 实际薪资依候选人的经验与资历确定 来源: Web3.career · 2026/12/09 02:07 发布 \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounde</p>",
@@ -43352,6 +44972,66 @@
 "score": 0,
 "title": "[US] 🌐 Talent Management Manager - USA, Europe (m/w/d)"
 },
+"https://libnomad.com/job/detail/5252/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n GTM Territory Operations, Senior Lead \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 面议 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 16小时38分钟前 \n 16 小时前</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "gtmterritoryoperationsseniorleadweworkremotely163816",
+"link": "https://libnomad.com/job/detail/5252/",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 🌐 GTM Territory Operations, Senior Lead weworkremotely 💰 面议 远程 全职 16小时38分钟前 16 小时前"
+},
+"https://libnomad.com/job/detail/5253/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Staff Software Engineer, Edge \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 177,185—364,795 USD \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 16小时39分钟前 \n 16 小时前</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "staffsoftwareengineeredgeweworkremotely177185364795usd163916",
+"link": "https://libnomad.com/job/detail/5253/",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 🌐 Staff Software Engineer, Edge weworkremotely 💰 177,185—364,795 USD 远程 全职 16小时39分钟前 16 小时前"
+},
+"https://libnomad.com/job/detail/5254/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Machine Learning Engineer L2 \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 131,440-193,300美元/年 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 16小时39分钟前 \n 16 小时前</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "machinelearningengineerl2weworkremotely131440193300163916",
+"link": "https://libnomad.com/job/detail/5254/",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 🌐 Machine Learning Engineer L2 weworkremotely 💰 131,440-193,300美元/年 远程 全职 16小时39分钟前 16 小时前"
+},
+"https://libnomad.com/job/detail/5255/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Senior Data Scientist, Product \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 £122,400—£136,000 GBP/年 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 16小时39分钟前 \n 16 小时前</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "seniordatascientistproductweworkremotely122400136000gbp163916",
+"link": "https://libnomad.com/job/detail/5255/",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 🌐 Senior Data Scientist, Product weworkremotely 💰 £122,400—£136,000 GBP/年 远程 全职 16小时39分钟前 16 小时前"
+},
+"https://libnomad.com/job/detail/5256/": {
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Staff Software Engineer, Big Data Storage \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 177,185—364,795 USD/年 \n \n \n\n \n \n \n \n 远程 \n 全职 \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 16小时39分钟前 \n 16 小时前 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n \n \n \n 加载中... \n \n \n &lt;button onclick=&quot;document.__infiniteScroll &amp;&amp; document.__infiniteScroll.loadMore()&quot; style=&quot;backgro</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "staffsoftwareengineerbigdatastorageweworkremotely177185364795usd163916button",
+"link": "https://libnomad.com/job/detail/5256/",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 🌐 Staff Software Engineer, Big Data Storage weworkremotely 💰 177,185—364,795 USD/年 远程 全职 16小时39分钟前 16 小时前 加载中... <button"
+},
+"https://libnomad.com/job/detail/5277/": {
+"desc": "<p>libnomad · 纯小白用ds做的陪伴型ai，太多错需要大佬把关 \n \n \n \n \n \n 🔥 新发布 \n \n \n \n \n \n \n \n Eleduck电鸭 \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 8小时6分钟前 \n 8 小时前 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 订阅职位推送，开启自由职业之旅 \n 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优质机会！ \n \n \n ★★★★★ \n 4.8/5 from 1000+ reviews \n \n 添加订阅</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "dsai",
+"link": "https://libnomad.com/job/detail/5277/",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN] 纯小白用ds做的陪伴型ai，太多错需要大佬把关"
+},
 "https://mercadolibre.eightfold.ai/careers/job/46047143": {
 "desc": "<p>cookllm · Mercado Libre Senior Software Engineer - Customer Experience Capital Federal,Argentina Smartcatplatforminc Product Builder Armenia - Remote; Europe; Georgia - Remote; Portugal - Remote; Serbia - Remote; Spain - Remote; United Kingdom - Remote; United States - Remote</p>",
 "first_seen": "2026-12-12",
@@ -43600,6 +45280,36 @@
 "score": 0,
 "title": "[US] The Nielsen Company: Executive Business Partner (Executive Assistant)"
 },
+"https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 1,
+"key": "sentilinkfraudintelligenceanalystaml",
+"link": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
+"posted": "2026-12-12",
+"score": 2,
+"title": "[US] SentiLink: Fraud Intelligence Analyst, AML"
+},
+"https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 1,
+"key": "sentilinkfraudintelligenceanalysthealthcare",
+"link": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
+"posted": "2026-12-12",
+"score": 2,
+"title": "[US] SentiLink: Fraud Intelligence Analyst, Healthcare"
+},
+"https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 1,
+"key": "sentilinkfraudintelligenceanalystpublicsector",
+"link": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
+"posted": "2026-12-12",
+"score": 2,
+"title": "[US] SentiLink: Fraud Intelligence Analyst, Public Sector"
+},
 "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-07",
@@ -43699,6 +45409,16 @@
 "score": 0,
 "title": "[US] AECOM: Mineral Economist"
 },
+"https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "everpurenationalpartnermanagermanagedservicesprovidersnortheast",
+"link": "https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[US] Everpure: National Partner Manager - Managed Services Providers (Northeast )"
+},
 "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-08",
@@ -43759,6 +45479,16 @@
 "score": 0,
 "title": "[US] TransPerfect: Player Experience Coordinator"
 },
+"https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "datadogprincipalpartnermanagerchannelsamergsi",
+"link": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[US] Datadog: Principal Partner Manager - Channels (AMER GSI)"
+},
 "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-09",
@@ -43798,6 +45528,16 @@
 "posted": "2026-12-09",
 "score": 5,
 "title": "[US] EVERSANA: Program Specialist II"
+},
+"https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "lyrahealthprojectmanagercommercialization",
+"link": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[US] Lyra Health: Project Manager, Commercialization"
 },
 "https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811": {
 "desc": "<p>remoteok · US Only</p>",
@@ -44017,6 +45757,26 @@
 "score": 0,
 "title": "[US] Coder Technologies Inc.: Senior Product Marketing Manager"
 },
+"https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "salsifyseniorproductmarketingmanagermaternityleavecoverage",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[US] Salsify: Senior Product Marketing Manager (maternity leave coverage)"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 1,
+"key": "qualtricsseniorproductmarketingmanagerretail",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
+"posted": "2026-12-12",
+"score": 1,
+"title": "[US] Qualtrics: Senior Product Marketing Manager, Retail"
+},
 "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-09",
@@ -44026,6 +45786,16 @@
 "posted": "2026-12-09",
 "score": 0,
 "title": "[US] Revinate: Senior Product Marketing Manager"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 1,
+"key": "qualtricsseniorproductmarketingmanagersportsmediaentertainment",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890",
+"posted": "2026-12-12",
+"score": 1,
+"title": "[US] Qualtrics: Senior Product Marketing Manager, Sports, Media & Entertainment"
 },
 "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738": {
 "desc": "<p>remoteok · US Only</p>",
@@ -44146,6 +45916,16 @@
 "score": 0,
 "title": "[US] Tithely: Sr. Product Designer"
 },
+"https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "modelnsrrevenuemanagementservicesadvisor",
+"link": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[US] Model N: Sr. Revenue Management Services Advisor"
+},
 "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-09",
@@ -44184,6 +45964,16 @@
 "posted": "2026-12-07",
 "score": 0,
 "title": "[US] ÅURA: Staff Integration Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 1,
+"key": "paxosstaffsoftwareengineerblockchain",
+"link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+"posted": "2026-12-12",
+"score": 2,
+"title": "[US] Paxos: Staff Software Engineer, Blockchain"
 },
 "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839": {
 "desc": "<p>remoteok · US Only</p>",
@@ -44224,6 +46014,16 @@
 "posted": "2026-12-08",
 "score": 0,
 "title": "[Global] Duolingo: Telugu Localization Translator (Localization)"
+},
+"https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888": {
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-12",
+"hits": 0,
+"key": "lsahrtemporarypowerbispecialist",
+"link": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
+"posted": "2026-12-12",
+"score": 0,
+"title": "[US] LSA HR: Temporary Power BI Specialist"
 },
 "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790": {
 "desc": "<p>remoteok · US Only</p>",
@@ -45558,6 +47358,16 @@
 "posted": "2026-12-13",
 "score": 0,
 "title": "[CN/Global] Agentic AI Lead (Architect)"
+},
+"https://remotecn.com/jobs/10361": {
+"desc": "<p>remotecn · Video Data Collector (Insta360 X5 or X6 series) 该职位旨在通过录制第一人称视角下的日常活动视频，为下一代人工智能系统提供高质量的真实世界数据。工作内容包括使用指定相机拍摄、管理元数据并确保数据合规性，以训练AI模型。 micro1 · 🌍 全球 · 兼职 2 天前</p>",
+"first_seen": "2026-12-11",
+"hits": 0,
+"key": "videodatacollectorinsta360x5orx6series",
+"link": "https://remotecn.com/jobs/10361",
+"posted": "2026-12-11",
+"score": 0,
+"title": "[Global] Video Data Collector (Insta360 X5 or X6 series)"
 },
 "https://remotecn.com/jobs/9631": {
 "desc": "<p>remotecn · 【全球远程 远程办公 居家办公 FineStar】 高级运维工程师 SRE k8s 【各类开发 AI短剧剪辑 生成师 职能类】30-40k 该职位旨在招聘一名高级运维工程师（SRE），负责混合云架构的整合与资源调度，包括公有云（AWS）和私有数据中心。核心职责涵盖容器化运维（K8s）、GPU集群管理、自动化流水线建设、网络规划以及可观测性体系的搭建与维护，以保障全球业务的高可用性和效率。 各类开发 AI短剧剪辑 生成师 职能类 · 🌍 全球 · 全职 2026/11/9 已显示 20 / 291 个职位 加载更多职位 © 2025–2026 RemoteCN 网站导航 远程指南 数据洞察 关于 联系我们 隐私政策 热门方向 AI 后端开发 前端开发 全栈开发 DevOps 区块链 (self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null]) self.__next_f.push([1,&quot;1:HL[\\&quot;/_next/static/media/36966cca54120369-s.p.woff2\\&quot;,\\&quot;font\\&quot;,{\\&quot;crossOrigin\\&quot;:\\&quot;\\&quot;,\\&quot;type\\&quot;:\\&quot;font/woff2\\&quot;}]\\n2:HL[\\&quot;/_next/static/media/bb3ef058b751a6ad-s</p>",
@@ -47058,6 +48868,56 @@
 "score": 0,
 "title": "[US/CN/Global] Director, Customer Services | Elation Health"
 },
+"https://t.me/RemoteJobsCN/2557": {
+"desc": "<p>tg:RemoteJobsCN · Partner Sales Manager - IHV Alliances | Canonical\n\n 🌍 Remote: 全球远程（Anywhere）\n 🇨🇳 中国候选人: 未明确限制，全球招聘可申请\n 💼 类型: 全职\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-13\n\n ⚠️ 注意: 未明确薪资范围；源发布日期为未来日期，投递前请核实岗位时效；全球远程岗位对中国候选人接受度未明确说明，建议投递时确认；需定期出差（含国际出差）。\n\n岗位职责:\n• 建立并维护与IHV合作伙伴的战略关系，赋能合作伙伴团队\n• 通过IHV合作伙伴构建销售管道并促成交易\n• 提升合作伙伴对Canonical Ubuntu开源能力的认知\n• 深入理解Linux与云软件生态，达成销售目标并反馈合作伙伴诉求\n• 定期出差（含国际出差）以当面推进合作\n• 协同内部Canonical现场团队识别、支持、拓展并促成交易\n• 在IHV客户中扩大现有份额并向更广产品组合升级销售\n• 支持并参与整体战略、重点举措和关键campaign\n\n岗位要求:\n• 具备联盟或间接销售管理经验\n• 自主、自律、动手能力强，具备执行到底的心态\n• 能捕捉客户需求、评估差距并识别和创造机会\n• 对Ubuntu产品与使命有热情，适应快节奏、高压且目标可衡量的环境\n• 具备Linux、虚拟化、容器及其他云技术经验\n• 优秀的沟</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "partnersalesmanagerihvalliancescanonical",
+"link": "https://t.me/RemoteJobsCN/2557",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN/Global] Partner Sales Manager - IHV Alliances | Canonical"
+},
+"https://t.me/RemoteJobsCN/2558": {
+"desc": "<p>tg:RemoteJobsCN · Product Manager - Auth | Supabase\n\n 🌍 Remote: 全球远程（Anywhere）\n 🇨🇳 中国候选人: 是（全球招聘，Anywhere）\n 💼 类型: 全职\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-13\n\n ⚠️ 注意: 薪资未明确，需申请时确认；未提供直接联系方式，仅支持来源链接申请；源数据发布日期为未来日期，需核实；全球远程未明确排除中国候选人，建议确认签约主体与合规安排。\n\n岗位职责:\n• 负责 Supabase Auth 产品面，包括邮箱/手机/社交登录、Passkeys 与 MFA、企业 SSO、OAuth 2.1 Server、Auth Hooks，以及组织与多租户应用支持。\n• 与 Auth 工程团队及产品、安全、设计、GTM 合作，明确问题陈述、方案理由和 Auth 路线图优先级。\n• 定义 Auth 面向 AI Agent 的能力，如 Agent 注册用户、代表用户操作和调用 API。\n• 利用数据理解开发者使用 Auth 的成功与受阻点，保持工程、设计和 GTM 对齐，并负责交付计划。\n\n岗位要求:\n• 5 年以上开发者工具产品管理经验，或具备同等深度的前创始人经历。\n• 有基于标准的 Auth/身份产品落地经验，熟悉 OAuth/OIDC、SAML、SCIM、会话或 Token 设计。\n• 能与对企业买</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "productmanagerauthsupabase",
+"link": "https://t.me/RemoteJobsCN/2558",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN/Global] Product Manager - Auth | Supabase"
+},
+"https://t.me/RemoteJobsCN/2559": {
+"desc": "<p>tg:RemoteJobsCN · Partner Sales Director - IHV Alliances | Canonical\n\n 🌍 Remote: 全球远程（原文写明可在 AMER、EMEA 或 APAC 地区远程办公）\n 🇨🇳 中国候选人: 原文未明确说明是否接受中国候选人\n 💼 类型: 全职\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-13\n\n ⚠️ 注意: 原文写明该岗位可在 AMER，EMEA 或 APAC 地区远程办公，但未明确说明是否接受中国候选人；薪资未明确；需定期出差，有时需国际出差；高级销售管理岗位，业绩压力较大。\n\n岗位职责:\n• 在全球范围内（AMER、EMEA 或 APAC）领导 IHV 联盟业务\n• 与 IHV 及 Canonical 团队协作，与战略合作伙伴高层建立并维护关系\n• 管理和壮大业务拓展经理团队，发掘新的 IHV 商机\n• 制定并执行联合产品的市场进入策略\n• 负责联盟日常管理，包括合同谈判、绩效跟踪和问题解决\n• 与市场、销售工程和产品管理团队紧密协作\n• 达成业绩目标并成为合作伙伴的代言人\n• 推动 IHV 与 Canonical 领导层之间的高管对接\n• 定期出差，有时需国际出差\n\n岗位要求:\n• 具备联盟销售或渠道销售管理经验\n• 自主、自律、动手能力强，有把事情做成的态度\n• 能够捕捉客户需求、评估差距并识别和创造机会\n• 对 Ubuntu</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "partnersalesdirectorihvalliancescanonical",
+"link": "https://t.me/RemoteJobsCN/2559",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN/Global] Partner Sales Director - IHV Alliances | Canonical"
+},
+"https://t.me/RemoteJobsCN/2560": {
+"desc": "<p>tg:RemoteJobsCN · Head of Ecosystem | Supabase\n\n 🌍 Remote: 全球远程（Anywhere，全球招聘）\n 🇨🇳 中国候选人: 是（全球招聘，未限制地区）\n 💼 类型: 全职\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-13\n\n ⚠️ 注意: 薪资未明确，需在面试中确认；全球远程岗位需自行确认跨境雇佣，税务与合同合规；公司未单独说明中国候选人政策，但全球招聘未限制地区。\n\n岗位职责:\n• 从零搭建并领导覆盖平台合作伙伴、集成和 Marketplace 的新工程组织，随业务增长招聘工程经理和工程师\n• 负责与在 Supabase 之上构建的平台方的技术关系，从集成健康度到升级处理\n• 制定并维护清晰路线图，平衡合作伙伴需求与平台优先级\n• 与产品、合作伙伴和销售团队协作，制定并执行生态战略\n• 交付统一的、自助式的集成与 Marketplace 界面\n• 保持高工程标准，包括路线图规范、问题跟踪、on-call、事件响应和合作伙伴响应速度\n\n岗位要求:\n• 有领导多个工程团队的经验，包括管理其他管理者\n• 有构建和运营第三方在生产环境依赖的平台、API 或集成界面的经验\n• 对合作方工程团队具备技术可信度，并有说“不”的判断力\n• 有从小规模起步组建团队或组织的经验，包括招聘和培养工程经理\n• 具备较强的组织与执行能力，能制定路线图、推动问责、在不确定中</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "headofecosystemsupabase",
+"link": "https://t.me/RemoteJobsCN/2560",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN/Global] Head of Ecosystem | Supabase"
+},
+"https://t.me/RemoteJobsCN/2561": {
+"desc": "<p>tg:RemoteJobsCN · Engineering Manager - MLOps &amp; Analytics | Canonical\n\n 🌍 Remote: 全球远程（Globally remote）\n 🇨🇳 中国候选人: 是（全球远程招聘，需以官方沟通确认）\n 💼 类型: 全职（full-time）\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-13\n\n ⚠️ 注意: 全球远程岗位，但 Canonical 按地域，经验与绩效综合定薪，实际是否接受中国候选人及薪资水平需以官方沟通确认；JD 未写明具体薪资；每年需 2 至 4 周全球出差。\n\n岗位职责:\n• 管理分布式工程师团队及其 MLOps/Analytics 业务组合\n• 组织并领导团队流程，以实现团队目标\n• 与团队成员进行一对一沟通，识别并衡量团队健康度指标\n• 参与开源社区，评审其他工程师的代码\n• 代表 Canonical 及其 MLOps 方案参加技术会议，指导并培养直接下属\n• 在家办公，每年因内外部活动进行 2 至 4 周全球出差\n\n岗位要求:\n• 具备扎实的软件交付职业经验\n• 具备 Python 开发经验，有开源经验者优先\n• 深入理解机器学习领域及其挑战与机会\n• 具备 MLOps 方案设计与实施经验\n• 高中及（优先）大学阶段学业表现优秀，愿意每年最多出差 4 次参加内部活动\n• 加分项：机器学习库/工具实操、云端自动化机</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "engineeringmanagermlopsanalyticscanonical",
+"link": "https://t.me/RemoteJobsCN/2561",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[CN/Global] Engineering Manager - MLOps & Analytics | Canonical"
+},
 "https://t.me/remote_cn/6173": {
 "desc": "<p>tg:remote_cn · Python 开发 \n https://remote-china.com/jobs/2484 \n\n来源: 猎聘\n薪资: 17-30k\n摘要: 大数据行业，科研数据平台项目，后端开发，Python, 微服务，分布式，AWS，生成式 AI 应用开发\n\n #远程工作 #招聘 \n\n “远程工作者”不是招聘方，仅筛选整理网络信息，请自行甄别，投递请访问来源链接联系招聘方。</p>",
 "first_seen": "2026-11-20",
@@ -47570,6 +49430,16 @@
 "score": 0,
 "title": "[US] 首席联邦图形设计师（FEDSIM）"
 },
+"https://t.me/remote_job_cn/1373": {
+"desc": "<p>tg:remote_job_cn · MLOps工程师 – AI基础设施与机器学习 \n 🏢 hubub inc｜ 🌍 完全远程（美国）｜ 📍 远程 – 美国\n 💰 $120k–160k/年\n• 4年以上MLOps或ML基础设施经验\n• 精通Python，能读写TypeScript/Node.js\n• 有Kubernetes、CI/CD及主流云平台经验\n #远程办公 #MLOps</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "mlopsai",
+"link": "https://t.me/remote_job_cn/1373",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] MLOps工程师 – AI基础设施与机器学习"
+},
 "https://uscareers-rws.icims.com/jobs/8124/program-manager/job": {
 "desc": "<p>cookllm · Uscareers Rws Program Manager Remote, US</p>",
 "first_seen": "2026-12-06",
@@ -48014,6 +49884,16 @@
 "posted": "2026-12-12",
 "score": 2,
 "title": "[Global] Databricks: Lakebase Associate Director, Public Sector"
+},
+"https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote": {
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "disabledveteransolutionscustomerserviceagentfullyremote",
+"link": "https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] Disabled Veteran Solutions: Customer Service Agent - Fully Remote"
 },
 "https://weworkremotely.com/remote-jobs/docker-payroll-analyst": {
 "desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
@@ -48578,6 +50458,16 @@
 "score": 0,
 "title": "[US] Mortgage and Beyond: Mortgage Branch Manager"
 },
+"https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-lead-remote": {
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-09",
+"hits": 0,
+"key": "mortgageandbeyondmortgageoriginatorteamleadremote",
+"link": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-lead-remote",
+"posted": "2026-12-09",
+"score": 0,
+"title": "[US] Mortgage and Beyond: Mortgage Originator - Team Lead - Remote"
+},
 "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37": {
 "desc": "<p>weworkremotely · Anywhere in the World · All Other Remote</p>",
 "first_seen": "2026-10-29",
@@ -48587,6 +50477,16 @@
 "posted": "2026-10-29",
 "score": 0,
 "title": "[Global] Native Camp: Online English Teacher"
+},
+"https://weworkremotely.com/remote-jobs/nelson-education-ltd-data-analyst": {
+"desc": "<p>weworkremotely · USA Only · Full-Stack Programming</p>",
+"first_seen": "2026-12-13",
+"hits": 1,
+"key": "nelsoneducationltddataanalyst",
+"link": "https://weworkremotely.com/remote-jobs/nelson-education-ltd-data-analyst",
+"posted": "2026-12-13",
+"score": 1,
+"title": "[US] Nelson Education LTD: Data Analyst"
 },
 "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4": {
 "desc": "<p>weworkremotely · Anywhere in the World · Customer Support</p>",
@@ -50786,6 +52686,16 @@
 "score": 0,
 "title": "[US] 全栈工程师 (Okta & 身份管理) (远程) NextGen Coding Company"
 },
+"https://yuanchengdao.com/job/full-stack-software-engineer-new-grad-quora-remote-quora-748409": {
+"desc": "<p>yuanchengdao · 全栈软件工程师，新毕业生 - Quora（远程） \n Quora \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥66.1万 - ¥97.3万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n [Quora是一家私人持有的“远程优先”公司。此职位可以在美国或加拿大的任何地方远程执行。请访问careers.quora.com/eligible-countries以获取有关各国就业资格的详细信息。]\n\n关于Quora：Quora的使命是促进全球的集体智慧。为此，我们有两个平台：\n\n\nQuora：一个全球知识共享平台，每月有数百万独特访客，汇聚人们分享各种主题的见解，并提供一个独特的平台来学习和与他人联系。\n\n\nPoe：一个云工作空间，数百万用户在共享的上下文和工具上运行多个AI代理。一个订阅，所有前沿模型，以及使它们协同工作的协作层。\n\n\n在这些产品背后，是充满激情、协作和高效的全球团队。我们有一种根植于透明、思想共享和实验的… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l7-</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "quoraquora",
+"link": "https://yuanchengdao.com/job/full-stack-software-engineer-new-grad-quora-remote-quora-748409",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US/Global] 全栈软件工程师，新毕业生 - Quora（远程） Quora"
+},
 "https://yuanchengdao.com/job/full-stack-software-engineer-remote-telecommute-jobs-x8-llc-747606": {
 "desc": "<p>yuanchengdao · 全栈软件工程师远程/远程工作 \n X8 LLC \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥117万/年 \n \n \n \n \n \n 查看人数 \n \n 35分钟前 \n \n \n\n \n \n 35分钟前\n \n \n \n\n \n \n 全栈软件工程师\n\n马里兰州哥伦比亚\n\n\n\n职位描述\n\n\n\nX8正在寻找一名中级全栈软件工程师，为其AI驱动的分析产品和应用程序构建面向用户的功能。您将负责用户体验，开发React界面、Python API、AI驱动的工作流和仪表板，同时将客户和领导的需求转化为经过测试的发布。\n\n加入一个小型、快速发展的产品部门团队，担任全职内部（非合同）角色，工作地点在马里兰州哥伦比亚，部分混合工作可用。\n\n\n\n您将要做的事情\n\n\n\n• 设计和构建跨产品线的端到端功能，使用React/TypeScript、Python Lambda API和DynamoDB数据模型。\n\n• 负责UI/UX设计，包括线框图、原型、AWS Cloudscape设计系统… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
 "first_seen": "2026-12-11",
@@ -50803,6 +52713,16 @@
 "link": "https://yuanchengdao.com/job/fullstack-engineer-agenticops-100-remote-job-tether-operations-limited-741765",
 "posted": "2026-12-06",
 "title": "[Global] 全栈工程师 - AgenticOps (100% 远程) Job Tether Operations Limited"
+},
+"https://yuanchengdao.com/job/fullstack-engineer-agenticops-100-remote-tether-operations-limited-748427": {
+"desc": "<p>yuanchengdao · 全栈工程师 - AgenticOps (100% 远程) \n Tether Operations Limited \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 53分钟前 \n \n \n\n \n \n 53分钟前\n \n \n \n\n \n \n 加入 Tether，塑造数字金融的未来\n\n在 Tether，我们不仅仅是在构建产品，我们正在开创全球金融革命。我们的尖端解决方案使企业能够无缝地在区块链之间集成以储备为支持的代币，从交易所和钱包到支付处理器和自动取款机。通过利用区块链技术的力量，Tether 使您能够即时、安全和全球地存储、发送和接收数字代币，所有这些都以极低的成本进行。透明性是我们所做一切的基石，确保每一笔交易的信任。\n\n与 Tether 一起创新\n\nTether Finance：我们的创新产品套件包括全球最受信任的稳定币 USDT，全球数亿人依赖的代币，此外还有开创性的数字资产代币化服务。\n\n但这仅仅是个开始：\n\nTether Power：推动可持续增长，我们的… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "agenticops100tetheroperationslimited",
+"link": "https://yuanchengdao.com/job/fullstack-engineer-agenticops-100-remote-tether-operations-limited-748427",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Global] 全栈工程师 - AgenticOps (100% 远程) Tether Operations Limited"
 },
 "https://yuanchengdao.com/job/game-designer-ai-expert-remote-chicago-jobgether-733953": {
 "desc": "<p>yuanchengdao · 游戏设计师，人工智能专家（远程，芝加哥） \n Jobgether \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 17分钟前 \n \n \n\n \n \n 17分钟前\n \n \n \n\n \n \n 该职位是代表合作公司发布的，合作公司负责所有申请和后续步骤。我们的合作伙伴正在寻找一位位于芝加哥的游戏设计师，人工智能专家。\n\n我们正在寻找一位经验丰富的游戏设计师和人工智能专家，为下一代生成性人工智能模型的开发和评估做出贡献，重点是游戏创作和互动体验。在这个角色中，您将结合创意游戏设计专业知识和实际技术开发，帮助改善人工智能系统理解、设计和构建引人入胜的游戏的方式。您将创建具有挑战性的游戏开发基准，评估人工智能生成的游戏玩法和代码，并使用现代人工智能辅助工具开发可玩原型。与人工智能研究人员、工程师和技术专家密切合作，您将帮助建立游戏玩法机制、进展系统和互动体验的质量标准。您的专业知识将直接影响先进人工智能模型的能力，通过识别弱点并… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n &lt;/butto</p>",
@@ -50880,6 +52800,16 @@
 "posted": "2026-12-10",
 "score": 0,
 "title": "[US] IT支持技术员 - $26 CTC - 远程（当前威斯康星州居民） Chandra Technologies, Inc."
+},
+"https://yuanchengdao.com/job/junior-forward-deployed-ai-engineer-application-engineering-remote-usa-fullstack-748434": {
+"desc": "<p>yuanchengdao · 初级前端部署人工智能工程师 - 应用工程 - 远程 - 美国 \n FullStack \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n 🗣️ 需英语流利 \n \n \n \n 查看人数 \n \n 50分钟前 \n \n \n\n \n \n 50分钟前\n \n \n \n\n \n \n 关于FullStack\n\nFullStack是您的人工智能原生工程合作伙伴，旨在将人工智能能力转化为确定性。大多数公司可以演示人工智能；但很少能将其投入生产并证明其产出。我们通过三种能力来弥补这一差距：从一开始就将人工智能内置于您的产品中，应用它的精英人才，以及在每一步都展示价值的透明执行。如今，FullStack在北美拥有超过600个客户，是您所有人工智能工程需求的一体化合作伙伴。与FullStack合作，您将充满信心地向前迈进。\n\n我们最自豪的事情\n\n为美洲各地的优秀软件专业人士提供改变生活的职业机会。为世界上数百家最优秀的公司建立高技能的软件开发团队。交付数百个成功的定制软件解决方案，积极影响数百万用户的生活和职业。我们在Gl… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n &lt;button class=&quot;job-collapse p-2 rounded-full hover:bg-surface-100 transition text-surface-40</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "fullstack",
+"link": "https://yuanchengdao.com/job/junior-forward-deployed-ai-engineer-application-engineering-remote-usa-fullstack-748434",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] 初级前端部署人工智能工程师 - 应用工程 - 远程 - 美国 FullStack 新"
 },
 "https://yuanchengdao.com/job/junior-qa-analyst-remote-no-experience-necessary-testers-remote-747046": {
 "desc": "<p>yuanchengdao · 初级QA分析师 - 远程，无需经验 \n Testers Remote \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 / 合同 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 49分钟前 \n \n \n\n \n \n 49分钟前\n \n \n \n\n \n \n 角色：初级QA分析师\n\n这是一个真正的入门级QA角色，非常适合最近毕业的学生和首次进入科技行业的任何人。提供全面培训，无需先前的专业QA经验。\n\n你将做什么帮助测试基于网络的应用程序并发现软件问题。调查报告的缺陷并记录你的测试观察。运行手动测试用例并检查预期的应用程序行为。使用项目跟踪工具创建和维护缺陷报告。支持功能、回归和用户验收测试。重现报告的错误并在修复后进行验证。保持测试执行记录和应用程序问题文档的最新状态。与团队成员分享测试结果并参加团队会议。所需技能/背景0-1年的专业QA或IT经验。欢迎学术项目、实习或基本软件测试经验。愿意学习测试概念并遵循明确的步骤。可靠的互联网和每周几个灵活的小时。强烈的细节关注和清晰的书面沟通。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -51103,6 +53033,16 @@
 "posted": "2026-12-04",
 "title": "[US] 项目经理 - 企业数据（远程） The Home Depot"
 },
+"https://yuanchengdao.com/job/project-manager-scrum-master-remote-remote-telecommute-jobs-govcio-748440": {
+"desc": "<p>yuanchengdao · 项目经理/敏捷教练（远程） \n GovCIO \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥63万 - ¥66.5万/年 \n \n \n \n \n \n 查看人数 \n \n 16分钟前 \n \n \n\n \n \n 16分钟前\n \n \n \n\n \n \n GovCIO 目前正在招聘敏捷教练/项目经理，以促进敏捷流程、协调项目活动，并为产品线（PL）提供运营支持。该角色与产品线经理、产品经理、团队和利益相关者密切合作，以确保优先事项得到有效管理，活动和交付物按时完成，工作与组织和客户目标保持一致。该职位为美国境内的完全远程职位，核心工作时间为周一至周五，东部时间上午 8 点至下午 5 点。\n\n职责\n\n该角色与产品线经理、产品经理、团队和利益相关者密切合作，以确保优先事项得到有效管理，活动和交付物按时完成，工作与组织和客户目标保持一致。\n\n与产品领导合作，协调倡议，促进讨论，管理行动项目，并推动项目和运营优先事项的成功完成。跨多学科团队协调，以对齐优先事项、要求、时间表、依赖关系、资源和… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "govcio",
+"link": "https://yuanchengdao.com/job/project-manager-scrum-master-remote-remote-telecommute-jobs-govcio-748440",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] 项目经理/敏捷教练（远程） GovCIO 新"
+},
 "https://yuanchengdao.com/job/purdue-global-data-scientist-predictive-modeling-temporary-support-remote-grant--747660": {
 "desc": "<p>yuanchengdao · 普渡大学全球数据科学家，预测建模 - 临时支持 | 远程，资助职位 \n Purdue University \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 兼职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 9小时前 \n \n \n\n \n \n 9小时前\n \n \n \n\n \n \n 需求编号：45348\n\n职位名称：普渡大学全球数据科学家，预测建模 - 临时支持 | 远程，资助职位\n城市：远程/虚拟\n\n我们的机会：\n基于普渡大学提供更大机会以获得负担得起的高质量教育的使命，普渡大学全球是一所公共非营利机构，提供世界级的在线教育。普渡全球提供个性化的在线教育，针对具有工作或生活经验的成年人，帮助他们发展必要的学术和专业技能，并提供他们实现职业目标所需的支持和灵活性。\n\n普渡全球正在构建一个技能与价值预测引擎和实时投资回报率仪表板，将学生的技能增长与预期收入联系起来，并显示他们的学位成本和回报。该原型将在使用合作机构的合成记录的跨机构演示中进行测试，并设计为可扩展到生产。数据科学家，预测建模将领导分析方法、模型设计… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-wid</p>",
 "first_seen": "2026-12-12",
@@ -51154,6 +53094,16 @@
 "posted": "2026-12-10",
 "title": "[US] AI内容与提示工程师 FreeUp"
 },
+"https://yuanchengdao.com/job/remote-ai-engineer-ai-automation-specialist-pavago-748397": {
+"desc": "<p>yuanchengdao · 人工智能工程师 / 人工智能自动化专家 \n Pavago \n \n \n \n 🇩🇪 任意地点, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 人工智能工程师 / 人工智能自动化专家 – LLMs、人工智能代理和工作流自动化 | 远程\n职位类型：全职，远程\n工作时间：美国工作时间\n\n关于该职位\n在Pavago，我们的一位客户正在招聘一名人工智能工程师 / 人工智能自动化专家，负责构建人工智能驱动的应用程序、智能代理、集成和业务自动化。\n这是一个动手的技术角色，适合能够将人工智能或自动化用例从构思转化为实际实施的人。您将结合软件开发、LLMs、API、自动化平台和代理工作流，构建减少手动工作并提高业务效率的系统。\n\n您将跨越生成式人工智能、人工智能代理、API集成、工作流自动化、提示工程和内部工具进行工作，同时持续评估新兴的人工智能技术。\n\n您将负责的内容\n人工智能应用程序和… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100</p>",
+"first_seen": "2026-12-13",
+"hits": 1,
+"key": "pavago22llms",
+"link": "https://yuanchengdao.com/job/remote-ai-engineer-ai-automation-specialist-pavago-748397",
+"posted": "2026-12-13",
+"score": 2,
+"title": "[US] 人工智能工程师 / 人工智能自动化专家 Pavago 🇩🇪 任意地点, 德国 ⏱ 全职 查看人数 2小时前 2小时前 人工智能工程师 / 人工智能自动化专家 – LLMs、人工智能代理和工作流自动化 | 远程 职位类型：全职，远程 工作时间"
+},
 "https://yuanchengdao.com/job/remote-ai-security-engineer-morson-group-728540": {
 "desc": "<p>yuanchengdao · 人工智能安全工程师 \n Morson Group \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n 36分钟前 \n \n \n\n \n \n 36分钟前\n \n \n \n\n \n \n 人工智能安全工程师\n\n\n地点：贝尔法斯特（混合）或完全远程\n\n\n\n\n机会\nMorson Edge正在与一家领先的全球技术组织合作，招聘一名人工智能安全工程师，以支持下一代人工智能驱动的网络安全服务的开发和交付。\n\n\n这是一个令人兴奋的机会，适合具有安全运营（SOC）、网络安全、事件响应或安全自动化背景的人，想要在生成式人工智能和网络安全创新的前沿工作。\n\n\n该角色位于网络安全运营、人工智能工作流管理和自动化的交汇处，确保人工智能驱动的安全流程准确、有效并持续改进。\n\n\n\n关键职责\n人工智能工作流监督与安全运营\n\n\n\n审核和验证人工智能生成的安全警报、威胁摘要和分类建议。\n\n\n\n\n协调复杂的安全调查，并将事件升级到二级/三级分析师。… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Infonox</p>",
 "first_seen": "2026-12-02",
@@ -51185,6 +53135,16 @@
 "link": "https://yuanchengdao.com/job/remote-aml-qa-analyst-1014479-dexian-743543",
 "posted": "2026-12-06",
 "title": "[US] 远程- AML 质量保证分析师 # 1014479 Dexian"
+},
+"https://yuanchengdao.com/job/remote-applied-prompt-engineering-intern-mailermen-748381": {
+"desc": "<p>yuanchengdao · 应用提示工程实习生 \n MailerMen \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 实习 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 我们遇到的一些最优秀的提示工程师都是从修复一些小问题并发布它开始的。\n\n\n这个想法\n这是一个短期的、无薪的、完全远程的实习，专为希望证明自己能够胜任工作的学生而设。 在八周内，您将从共享板上提取范围明确的提示任务：一个不断错过截止日期的总结器，一个将合同角色与自由职业者混淆的分类器，一个搞乱印度地址格式的简历解析器。 小问题，真实用户，明显的修复。\n\n\n您将重复的循环\n每个任务的工作方式都是一样的。 用三个示例重现故障，提出提示更改，针对保留集进行测试，然后写下发生了什么，无论是否成功。 负面结果在这里是非常受欢迎的，诚实的结果胜过模糊的成功故事。\n\n\n坦诚相待\n这个职位没有附带津贴。 它的设计是围绕最后一个学期进行的，每周大约工作… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id=&quot;454</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "mailermen",
+"link": "https://yuanchengdao.com/job/remote-applied-prompt-engineering-intern-mailermen-748381",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] 应用提示工程实习生 MailerMen"
 },
 "https://yuanchengdao.com/job/remote-ar-vr-developer-begun-721230": {
 "desc": "<p>yuanchengdao · 增强现实 / 虚拟现实开发者 \n Begun \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 兼职 / 合同 \n 💰 ¥1.1k/时 \n \n \n \n 31分钟前 \n \n \n\n \n \n 31分钟前\n \n \n \n\n \n \n 灵活的完全远程合同工作，适合增强现实 / 虚拟现实开发者专业人士。您将运用您的软件工程经验来审查人工智能输出，纠正错误并解释原因，按照自己的时间安排进行。\n\n承诺：灵活，每周5-20小时。地点：完全远程。开始日期：尽快。\n\n资格和关键要求：1年以上增强现实 / 虚拟现实开发者经验，或在相关软件工程角色中的经验；直接负责编写、审查和发布生产代码，包括代码审查和技术设计文档；具备专家级的代码、调试和技术文档能力，具有出色的书面沟通能力和对细节的关注。您将要做的事情：审查人工智能生成的软件工程工作，并标记出专业人士不会接受的内容；纠正错误并写出每个更正背后的推理；根据您自己的经验创建现实的任务和参考答案。 \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Jump</p>",
@@ -51785,6 +53745,16 @@
 "score": 0,
 "title": "[US] 全栈工程师 (Node.js & React) ICF International, Inc."
 },
+"https://yuanchengdao.com/job/remote-full-stack-software-engineer-ai-finance-agent-bjak-748428": {
+"desc": "<p>yuanchengdao · 全栈软件工程师 - AI金融助手 \n Bjak \n \n \n \n 🇮🇪 爱尔兰 \n ⏱ 全职 \n \n 📍 仅限爱尔兰 \n 🗣️ 需英语C1 \n \n \n \n 查看人数 \n \n 53分钟前 \n \n \n\n \n \n 53分钟前\n \n \n \n\n \n \n 关于BJAK\n\nBJAK的初衷是我们相信人们应该拥有更智能的方式来规划、储蓄和增长他们的财富。这就是我们名字的由来。\n\nBJAK成立于2019年，我们建立了第一个以移动为先的保险平台，使得数百万用户能够在线访问保险。如今，它是东南亚领先的保险平台。\n\n今天，我们正在扩展帮助人们的方式——这包括消费、储蓄、投资、兑换、旅行等。我们的使命是帮助人们每天从他们的财富中获得更多。\n\n我们在全球范围内拥有团队，来自20多个国家的员工在我们的办公室和远程工作，他们真正享受他们的工作。我们正在寻找最有才华和驱动力的人。我们希望找到那些为激情而工作的人，而不是计算工作时间的人。那些热爱构建伟大的下一代产品，而不是满足于现状的人。那些关心重新定义每个… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-wi</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "aibjakc15353bjakbjak",
+"link": "https://yuanchengdao.com/job/remote-full-stack-software-engineer-ai-finance-agent-bjak-748428",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Global] 全栈软件工程师 - AI金融助手 Bjak 🇮🇪 爱尔兰 ⏱ 全职 📍 仅限爱尔兰 🗣️ 需英语C1 查看人数 53分钟前 53分钟前 关于BJAK BJAK的初衷是我们相信人们应该拥有更智能的方式来规划、储蓄和增长他们的财富。这就是我们名"
+},
 "https://yuanchengdao.com/job/remote-full-stack-web-platform-engineer-oxford-data-plan-728420": {
 "desc": "<p>yuanchengdao · 全栈网络平台工程师 \n Oxford Data Plan \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n Oxford Data Plan是一家替代数据公司，帮助投资者、基金和分析师在非传统数据集中发现信号。网络平台是客户发现、评估和访问我们数据产品的关键方式之一。\n\n关于这个角色我们正在寻找一名中级全栈网络平台工程师，帮助构建和发展推动我们平台的网络属性和内部工具。您将跨越Python后端和React前端工作，并负责我们外部CRM系统与我们的网络应用程序之间的集成——保持客户、潜在客户和账户数据在我们的平台与我们的销售和客户成功团队所依赖的工具之间同步。\n\n这是一个完全远程的角色，非常适合喜欢从头到尾拥有一个功能的人：API设计、数据建模、前端实现和部署。\n\n您将做什么设计和构建我们全栈的功能——Python（Django/FastA… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Spade</p>",
 "first_seen": "2026-12-02",
@@ -52095,6 +54065,16 @@
 "posted": "2026-12-06",
 "title": "[US] 远程市场营销、公共关系与社交媒体专员 – 亚利桑那州坦佩 job solutions"
 },
+"https://yuanchengdao.com/job/remote-marketing-unity-developer-growth-voodoo-748355": {
+"desc": "<p>yuanchengdao · 市场Unity开发者 - 增长 \n Voodoo \n \n \n \n 🇫🇷 任何地方, 法国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 这是一个完全远程的工作，职位开放地点：任何地方，法国\n\n关于Voodoo\nVoodoo成立于2013年，是一家科技公司，致力于创建移动游戏和应用，使命是娱乐世界。公司拥有1000名员工，70亿次下载，超过2亿活跃用户，Voodoo是全球下载量第三的移动出版商，仅次于谷歌和Meta。我们的产品组合包括像Mob Control和Paper.io这样的畅销游戏，以及像BeReal和Wizz这样的热门应用。\n\n团队\n我们的增长团队是一个跨部门实体，旨在最大化和交付任何移动产品的潜力。它结合了用户获取、创意内容制作、货币化和将应用程序转变为全球热门所需的技术能力。我们拥有超过150名专家，在各种类型的游戏（超休闲、混合、100%内购）中处于移… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id=&quot;45483&quot; dat</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "unityvoodoo44voodoovoodoo2013",
+"link": "https://yuanchengdao.com/job/remote-marketing-unity-developer-growth-voodoo-748355",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Global] 市场Unity开发者 - 增长 Voodoo 🇫🇷 任何地方, 法国 ⏱ 全职 查看人数 4小时前 4小时前 这是一个完全远程的工作，职位开放地点：任何地方，法国 关于Voodoo Voodoo成立于2013年，是一家科技公司，致力于创建移"
+},
 "https://yuanchengdao.com/job/remote-meat-specialist-application-engineer-iii-jbt-marel-corp-743051": {
 "desc": "<p>yuanchengdao · 肉类专家应用工程师 III \n JBT Marel Corp \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥49万 - ¥63万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 在 JBT Marel，我们所做的事情很重要，我们知道员工的贡献是我们业务成功的关键。\n\n我们的目标是改变食品的未来；这引导我们成为食品和饮料技术的全球领导者，通过充分利用 JBT Marel 的力量与客户合作，开创可持续创新。\n\n我们的价值观展示了我们最佳的自我。我们通过协作创造，通过诚信服务，通过卓越成长，通过创新推进。\n\n您将直接向产品线经理汇报。\n\n您将直接与客户在他们的食品生产设施现场合作，收集和优先考虑客户需求，评估客户生产线，并提供流程改进的反馈。查找必要的信息和资源，探索选项，识别解决方案，并操作分配系统软件以满足客户的需求。测量数据，分析趋势，并沟通结果。应用工程师根据部门优先事项和战略计划协调客户访问。该职位的要… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; viewBox=&quot;</p>",
 "first_seen": "2026-12-06",
@@ -52322,6 +54302,16 @@
 "posted": "2026-12-13",
 "score": 0,
 "title": "[US] 首席解决方案架构师，国防 Parallel Works"
+},
+"https://yuanchengdao.com/job/remote-principal-technical-lead-full-stack-engineer-randstad-client-solutions-ireland-748430": {
+"desc": "<p>yuanchengdao · 首席/技术负责人全栈工程师 \n Randstad Client Solutions Ireland \n \n \n \n 🇮🇪 远程, 爱尔兰 \n ⏱ 合同 \n \n 📍 仅限爱尔兰 \n \n \n \n \n 查看人数 \n \n 53分钟前 \n \n \n\n \n \n 53分钟前\n \n \n \n\n \n \n 我们正在与一家全球企业数据科学和分析组织合作，该组织将高价值的内部机器学习模型产品化为可扩展的、生产级的平台，供多个业务部门使用。\n\n我们正在寻找一位动手能力强的首席/技术负责人全栈工程师（后端为主，约80%后端/20%前端），负责一个已建立的棕地网络应用程序的技术所有权，该应用程序作为复杂预测和操作仿真工作流程的安全控制平面和用户界面，正在进入生产发布阶段。\n\n您将拥有的关键产品\n\n预测实验工作台：一个即插即用的时间序列预测应用程序，使内部数据科学和业务团队能够运行、评估并对模型升级做出决策。库存数字双胞胎：一个复杂的运筹学和系统动力学仿真平台，建模库存、仓库和运输网络，具有雄心勃勃的迭代功能扩展路线图。\n\n角色与团队背景\n\n动手… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; stroke=&quot;current</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "randstadclientsolutionsireland5353",
+"link": "https://yuanchengdao.com/job/remote-principal-technical-lead-full-stack-engineer-randstad-client-solutions-ireland-748430",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Global] 首席/技术负责人全栈工程师 Randstad Client Solutions Ireland 🇮🇪 远程, 爱尔兰 ⏱ 合同 📍 仅限爱尔兰 查看人数 53分钟前 53分钟前 我们正在与一家全球企业数据科学和分析组织合作，该组织将高价值的"
 },
 "https://yuanchengdao.com/job/remote-product-manager-360learning-747098": {
 "desc": "<p>yuanchengdao · 产品经理 \n 360Learning \n \n \n \n 🇫🇷 远程, 法国 \n ⏱ 全职 \n \n 🗺️ 仅限EMEA \n 🗣️ 需英语B2+ \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 这是一个全远程的工作，职位开放于：欧洲、欧盟、EMEA、法国\n\n我们的产品团队由集团产品经理和产品经理组成。在一个产品小组内，产品经理与产品设计师和4到6名软件工程师一起工作，制定雄心勃勃的路线图。产品经理致力于保持我们在协作学习方面的领先地位。\n\n为了确保我们新功能和解决方案的交付，我们正在招聘一名产品经理，他将负责小组的功能和技术范围。他们将识别问题，定义解决方案并管理交付。他们确保他们的路线图与产品愿景保持一致。\n\n在一个月内，您将：\n通过我们的入职流程成为Trello专家\n通过培训了解我们的产品提供\n通过虚拟咖啡会和欢乐时光与全球团队见面\n\n在三个月内，您将：\n撰写功能规格和用户故事\n管理您小组的路线图和产品待办事项\n确保新… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -52552,6 +54542,16 @@
 "posted": "2026-12-11",
 "score": 0,
 "title": "[US] 敏捷教练 — 兼职 Diligent Solutions 新"
+},
+"https://yuanchengdao.com/job/remote-scrum-master-servicenow-project-manager-healthcare-platform-remote-gli-748383": {
+"desc": "<p>yuanchengdao · 远程敏捷教练 / ServiceNow项目经理 - 医疗平台（远程） \n Gli \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 描述\n\n医疗平台的敏捷教练 / ServiceNow项目经理将负责管理ServiceNow解决方案在医疗行业的实施和增强。这个远程角色需要强大的项目管理技能和对敏捷方法论的深刻理解。\n\n该职位取决于奖项，通常标准为30天的周转时间。\n\n• 促进敏捷仪式，包括冲刺计划、每日站会和回顾，确保团队有效协作。\n\n• 与产品负责人和利益相关者密切合作，定义项目范围、优先级和交付物。\n\n• 管理项目生命周期，从启动到关闭，确保遵守时间表和预算限制。\n\n• 消除障碍并为团队提供指导，以提高他们的生产力和表现。\n\n• 跟踪项目进展、指标和报告，定期向利益相关者提供项目状态和表现的更新。\n\n• 与跨职能团队合作，确保成功实施针对医疗环境的Servic… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;rou</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "servicenowgli",
+"link": "https://yuanchengdao.com/job/remote-scrum-master-servicenow-project-manager-healthcare-platform-remote-gli-748383",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] 远程敏捷教练 / ServiceNow项目经理 - 医疗平台（远程） Gli"
 },
 "https://yuanchengdao.com/job/remote-senior-analyst-security-operations-and-assurance-brookfield-global-asset-managem-747059": {
 "desc": "<p>yuanchengdao · 高级分析师 - 安全运营与保障 \n Brookfield Global Asset Management Limited \n 新 \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n 💰 ¥52.5万 - ¥57万/年 \n \n \n \n \n \n 查看人数 \n \n 25分钟前 \n \n \n\n \n \n 25分钟前\n \n \n \n\n \n \n 地点\n\n\n\n布鲁克菲尔德广场 - 181湾街\n\n技术服务\n\n\n\n技术服务（TS）负责提供所有企业基础设施、应用程序和相关的最终用户技术服务，涵盖所有布鲁克菲尔德业务集团。\n\n\n\n布鲁克菲尔德文化\n\n\n\n布鲁克菲尔德拥有独特而充满活力的文化。我们寻求那些具有长期视野且价值观与布鲁克菲尔德领导者的属性相一致的团队成员：企业家精神、协作和自律。布鲁克菲尔德致力于通过具有挑战性的工作任务和接触多样化的业务来发展我们的员工。\n\n\n\n职位描述\n\n\n\n高级安全分析师 - 安全运营与保障是一名高级安全通才，负责支持日常安全运营，并灵活应对不断变化的业务和安全优先事项。该角色负责调查和解决复杂的安全警报和事件，同时在Zscaler、电子邮件安全、Mi… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n &lt;button class=&quot;job-collapse p-2 rounded-full hover:bg-surface-100 transiti</p>",
@@ -52865,6 +54865,16 @@
 "posted": "2026-12-02",
 "title": "[US] 高级 React 全栈开发工程师 Lemon.io"
 },
+"https://yuanchengdao.com/job/remote-senior-site-reliability-engineer-paymentology-748403": {
+"desc": "<p>yuanchengdao · 高级网站可靠性工程师 \n Paymentology \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 不可阻挡的开始于人。支付的未来正在今天构建，在Paymentology，我们正在寻找希望帮助塑造它的人。我们为全球领先的银行、金融科技公司和数字品牌提供卡片发行服务，随着我们的持续增长，我们正在寻找好奇、雄心勃勃的人，他们热衷于解决复杂的挑战，拥抱创新，并希望在全球范围内产生切实的影响。\n\n我们的工程文化重视自主、卓越、责任和好奇心。我们鼓励工程师从头到尾主导解决方案，指导他人，并不断改善我们构建和操作软件的方式。如果你对解决复杂的全球支付挑战感到兴奋，并且喜欢与聪明、善良、以使命为驱动的人一起工作，这里就是你的地方。\n\n你将要做的事情\n\n我们正在寻找一位位于亚太地区的高级网站可靠性工程师，负责构建和操作保持我们全球支付服务可靠、可… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id=&quot;45500&quot; data-</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "paymentology11paymentology",
+"link": "https://yuanchengdao.com/job/remote-senior-site-reliability-engineer-paymentology-748403",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Global] 高级网站可靠性工程师 Paymentology 🇩🇪 远程, 德国 ⏱ 全职 查看人数 1小时前 1小时前 不可阻挡的开始于人。支付的未来正在今天构建，在Paymentology，我们正在寻找希望帮助塑造它的人。我们为全球领先的银行、金融科"
+},
 "https://yuanchengdao.com/job/remote-senior-social-media-specialist-medstar-health-736299": {
 "desc": "<p>yuanchengdao · 高级社交媒体专员 \n MedStar Health \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥45.5万 - ¥83万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 关于这份工作：\n职位概述\n\nMedStar Health 有一个机会，欢迎高级社交媒体专员加入我们的团队。在这个角色中，您将塑造面向消费者的社交媒体形象——创建战略性、引人入胜的内容，以增强品牌联系，支持患者获取和保留，并建立有意义的社区参与。\n\n虽然这主要是一个远程职位，但候选人必须位于 MD/DC/VA 地区，以便定期参加现场会议。\n\n主要职责和责任\n\n\n\n领导 MedStar Health 在 Facebook、LinkedIn、X 和 Instagram 上的面向消费者的社交媒体形象。\n创建、编辑、安排和发布与组织优先事项一致的引人入胜的有机社交内容。\n为 MedStar 实体、服务线和战略举措规划、管理和优化付费社交活动。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;/s</p>",
 "first_seen": "2026-12-04",
@@ -52922,6 +54932,16 @@
 "link": "https://yuanchengdao.com/job/remote-senior-web-ux-designer-twilio-746704",
 "posted": "2026-12-10",
 "title": "[Global] 高级网页用户体验设计师 Twilio"
+},
+"https://yuanchengdao.com/job/remote-site-reliability-engineer-aws-gcp-external-jobs-748402": {
+"desc": "<p>yuanchengdao · 网站可靠性工程师 (AWS &amp; GCP) \n External Jobs \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 公司简介Miratech帮助有远见的人改变世界。我们是一家全球IT服务和咨询公司，汇集了企业和初创公司的创新。今天，我们支持一些世界上最大的企业的数字化转型。通过与大型和小型企业合作，我们始终处于技术的前沿，即使作为全球领导者也保持灵活，并创造帮助客户进一步提升业务的技术。我们是一家以价值为驱动的组织，我们的“无情绩效”文化使Miratech自1989年成立以来，99%以上的项目成功满足或超越了我们的范围、时间表和/或预算目标。\nMiratech在5大洲拥有覆盖，并在全球25个国家运营。Miratech拥有近1000名全职专业人员，年增长率超过25%。职位描述我们正在寻找一位经验丰富的网站可靠性工程师 (AWS &amp; GCP)，负责构… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-r</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "awsgcpexternaljobs11miratechit",
+"link": "https://yuanchengdao.com/job/remote-site-reliability-engineer-aws-gcp-external-jobs-748402",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[Global] 网站可靠性工程师 (AWS & GCP) External Jobs 🇩🇪 远程, 德国 ⏱ 全职 查看人数 1小时前 1小时前 公司简介Miratech帮助有远见的人改变世界。我们是一家全球IT服务和咨询公司，汇集了企业和初创公司的创新。"
 },
 "https://yuanchengdao.com/job/remote-soc-cyber-threat-analyst-24-7-security-operations-ecs-745448": {
 "desc": "<p>yuanchengdao · 远程SOC网络安全威胁分析师 | 24/7安全运营 \n ECS \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥19.6万 - ¥28万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Everforth ECS正在寻找一名网络威胁分析师1，加入其安全运营中心，担任完全远程的角色。该职位通过指定的班次和轮班支持24x7x365的运营。\n\n候选人需要具备基础的网络安全和网络知识，强大的分析和文档技能，美国公民身份，以及获得和维持秘密安全许可的能力。所述的薪资范围为每小时25美元。 \n\n \n \n \n \n 资格 \n \n 候选人需要具备基础的网络安全和网络知识，强大的分析和文档技能，美国公民身份，以及获得和维持秘密安全许可的能力 \n \n \n \n \n 福利 \n \n 所述的薪资范围为每小时25美元 \n \n \n \n \n 职责 \n \n 该职位通过指定的班次和轮班支持24x7x365的运营 \n \n \n \n \n \n\n \n \n \n \n &lt;svg aria-hidden=&quot;true&quot; class=&quot;w-3.5 h-3.5 shrink-0&quot; width=&quot;14&quot; height=&quot;14&quot; vie</p>",
@@ -53054,6 +55074,16 @@
 "posted": "2026-12-09",
 "title": "[Global] 软件工程师 | 全栈开发者，具有强大的Java专业知识 | 9年以上经验 123 Cisco Systems (India) Private Limited 🇩🇪 任意地点, 德国 ⏱ 全职 查看人数 20分钟前 20分钟前 团队介绍思科I"
 },
+"https://yuanchengdao.com/job/remote-software-engineer-gameplay-and-multiplayer-keywords-studios-748353": {
+"desc": "<p>yuanchengdao · 软件工程师 - 游戏玩法和多人游戏 \n Keywords Studios \n \n \n \n 🇸🇬 新加坡 \n ⏱ 合同 \n \n 📍 仅限新加坡 \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n Keywords Studios成立于1998年，总部位于都柏林，目前在欧洲、北美、南美和亚洲拥有70多个工作室，员工人数超过12,000人，分布在五大洲和26个国家。该公司为所有主机、PC、掌机和移动内容提供完整的外包游戏艺术、工程、测试、音频和本地化服务，服务于许多游戏和互动娱乐领域的知名品牌，参与了数千个项目，包括过去几年中许多畅销作品。\n\nKeywords Studios由许多独立品牌组成，每个品牌都有其独特的服务。各工作室通过服务线整合到集团中，并使用这些服务线部署的操作系统和工具，以确保人员和项目能够跨工作室和地理区域运作。\n\nKeywords Studios Asia目前正在招聘具有游戏玩法和多人游戏经验的软件工程师。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "keywordsstudios44keywordsstudios19987",
+"link": "https://yuanchengdao.com/job/remote-software-engineer-gameplay-and-multiplayer-keywords-studios-748353",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US] 软件工程师 - 游戏玩法和多人游戏 Keywords Studios 🇸🇬 新加坡 ⏱ 合同 📍 仅限新加坡 查看人数 4小时前 4小时前 Keywords Studios成立于1998年，总部位于都柏林，目前在欧洲、北美、南美和亚洲拥有7"
+},
 "https://yuanchengdao.com/job/remote-software-engineer-turing-720632": {
 "desc": "<p>yuanchengdao · 远程软件工程师 \n Turing \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 合同 \n 💰 ¥1.4k - ¥2.1k/时 \n 📍 仅限美国 \n \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 关于我们：Turing位于加利福尼亚州旧金山，是全球领先的前沿人工智能实验室研究加速器，也是全球企业部署先进人工智能系统的可信合作伙伴。\nTuring通过两种方式支持客户：首先，通过高质量数据、先进的培训管道以及专注于软件工程、逻辑推理、STEM、多语言能力、多模态和代理的顶级人工智能研究人员，加速前沿研究；其次，应用这些专业知识帮助企业将人工智能从概念验证转变为专有智能，构建可靠的系统，提供可衡量的影响，并在损益表上推动持久的结果。\n项目概述：作为软件工程评估员，您将创建用于训练、基准测试和推进大型语言模型的前沿数据集，与研究人员密切合作。这包括策划代码示例、提供精确的解决方案以及在Python、JavaScript（包括Reac… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n F</p>",
 "first_seen": "2026-12-01",
@@ -53061,6 +55091,16 @@
 "link": "https://yuanchengdao.com/job/remote-software-engineer-turing-720632",
 "posted": "2026-12-01",
 "title": "[US/Global] 远程软件工程师 Turing"
+},
+"https://yuanchengdao.com/job/remote-solution-architect-cloud-integration-ai-gbit-global-bridge-infotech-inc-748364": {
+"desc": "<p>yuanchengdao · 解决方案架构师（云、集成与人工智能） \n GBIT (Global Bridge InfoTech Inc) \n \n \n \n 🇩🇪 远程, 德国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 我们正在寻找一位动手能力强的解决方案架构师，以指导美国客户的多个企业项目的架构。该角色要求在技术、分布式系统、强大的云架构能力和构建人工智能解决方案的实际经验方面具有广泛的知识。\n\n\n\n\n职责\n\n\n\n\n- 定义可扩展、安全和可靠的架构，涵盖面向客户的应用程序、企业平台和集成服务。\n\n- 将业务需求转化为解决方案设计、技术选择和实施路线图。\n\n- 指导API、事件驱动和数据集成，涵盖ERP、商业、支付和其他企业系统。\n\n- 识别人工智能的机会，并领导解决方案设计、概念验证和生产实施。\n\n- 与工程团队密切合作，审查设计、解决技术挑战并建立可重用的架构模式。\n\n- 确保解决方案满足性能、弹性、可观察性、安全性和成本的要求。\n\n\n\n\n所需… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stro</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "gbitglobalbridgeinfotechinc44",
+"link": "https://yuanchengdao.com/job/remote-solution-architect-cloud-integration-ai-gbit-global-bridge-infotech-inc-748364",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US/Global] 解决方案架构师（云、集成与人工智能） GBIT (Global Bridge InfoTech Inc) 🇩🇪 远程, 德国 ⏱ 全职 查看人数 4小时前 4小时前 我们正在寻找一位动手能力强的解决方案架构师，以指导美国客户的多个企业项目的"
 },
 "https://yuanchengdao.com/job/remote-solution-architect-data-and-analytics-4c-1401-genpact-india-pvt-ltd-741909": {
 "desc": "<p>yuanchengdao · 解决方案架构师 - 数据与分析 4C \n 1401 Genpact India Pvt. Ltd. \n 新 \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 8小时前 \n \n \n\n \n \n 8小时前\n \n \n \n\n \n \n 解决方案架构师 - 数据与分析 准备将大胆的想法转化为现实世界的影响吗？在Genpact，我们不仅适应变化，我们引领变化。人工智能和数字创新正在改变企业的运作方式，而我们正处于这一变革的前沿。Genpact的AI Gigafactory，我们行业首个加速器，展示了我们如何扩展先进技术解决方案，帮助全球企业更智能地工作、更快地增长并进行大规模转型。无论是通过大规模模型还是自主AI来应对复杂挑战，我们的突破性解决方案解决了公司最复杂的挑战。如果你在快速变化、以创新为驱动的环境中茁壮成长，热爱构建和部署尖端AI解决方案，并希望推动可能性的边界，那么这是你的时刻。Genpact（纽约证券交易所代码：G）是一家自主和先进技术解决方案公司。我们… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-lineca</p>",
@@ -53181,6 +55221,16 @@
 "link": "https://yuanchengdao.com/job/remote-sr-engineering-manager-site-reliability-hybrid-london-crowdstrike-745953",
 "posted": "2026-12-08",
 "title": "[Global] 高级工程经理 - 站点可靠性（混合，伦敦） Crowdstrike"
+},
+"https://yuanchengdao.com/job/remote-sr-penetration-tester-revolutional-llc-748352": {
+"desc": "<p>yuanchengdao · 高级渗透测试员 \n Revolutional, LLC \n \n \n \n 🇺🇸 华盛顿, 美国 \n ⏱ 全职 \n 💰 ¥98万 - ¥120万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n Revolutional为联邦机构提供先进的技术解决方案和任务支持，涵盖民用、健康和国家安全环境。我们应用现代能力，包括人工智能/机器学习、云计算、网络安全和IT现代化，以解决复杂挑战，推动更快、更安全的操作，并推动可衡量的任务成果。\n\n我们正在重新定义联邦技术的构建和交付方式，采用产品思维，优先考虑速度、所有权和执行，而非官僚主义。\n\n职位：高级渗透测试员\n\n地点：现场 – 华盛顿特区（根据客户的判断进行远程工作）\n\n条款：全职\n\n薪资：$140K - $175K\n\n安全审查：公共信任\n\n旅行：最少 – 偶尔的国内旅行（每年大约一周）\n\n\n职位描述\n\n我们正在寻找一名高级渗透测试员，负责对联邦网络安全程序的网络、应用程序和基础设施… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin</p>",
+"first_seen": "2026-12-13",
+"hits": 0,
+"key": "revolutionalllc",
+"link": "https://yuanchengdao.com/job/remote-sr-penetration-tester-revolutional-llc-748352",
+"posted": "2026-12-13",
+"score": 0,
+"title": "[US/CN] 高级渗透测试员 Revolutional, LLC"
 },
 "https://yuanchengdao.com/job/remote-sr-qa-expleo-group-746158": {
 "desc": "<p>yuanchengdao · 高级质量保证工程师 \n Expleo Group \n \n \n \n 🇺🇸 圣保罗, 美国 \n ⏱ 全职 \n 💰 ¥72.6万 - ¥77万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 职位描述\n\n地点：圣保罗，明尼苏达州（完全远程）\n\n雇佣类型：全职合同\n\n您是一位享受验证复杂数据生态系统、分析平台和企业报告解决方案的质量保证专业人士吗？Trissential正在招聘一名高级质量保证工程师，加入我们客户的团队，发挥关键作用，确保关键数据和分析项目的质量、准确性、可访问性和可靠性。\n\n这是一个激动人心的机会，参与企业级数据湖、数据分析库、ETL、Databricks、Azure Synapse和Power BI解决方案的工作，您的专业知识将直接影响商业智能、报告准确性和数据驱动的决策。如果您对数据验证、分析测试和在敏捷环境中交付高质量解决方案充满热情，我们希望听到您的声音。\n\n您能获得什么？\n\n 在具有高度组织可见… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
