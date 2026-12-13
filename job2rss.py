@@ -12,7 +12,8 @@
     uv run job2rss.py   # writes docs/{ml,crypto,quant,remote}.xml, updates state.json
 
 ml.xml    ML/search/data roles from Ashby/Greenhouse/Lever boards (companies.txt),
-          Apple, HN "Who is hiring?" and nlppeople. Only Bay Area, US/global remote and
+          Apple, HN "Who is hiring?", nlppeople and Built In (SF + remote ML / data science
+          lists). Only Bay Area, US/global remote and
           Greater China jobs (onsite US outside the Bay is dropped); title is prefixed
           [Bay] / [Remote] / [China] and a role category, ordered by region then role.
 crypto.xml engineering/data/research roles from crypto ATS boards (companies.txt),
@@ -421,6 +422,50 @@ def apple(pages=5):
             )
 
 
+BUILTIN_LISTS = [  # Built In list pages, roughly newest first, 25 cards each
+    "https://www.builtinsf.com/jobs/ai-machine-learning/search/machine-learning",
+    "https://www.builtinsf.com/jobs/data-analytics/data-science",
+    "https://builtin.com/jobs/remote/data-analytics/machine-learning",
+    "https://builtin.com/jobs/remote/data-analytics/data-science",
+]
+
+
+def builtin_date(age):
+    """'Yesterday' / '3 Hours Ago' / 'Reposted 5 Days Ago' / 'One Month Ago' -> YYYY-MM-DD."""
+    m = re.search(r"(\d+|One|An?) (Minute|Hour|Day|Week|Month)s? Ago|Yesterday", age, re.I)
+    if not m:
+        return ""
+    n = 1 if not m.group(1) or not m.group(1).isdigit() else int(m.group(1))
+    days = {"minute": 0, "hour": 0, "day": n, "week": 7 * n, "month": 30 * n}[(m.group(2) or "day").lower()]
+    return (datetime.now(timezone.utc).date() - timedelta(days=days)).isoformat()
+
+
+def builtin(pages=3):
+    for url in BUILTIN_LISTS:
+        for page in range(1, pages + 1):
+            for card in get(url, params={"page": page}).text.split('data-id="job-card"')[1:]:
+                a = re.search(r'href="(/job/[^"]+)"[^>]*data-id="job-card-title"[^>]*>(.*?)</a>', card)
+                if not a:
+                    continue
+                company = re.search(r'data-id="company-title"[^>]*><span>(.*?)</span>', card)
+                age = re.search(r'fa-clock[^>]*></i>([^<]*)<', card)
+                work = re.search(r'fa-house-building.*?<span[^>]*>([^<]*)</span>', card, re.S)
+                loc = re.search(r'fa-location-dot.*?<span([^>]*)>([^<]*)</span>', card, re.S)
+                where = ""
+                if loc:  # "4 Locations" keeps the list in its tooltip
+                    tip = re.search(r'data-bs-title="([^"]*)"', loc.group(1))
+                    where = " | ".join(re.findall(r">([^<]+)<", html.unescape(tip.group(1)))) if tip \
+                        else loc.group(2).strip()
+                summary = re.search(r'class="fs-sm fw-regular mb-md text-gray-04">(.*?)</div>', card, re.S)
+                yield dict(
+                    guid="https://builtin.com" + a.group(1), title=html.unescape(a.group(2)).strip(),
+                    company=html.unescape(company.group(1)) if company else "", where=where,
+                    remote=bool(work and "remote" in work.group(1).lower()),
+                    date=builtin_date(age.group(1)) if age else "", extra="via Built In",
+                    text=strip_html(summary.group(1)) if summary else "",
+                )
+
+
 def apple_jd(url):
     m = re.search(r'window\.__staticRouterHydrationData = JSON\.parse\("(.*?)"\);', get(url).text, re.S)
     d = json.loads(json.loads(f'"{m.group(1)}"'))["loaderData"]["jobDetails"]["jobsData"]
@@ -759,6 +804,7 @@ def collect_ml(seen):
         ("apple", apple, True),
         ("hn", hn, True),  # first line of each comment
         ("nlppeople", lambda: nlppeople(seen), False),
+        ("builtin", builtin, True),
     ], ROLE, region)
 
 
