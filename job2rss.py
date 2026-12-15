@@ -33,10 +33,12 @@ import csv
 import html
 import io
 import json
+import math
 import re
 import sys
 import time
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -251,6 +253,45 @@ def skill_score(text):
     """(score, [matched labels]) of the CV keywords found in text."""
     hits = [(label, w) for label, w, rx in SKILLS if rx.search(text)]
     return sum(w for _, w in hits), [label for label, _ in hits]
+
+
+# Bag of words: TF-IDF cosine (0-100) of the text against the SKILLS labels as one document
+# (★ words twice). Only breaks ties between equal ★ scores. IDF of the label words comes from
+# 802 ML JDs (Dec 2026); any other word gets their median IDF, 6.3 (rank agreement with full TF-IDF 0.99).
+BOW_IDF = {
+    "ad": 4.02, "anomaly": 4.8, "bayesian": 5.9, "bidding": 5.05, "causal": 3.51, "clip": 7.69,
+    "cold-start": 6.08, "contrastive": 6.59, "conversion": 4.25, "cross-encoder": 7.69, "ctr": 6.59,
+    "datasets": 2.64, "dense": 5.61, "detection": 3.15, "distillation": 4.39, "diversity-aware": 7.69,
+    "drift": 4.47, "dual-encoder": 6.59, "embeddings": 4.6, "entity": 4.29, "experts": 2.9, "feature": 2.81,
+    "fine-tuning": 2.92, "fraud": 3.88, "gemma": 7.69, "gnn": 7.0, "golden": 5.05, "graph": 4.05,
+    "hybrid": 2.41, "information": 1.47, "item": 7.0, "knowledge": 1.93, "labeling": 4.86, "learning": 1.45,
+    "llm": 2.36, "llm-as-a-judge": 5.74, "llm-assisted": 6.59, "low-latency": 3.27, "ltv": 5.74,
+    "mixture": 6.59, "modeling": 2.4, "multi-task": 5.74, "multimodal": 2.65, "ndcg": 7.69, "p13n": 7.69,
+    "personalization": 4.05, "ph.d": 4.22, "pipelines": 1.99, "prediction": 4.1, "product": 1.32,
+    "prompting": 4.6, "query": 3.84, "r": 3.74, "rag": 3.76, "ranking": 3.38, "recommendation": 3.58,
+    "relevance": 4.22, "representation": 3.0, "resolution": 3.97, "retrieval": 2.84, "search": 2.93,
+    "semantic": 4.05, "serving": 2.41, "statistical": 3.45, "statistics": 3.17, "systems": 1.12,
+    "time-series": 5.39, "transformer": 4.69, "understanding": 1.89, "uplift": 6.08, "vector": 4.22,
+    "vlm": 6.08,
+}
+BOW_STOP = set("a an and the of to in for with on at by or is are be as we you our your this that will from".split())
+
+
+def bow_tokens(text):
+    return [w for w in re.findall(r"[a-z][a-z0-9+#.-]*[a-z0-9+#]|[a-z]", text.lower()) if w not in BOW_STOP]
+
+
+def bow_vector(counts):
+    return {t: (1 + math.log(n)) * BOW_IDF.get(t, 6.3) for t, n in counts.items()}
+
+
+BOW_QUERY = bow_vector(Counter(t for label, w, _ in SKILLS for t in bow_tokens(label) for _ in range(w)))
+
+
+def bow_score(text):
+    doc = bow_vector(Counter(bow_tokens(text)))
+    norm = math.sqrt(sum(v * v for v in doc.values()) * sum(v * v for v in BOW_QUERY.values()))
+    return round(100 * sum(v * doc.get(t, 0) for t, v in BOW_QUERY.items()) / norm, 1) if norm else 0.0
 
 
 def category(title):
@@ -746,11 +787,13 @@ def item_from(job, tag):
         title = f"[{tag}] {job['company']} — {job['title']}"
     if job["where"] and job["where"] != job["title"]:
         title += f" ({job['where'][:80]})"
-    score, hits = skill_score(" ".join([job["title"], job["extra"], job.get("text", ""), job.get("jd", "")]))
+    text = " ".join([job["title"], job["extra"], job.get("text", ""), job.get("jd", "")])
+    score, hits = skill_score(text)
     desc = "".join(
         f"<p>{html.escape(x)}</p>" for x in (job["company"], job["where"], job["extra"]) if x
     )
-    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job), score=score, hits=len(hits))
+    return dict(title=title, link=job["guid"], desc=desc, posted=job["date"], key=job_key(job), score=score, hits=len(hits),
+                bow=bow_score(text))
 
 
 def job_key(job):
@@ -830,7 +873,7 @@ def merge(state, items, alive, today, first_run, prune=True):
     """Add new jobs to state, drop vanished old ones (skipped if a source failed)."""
     for guid, item in items.items():
         if guid in state:  # rescore jobs stored before CV scoring existed / after SKILLS edits
-            state[guid].update(score=item["score"], hits=item["hits"])
+            state[guid].update(score=item["score"], hits=item["hits"], bow=item["bow"])
         else:
             # Date by posting date, so the backlog of a first run or a newly added
             # company does not flood the feed; only undated jobs count as today.
@@ -850,14 +893,14 @@ def write_feed(name, title, state, today):
 
     def shown(it):
         """'[3] ' (CV keywords hit, if any) + ml/crypto: '[Bay] [ML] Company — Role'; others unchanged."""
-        hits = f"[{it['hits']}] " if "hits" in it else ""  # [0] too: scored, no CV keyword
+        hits = f"[{it['score']}] " if "score" in it else ""  # ★-weighted CV score; [0] too
         if not rank:
             return hits + it["title"]
         region, rest = it["title"].split(" ", 1)
         return f"{hits}{region} [{category(it['title'])}] {rest}"
 
     def order(x):
-        fit = (-x[1].get("hits", 0), -x[1].get("score", 0))  # most CV keywords hit first, ★ weight breaks ties
+        fit = (-x[1].get("score", 0), -x[1].get("bow", 0))  # ★-weighted CV score, bag of words breaks ties
         if not rank:
             return (*fit, 0, 0, x[1]["title"], x[0])
         return (*fit, rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
