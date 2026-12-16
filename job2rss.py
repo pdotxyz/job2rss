@@ -39,6 +39,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -411,6 +412,45 @@ def nlppeople(seen):
                 date=(d.get("datePosted") or "")[:10], extra=cat,
                 text=strip_html(d.get("description") or ""),
             )
+
+
+ANTI = "https://www.theantijobboard.com"
+
+
+def antijobs(seen, days=2):
+    """anti.jobs (The Anti Job Board, ~150k startup jobs): sitemaps -> job pages updated in the
+    last `days` whose slug title passes the ml filters; JSON-LD of the page only for new ones."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+    todo = []
+    for part in "0123456789abcdef":
+        for url, slug, mod in re.findall(r"<loc>(%s/startups/job/([a-z0-9-]+))</loc><lastmod>([\d-]{10})" % ANTI,
+                                         get(f"{ANTI}/sitemaps/jobs/{part}.xml").text):
+            if url in seen:
+                yield dict(guid=url)  # still listed; keep state alive
+                continue
+            title = re.sub(r"-[0-9a-f]{12}$", "", slug).rsplit("-at-", 1)[0].replace("-", " ")
+            if mod >= cutoff and ROLE.search(title) and not NOT_ROLE.search(title) and not LEADERSHIP.search(title):
+                todo.append(url)
+    with ThreadPoolExecutor(8) as pool:  # a few hundred pages a day
+        yield from filter(None, pool.map(anti_job, todo))
+
+
+def anti_job(url):
+    try:
+        d = next(x for b in re.findall(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", get(url).text, re.S)
+                 for x in json.loads(b).get("@graph", [json.loads(b)]) if x.get("@type") == "JobPosting")
+    except Exception as error:  # one broken page should not fail the source
+        print(f"antijobs {url}: {error}", file=sys.stderr)
+        return None
+    places = d.get("jobLocation") or []
+    addresses = (x.get("address") or {} for x in (places if isinstance(places, list) else [places]))
+    return dict(
+        guid=url, title=d.get("title", ""), company=(d.get("hiringOrganization") or {}).get("name", ""),
+        where=" | ".join(", ".join(filter(None, [a.get("addressLocality"), a.get("addressRegion"),
+                                                 a.get("addressCountry")])) for a in addresses),
+        remote=d.get("jobLocationType") == "TELECOMMUTE",
+        date=(d.get("datePosted") or "")[:10], extra="", text=strip_html(d.get("description") or ""),
+    )
 
 
 def workable(slug):
@@ -847,6 +887,7 @@ def collect_ml(seen):
         ("apple", apple, True),
         ("hn", hn, True),  # first line of each comment
         ("nlppeople", lambda: nlppeople(seen), False),
+        ("antijobs", lambda: antijobs(seen), True),
         ("builtin", builtin, True),
     ], ROLE, region)
 
