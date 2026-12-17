@@ -947,19 +947,14 @@ def write_feed(name, title, state, today):
         return (*fit, rank.get(x[1]["title"].split(" ")[0], 9), CAT_RANK[category(x[1]["title"])], x[1]["title"], x[0])
 
     recent = sorted(((g, it) for g, it in state.items() if it["first_seen"] >= cutoff), key=order)
-    recent.sort(key=lambda x: x[1]["first_seen"], reverse=True)  # stable: newest day first, then CV fit, region, role
     feed = FeedGenerator()
     feed.title(title)
     feed.link(href="https://github.com/")
     feed.description(title)
-    # Readers sort by pubDate only, so give each item of a day its own time:
-    # 23:59 for the top-ranked item, one minute earlier for each next one.
-    dates, nth = [], {}
-    for guid, it in recent:
-        day = it["first_seen"][:10]
-        nth[day] = nth.get(day, -1) + 1
-        dates.append(datetime.fromisoformat(day).replace(tzinfo=timezone.utc)
-                     + timedelta(minutes=24 * 60 - 1 - min(nth[day], 24 * 60 - 1)))
+    # No date grouping: the whole window is ranked by CV fit. Readers sort by pubDate only,
+    # so the top item gets today 23:59 and each next one a minute earlier.
+    top = datetime.fromisoformat(today).replace(tzinfo=timezone.utc) + timedelta(minutes=24 * 60 - 1)
+    dates = [top - timedelta(minutes=i) for i in range(len(recent))]
     for (guid, it), date in zip(recent, dates):
         e = feed.add_entry(order="append")
         e.id(guid)
