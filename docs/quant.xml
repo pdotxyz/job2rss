@@ -6,1140 +6,1546 @@
     <description>Quant firm jobs</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 23:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:59:00 +0000</lastBuildDate>
     <item>
       <title>[2] [US] [quantitative_research] Citadel Securities — Quantitative Researcher / Quantitative Research Analyst (New York, Miami, Hong Kong, London, Singapore, Zurich)</title>
       <link>https://www.citadelsecurities.com/careers/details/quantitative-researcher-quantitative-research-analyst/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami, Hong Kong, London, Singapore, Zurich&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, R, MATLAB, C++ · $300,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/quantitative-researcher-quantitative-research-analyst/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:59:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[2] [US] [quantitative_research] Citadel Securities — Crypto Quant Researcher (New York, Miami, Hong Kong, London, Singapore)</title>
       <link>https://www.citadelsecurities.com/careers/details/crypto-quant-researcher/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami, Hong Kong, London, Singapore&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, R, MATLAB, C++ · $300,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/crypto-quant-researcher/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:58:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:58:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [data_science] Citadel Securities — Data Scientist (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/data-scientist/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, R, SQL&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/data-scientist/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:57:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [quantitative_trading] Citadel Securities — Quantitative Trader (New York, Miami, Hong Kong, London, Singapore)</title>
       <link>https://www.citadelsecurities.com/careers/details/quantitative-trader/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami, Hong Kong, London, Singapore&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL, R · $262,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/quantitative-trader/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:56:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [quantitative_trading] Citadel Securities — Client Execution Trading (New York, Dublin, London)</title>
       <link>https://www.citadelsecurities.com/careers/details/client-execution-trading/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Dublin, London&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL, R · $225,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/client-execution-trading/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:55:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:55:00 +0000</pubDate>
     </item>
     <item>
-      <title>[1] [US] [quantitative_research] Two Sigma — Quantitative Researcher - Quantitative Fixed Income (New York)</title>
-      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Fixed-Income/14421</link>
-      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python · $207,500&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Fixed-Income/14421</guid>
-      <pubDate>Thu, 17 Dec 2026 23:54:00 +0000</pubDate>
+      <title>[1] [US] [quantitative_development] Two Sigma — Quantitative Software Engineer (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Software-Engineer/14447</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python · $262,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Software-Engineer/14447</guid>
+      <pubDate>Fri, 18 Dec 2026 23:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1] [US] [quantitative_research] Two Sigma — Quantitative Researcher (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher/14446</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python · $245,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher/14446</guid>
+      <pubDate>Fri, 18 Dec 2026 23:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [quantitative_trading] IMC — 2027 Launchpad Quant Trading Program (Chicago)</title>
       <link>https://www.imc.com/eu/careers/jobs/5040483101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;intern · not_specified · Python, MATLAB, R&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5040483101</guid>
-      <pubDate>Thu, 17 Dec 2026 23:53:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:52:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [quantitative_development] AQR Capital — Strategy Implementation Specialist  (Greenwich)</title>
       <link>https://careers.aqr.com/jobs/research/greenwich-ct/strategy-implementation-specialist-/8373635</link>
       <description>&lt;p&gt;AQR Capital&lt;/p&gt;&lt;p&gt;Greenwich&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, R, Perl, MATLAB · $200,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.aqr.com/jobs/research/greenwich-ct/strategy-implementation-specialist-/8373635</guid>
-      <pubDate>Thu, 17 Dec 2026 23:52:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [China] [quantitative_research] Qube RT (QRT) — 2027 – Internship, Data Scientist (Hong Kong, Singapore)</title>
       <link>https://www.qube-rt.com/careers/job?gh_jid=8855363002</link>
       <description>&lt;p&gt;Qube RT (QRT)&lt;/p&gt;&lt;p&gt;Hong Kong, Singapore&lt;/p&gt;&lt;p&gt;intern · not_specified · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.qube-rt.com/careers/job?gh_jid=8855363002</guid>
-      <pubDate>Thu, 17 Dec 2026 23:51:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[1] [US] [quantitative_trading] XTX Markets — Trading Analyst (New York)</title>
-      <link>https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/8226746003</link>
-      <description>&lt;p&gt;XTX Markets&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;junior · not_specified · Python, SQL · $270,000&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/8226746003</guid>
-      <pubDate>Thu, 17 Dec 2026 23:50:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:50:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [quantitative_research] Citadel Securities — Deep Learning ML Researcher (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/deep-learning-ml-researcher/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;mid · not_specified · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/deep-learning-ml-researcher/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[1] [US] [quantitative_research] Two Sigma — Quantitative Researcher - Quantitative Macro (New York)</title>
-      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro/14298</link>
-      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python · $232,500&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro/14298</guid>
-      <pubDate>Thu, 17 Dec 2026 23:48:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:49:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [data_science] Citadel Securities — Senior Research Engineer (Data) (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/senior-research-engineer-data/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, SQL&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/senior-research-engineer-data/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:47:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:48:00 +0000</pubDate>
     </item>
     <item>
       <title>[1] [US] [software_engineering] Balyasny Asset Management — Software Engineer, Commodities Risk &amp; PnL (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer--Commodities-Risk---PnL_REQ8865</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, Rust, C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer--Commodities-Risk---PnL_REQ8865</guid>
-      <pubDate>Thu, 17 Dec 2026 23:46:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:47:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] PEAK6 — Data Engineer - Big Query (Austin)</title>
       <link>https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/data-engineer-big-query/JR105266</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Austin&lt;/p&gt;&lt;p&gt;junior · hybrid · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/data-engineer-big-query/JR105266</guid>
-      <pubDate>Thu, 17 Dec 2026 23:45:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:46:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] PEAK6 — Product Manager (Chicago)</title>
       <link>https://careers.peak6.com/jobs/technology/chicago-illinois-united-states-of-america/product-manager/JR105495</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/technology/chicago-illinois-united-states-of-america/product-manager/JR105495</guid>
-      <pubDate>Thu, 17 Dec 2026 23:44:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:45:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] AQR Capital — Quantitative Researcher (Greenwich)</title>
       <link>https://careers.aqr.com/jobs/research/greenwich-ct/quantitative-researcher/8373646</link>
       <description>&lt;p&gt;AQR Capital&lt;/p&gt;&lt;p&gt;Greenwich&lt;/p&gt;&lt;p&gt;mid · not_specified · $235,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.aqr.com/jobs/research/greenwich-ct/quantitative-researcher/8373646</guid>
-      <pubDate>Thu, 17 Dec 2026 23:43:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:44:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] T. Rowe Price — Offer Manager (Owings Mills, Colorado Springs)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Offer-Manager_84481</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills, Colorado Springs&lt;/p&gt;&lt;p&gt;senior · hybrid · $150,750&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Offer-Manager_84481</guid>
-      <pubDate>Thu, 17 Dec 2026 23:42:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:43:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] Millennium — Quantitative Researcher - Treasury (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755957819771</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;junior · not_specified · Python · $212,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755957819771</guid>
-      <pubDate>Thu, 17 Dec 2026 23:41:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Two Sigma — Compute Architect (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-United-States-Compute-Architect/14452</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · hybrid · $232,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-United-States-Compute-Architect/14452</guid>
+      <pubDate>Fri, 18 Dec 2026 23:41:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] T. Rowe Price — Sr. Product Manager - Cash &amp; Lending Offers (Owings Mills, Colorado Springs)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Sr-Product-Manager---Cash---Lending-Offers_84480</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills, Colorado Springs&lt;/p&gt;&lt;p&gt;senior · hybrid · $191,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Sr-Product-Manager---Cash---Lending-Offers_84480</guid>
-      <pubDate>Thu, 17 Dec 2026 23:40:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:40:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Wellington — Manager, Workday Platform (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Workday-Platform-Manager_R95275-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;lead · hybrid · $172,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Workday-Platform-Manager_R95275-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:39:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:39:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] PEAK6 — Sr Account Manager (New York)</title>
       <link>https://careers.peak6.com/jobs/sales-customer-support/new-york-new-york-united-states-of-america/sr-account-manager/JR105448</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · hybrid · $114,244&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/sales-customer-support/new-york-new-york-united-states-of-america/sr-account-manager/JR105448</guid>
-      <pubDate>Thu, 17 Dec 2026 23:38:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:38:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Wellington — Lead Quality Engineer (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Lead-Quality-Engineer_R95234-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;junior · hybrid · $135,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Lead-Quality-Engineer_R95234-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:37:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:37:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Chicago Trading — Senior Network Engineer (Chicago)</title>
       <link>https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005</link>
       <description>&lt;p&gt;Chicago Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · hybrid · $225,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005</guid>
-      <pubDate>Thu, 17 Dec 2026 23:36:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:36:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [portfolio_management] Teza — Systematic Portfolio Manager,  Energy (Austin, London)</title>
       <link>https://jobs.ashbyhq.com/teza-technologies/a4a5bc0e-1ea5-403d-a1e0-ad4c7f553751</link>
       <description>&lt;p&gt;Teza&lt;/p&gt;&lt;p&gt;Austin, London&lt;/p&gt;&lt;p&gt;senior · onsite · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/teza-technologies/a4a5bc0e-1ea5-403d-a1e0-ad4c7f553751</guid>
-      <pubDate>Thu, 17 Dec 2026 23:35:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [data_science] Two Sigma — Data Strategist (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-Ny-New-York-United-States-Data-Strategist/14457</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $187,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-Ny-New-York-United-States-Data-Strategist/14457</guid>
+      <pubDate>Fri, 18 Dec 2026 23:34:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] BlackRock — Senior Technical Product Manager - Portfolio Management,  Vice President (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Technical-Product-Manager---Portfolio-Management---Vice-President_R267355</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $188,750&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Technical-Product-Manager---Portfolio-Management---Vice-President_R267355</guid>
-      <pubDate>Thu, 17 Dec 2026 23:34:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:33:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Bridgewater — Production Specialist (New York)</title>
       <link>https://job-boards.greenhouse.io/bridgewater89/jobs/8976360002</link>
       <description>&lt;p&gt;Bridgewater&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $105,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/bridgewater89/jobs/8976360002</guid>
-      <pubDate>Thu, 17 Dec 2026 23:33:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:32:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] PEAK6 — Sr. Product Manager (Client Migration) (Austin)</title>
       <link>https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/sr-product-manager-client-migration-/JR105467</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Austin&lt;/p&gt;&lt;p&gt;senior · hybrid · $129,780&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/sr-product-manager-client-migration-/JR105467</guid>
-      <pubDate>Thu, 17 Dec 2026 23:32:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:31:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] T. Rowe Price — Analyst, Offer Management (Owings Mills)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Analyst--Offer-Management_84573</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills&lt;/p&gt;&lt;p&gt;junior · hybrid · $120,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Analyst--Offer-Management_84573</guid>
-      <pubDate>Thu, 17 Dec 2026 23:31:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] T. Rowe Price — Senior Product Marketing Manager, Target Date Participant Education (Baltimore)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Senior-Product-Marketing-Manager--Target-Date-Participant-Education_84800</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Baltimore&lt;/p&gt;&lt;p&gt;senior · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Senior-Product-Marketing-Manager--Target-Date-Participant-Education_84800</guid>
-      <pubDate>Thu, 17 Dec 2026 23:30:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Two Sigma — Communications Manager (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Communications-Manager/14430</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $125,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Communications-Manager/14430</guid>
+      <pubDate>Fri, 18 Dec 2026 23:28:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] T. Rowe Price — Financial Consultant (Workplace Investors) (Colorado Springs)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Colorado-Springs-CO/Financial-Consultant--Workplace-Investors-_84950-1</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Colorado Springs&lt;/p&gt;&lt;p&gt;junior · hybrid · $98,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Colorado-Springs-CO/Financial-Consultant--Workplace-Investors-_84950-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:29:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:27:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Chicago Trading — Windows Server Engineer - Infrastructure (Chicago)</title>
       <link>https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005</link>
       <description>&lt;p&gt;Chicago Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · hybrid · $150,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005</guid>
-      <pubDate>Thu, 17 Dec 2026 23:28:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Two Sigma — Engineering Manager, Core Live (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-United-States-Engineering-Manager-Core-Live/14455</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · hybrid · $232,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-United-States-Engineering-Manager-Core-Live/14455</guid>
+      <pubDate>Fri, 18 Dec 2026 23:25:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] T. Rowe Price — Sr. Specialist, Global Client &amp; Investment Reporting (Owings Mills)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Sr-Specialist--Global-Client---Investment-Reporting_84759</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills&lt;/p&gt;&lt;p&gt;mid · hybrid · $72,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Sr-Specialist--Global-Client---Investment-Reporting_84759</guid>
-      <pubDate>Thu, 17 Dec 2026 23:27:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:24:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] T. Rowe Price — Supervisor, Contact Center Services – Operational Excellence (Colorado Springs, Owings Mills)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Colorado-Springs-CO/Supervisor--Contact-Center-Services---Operational-Excellence_84378</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Colorado Springs, Owings Mills&lt;/p&gt;&lt;p&gt;mid · hybrid · $100,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Colorado-Springs-CO/Supervisor--Contact-Center-Services---Operational-Excellence_84378</guid>
-      <pubDate>Thu, 17 Dec 2026 23:26:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:23:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] Wellington — Equity Trade Coordinator (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Equity-Trade-Coordinator_R95244-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;junior · hybrid · $115,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Equity-Trade-Coordinator_R95244-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:25:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:22:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] Wellington — Senior Derivatives Onboarding Analyst (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Senior-Derivatives-Onboarding-Analyst_R95274-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;senior · hybrid · $135,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Senior-Derivatives-Onboarding-Analyst_R95274-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:24:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Two Sigma — Talent Development Specialist (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Talent-Development-Specialist/14435</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $150,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Talent-Development-Specialist/14435</guid>
+      <pubDate>Fri, 18 Dec 2026 23:20:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Wellington — Workday Integrations Engineer (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Workday-Integrations-Engineer_R95276-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;mid · hybrid · Java · $135,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Workday-Integrations-Engineer_R95276-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:23:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:19:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [quantitative_development] Akuna Capital — Quantitative Development &amp; Strategy Intern, Summer 2027 (Chicago)</title>
+      <link>https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481</link>
+      <description>&lt;p&gt;Akuna Capital&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;intern · not_specified · Python · $150,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481</guid>
+      <pubDate>Fri, 18 Dec 2026 23:18:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [risk_management] BlackRock — Vice President, Technology Risk &amp; Controls (Wilmington)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Wilmington-DE/Vice-President--Technology-Risk---Controls_R265147</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;Wilmington&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $145,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Wilmington-DE/Vice-President--Technology-Risk---Controls_R265147</guid>
-      <pubDate>Thu, 17 Dec 2026 23:22:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:17:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] T. Rowe Price — Senior Salesforce Developer (Owings Mills)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Senior-Salesforce-Developer_84958</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills&lt;/p&gt;&lt;p&gt;mid · hybrid · JavaScript · $145,016&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Senior-Salesforce-Developer_84958</guid>
-      <pubDate>Thu, 17 Dec 2026 23:21:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:16:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] BlackRock — Treasury – Liquidity Management, Associate (Dallas)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Dallas-TX/Treasury---Liquidity-Management--Associate_R265846</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;Dallas&lt;/p&gt;&lt;p&gt;mid · hybrid · $105,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Dallas-TX/Treasury---Liquidity-Management--Associate_R265846</guid>
-      <pubDate>Thu, 17 Dec 2026 23:20:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Brookfield Asset Management — Administrative Assistant, Corporate Development &amp; Capital Solutions (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Administrative-Assistant--Corporate-Development---Capital-Solutions_2026-564</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · hybrid&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Administrative-Assistant--Corporate-Development---Capital-Solutions_2026-564</guid>
+      <pubDate>Fri, 18 Dec 2026 23:14:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] IMC — Equity Alpha Researcher (New York)</title>
       <link>https://www.imc.com/eu/careers/jobs/4439303101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python · $275,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/4439303101</guid>
-      <pubDate>Thu, 17 Dec 2026 23:19:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:13:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [risk_management] Hudson River Trading — Risk Manager - Equities (New York)</title>
       <link>https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474130</link>
       <description>&lt;p&gt;Hudson River Trading&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python · $250,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474130</guid>
-      <pubDate>Thu, 17 Dec 2026 23:18:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:12:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] BlackRock — Director, Estate &amp; Wealth Consultant – UHNW (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Estate---Wealth-Consultant---UHNW_R265312</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $227,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Estate---Wealth-Consultant---UHNW_R265312</guid>
-      <pubDate>Thu, 17 Dec 2026 23:17:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:11:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [sales_trading] Wellington — Relationship Analyst - APAC Institutional (Korea) (Central Hong Kong, Hong Kong)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Central-Hong-Kong-Hong-Kong/Relationship-Analyst---APAC-Institutional--Korea-_R95212-2</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Central Hong Kong, Hong Kong&lt;/p&gt;&lt;p&gt;senior · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Central-Hong-Kong-Hong-Kong/Relationship-Analyst---APAC-Institutional--Korea-_R95212-2</guid>
-      <pubDate>Thu, 17 Dec 2026 23:16:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:10:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] PEAK6 — Operations Specialist (Account Transfers) (Dallas)</title>
       <link>https://careers.peak6.com/jobs/trading-clearing-services/dallas-texas-united-states-of-america/operations-specialist-account-transfers-/JR105474</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Dallas&lt;/p&gt;&lt;p&gt;junior · hybrid · SQL&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/trading-clearing-services/dallas-texas-united-states-of-america/operations-specialist-account-transfers-/JR105474</guid>
-      <pubDate>Thu, 17 Dec 2026 23:15:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:09:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] PEAK6 — Senior Operations Specialist (Mutual Funds) (Dallas)</title>
       <link>https://careers.peak6.com/jobs/trading-clearing-services/dallas-texas-united-states-of-america/senior-operations-specialist-mutual-funds-/JR105481</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Dallas&lt;/p&gt;&lt;p&gt;mid · hybrid · SQL&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/trading-clearing-services/dallas-texas-united-states-of-america/senior-operations-specialist-mutual-funds-/JR105481</guid>
-      <pubDate>Thu, 17 Dec 2026 23:14:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:08:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] BlackRock — Vice President, Global Workplace Design Lead (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Global-Workplace-Design-Lead_R266205</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $138,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Global-Workplace-Design-Lead_R266205</guid>
-      <pubDate>Thu, 17 Dec 2026 23:13:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:07:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [portfolio_management] BlackRock — Associate, Active Investment Stewardship - Engagement &amp; Voting (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Active-Investment-Stewardship---Engagement---Voting_R267419</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $121,250&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Active-Investment-Stewardship---Engagement---Voting_R267419</guid>
-      <pubDate>Thu, 17 Dec 2026 23:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[0] [US] [portfolio_management] BlackRock — Insurance Solutions Chief Investment Office, Vice President (New York)</title>
-      <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Insurance-Solutions-Chief-Investment-Office--Associate_R266672</link>
-      <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $182,500&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Insurance-Solutions-Chief-Investment-Office--Associate_R266672</guid>
-      <pubDate>Thu, 17 Dec 2026 23:11:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:06:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [portfolio_management] T. Rowe Price — Senior Manager, Advisory Services (Financial Planning &amp; Advice Methodology) (Owings Mills)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Senior-Manager--Advisory-Services--Financial-Planning---Advice-Methodology-_84632-1</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills&lt;/p&gt;&lt;p&gt;senior · hybrid · $174,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Senior-Manager--Advisory-Services--Financial-Planning---Advice-Methodology-_84632-1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:10:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:05:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] GTS — IT Support Engineer (New York)</title>
       <link>https://careers-gtsx.icims.com/jobs/1793/it-support-engineer/job?in_iframe=1</link>
       <description>&lt;p&gt;GTS&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python · $130,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers-gtsx.icims.com/jobs/1793/it-support-engineer/job?in_iframe=1</guid>
-      <pubDate>Thu, 17 Dec 2026 23:09:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:04:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] PEAK6 — Data Engineer - Big Data (Austin)</title>
       <link>https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/data-engineer-big-data/JR105266</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Austin&lt;/p&gt;&lt;p&gt;junior · hybrid · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/data-engineer-big-data/JR105266</guid>
-      <pubDate>Thu, 17 Dec 2026 23:08:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:03:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] IMC — Backbone Network Engineer (Chicago)</title>
       <link>https://www.imc.com/eu/careers/jobs/5072893101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · hybrid · Python · $190,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5072893101</guid>
-      <pubDate>Thu, 17 Dec 2026 23:07:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:02:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [machine_learning] PEAK6 — Software Engineer - Agentic Platform (Austin)</title>
       <link>https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/software-engineer-agentic-platform/JR105493</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Austin&lt;/p&gt;&lt;p&gt;mid · hybrid · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/software-engineer-agentic-platform/JR105493</guid>
-      <pubDate>Thu, 17 Dec 2026 23:06:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:01:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] BlackRock — Vice President, PEP/SLS Fund Accounting, PFS - Princeton, NJ (Princeton)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Princeton-NJ/Director--PEP-SLS-Fund-Accounting--PFS---Princeton--NJ_R265398</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;Princeton&lt;/p&gt;&lt;p&gt;vp_director · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Princeton-NJ/Director--PEP-SLS-Fund-Accounting--PFS---Princeton--NJ_R265398</guid>
-      <pubDate>Thu, 17 Dec 2026 23:05:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] BlackRock — Vice President, Private Credit Middle Office, PFS - New York (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Private-Credit-Middle-Office--PFS---New-York_R265400</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Private-Credit-Middle-Office--PFS---New-York_R265400</guid>
-      <pubDate>Thu, 17 Dec 2026 23:04:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] T. Rowe Price — Analyst, Client Operations (Owings Mills, Colorado Springs)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Analyst--Client-Operations_84472</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills, Colorado Springs&lt;/p&gt;&lt;p&gt;junior · hybrid · SQL · $90,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Analyst--Client-Operations_84472</guid>
-      <pubDate>Thu, 17 Dec 2026 23:03:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:58:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] BlackRock — Administrative Business Partner, Portfolio Management Group (PMG) (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Administrative-Business-Partner--Portfolio-Management-Group--PMG-_R267397</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $110,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Administrative-Business-Partner--Portfolio-Management-Group--PMG-_R267397</guid>
-      <pubDate>Thu, 17 Dec 2026 23:02:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [portfolio_management] T. Rowe Price — Portfolio Manager – Integrated Equity (Baltimore)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Portfolio-Manager---Integrated-Equity_83609</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Baltimore&lt;/p&gt;&lt;p&gt;senior · hybrid · $260,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Portfolio-Manager---Integrated-Equity_83609</guid>
-      <pubDate>Thu, 17 Dec 2026 23:01:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] Millennium — Portfolio Researcher (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755955753377</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, SQL · $205,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755955753377</guid>
-      <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:55:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] Acadian — Client and Consultant Communications Analyst (Boston)</title>
       <link>https://www.acadian-asset.com/careers/open-positions?gh_jid=4730321006</link>
       <description>&lt;p&gt;Acadian&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;junior · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.acadian-asset.com/careers/open-positions?gh_jid=4730321006</guid>
-      <pubDate>Thu, 17 Dec 2026 22:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[0] [US] [sales_trading] BlackRock — Director, Institutional Sales - Defined Benefit / Defined Contribution Plans (San Francisco)</title>
-      <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Director--Institutional---Defined-Benefit---Defined-Contribution-Plans_R266874</link>
-      <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $235,000&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Director--Institutional---Defined-Benefit---Defined-Contribution-Plans_R266874</guid>
-      <pubDate>Thu, 17 Dec 2026 22:58:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:54:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] BlackRock — Technical Relationship Manager, Aladdin, Vice President (San Francisco)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/SF4-San-Francisco---400-Howard-Street/Aladdin-Client-Engagement--Associate_R264583-1</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;vp_director · hybrid · SQL · $171,250&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/SF4-San-Francisco---400-Howard-Street/Aladdin-Client-Engagement--Associate_R264583-1</guid>
-      <pubDate>Thu, 17 Dec 2026 22:57:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] Wellington — Private Investments Reporting Analyst – Private Credit (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Private-Investments-Reporting-Analyst---Private-Credit_R95267-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;mid · hybrid · $115,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Private-Investments-Reporting-Analyst---Private-Credit_R95267-1</guid>
-      <pubDate>Thu, 17 Dec 2026 22:56:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:52:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] Wellington — Private Investments Reporting Analyst – Private Equity (Boston)</title>
       <link>https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Private-Investments-Reporting-Analyst---Private-Equity_R95258-1</link>
       <description>&lt;p&gt;Wellington&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;mid · hybrid · $115,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://wellington.wd5.myworkdayjobs.com/External/job/Boston-MA-United-States/Private-Investments-Reporting-Analyst---Private-Equity_R95258-1</guid>
-      <pubDate>Thu, 17 Dec 2026 22:55:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] T. Rowe Price — Senior Software Engineer (Owings Mills)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Senior-Software-Engineer_84670-1</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Owings Mills&lt;/p&gt;&lt;p&gt;mid · hybrid · Java · $127,566&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Senior-Software-Engineer_84670-1</guid>
-      <pubDate>Thu, 17 Dec 2026 22:54:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:50:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] BlackRock — Associate, Business Intelligence Developer/Business Analyst - PFS (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Business-Intelligence-Developer-Business-Analyst---PFS_R265901</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · SQL · $120,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Business-Intelligence-Developer-Business-Analyst---PFS_R265901</guid>
-      <pubDate>Thu, 17 Dec 2026 22:53:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:49:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] T. Rowe Price — Lead Analyst, Data Analytics (Baltimore)</title>
       <link>https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Lead-Analyst--Data-Analytics_84717</link>
       <description>&lt;p&gt;T. Rowe Price&lt;/p&gt;&lt;p&gt;Baltimore&lt;/p&gt;&lt;p&gt;lead · hybrid · SQL, Python · $191,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Lead-Analyst--Data-Analytics_84717</guid>
-      <pubDate>Thu, 17 Dec 2026 22:52:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:48:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] IMC — HPC Network Engineer (Chicago)</title>
       <link>https://www.imc.com/eu/careers/jobs/5072921101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · hybrid · Python · $190,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5072921101</guid>
-      <pubDate>Thu, 17 Dec 2026 22:51:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:47:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] BlackRock — Associate, Liquid Credit Portfolio Analytics &amp; Reporting, PFS - New York (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python, SQL · $120,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407</guid>
-      <pubDate>Thu, 17 Dec 2026 22:50:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [quantitative_trading] Two Sigma — Credit Quantitative Researcher/Trader (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Credit-Quantitative-Researcher-Trader/14449</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python, SQL · $232,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Credit-Quantitative-Researcher-Trader/14449</guid>
+      <pubDate>Fri, 18 Dec 2026 22:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [risk_management] Brookfield Asset Management — Senior Associate/AVP, Investment Risk (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Associate-AVP--Investment-Risk_2026-306</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · not_specified · SQL, Python · $150,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Associate-AVP--Investment-Risk_2026-306</guid>
+      <pubDate>Fri, 18 Dec 2026 22:44:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [sales_trading] BlackRock — 2027 Quantitative Masters Internship Program - Sales &amp; Relationship Management - Institutional Wealth - Chicago (Chicago)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;intern · hybrid&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475</guid>
-      <pubDate>Thu, 17 Dec 2026 22:49:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Two Sigma — Software Engineer (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineer/14448</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · C++, Python, SQL · $245,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineer/14448</guid>
+      <pubDate>Fri, 18 Dec 2026 22:42:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [portfolio_management] BlackRock — Associate, BlackRock Manager Research – Public Equity Investment Due Diligence, Multi-Asset Strategies &amp; Solutions (MASS (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--BlackRock-Manager-Research---Public-Equity-Investment-Due-Diligence--Multi-Asset-Strategies---Solutions--MASS-_R267417</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · $135,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--BlackRock-Manager-Research---Public-Equity-Investment-Due-Diligence--Multi-Asset-Strategies---Solutions--MASS-_R267417</guid>
-      <pubDate>Thu, 17 Dec 2026 22:48:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[0] [US] [software_engineering] BlackRock — Data Platform Architect, Architecture – Aladdin Data (New York)</title>
-      <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Data-Platform-Architect--Architecture---Aladdin-Data_R266304</link>
-      <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · hybrid · SQL, Python, Java · $245,000&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Data-Platform-Architect--Architecture---Aladdin-Data_R266304</guid>
-      <pubDate>Thu, 17 Dec 2026 22:47:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:41:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] BlackRock — Senior Backend Engineer - Aladdin Engineering, VP (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Backend-Engineer---Aladdin-Engineering--VP_R267472</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · Java, Python · $188,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Backend-Engineer---Aladdin-Engineering--VP_R267472</guid>
-      <pubDate>Thu, 17 Dec 2026 22:46:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:40:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] BlackRock — Senior Backend Engineer - Aladdin Engineering, VP (San Francisco)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Senior-Backend-Engineer---Aladdin-Engineering--VP_R267473</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;San Francisco&lt;/p&gt;&lt;p&gt;vp_director · hybrid · Java, Python · $188,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Senior-Backend-Engineer---Aladdin-Engineering--VP_R267473</guid>
-      <pubDate>Thu, 17 Dec 2026 22:45:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:39:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Old Mission Capital — Software Engineer - Trading Applications  (Chicago)</title>
       <link>https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203</link>
       <description>&lt;p&gt;Old Mission Capital&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · hybrid · TypeScript, SQL · $200,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203</guid>
-      <pubDate>Thu, 17 Dec 2026 22:44:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:38:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] PEAK6 — Staff IAM Engineer (Austin)</title>
       <link>https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/staff-iam-engineer/JR103301</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;Austin&lt;/p&gt;&lt;p&gt;lead · hybrid · Java, Python, Go, TypeScript&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/staff-iam-engineer/JR103301</guid>
-      <pubDate>Thu, 17 Dec 2026 22:43:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Two Sigma — GPU Platform Engineer (New York)</title>
+      <link>https://careers.twosigma.com/careers/JobDetail/New-York-United-States-GPU-Platform-Engineer/14453</link>
+      <description>&lt;p&gt;Two Sigma&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · hybrid · Python, Go, C++ · $232,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.twosigma.com/careers/JobDetail/New-York-United-States-GPU-Platform-Engineer/14453</guid>
+      <pubDate>Fri, 18 Dec 2026 22:36:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] BlackRock — Senior Full Stack Engineer - Aladdin Engineering, VP (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Full-Stack-Engineer---Aladdin-Engineering--VP_R267471</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · TypeScript, JavaScript, Java, Python · $188,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Full-Stack-Engineer---Aladdin-Engineering--VP_R267471</guid>
-      <pubDate>Thu, 17 Dec 2026 22:42:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:35:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] BlackRock — Senior Full Stack Engineering Team Lead - Aladdin Engineering, VP (New York)</title>
       <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Full-Stack-Engineering-Team-Lead---Aladdin-Engineering--VP_R267469</link>
       <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · TypeScript, Java, Python · $188,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Full-Stack-Engineering-Team-Lead---Aladdin-Engineering--VP_R267469</guid>
-      <pubDate>Thu, 17 Dec 2026 22:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[0] [China] [data_science] CFM — Data Engineer, Agentic Data Pipelines (Shanghai)</title>
-      <link>https://jobs.cfm.com/job/Shanghai-Data-Engineer%2C-Agentic-Data-Pipelines/1372791055/</link>
-      <description>&lt;p&gt;CFM&lt;/p&gt;&lt;p&gt;Shanghai&lt;/p&gt;&lt;p&gt;mid · not_specified · Python&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.cfm.com/job/Shanghai-Data-Engineer%2C-Agentic-Data-Pipelines/1372791055/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:40:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:34:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [machine_learning] Citadel Securities — Machine Learning Engineer (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/machine-learning-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/machine-learning-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:39:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:33:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] Citadel Securities — Quantitative AI Technical Staff (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/quantitative-ai-technical-staff/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;junior · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/quantitative-ai-technical-staff/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:38:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:32:00 +0000</pubDate>
     </item>
     <item>
-      <title>[0] [US] [compliance] Point72 — Product Manager, Intelligence (New York)</title>
-      <link>https://careers.point72.com/CSJobDetail?jobName=product-manager-intelligence&amp;jobCode=IVS-0015625&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</link>
-      <description>&lt;p&gt;Point72&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · $200,000&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://careers.point72.com/CSJobDetail?jobName=product-manager-intelligence&amp;jobCode=IVS-0015625&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</guid>
-      <pubDate>Thu, 17 Dec 2026 22:37:00 +0000</pubDate>
+      <title>[0] [US] [compliance] Point72 — Product Manager, Intelligence (New York, Stamford)</title>
+      <link>https://careers.point72.com/CSJobDetail?jobName=product-manager-intelligence&amp;jobCode=IVS-0015625&amp;location=New%20York%20%7C%20Stamford&amp;locale=English&amp;retURL=/CSCareerSearch</link>
+      <description>&lt;p&gt;Point72&lt;/p&gt;&lt;p&gt;New York, Stamford&lt;/p&gt;&lt;p&gt;mid · not_specified · $200,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.point72.com/CSJobDetail?jobName=product-manager-intelligence&amp;jobCode=IVS-0015625&amp;location=New%20York%20%7C%20Stamford&amp;locale=English&amp;retURL=/CSCareerSearch</guid>
+      <pubDate>Fri, 18 Dec 2026 22:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Point72 — Product Strategist, Fundamental Equities (New York)</title>
+      <link>https://careers.point72.com/CSJobDetail?jobName=product-strategist-fundamental-equities&amp;jobCode=IVS-0015676&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</link>
+      <description>&lt;p&gt;Point72&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $225,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.point72.com/CSJobDetail?jobName=product-strategist-fundamental-equities&amp;jobCode=IVS-0015676&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</guid>
+      <pubDate>Fri, 18 Dec 2026 22:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Point72 — Product Strategy Associate, Fundamental Equities (New York)</title>
+      <link>https://careers.point72.com/CSJobDetail?jobName=product-strategy-associate-fundamental-equities&amp;jobCode=IVS-0015677&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</link>
+      <description>&lt;p&gt;Point72&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;junior · not_specified · $142,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.point72.com/CSJobDetail?jobName=product-strategy-associate-fundamental-equities&amp;jobCode=IVS-0015677&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</guid>
+      <pubDate>Fri, 18 Dec 2026 22:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Susquehanna (SIG) — HCM Technology Product Lead (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15182?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;lead · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15182?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 22:28:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Citadel Securities — Equities Engineering | Product Frontend Engineer | New York (New York)</title>
       <link>https://www.citadelsecurities.com/careers/details/equities-engineering-product-frontend-engineer-new-york/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · TypeScript · $202,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/equities-engineering-product-frontend-engineer-new-york/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:36:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:27:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Wolverine — Software Engineer – Trading Systems (Chicago)</title>
       <link>https://careers.wolve.com/en/postings/6f4dd54f-4a22-44e4-8f3b-a2ca99459f1b</link>
       <description>&lt;p&gt;Wolverine&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · not_specified · C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.wolve.com/en/postings/6f4dd54f-4a22-44e4-8f3b-a2ca99459f1b</guid>
-      <pubDate>Thu, 17 Dec 2026 22:35:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [machine_learning] Akuna Capital — Software Engineer - Python, Agentic Systems (Chicago)</title>
+      <link>https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931</link>
+      <description>&lt;p&gt;Akuna Capital&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · not_specified · Python · $150,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931</guid>
+      <pubDate>Fri, 18 Dec 2026 22:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Susquehanna (SIG) — Accounting and Finance Systems Business Analyst | Experienced Hire (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/11689?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;senior · onsite · SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/11689?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 22:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Arrowstreet Capital — Application Developer, Trading Systems and Trade Compliance (Boston)</title>
+      <link>https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet/job/Boston/Application-Developer--Trading-Systems-and-Trade-Compliance_R1584</link>
+      <description>&lt;p&gt;Arrowstreet Capital&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;mid · not_specified · C#, Python, TypeScript, JavaScript, SQL · $157,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet/job/Boston/Application-Developer--Trading-Systems-and-Trade-Compliance_R1584</guid>
+      <pubDate>Fri, 18 Dec 2026 22:23:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Voleon — Senior Software Engineer, Post-Trade Financial Systems (Berkeley)</title>
+      <link>https://jobs.ashbyhq.com/voleon/3f671f8e-5320-4a1f-9896-194ef20e0cbd</link>
+      <description>&lt;p&gt;Voleon&lt;/p&gt;&lt;p&gt;Berkeley&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, Go&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://jobs.ashbyhq.com/voleon/3f671f8e-5320-4a1f-9896-194ef20e0cbd</guid>
+      <pubDate>Fri, 18 Dec 2026 22:22:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [compliance] Flow Traders — Compliance Officer  (Hong Kong)</title>
       <link>https://job-boards.greenhouse.io/flowtraders/jobs/8420013</link>
       <description>&lt;p&gt;Flow Traders&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, SQL&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/flowtraders/jobs/8420013</guid>
-      <pubDate>Thu, 17 Dec 2026 22:34:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:21:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [compliance] Millennium — Legal Counsel, APAC (Hong Kong)</title>
       <link>https://mlp.eightfold.ai/careers/job/755960177666</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755960177666</guid>
-      <pubDate>Thu, 17 Dec 2026 22:33:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:20:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [data_science] Tower Research — Reliability Engineer (Hong Kong)</title>
       <link>https://www.tower-research.com/open-positions/?gh_jid=8475962</link>
       <description>&lt;p&gt;Tower Research&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.tower-research.com/open-positions/?gh_jid=8475962</guid>
-      <pubDate>Thu, 17 Dec 2026 22:32:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:19:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [hft_systems] Verition — Execution Developer  (Hong Kong, Singapore)</title>
       <link>https://www.verition.com/open-positions?gh_jid=5259982007</link>
       <description>&lt;p&gt;Verition&lt;/p&gt;&lt;p&gt;Hong Kong, Singapore&lt;/p&gt;&lt;p&gt;mid · not_specified · C++, Java&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.verition.com/open-positions?gh_jid=5259982007</guid>
-      <pubDate>Thu, 17 Dec 2026 22:31:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:18:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [operations] AlphaGrep — Business Operations (Shanghai)</title>
       <link>https://www.alpha-grep.com/career-opportunity/?jid=8452018002</link>
       <description>&lt;p&gt;AlphaGrep&lt;/p&gt;&lt;p&gt;Shanghai&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.alpha-grep.com/career-opportunity/?jid=8452018002</guid>
-      <pubDate>Thu, 17 Dec 2026 22:30:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:17:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [operations] Schonfeld — Asset Servicing Analyst (Hong Kong)</title>
       <link>https://job-boards.greenhouse.io/schonfeld/jobs/8462993</link>
       <description>&lt;p&gt;Schonfeld&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;senior · not_specified · SQL, Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/schonfeld/jobs/8462993</guid>
-      <pubDate>Thu, 17 Dec 2026 22:29:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:16:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [other] AlphaGrep — Corporate Communications Manager (Shanghai)</title>
       <link>https://www.alpha-grep.com/career-opportunity/?jid=8910827002</link>
       <description>&lt;p&gt;AlphaGrep&lt;/p&gt;&lt;p&gt;Shanghai&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.alpha-grep.com/career-opportunity/?jid=8910827002</guid>
-      <pubDate>Thu, 17 Dec 2026 22:28:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:15:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [other] IMC — Marketing and Brand Lead (Hong Kong)</title>
       <link>https://www.imc.com/eu/careers/jobs/4827292101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;lead · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/4827292101</guid>
-      <pubDate>Thu, 17 Dec 2026 22:27:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:14:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [other] IMC — PhD Sourcing Specialist (Hong Kong)</title>
       <link>https://www.imc.com/eu/careers/jobs/5054548101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5054548101</guid>
-      <pubDate>Thu, 17 Dec 2026 22:26:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:13:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [China] [other] Maven Securities — Procurement Specialist (S108) (Hong Kong)</title>
+      <link>https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8495190</link>
+      <description>&lt;p&gt;Maven Securities&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8495190</guid>
+      <pubDate>Fri, 18 Dec 2026 22:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [China] [other] Susquehanna (SIG) — Accounts Payable Officer (Hong Kong)</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15611?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;mid · onsite&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15611?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 22:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [China] [other] Susquehanna (SIG) — Business Recruiter, Hong Kong (Hong Kong)</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/11602?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;senior · onsite&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/11602?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 22:10:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [other] Verition — Administrative Assistant (Hong Kong)</title>
       <link>https://www.verition.com/open-positions?gh_jid=5327000007</link>
       <description>&lt;p&gt;Verition&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;mid · onsite&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.verition.com/open-positions?gh_jid=5327000007</guid>
-      <pubDate>Thu, 17 Dec 2026 22:25:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:09:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [quantitative_development] Citadel Securities — KDB/Q Engineer (Hong Kong, Singapore)</title>
       <link>https://www.citadelsecurities.com/careers/details/kdb-q-engineer-2/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Hong Kong, Singapore&lt;/p&gt;&lt;p&gt;mid · not_specified · KDB+/Q, Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/kdb-q-engineer-2/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:24:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:08:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [quantitative_development] Citadel — KDB/Q Engineer (Hong Kong, Singapore)</title>
       <link>https://www.citadel.com/careers/details/kdb-q-engineer/</link>
       <description>&lt;p&gt;Citadel&lt;/p&gt;&lt;p&gt;Hong Kong, Singapore&lt;/p&gt;&lt;p&gt;mid · not_specified · KDB+/Q, Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadel.com/careers/details/kdb-q-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:23:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:07:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [China] [software_engineering] Qube RT (QRT) — 2027 - Internship, Security Engineer (Hong Kong)</title>
       <link>https://www.qube-rt.com/careers/job?gh_jid=8749942002</link>
       <description>&lt;p&gt;Qube RT (QRT)&lt;/p&gt;&lt;p&gt;Hong Kong&lt;/p&gt;&lt;p&gt;intern · not_specified · Python, Bash&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.qube-rt.com/careers/job?gh_jid=8749942002</guid>
-      <pubDate>Thu, 17 Dec 2026 22:22:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:06:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [Remote] [other] PEAK6 — Bilingual Call Center Underwriter Commercial Lines (licensed P&amp;C)</title>
       <link>https://careers.peak6.com/jobs/insurance/remote-united-states-of-america/bilingual-call-center-underwriter-commercial-lines-licensed-p-c-/JR105477</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;mid · remote&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/insurance/remote-united-states-of-america/bilingual-call-center-underwriter-commercial-lines-licensed-p-c-/JR105477</guid>
-      <pubDate>Thu, 17 Dec 2026 22:21:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:05:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [Remote] [other] PEAK6 — Call Center Underwriter II – Commercial Lines </title>
       <link>https://careers.peak6.com/jobs/insurance/distributed-usa/call-center-underwriter-ii-commercial-lines-/JR105489</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;mid · remote&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/insurance/distributed-usa/call-center-underwriter-ii-commercial-lines-/JR105489</guid>
-      <pubDate>Thu, 17 Dec 2026 22:20:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [Remote] [other] PEAK6 — Underwriter CL - II</title>
+      <link>https://careers.peak6.com/jobs/insurance/remote-united-states-of-america/underwriter-cl-ii/JR105491</link>
+      <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;mid · remote&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.peak6.com/jobs/insurance/remote-united-states-of-america/underwriter-cl-ii/JR105491</guid>
+      <pubDate>Fri, 18 Dec 2026 22:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [compliance] Brookfield Asset Management — Vice President or Senior Vice President, Attorney, Global Private Debt (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Vice-President-or-Senior-Vice-President--Attorney--Global-Private-Debt_2026-454-3</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Vice-President-or-Senior-Vice-President--Attorney--Global-Private-Debt_2026-454-3</guid>
+      <pubDate>Fri, 18 Dec 2026 22:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [compliance] Brookfield Asset Management — Vice President, Insurance Asset Management Attorney (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Vice-President--Insurance-Asset-Management-Attorney_2026-607</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Vice-President--Insurance-Asset-Management-Attorney_2026-607</guid>
+      <pubDate>Fri, 18 Dec 2026 22:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [compliance] Millennium — Compliance Officer (New York)</title>
+      <link>https://mlp.eightfold.ai/careers/job/755942682382</link>
+      <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · $115,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755942682382</guid>
+      <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [compliance] Millennium — Legal Associate (Paralegal) (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755960217175</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $115,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755960217175</guid>
-      <pubDate>Thu, 17 Dec 2026 22:19:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [compliance] Point72 — Assistant General Counsel, Litigation (New York, Stamford)</title>
+      <link>https://careers.point72.com/CSJobDetail?jobName=assistant-general-counsel-litigation&amp;jobCode=IVS-0015658&amp;location=New%20York%20%7C%20Stamford&amp;locale=English&amp;retURL=/CSCareerSearch</link>
+      <description>&lt;p&gt;Point72&lt;/p&gt;&lt;p&gt;New York, Stamford&lt;/p&gt;&lt;p&gt;mid · not_specified · $225,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.point72.com/CSJobDetail?jobName=assistant-general-counsel-litigation&amp;jobCode=IVS-0015658&amp;location=New%20York%20%7C%20Stamford&amp;locale=English&amp;retURL=/CSCareerSearch</guid>
+      <pubDate>Fri, 18 Dec 2026 21:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [data_science] Balyasny Asset Management — Data Scientist - Systematic (Summer Internship) (New York)</title>
+      <link>https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883</link>
+      <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;intern · not_specified · Python, SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883</guid>
+      <pubDate>Fri, 18 Dec 2026 21:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] Balyasny Asset Management — Engineering Manager, Reference Data Engineering (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Engineering-Manager--Reference-Data-Engineering_REQ8850</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Engineering-Manager--Reference-Data-Engineering_REQ8850</guid>
-      <pubDate>Thu, 17 Dec 2026 22:18:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>[0] [US] [data_science] IMC — Data Engineer - Platform Architecture (Chicago)</title>
-      <link>https://www.imc.com/eu/careers/jobs/5058661101</link>
-      <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;lead · not_specified · Java, Python, SQL, Rust · $212,500&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5058661101</guid>
-      <pubDate>Thu, 17 Dec 2026 22:17:00 +0000</pubDate>
+      <title>[0] [US] [data_science] Brookfield Asset Management — Senior Associate, Forward Deployment Engineer (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Associate--Forward-Deployment-Engineer_2026-445</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · not_specified · SQL, Python · $145,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Associate--Forward-Deployment-Engineer_2026-445</guid>
+      <pubDate>Fri, 18 Dec 2026 21:55:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] Millennium — Data Analyst, Business Development (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755960193323</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · SQL, Python · $115,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755960193323</guid>
-      <pubDate>Thu, 17 Dec 2026 22:16:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:54:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [data_science] Tower Research — Vendor Data Manager (New York)</title>
       <link>https://www.tower-research.com/open-positions/?gh_jid=8463781</link>
       <description>&lt;p&gt;Tower Research&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · not_specified · Python, SQL · $287,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.tower-research.com/open-positions/?gh_jid=8463781</guid>
-      <pubDate>Thu, 17 Dec 2026 22:15:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Citadel Securities — C++ Market Data Engineer (New York, Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/c-market-data-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami&lt;/p&gt;&lt;p&gt;senior · not_specified · C++ · $237,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/c-market-data-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:14:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:52:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Citadel Securities — Quantitative Research Engineer (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/quantitative-research-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;mid · not_specified · C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/quantitative-research-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:13:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Citadel Securities — Senior Options Software Engineer (New York, Miami, London, Sydney)</title>
       <link>https://www.citadelsecurities.com/careers/details/senior-options-software-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami, London, Sydney&lt;/p&gt;&lt;p&gt;senior · not_specified · C++ · $250,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/senior-options-software-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:12:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:50:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Wolverine — C++ Software Engineer – WEX (Chicago)</title>
       <link>https://careers.wolve.com/en/postings/d9be29ba-4e97-45aa-af56-059c88db9ce0</link>
       <description>&lt;p&gt;Wolverine&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · not_specified · C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.wolve.com/en/postings/d9be29ba-4e97-45aa-af56-059c88db9ce0</guid>
-      <pubDate>Thu, 17 Dec 2026 22:11:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:49:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [hft_systems] Wolverine — Entry Level C++ Software Engineer (December 2026 Graduates) (Chicago)</title>
       <link>https://careers.wolve.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7</link>
       <description>&lt;p&gt;Wolverine&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · onsite · C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.wolve.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7</guid>
-      <pubDate>Thu, 17 Dec 2026 22:10:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:48:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [machine_learning] Citadel Securities — Research Engineer (Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/research-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;Miami&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/research-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:09:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:47:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [machine_learning] DRW — Senior Software Engineer - AI Platforms (Chicago)</title>
       <link>https://www.drw.com/work-at-drw/listings/senior-software-engineer-ai-platforms-3542670</link>
       <description>&lt;p&gt;DRW&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · not_specified · Go, Python · $200,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.drw.com/work-at-drw/listings/senior-software-engineer-ai-platforms-3542670</guid>
-      <pubDate>Thu, 17 Dec 2026 22:08:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:46:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [machine_learning] Millennium — Applied AI - Software Engineer - EQST (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755959686278</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $212,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755959686278</guid>
-      <pubDate>Thu, 17 Dec 2026 22:07:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [machine_learning] PIMCO — AI Enablement &amp; Solutions Engineer (New York)</title>
+      <link>https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/AI-Enablement---Solutions-Engineer_R107147</link>
+      <description>&lt;p&gt;PIMCO&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, TypeScript&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/AI-Enablement---Solutions-Engineer_R107147</guid>
+      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] Balyasny Asset Management — Senior Associate, Treasury (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Treasury_REQ8769</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Treasury_REQ8769</guid>
-      <pubDate>Thu, 17 Dec 2026 22:06:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Balyasny Asset Management — Senior Associate, Treasury COO Team (New York)</title>
+      <link>https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Treasury-COO-Team_REQ8769</link>
+      <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Treasury-COO-Team_REQ8769</guid>
+      <pubDate>Fri, 18 Dec 2026 21:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Brookfield Asset Management — 2027 Summer Internships: Enterprise Solutions (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/XMLNAME-2027-Summer-Internships--Enterprise-Solutions_2026-600</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;intern · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/XMLNAME-2027-Summer-Internships--Enterprise-Solutions_2026-600</guid>
+      <pubDate>Fri, 18 Dec 2026 21:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Brookfield Asset Management — Assistant Vice President, Liquidity Management (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Assistant-Vice-President--Liquidity-Management_2026-375</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · not_specified · $167,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Assistant-Vice-President--Liquidity-Management_2026-375</guid>
+      <pubDate>Fri, 18 Dec 2026 21:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Brookfield Asset Management — Manager, ABF Fund Finance (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Manager--ABF-Fund-Finance_2026-541-3</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Manager--ABF-Fund-Finance_2026-541-3</guid>
+      <pubDate>Fri, 18 Dec 2026 21:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Brookfield Asset Management — Senior Associate/AVP, Global Private Debt, Fund Operations and Capital Management (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Senior-Associate-AVP--Global-Private-Debt--Fund-Operations-and-Capital-Management_2026-569</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Senior-Associate-AVP--Global-Private-Debt--Fund-Operations-and-Capital-Management_2026-569</guid>
+      <pubDate>Fri, 18 Dec 2026 21:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Brookfield Asset Management — Senior Fund Accountant (BSREP V) (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Senior-Fund-Accountant--BSREP-V-_R2054116</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Senior-Fund-Accountant--BSREP-V-_R2054116</guid>
+      <pubDate>Fri, 18 Dec 2026 21:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Brookfield Asset Management — Senior Manager, Bank Relationship Management (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Manager--Bank-Relationship-Management_2026-355</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Manager--Bank-Relationship-Management_2026-355</guid>
+      <pubDate>Fri, 18 Dec 2026 21:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Five Rings Capital — Experienced - Operations Associate (New York)</title>
+      <link>https://job-boards.greenhouse.io/fiveringsllc/jobs/5513092008</link>
+      <description>&lt;p&gt;Five Rings Capital&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · $132,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://job-boards.greenhouse.io/fiveringsllc/jobs/5513092008</guid>
+      <pubDate>Fri, 18 Dec 2026 21:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Millennium — Business Manager, Equities (New York)</title>
+      <link>https://mlp.eightfold.ai/careers/job/755960389922</link>
+      <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · not_specified · $205,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755960389922</guid>
+      <pubDate>Fri, 18 Dec 2026 21:34:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] Millennium — Mortgage Trade Settlements Specialist (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755957412917</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · $205,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755957412917</guid>
-      <pubDate>Thu, 17 Dec 2026 22:05:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:33:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] Millennium — Repo Margin Specialist (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755956072672</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · $205,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755956072672</guid>
-      <pubDate>Thu, 17 Dec 2026 22:04:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:32:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [operations] Millennium — Senior Mortgage TBA Settlements &amp; Allocations Specialist (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755957412914</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $205,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755957412914</guid>
-      <pubDate>Thu, 17 Dec 2026 22:03:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
     </item>
     <item>
-      <title>[0] [US] [operations] PIMCO — Performance Operations Specialist, Alternatives (Newport Beach)</title>
-      <link>https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Performance-Operations-Specialist--Alternatives_R107148</link>
-      <description>&lt;p&gt;PIMCO&lt;/p&gt;&lt;p&gt;Newport Beach&lt;/p&gt;&lt;p&gt;senior · not_specified · SQL, Python&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Performance-Operations-Specialist--Alternatives_R107148</guid>
-      <pubDate>Thu, 17 Dec 2026 22:02:00 +0000</pubDate>
+      <title>[0] [US] [operations] PIMCO — Operations Transformation – Program Manager (Newport Beach)</title>
+      <link>https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Operations-Transformation---Program-Manager_R107138</link>
+      <description>&lt;p&gt;PIMCO&lt;/p&gt;&lt;p&gt;Newport Beach&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Operations-Transformation---Program-Manager_R107138</guid>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] PIMCO — VP, Data Operations Transformation (Newport Beach)</title>
+      <link>https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/VP--Data-Operations-Transformation_R107150</link>
+      <description>&lt;p&gt;PIMCO&lt;/p&gt;&lt;p&gt;Newport Beach&lt;/p&gt;&lt;p&gt;vp_director · not_specified · SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/VP--Data-Operations-Transformation_R107150</guid>
+      <pubDate>Fri, 18 Dec 2026 21:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [operations] Squarepoint Capital — Commercial Operator (Houston, London, New York, Singapore)</title>
+      <link>https://www.squarepoint-capital.com/opportunity-details?id=6291883</link>
+      <description>&lt;p&gt;Squarepoint Capital&lt;/p&gt;&lt;p&gt;Houston, London, New York, Singapore&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.squarepoint-capital.com/opportunity-details?id=6291883</guid>
+      <pubDate>Fri, 18 Dec 2026 21:28:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Arrowstreet Capital — Project Management, Security and Infrastructure (Boston)</title>
       <link>https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet/job/Boston/Project-Management--Security-and-Infrastructure_R1577-1</link>
       <description>&lt;p&gt;Arrowstreet Capital&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;senior · not_specified · $195,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet/job/Boston/Project-Management--Security-and-Infrastructure_R1577-1</guid>
-      <pubDate>Thu, 17 Dec 2026 22:01:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:27:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Belvedere Trading — Senior Accountant (Chicago)</title>
       <link>https://jobs.lever.co/belvederetrading/9d63fa46-82a0-42bc-9744-19ef98bf5711</link>
       <description>&lt;p&gt;Belvedere Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://jobs.lever.co/belvederetrading/9d63fa46-82a0-42bc-9744-19ef98bf5711</guid>
-      <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:26:00 +0000</pubDate>
     </item>
     <item>
-      <title>[0] [US] [other] BlackRock — Director, Regional Head of Security - Americas (New York)</title>
-      <link>https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Regional-Head-of-Security---Americas_R267412-1</link>
-      <description>&lt;p&gt;BlackRock&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · hybrid · $235,000&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Director--Regional-Head-of-Security---Americas_R267412-1</guid>
-      <pubDate>Thu, 17 Dec 2026 21:59:00 +0000</pubDate>
+      <title>[0] [US] [other] Brookfield Asset Management — Administrator, Investor Relations (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Administrator--Investor-Relations_2026-575-1</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Administrator--Investor-Relations_2026-575-1</guid>
+      <pubDate>Fri, 18 Dec 2026 21:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Brookfield Asset Management — Assistant Vice President, Corporate Tax (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York---1290-Avenue-of-the-Americas/Assistant-Vice-President--Corporate-Tax_2026-582-5</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $170,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York---1290-Avenue-of-the-Americas/Assistant-Vice-President--Corporate-Tax_2026-582-5</guid>
+      <pubDate>Fri, 18 Dec 2026 21:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Brookfield Asset Management — Senior Associate, Deskside Support (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Associate--Deskside-Support_2026-555</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;senior · onsite&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Senior-Associate--Deskside-Support_2026-555</guid>
+      <pubDate>Fri, 18 Dec 2026 21:23:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Capstone — Recruiting Coordinator (New York)</title>
       <link>https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8981207002</link>
       <description>&lt;p&gt;Capstone&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · $80,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8981207002</guid>
-      <pubDate>Thu, 17 Dec 2026 21:58:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:22:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Citadel Securities — Recruiting Coordinator (Contract) (New York, Miami, London)</title>
       <link>https://www.citadelsecurities.com/careers/details/recruiting-coordinator-contract/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami, London&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/recruiting-coordinator-contract/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:57:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:21:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] DRW — Senior Vulnerability Management Analyst (Chicago)</title>
       <link>https://www.drw.com/work-at-drw/listings/senior-vulnerability-management-analyst-3675265</link>
       <description>&lt;p&gt;DRW&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL · $150,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.drw.com/work-at-drw/listings/senior-vulnerability-management-analyst-3675265</guid>
-      <pubDate>Thu, 17 Dec 2026 21:56:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:20:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] DV Trading — Accounting Intern - Summer 2027 (Chicago)</title>
       <link>https://job-boards.greenhouse.io/dvtrading/jobs/4761840005</link>
       <description>&lt;p&gt;DV Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;intern · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/dvtrading/jobs/4761840005</guid>
-      <pubDate>Thu, 17 Dec 2026 21:55:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:19:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Hudson River Trading — Explore HRT (London, New York, Singapore)</title>
       <link>https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676</link>
       <description>&lt;p&gt;Hudson River Trading&lt;/p&gt;&lt;p&gt;London, New York, Singapore&lt;/p&gt;&lt;p&gt;intern · not_specified · C++, Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676</guid>
-      <pubDate>Thu, 17 Dec 2026 21:54:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:18:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Jump Trading — HR Business Partner (Chicago)</title>
       <link>https://www.jumptrading.com/hr/job?gh_jid=8414512</link>
       <description>&lt;p&gt;Jump Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · not_specified · $167,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.jumptrading.com/hr/job?gh_jid=8414512</guid>
-      <pubDate>Thu, 17 Dec 2026 21:53:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:17:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Maven Securities — Campus Recruitment Lead, Chicago (Chicago)</title>
       <link>https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8442270</link>
       <description>&lt;p&gt;Maven Securities&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;lead · not_specified · $150,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8442270</guid>
-      <pubDate>Thu, 17 Dec 2026 21:52:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:16:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Millennium — Workplace Project Manager - Power &amp; Data Infrastructure (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755960118045</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $212,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755960118045</guid>
-      <pubDate>Thu, 17 Dec 2026 21:51:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:15:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Optiver — Accountant  (Chicago)</title>
       <link>https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/accountant/</link>
       <description>&lt;p&gt;Optiver&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · not_specified · $105,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/accountant/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:50:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:14:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] PEAK6 — Desktop Support Analyst II (New York)</title>
       <link>https://careers.peak6.com/jobs/information-technology/new-york-new-york-united-states-of-america/desktop-support-analyst-ii/JR105490</link>
       <description>&lt;p&gt;PEAK6&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · onsite · $72,270&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.peak6.com/jobs/information-technology/new-york-new-york-united-states-of-america/desktop-support-analyst-ii/JR105490</guid>
-      <pubDate>Thu, 17 Dec 2026 21:49:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:13:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] PIMCO — Experienced Administrative Professional (New York, NY) (New York)</title>
+      <link>https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/Experienced-Administrative-Professional--Newport-Beach--CA-_R106359-1</link>
+      <description>&lt;p&gt;PIMCO&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/Experienced-Administrative-Professional--Newport-Beach--CA-_R106359-1</guid>
+      <pubDate>Fri, 18 Dec 2026 21:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [other] Susquehanna (SIG) — Tax Accountant (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15578?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;mid · not_specified · Python&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15578?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 21:11:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [other] Voloridge — IT Support Administrator (Jupiter)</title>
       <link>https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4552856009</link>
       <description>&lt;p&gt;Voloridge&lt;/p&gt;&lt;p&gt;Jupiter&lt;/p&gt;&lt;p&gt;mid · onsite&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4552856009</guid>
-      <pubDate>Thu, 17 Dec 2026 21:48:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:10:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [portfolio_management] Balyasny Asset Management — Credit Analyst – Investment Grade (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Credit-Analyst---Investment-Grade_REQ8545</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Credit-Analyst---Investment-Grade_REQ8545</guid>
-      <pubDate>Thu, 17 Dec 2026 21:47:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [portfolio_management] Brookfield Asset Management — 2027 Summer Internships: Investment (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/XMLNAME-2027-Summer-Internships--Investment_2026-599</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;intern · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/XMLNAME-2027-Summer-Internships--Investment_2026-599</guid>
+      <pubDate>Fri, 18 Dec 2026 21:08:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [portfolio_management] Brookfield Asset Management — Associate, Capital Markets (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Associate--Capital-Markets_2026-574</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Associate--Capital-Markets_2026-574</guid>
+      <pubDate>Fri, 18 Dec 2026 21:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [portfolio_management] Brookfield Asset Management — Vice President, Asset Backed Finance (IG) (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Vice-President--Asset-Backed-Finance--IG-_2026-274</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Vice-President--Asset-Backed-Finance--IG-_2026-274</guid>
+      <pubDate>Fri, 18 Dec 2026 21:06:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_development] Balyasny Asset Management — Quantitative Developer - Alpha Capture (Summer Internship) (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;intern · not_specified · Python, C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860</guid>
-      <pubDate>Thu, 17 Dec 2026 21:46:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:05:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_development] Citadel Securities — Crypto Quantitative Developer (New York, London)</title>
       <link>https://www.citadelsecurities.com/careers/details/crypto-quantitative-developer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, London&lt;/p&gt;&lt;p&gt;mid · not_specified · C++ · $262,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/crypto-quantitative-developer/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:45:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:04:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_development] Millennium — Quantitative Developer - Equity Volatility Execution (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755959686249</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · C · $212,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755959686249</guid>
-      <pubDate>Thu, 17 Dec 2026 21:44:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:03:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] AQR Capital — AQR Discovery - Early Engagement Program (Greenwich)</title>
       <link>https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645</link>
       <description>&lt;p&gt;AQR Capital&lt;/p&gt;&lt;p&gt;Greenwich&lt;/p&gt;&lt;p&gt;intern · onsite&lt;/p&gt;</description>
       <guid isPermaLink="false">https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645</guid>
-      <pubDate>Thu, 17 Dec 2026 21:43:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [quantitative_research] Engineers Gate — Quantitative Researcher (New York)</title>
+      <link>https://job-boards.greenhouse.io/engineersgate/jobs/8456943</link>
+      <description>&lt;p&gt;Engineers Gate&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · onsite · Python · $175,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://job-boards.greenhouse.io/engineersgate/jobs/8456943</guid>
+      <pubDate>Fri, 18 Dec 2026 21:01:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_research] Optiver — Quantitative Researcher (New York)</title>
       <link>https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/</link>
       <description>&lt;p&gt;Optiver&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, C++, Java · $200,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:42:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] Balyasny Asset Management — Associate Portfolio Manager - Index Rebal (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Associate-Portfolio-Manager---Index-Rebal_REQ8862</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Associate-Portfolio-Manager---Index-Rebal_REQ8862</guid>
-      <pubDate>Thu, 17 Dec 2026 21:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[0] [US] [quantitative_trading] Belvedere Trading — ETF Night Trader (New York)</title>
-      <link>https://jobs.lever.co/belvederetrading/ba297a7e-eb44-4a9f-8f9d-56d9fdf85ac2</link>
-      <description>&lt;p&gt;Belvedere Trading&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;junior · not_specified · Python, SQL&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.lever.co/belvederetrading/ba297a7e-eb44-4a9f-8f9d-56d9fdf85ac2</guid>
-      <pubDate>Thu, 17 Dec 2026 21:40:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] Chicago Trading — Equity Options Volatility Trader  (Chicago)</title>
       <link>https://job-boards.greenhouse.io/chicagotrading/jobs/4745441005</link>
       <description>&lt;p&gt;Chicago Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · not_specified · $212,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/chicagotrading/jobs/4745441005</guid>
-      <pubDate>Thu, 17 Dec 2026 21:39:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:58:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] Citadel Securities — Systematic Options Trader (New York, Miami)</title>
       <link>https://www.citadelsecurities.com/careers/details/systematic-options-trader/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Miami&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, KDB+/Q, SQL · $225,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/systematic-options-trader/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:38:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] Citadel Securities — Systematic Trader (New York, Dublin, Gurgaon, Hong Kong, London, Singapore)</title>
       <link>https://www.citadelsecurities.com/careers/details/systematic-trader/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, Dublin, Gurgaon, Hong Kong, London, Singapore&lt;/p&gt;&lt;p&gt;mid · not_specified · Python · $237,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/systematic-trader/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:37:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:56:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] DV Trading — Junior Fixed Income Relative Value Trader (Chicago)</title>
       <link>https://job-boards.greenhouse.io/dvtrading/jobs/4742897005</link>
       <description>&lt;p&gt;DV Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · onsite&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/dvtrading/jobs/4742897005</guid>
-      <pubDate>Thu, 17 Dec 2026 21:36:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:55:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] DV Trading — Junior Trader - Fixed Income (Chicago)</title>
       <link>https://job-boards.greenhouse.io/dvtrading/jobs/4708586005</link>
       <description>&lt;p&gt;DV Trading&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · onsite&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/dvtrading/jobs/4708586005</guid>
-      <pubDate>Thu, 17 Dec 2026 21:35:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [quantitative_trading] Man Group — Equity/Derivatives Trader (Boston)</title>
+      <link>https://job-boards.eu.greenhouse.io/mangroup/jobs/5082179101</link>
+      <description>&lt;p&gt;Man Group&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;mid · not_specified · $115,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://job-boards.eu.greenhouse.io/mangroup/jobs/5082179101</guid>
+      <pubDate>Fri, 18 Dec 2026 20:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] Optiver — Trader (Chicago)</title>
       <link>https://www.optiver.com/join-us/jobs/trading/chicago/trader/</link>
       <description>&lt;p&gt;Optiver&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, C++, Java · $200,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.optiver.com/join-us/jobs/trading/chicago/trader/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:34:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [quantitative_trading] Susquehanna (SIG) — Discovery Event:  High School + First Year College Students (Virtual) (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/11571?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;intern · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/11571?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [quantitative_trading] Virtu — Quantitative Trader  (Chicago)</title>
       <link>https://job-boards.greenhouse.io/virtu/jobs/4326632002</link>
       <description>&lt;p&gt;Virtu&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;junior · not_specified · Python, SQL, Java, C++ · $175,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/virtu/jobs/4326632002</guid>
-      <pubDate>Thu, 17 Dec 2026 21:33:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:50:00 +0000</pubDate>
     </item>
     <item>
-      <title>[0] [US] [sales_trading] Old Mission Capital — ETF Sales Trader - 2027 Graduate Program (August Start)  (New York)</title>
-      <link>https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d</link>
-      <description>&lt;p&gt;Old Mission Capital&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;junior · not_specified · Python, SQL · $100,000&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d</guid>
-      <pubDate>Thu, 17 Dec 2026 21:32:00 +0000</pubDate>
+      <title>[0] [US] [sales_trading] Brookfield Asset Management — Analyst/Associate, Global Client Group – Diligence Management (Private Equity) (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Analyst-Associate--Global-Client-Group---Diligence-Management--Private-Equity-_R2054148</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Analyst-Associate--Global-Client-Group---Diligence-Management--Private-Equity-_R2054148</guid>
+      <pubDate>Fri, 18 Dec 2026 20:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [sales_trading] Brookfield Asset Management — Associate, Investor Relations (Global Opportunities) (Los Angeles)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Associate--Investor-Relations--Global-Opportunities-_2026-584</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Los Angeles&lt;/p&gt;&lt;p&gt;mid · not_specified · $140,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Los-Angeles-California/Associate--Investor-Relations--Global-Opportunities-_2026-584</guid>
+      <pubDate>Fri, 18 Dec 2026 20:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [sales_trading] Brookfield Asset Management — Senior Associate, Investor Relations - Emerging Markets Equities (Stamford)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Stamford-Connecticut/Senior-Associate--Investor-Relations---Emerging-Markets-Equities_2026-511-3</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;Stamford&lt;/p&gt;&lt;p&gt;senior · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Stamford-Connecticut/Senior-Associate--Investor-Relations---Emerging-Markets-Equities_2026-511-3</guid>
+      <pubDate>Fri, 18 Dec 2026 20:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [sales_trading] Brookfield Asset Management — Summer MBA Associate ~ Client Relationship Management (New York)</title>
+      <link>https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Summer-2026-MBA-Associate--Global-Client-Group_R2054204</link>
+      <description>&lt;p&gt;Brookfield Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;intern · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Summer-2026-MBA-Associate--Global-Client-Group_R2054204</guid>
+      <pubDate>Fri, 18 Dec 2026 20:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [sales_trading] PIMCO — Senior Vice President, Alternatives Strategic Accounts (New York)</title>
+      <link>https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/Senior-Vice-President--Alternatives-Strategic-Accounts_R107146</link>
+      <description>&lt;p&gt;PIMCO&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;vp_director · not_specified&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/Senior-Vice-President--Alternatives-Strategic-Accounts_R107146</guid>
+      <pubDate>Fri, 18 Dec 2026 20:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [sales_trading] Susquehanna (SIG) — Research Sales Internship: Summer 2027 (New York)</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15743?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;intern · not_specified · $105,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15743?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Arrowstreet Capital — Senior Desktop Engineer (Boston)</title>
+      <link>https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet/job/Boston/Senior-Desktop-Engineer_R1483</link>
+      <description>&lt;p&gt;Arrowstreet Capital&lt;/p&gt;&lt;p&gt;Boston&lt;/p&gt;&lt;p&gt;senior · not_specified · $215,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet/job/Boston/Senior-Desktop-Engineer_R1483</guid>
+      <pubDate>Fri, 18 Dec 2026 20:43:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Balyasny Asset Management — Macro Software Engineer (New York)</title>
       <link>https://bambusdev.my.site.com/s/details?jobReq=Macro-Software-Engineer_REQ8856</link>
       <description>&lt;p&gt;Balyasny Asset Management&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, Java, C#, C++, Rust&lt;/p&gt;</description>
       <guid isPermaLink="false">https://bambusdev.my.site.com/s/details?jobReq=Macro-Software-Engineer_REQ8856</guid>
-      <pubDate>Thu, 17 Dec 2026 21:31:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:42:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Citadel Securities — Full Stack Software Engineer (New York, London, Sydney)</title>
       <link>https://www.citadelsecurities.com/careers/details/full-stack-software-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York, London, Sydney&lt;/p&gt;&lt;p&gt;mid · not_specified · TypeScript, C++, Python · $262,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/full-stack-software-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:41:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Citadel Securities — Principal Data Visualization Engineer (New York)</title>
       <link>https://www.citadelsecurities.com/careers/details/principal-data-visualization-engineer/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;lead · not_specified · TypeScript, Python · $262,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/principal-data-visualization-engineer/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:29:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:40:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Citadel Securities — Software Engineer in Test (SDET) (New York)</title>
       <link>https://www.citadelsecurities.com/careers/details/software-engineer-in-test-sdet/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, C++, KDB+/Q, Rust, Go, Haskell, OCaml · $262,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/software-engineer-in-test-sdet/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:28:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:39:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Citadel Securities — UI Engineer (Contractor) (New York)</title>
       <link>https://www.citadelsecurities.com/careers/details/ui-engineer-contractor/</link>
       <description>&lt;p&gt;Citadel Securities&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · JavaScript, TypeScript · $262,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.citadelsecurities.com/careers/details/ui-engineer-contractor/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:27:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:38:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] DRW — Platform Engineer (Chicago, London, New York)</title>
       <link>https://www.drw.com/work-at-drw/listings/platform-engineer-3670994</link>
       <description>&lt;p&gt;DRW&lt;/p&gt;&lt;p&gt;Chicago, London, New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, Go · $200,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.drw.com/work-at-drw/listings/platform-engineer-3670994</guid>
-      <pubDate>Thu, 17 Dec 2026 21:26:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:37:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] DRW — Senior IAM Engineer (Chicago)</title>
       <link>https://www.drw.com/work-at-drw/listings/senior-iam-engineer-3544801</link>
       <description>&lt;p&gt;DRW&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · not_specified · Python, Go · $175,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.drw.com/work-at-drw/listings/senior-iam-engineer-3544801</guid>
-      <pubDate>Thu, 17 Dec 2026 21:25:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] DRW — Senior Vulnerability Management Analyst (Austin)</title>
+      <link>https://www.drw.com/work-at-drw/listings/senior-vulnerability-management-analyst-3679555</link>
+      <description>&lt;p&gt;DRW&lt;/p&gt;&lt;p&gt;Austin&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.drw.com/work-at-drw/listings/senior-vulnerability-management-analyst-3679555</guid>
+      <pubDate>Fri, 18 Dec 2026 20:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] DRW — Senior Vulnerability Management Analyst (New York)</title>
+      <link>https://www.drw.com/work-at-drw/listings/senior-vulnerability-management-analyst-3679565</link>
+      <description>&lt;p&gt;DRW&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, SQL · $150,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.drw.com/work-at-drw/listings/senior-vulnerability-management-analyst-3679565</guid>
+      <pubDate>Fri, 18 Dec 2026 20:34:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Group One — Quality Assurance Analyst (Chicago)</title>
       <link>https://group1.applicantpro.com/jobs/4300024</link>
       <description>&lt;p&gt;Group One&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;mid · not_specified · C#&lt;/p&gt;</description>
       <guid isPermaLink="false">https://group1.applicantpro.com/jobs/4300024</guid>
-      <pubDate>Thu, 17 Dec 2026 21:24:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:33:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Hudson River Trading — Site Reliability Engineer - Enterprise Technology (New York)</title>
       <link>https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474271</link>
       <description>&lt;p&gt;Hudson River Trading&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · Python · $225,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474271</guid>
-      <pubDate>Thu, 17 Dec 2026 21:23:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:32:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Hudson River Trading — Site Reliability Engineer, Storage - Enterprise Technology (New York)</title>
       <link>https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474268</link>
       <description>&lt;p&gt;Hudson River Trading&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · Python · $225,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474268</guid>
-      <pubDate>Thu, 17 Dec 2026 21:22:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:31:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] IMC — 2027 Launchpad Software Engineer Program (Chicago)</title>
       <link>https://www.imc.com/eu/careers/jobs/5039502101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;intern · not_specified · Java, C++&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5039502101</guid>
-      <pubDate>Thu, 17 Dec 2026 21:21:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] IMC — HPC Storage Engineer (Chicago)</title>
       <link>https://www.imc.com/eu/careers/jobs/5072884101</link>
       <description>&lt;p&gt;IMC&lt;/p&gt;&lt;p&gt;Chicago&lt;/p&gt;&lt;p&gt;senior · not_specified · Rust, Python, Go, Bash · $190,000&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.imc.com/eu/careers/jobs/5072884101</guid>
-      <pubDate>Thu, 17 Dec 2026 21:20:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:29:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Millennium — Application Security Engineer (New York)</title>
       <link>https://mlp.eightfold.ai/careers/job/755959872609</link>
       <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · $212,500&lt;/p&gt;</description>
       <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755959872609</guid>
-      <pubDate>Thu, 17 Dec 2026 21:19:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Millennium — Server Lifecycle Automation Engineer (New York)</title>
+      <link>https://mlp.eightfold.ai/careers/job/755956008377</link>
+      <description>&lt;p&gt;Millennium&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;junior · not_specified · Python · $212,500&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://mlp.eightfold.ai/careers/job/755956008377</guid>
+      <pubDate>Fri, 18 Dec 2026 20:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Point72 — Storage Support Engineer (New York)</title>
+      <link>https://careers.point72.com/CSJobDetail?jobName=storage-support-engineer&amp;jobCode=PIT-0015005&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</link>
+      <description>&lt;p&gt;Point72&lt;/p&gt;&lt;p&gt;New York&lt;/p&gt;&lt;p&gt;senior · not_specified · Python · $175,000&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.point72.com/CSJobDetail?jobName=storage-support-engineer&amp;jobCode=PIT-0015005&amp;location=New%20York&amp;locale=English&amp;retURL=/CSCareerSearch</guid>
+      <pubDate>Fri, 18 Dec 2026 20:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Susquehanna (SIG) — Associate Linux/Windows Engineer - New Grad (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15677?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;junior · onsite · Python, Bash&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15677?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Susquehanna (SIG) — Associate Linux/Windows Engineer | Platform Services | Experienced Hire (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15710?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;mid · onsite · Python, Bash&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15710?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Susquehanna (SIG) — Production Engineer - Mid (Multiple Openings) (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/15842?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;mid · not_specified · Python, C++, Bash, Java&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/15842?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:23:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Susquehanna (SIG) — QA Engineer | Regulatory Reporting | Experienced Hire (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/9792?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;mid · onsite · Python, SQL, Java&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/9792?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[0] [US] [software_engineering] Susquehanna (SIG) — Site Reliability Engineer | Linux Platform Development | Experienced Hire (Bala Cynwyd (Greater Philadelphia))</title>
+      <link>https://careers.sig.com/global-susquehanna/jobs/8728?lang=en-us</link>
+      <description>&lt;p&gt;Susquehanna (SIG)&lt;/p&gt;&lt;p&gt;Bala Cynwyd (Greater Philadelphia)&lt;/p&gt;&lt;p&gt;senior · onsite · Python, Bash&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://careers.sig.com/global-susquehanna/jobs/8728?lang=en-us</guid>
+      <pubDate>Fri, 18 Dec 2026 20:21:00 +0000</pubDate>
     </item>
     <item>
       <title>[0] [US] [software_engineering] Voloridge — Senior Cybersecurity Engineer (Jupiter)</title>
       <link>https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4552841009</link>
       <description>&lt;p&gt;Voloridge&lt;/p&gt;&lt;p&gt;Jupiter&lt;/p&gt;&lt;p&gt;senior · not_specified · Python&lt;/p&gt;</description>
       <guid isPermaLink="false">https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4552841009</guid>
-      <pubDate>Thu, 17 Dec 2026 21:18:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:20:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
