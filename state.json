@@ -5540,6 +5540,17 @@
 "score": 0,
 "title": "[Remote] PathAI — Machine Learning Engineer II (Applied Research & Model Development) (IN, USA | Boston, NY, USA)"
 },
+"https://builtin.com/job/machine-learning-engineer-ii/13795006": {
+"bow": 3.7,
+"desc": "<p>Uber</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-19",
+"hits": 2,
+"key": "ubermachinelearningengineerii",
+"link": "https://builtin.com/job/machine-learning-engineer-ii/13795006",
+"posted": "2026-12-19",
+"score": 4,
+"title": "[Bay] Uber — Machine Learning Engineer II (San Francisco Bay Area, CA)"
+},
 "https://builtin.com/job/machine-learning-engineer-iv-data/13322912": {
 "bow": 2.2,
 "desc": "<p>ACV</p><p>ON, CAN | United States</p><p>via Built In</p>",
@@ -5604,6 +5615,17 @@
 "posted": "2026-12-12",
 "score": 4,
 "title": "[Remote] Base Operations — Machine Learning Engineer (United States)"
+},
+"https://builtin.com/job/machine-learning-engineer/13786691": {
+"bow": 1.5,
+"desc": "<p>GE Healthcare</p><p>USA</p><p>via Built In</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "gehealthcaremachinelearningengineer",
+"link": "https://builtin.com/job/machine-learning-engineer/13786691",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Remote] GE Healthcare — Machine Learning Engineer (USA)"
 },
 "https://builtin.com/job/machine-learning-ml-engineer/13704846": {
 "bow": 2.9,
@@ -6391,6 +6413,17 @@
 "score": 2,
 "title": "[Bay] LiveRamp — Sr. Data Scientist (San Francisco Bay Area, CA)"
 },
+"https://builtin.com/job/sr-data-scientist/13784917": {
+"bow": 2.3,
+"desc": "<p>Cohere Health</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-19",
+"hits": 2,
+"key": "coherehealthsrdatascientist",
+"link": "https://builtin.com/job/sr-data-scientist/13784917",
+"posted": "2026-12-19",
+"score": 3,
+"title": "[Remote] Cohere Health — Sr. Data Scientist (United States)"
+},
 "https://builtin.com/job/sr-machine-learning-engineer-adtech-remote-international/12719782": {
 "bow": 6.7,
 "desc": "<p>PulsePoint</p><p>Newark, NJ, USA</p><p>via Built In</p>",
@@ -6467,6 +6500,17 @@
 "posted": "2026-11-25",
 "score": 0,
 "title": "[Bay] General Motors — Staff AI/ML Engineer (Sunnyvale, CA, USA)"
+},
+"https://builtin.com/job/staff-ai-ml-engineer/13797962": {
+"bow": 2.1,
+"desc": "<p>Nokia</p><p>United States | Dallas, TX, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-19",
+"hits": 2,
+"key": "nokiastaffaimlengineer",
+"link": "https://builtin.com/job/staff-ai-ml-engineer/13797962",
+"posted": "2026-12-19",
+"score": 3,
+"title": "[Remote] Nokia — Staff AI/ML Engineer (United States | Dallas, TX, USA)"
 },
 "https://builtin.com/job/staff-ai-native-devops-engineer/13754485": {
 "bow": 0.5,
@@ -6563,6 +6607,17 @@
 "posted": "2026-11-17",
 "score": 0,
 "title": "[Remote] Pomelo Care — Staff Data Scientist, Healthcare Economics (United States)"
+},
+"https://builtin.com/job/staff-data-scientist-ml-engineer/13797974": {
+"bow": 1.8,
+"desc": "<p>Root</p><p>United States</p><p>via Built In</p>",
+"first_seen": "2026-12-19",
+"hits": 1,
+"key": "rootstaffdatascientistmlengineer",
+"link": "https://builtin.com/job/staff-data-scientist-ml-engineer/13797974",
+"posted": "2026-12-19",
+"score": 1,
+"title": "[Remote] Root — Staff Data Scientist / ML Engineer (United States)"
 },
 "https://builtin.com/job/staff-data-scientist-pricing/12944430": {
 "bow": 1.1,
@@ -10323,6 +10378,39 @@
 "posted": "2026-12-18",
 "score": 6,
 "title": "[Bay] Apple — Machine Learning Research Engineer, Siri Agent Modeling (Cupertino)"
+},
+"https://jobs.apple.com/en-us/details/200701400/machine-learning-systems-engineer-video-computer-vision": {
+"bow": 1.7,
+"desc": "<p>Apple</p><p>Sunnyvale</p><p>Machine Learning and AI</p>",
+"first_seen": "2026-12-19",
+"hits": 3,
+"key": "applemachinelearningsystemsengineervideocomputervision",
+"link": "https://jobs.apple.com/en-us/details/200701400/machine-learning-systems-engineer-video-computer-vision",
+"posted": "2026-12-19",
+"score": 6,
+"title": "[Bay] Apple — Machine Learning Systems Engineer – Video Computer Vision (Sunnyvale)"
+},
+"https://jobs.apple.com/en-us/details/200701684/applied-ai-engineer-health": {
+"bow": 1.4,
+"desc": "<p>Apple</p><p>Cupertino</p><p>Hardware</p>",
+"first_seen": "2026-12-19",
+"hits": 2,
+"key": "appleappliedaiengineerhealth",
+"link": "https://jobs.apple.com/en-us/details/200701684/applied-ai-engineer-health",
+"posted": "2026-12-19",
+"score": 4,
+"title": "[Bay] Apple — Applied AI Engineer - Health (Cupertino)"
+},
+"https://jobs.apple.com/en-us/details/200701938/senior-experiential-marketer-apple-ads-amr": {
+"bow": 0.2,
+"desc": "<p>Apple</p><p>Cupertino</p><p>Marketing</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "appleseniorexperientialmarketerappleadsamr",
+"link": "https://jobs.apple.com/en-us/details/200701938/senior-experiential-marketer-apple-ads-amr",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Bay] Apple — Senior Experiential Marketer, Apple Ads (AMR) (Cupertino)"
 },
 "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2": {
 "bow": 1.1,
@@ -14588,6 +14676,17 @@
 "score": 8,
 "title": "[Remote] ICONMA, LLC — AI Engineer – Generative AI & Agentic AI (RAG, LLM, Claude AI/GitHub Copilot) (Remote, OH, US, United States)"
 },
+"https://nlppeople.com/jobs/ai-engineer-san-mateo-2": {
+"bow": 1.0,
+"desc": "<p>Pytho AI</p><p>San Mateo, United States</p><p>AI and LLM Engineers</p>",
+"first_seen": "2026-12-18",
+"hits": 3,
+"key": "pythoaiaiengineer",
+"link": "https://nlppeople.com/jobs/ai-engineer-san-mateo-2",
+"posted": "2026-12-18",
+"score": 6,
+"title": "[Bay] Pytho AI — AI Engineer (San Mateo, United States)"
+},
 "https://nlppeople.com/jobs/ai-infrastructure-engineer-senior-remote-united-states": {
 "desc": "<p>Tessera Labs</p><p>Remote, United States, United States</p><p>AI and LLM Engineers</p>",
 "first_seen": "2026-12-03",
@@ -14659,6 +14758,17 @@
 "link": "https://nlppeople.com/jobs/data-and-applied-scientist-successfactors-hcm-palo-alto-palo-alto",
 "posted": "2026-12-08",
 "title": "[Bay] SAP IT Business Systeme — Data and Applied Scientist, SuccessFactors HCM, Palo Alto (Palo Alto, United States)"
+},
+"https://nlppeople.com/jobs/founding-machine-learning-research-engineer-san-mateo-california-united-states": {
+"bow": 1.2,
+"desc": "<p>HFBAC (Hiring For and Building Awesome Companies)</p><p>San Mateo, California, United States, United States</p><p>Machine Learning Engineers</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "hfbachiringforandbuildingawesomecompaniesfoundingmachinelearningresearchengineer",
+"link": "https://nlppeople.com/jobs/founding-machine-learning-research-engineer-san-mateo-california-united-states",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[Bay] HFBAC (Hiring For and Building Awesome Companies) — Founding Machine Learning / Research Engineer (San Mateo, California, United States, United States)"
 },
 "https://nlppeople.com/jobs/genai-evaluation-engineer-fully-remote-us": {
 "desc": "<p>MasterApp Labs</p><p>Fully Remote - US, United States</p><p>AI and LLM Engineers</p>",
@@ -15037,6 +15147,17 @@
 "link": "https://nlppeople.com/jobs/senior-data-and-applied-scientist-palo-alto",
 "posted": "2026-12-09",
 "title": "[Bay] SAP IT Business Systeme — Senior Data and Applied Scientist (Palo Alto, United States)"
+},
+"https://nlppeople.com/jobs/senior-machine-learning-engineer-remote-us-2": {
+"bow": 1.6,
+"desc": "<p>CubiCasa</p><p>Remote - US, United States</p><p>AI and LLM Engineers</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "cubicasaseniormachinelearningengineer",
+"link": "https://nlppeople.com/jobs/senior-machine-learning-engineer-remote-us-2",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[Remote] CubiCasa — Senior Machine Learning Engineer (Remote - US, United States)"
 },
 "https://nlppeople.com/jobs/senior-machine-learning-engineer-robotics-santa-clara": {
 "desc": "<p>Xpeng Motors</p><p>Santa Clara, United States</p><p>Machine Learning Engineers</p>",
@@ -17408,6 +17529,17 @@
 "score": 4,
 "title": "[Remote] Global Development Incubator — Lead Full Stack Engineer, AI x LMIC governments"
 },
+"https://www.theantijobboard.com/startups/job/lead-physical-ai-researcher-at-lg-electronics-3fdf0343e0b2": {
+"bow": 1.0,
+"desc": "<p>LG Electronics</p><p>Santa Clara, CA, US</p>",
+"first_seen": "2026-10-23",
+"hits": 2,
+"key": "lgelectronicsleadphysicalairesearcher",
+"link": "https://www.theantijobboard.com/startups/job/lead-physical-ai-researcher-at-lg-electronics-3fdf0343e0b2",
+"posted": "2026-10-23",
+"score": 4,
+"title": "[Bay] LG Electronics — Lead Physical AI Researcher (Santa Clara, CA, US)"
+},
 "https://www.theantijobboard.com/startups/job/lead-software-engineer-agentic-ai-and-full-stack-at-jirav-6ab74308d4db": {
 "bow": 0.6,
 "desc": "<p>Jirav</p>",
@@ -17462,6 +17594,17 @@
 "posted": "2026-12-18",
 "score": 12,
 "title": "[Remote] EverAI — LLM Engineer — Post-Training (Remote - Ireland)"
+},
+"https://www.theantijobboard.com/startups/job/llm-engineer-post-training-remote-portugal-at-everai-ba3bbbaa4ff0": {
+"bow": 2.0,
+"desc": "<p>EverAI</p>",
+"first_seen": "2026-11-20",
+"hits": 6,
+"key": "everaillmengineerposttrainingremoteportugal",
+"link": "https://www.theantijobboard.com/startups/job/llm-engineer-post-training-remote-portugal-at-everai-ba3bbbaa4ff0",
+"posted": "2026-11-20",
+"score": 12,
+"title": "[Remote] EverAI — LLM Engineer — Post-Training (Remote - Portugal)"
 },
 "https://www.theantijobboard.com/startups/job/llm-engineer-post-training-remote-romania-at-everai-b318b4c7af43": {
 "bow": 2.0,
@@ -17605,6 +17748,17 @@
 "posted": "2026-12-12",
 "score": 3,
 "title": "[Bay] Primitive Instruments — Machine Learning Engineer (New York, NY, US | San Francisco Bay Area, CA, US)"
+},
+"https://www.theantijobboard.com/startups/job/machine-learning-engineer-at-unitx-labs-714b4538ba22": {
+"bow": 1.0,
+"desc": "<p>UnitX</p><p>Milpitas, CA, US</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "unitxmachinelearningengineer",
+"link": "https://www.theantijobboard.com/startups/job/machine-learning-engineer-at-unitx-labs-714b4538ba22",
+"posted": "2026-12-18",
+"score": 1,
+"title": "[Bay] UnitX — Machine Learning Engineer (Milpitas, CA, US)"
 },
 "https://www.theantijobboard.com/startups/job/machine-learning-engineer-m-f-d-at-hilo-by-aktiia-b26939542bbf": {
 "bow": 1.7,
@@ -18519,6 +18673,28 @@
 "score": 8,
 "title": "[Remote] NovoEd — Senior AI Engineer"
 },
+"https://www.theantijobboard.com/startups/job/senior-ai-engineer-at-servicetitan-e73c4e950e54": {
+"bow": 1.1,
+"desc": "<p>ServiceTitan</p>",
+"first_seen": "2026-12-19",
+"hits": 4,
+"key": "servicetitansenioraiengineer",
+"link": "https://www.theantijobboard.com/startups/job/senior-ai-engineer-at-servicetitan-e73c4e950e54",
+"posted": "2026-12-19",
+"score": 6,
+"title": "[Remote] ServiceTitan — Senior AI Engineer"
+},
+"https://www.theantijobboard.com/startups/job/senior-ai-engineer-at-sibill-ebcdc4b7dab9": {
+"bow": 0.6,
+"desc": "<p>Sibill</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "sibillsenioraiengineer",
+"link": "https://www.theantijobboard.com/startups/job/senior-ai-engineer-at-sibill-ebcdc4b7dab9",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[Remote] Sibill — Senior AI Engineer"
+},
 "https://www.theantijobboard.com/startups/job/senior-ai-engineer-credit-at-alt-platform-inc-b3e5d1592cf5": {
 "bow": 0.5,
 "desc": "<p>Alt Platform</p><p>New York, NY, US</p>",
@@ -18871,6 +19047,17 @@
 "score": 0,
 "title": "[Remote] Aledade — Senior Data Platform Engineer II (Snowflake)"
 },
+"https://www.theantijobboard.com/startups/job/senior-data-science-consultant-at-ogc-global-52b4629528f6": {
+"bow": 1.3,
+"desc": "<p>OGC Global</p><p>Washington, DC, US</p>",
+"first_seen": "2026-11-02",
+"hits": 2,
+"key": "ogcglobalseniordatascienceconsultant",
+"link": "https://www.theantijobboard.com/startups/job/senior-data-science-consultant-at-ogc-global-52b4629528f6",
+"posted": "2026-11-02",
+"score": 2,
+"title": "[Remote] OGC Global — Senior Data Science Consultant (Washington, DC, US)"
+},
 "https://www.theantijobboard.com/startups/job/senior-data-scientist-at-dataiku-dcb5b5a61388": {
 "bow": 0.6,
 "desc": "<p>Dataiku</p>",
@@ -19102,6 +19289,17 @@
 "score": 4,
 "title": "[Bay] NewsBreak — Senior IT & Internal Systems Engineer (AI-First) (Mountain View, CA, US)"
 },
+"https://www.theantijobboard.com/startups/job/senior-machine-learning-engineer-at-clearcapital-596c40395829": {
+"bow": 1.5,
+"desc": "<p>Clear Capital</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "clearcapitalseniormachinelearningengineer",
+"link": "https://www.theantijobboard.com/startups/job/senior-machine-learning-engineer-at-clearcapital-596c40395829",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[Remote] Clear Capital — Senior Machine Learning Engineer"
+},
 "https://www.theantijobboard.com/startups/job/senior-machine-learning-engineer-autonomous-driving-at-may-mobility-fcdcaa6ef198": {
 "bow": 1.2,
 "desc": "<p>May Mobility</p>",
@@ -19200,6 +19398,17 @@
 "posted": "2026-12-18",
 "score": 7,
 "title": "[Bay] Getwing — Senior Paid Media Specialist, Google Ads (San Francisco, CA, US)"
+},
+"https://www.theantijobboard.com/startups/job/senior-privacy-and-ai-governance-specialist-at-geotab-a4b28e1f80ed": {
+"bow": 0.2,
+"desc": "<p>Geotab</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "geotabseniorprivacyandaigovernancespecialist",
+"link": "https://www.theantijobboard.com/startups/job/senior-privacy-and-ai-governance-specialist-at-geotab-a4b28e1f80ed",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[Remote] Geotab — Senior Privacy and AI Governance Specialist"
 },
 "https://www.theantijobboard.com/startups/job/senior-research-engineer-ai-evaluation-at-system-3ac5d395e5f9": {
 "bow": 3.6,
@@ -19817,6 +20026,17 @@
 "score": 0,
 "title": "[Remote] Twist Bioscience — Sr Scientific Development Specialist, Antibody Discovery"
 },
+"https://www.theantijobboard.com/startups/job/sr-software-engineer-search-at-cribl-8859b2d751d6": {
+"bow": 1.6,
+"desc": "<p>Cribl</p><p>CA, US | Sacramento, CA, US</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "criblsrsoftwareengineersearch",
+"link": "https://www.theantijobboard.com/startups/job/sr-software-engineer-search-at-cribl-8859b2d751d6",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[Remote] Cribl — Sr Software Engineer, Search (CA, US | Sacramento, CA, US)"
+},
 "https://www.theantijobboard.com/startups/job/sr-staff-machine-learning-scientist-r14404-at-oportun-dfad133d5457": {
 "bow": 1.6,
 "desc": "<p>Oportun</p>",
@@ -19948,6 +20168,17 @@
 "posted": "2026-12-16",
 "score": 14,
 "title": "[Bay] Trustly — Staff Engineer - Machine Learning Platform (San Francisco, CA, US | New York, NY, US)"
+},
+"https://www.theantijobboard.com/startups/job/staff-enterprise-ai-systems-engineer-at-boulevard-2f0db05af86c": {
+"bow": 0.2,
+"desc": "<p>Boulevard</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "boulevardstaffenterpriseaisystemsengineer",
+"link": "https://www.theantijobboard.com/startups/job/staff-enterprise-ai-systems-engineer-at-boulevard-2f0db05af86c",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[Remote] Boulevard — Staff Enterprise AI Systems Engineer"
 },
 "https://www.theantijobboard.com/startups/job/staff-it-infrastructure-and-ai-platform-engineer-at-faire-d08fb6f189c8": {
 "bow": 0.5,
@@ -20147,6 +20378,17 @@
 "score": 0,
 "title": "[Bay] Lila Sciences — Staff / Principal Security Engineer, AI Safety and Security (London, GB | San Francisco, CA, US | Alewife, MA, US)"
 },
+"https://www.theantijobboard.com/startups/job/staff-software-development-engineer-enterprise-ai-platform-5069-at-grail-96d7ed0481fd": {
+"bow": 1.3,
+"desc": "<p>GRAIL</p><p>Sunnyvale, CA, US | Durham, NC, US</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "grailstaffsoftwaredevelopmentengineerenterpriseaiplatform5069",
+"link": "https://www.theantijobboard.com/startups/job/staff-software-development-engineer-enterprise-ai-platform-5069-at-grail-96d7ed0481fd",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[Bay] GRAIL — Staff Software Development Engineer - Enterprise AI Platform #5069 (Sunnyvale, CA, US | Durham, NC, US)"
+},
 "https://www.theantijobboard.com/startups/job/staff-software-engineer-ai-agents-at-whirl-ai-56b945d00df8": {
 "bow": 0.4,
 "desc": "<p>Whirl AI</p>",
@@ -20179,6 +20421,17 @@
 "posted": "2026-12-14",
 "score": 2,
 "title": "[Remote] Wheel — Staff Software Engineer, AI-Native Systems"
+},
+"https://www.theantijobboard.com/startups/job/staff-software-engineer-ai-platform-at-headway-79b2b6699d29": {
+"bow": 1.2,
+"desc": "<p>Headway</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "headwaystaffsoftwareengineeraiplatform",
+"link": "https://www.theantijobboard.com/startups/job/staff-software-engineer-ai-platform-at-headway-79b2b6699d29",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[Remote] Headway — Staff Software Engineer, AI Platform"
 },
 "https://www.theantijobboard.com/startups/job/staff-software-engineer-ai-safety-at-lila-sciences-b9c779cfc39a": {
 "bow": 0.6,
@@ -46505,7 +46758,7 @@
 "title": "[US/CN] Tencent 微信-WeLM Kernel Agent/RSI 系统工程师(深圳/上海) 北京 EWOR GmbH Agentic AI Co-Founder / CCO (100 % remote) (m/f/d) Doha, Ad D"
 },
 "http://careers.tencent.com/jobdesc.html?postId=2128718586930446336": {
-"bow": 0.1,
+"bow": 0.0,
 "desc": "<p>cookllm · Tencent 微信小程序-AI 产品策划-开放能力方向 广州 All Your BI Tech Lead – Terminal.exe Rotterdam, Zuid-Holland, Netherlands virtual7 GmbH Data Analytics Engineer (m/w/d) Homeoffice EWOR GmbH Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) Ahmedabad, Gujarāt, India EWOR GmbH Agentic AI Co-Founder / CCO (100 % remote) (m/f/d) Córdoba, Córdoba, Argentina EWOR GmbH AI Co-Founder / CEO (100 % remote) (m/f/d) Los Angeles, California, United States EWOR GmbH AI Infrastructure Co-Founder / COO (100 % remote) (m/f/d) Remote job EWOR GmbH Consumer AI Co-Founder / CSO (100 % remote) (m/f/d) Porto</p>",
 "first_seen": "2026-12-18",
 "hits": 0,
@@ -50703,6 +50956,17 @@
 "posted": "2026-12-09",
 "title": "[US] Head of Commercial UpDoc Â·"
 },
+"https://freshremoteroles.com/jobs/uprootclean-senior-customer-experience-associate-vfg8khps4x": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Senior Customer Experience Associate Uprootclean Â· Posted 19 December 2026 Remote Canada United States Salary not stated Location: Fully Remote Job Type: Full-Time We&#x27;re hiring support specialists who are excellent in the queue and want to make it smarter. You&#x27;ll answer customers by email, chat, and phone. From day one... n8n , Zapier , SQL + 1 more technologies &lt;</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "seniorcustomerexperienceassociateuprootclean",
+"link": "https://freshremoteroles.com/jobs/uprootclean-senior-customer-experience-associate-vfg8khps4x",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Senior Customer Experience Associate Uprootclean Â·"
+},
 "https://freshremoteroles.com/jobs/uptimeai-technical-consultant-customer-success-and-delivery-e5nsf0304e": {
 "bow": 0.0,
 "desc": "<p>freshremoteroles · Technical Consultant, Customer Success and Delivery UptimeAI Â· Posted 14 December 2026 Remote United States Salary not stated Technical Consultant, Customer Success and Delivery Location: United States (remote) Reports to: VP, Customer Success and Delivery Employment type: Full-time UptimeAI is a US-headquartered industrial... SAP , SQL , Python U</p>",
@@ -50862,6 +51126,160 @@
 "link": "https://freshremoteroles.com/jobs/wealthbox-vice-president-of-customer-support-9wjcbwc0r8",
 "posted": "2026-12-04",
 "title": "[US] Vice President of Customer Support Wealthbox Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-brand-strategist-ppsr0emy6a": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Brand Strategist Webflow Â· Posted 19 December 2026 Remote United States $178,000 - $222,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "brandstrategistwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-brand-strategist-ppsr0emy6a",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Brand Strategist Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-content-strategy-and-orchestration-lead-8ssryyyv2v": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Content Strategy &amp; Orchestration Lead Webflow Â· Posted 19 December 2026 Remote Canada United States $179,000 - $224,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "contentstrategyorchestrationleadwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-content-strategy-and-orchestration-lead-8ssryyyv2v",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Content Strategy & Orchestration Lead Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-corporate-account-executive-west-j3hp1mzwxw": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Corporate Account Executive - West Webflow Â· Posted 19 December 2026 Remote Canada United States Salary not stated Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "corporateaccountexecutivewestwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-corporate-account-executive-west-j3hp1mzwxw",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Corporate Account Executive - West Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-enterprise-account-executive-east-69ayrhy710": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Enterprise Account Executive - East Webflow Â· Posted 19 December 2026 Remote Canada United States $304,000 - $380,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "enterpriseaccountexecutiveeastwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-enterprise-account-executive-east-69ayrhy710",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Enterprise Account Executive - East Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-growth-account-executive-east-96d0jezsga": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Growth Account Executive - East Webflow Â· Posted 19 December 2026 Remote Canada United States Salary not stated Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "growthaccountexecutiveeastwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-growth-account-executive-east-96d0jezsga",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Growth Account Executive - East Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-growth-account-executive-west-27c1tecazf": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Growth Account Executive - West Webflow Â· Posted 19 December 2026 Remote Canada United States Salary not stated Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "growthaccountexecutivewestwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-growth-account-executive-west-27c1tecazf",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Growth Account Executive - West Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-manager-business-technology-tyw0gmxprr": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Manager, Business Technology Webflow Â· Posted 19 December 2026 Remote Canada United States $170,800 - $205,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... NetSuite , Zip , Stripe + 2 more technologies W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "managerbusinesstechnologywebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-manager-business-technology-tyw0gmxprr",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Manager, Business Technology Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-senior-community-manager-wmnm4zf31j": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Senior Community Manager Webflow Â· Posted 19 December 2026 Remote Canada United States $150,000 - $180,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... Discord , Slack W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "seniorcommunitymanagerwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-senior-community-manager-wmnm4zf31j",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Senior Community Manager Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-senior-forward-deployed-engineer-partners-wgfkq8za3n": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Senior Forward Deployed Engineer, Partners Webflow Â· Posted 19 December 2026 Remote Canada United States $158,300 - $190,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... HTML , CSS , JavaScript + 2 more technologies W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "seniorforwarddeployedengineerpartnerswebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-senior-forward-deployed-engineer-partners-wgfkq8za3n",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Senior Forward Deployed Engineer, Partners Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-senior-infrastructure-engineer-r35xn79gd0": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Senior Infrastructure Engineer Webflow Â· Posted 19 December 2026 Remote Argentina United States $187,500 - $225,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... AWS , MongoDB , Airflow + 9 more technologies W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "seniorinfrastructureengineerwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-senior-infrastructure-engineer-r35xn79gd0",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Senior Infrastructure Engineer Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-staff-data-engineer-g2hmab4fqh": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Staff Data Engineer Webflow Â· Posted 19 December 2026 Remote United States $212,500 - $255,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... Kafka , Spark , SQL + 3 more technologies W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "staffdataengineerwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-staff-data-engineer-g2hmab4fqh",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Staff Data Engineer Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-staff-product-designer-agentic-cms-5tags5qjc4": {
+"bow": 0.2,
+"desc": "<p>freshremoteroles · Staff Product Designer, Agentic CMS Webflow Â· Posted 19 December 2026 Remote Canada United States $191,700 - $230,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "staffproductdesigneragenticcmswebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-staff-product-designer-agentic-cms-5tags5qjc4",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Staff Product Designer, Agentic CMS Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-staff-product-manager-governance-satb4qpfxb": {
+"bow": 0.2,
+"desc": "<p>freshremoteroles · Staff Product Manager, Governance Webflow Â· Posted 19 December 2026 Remote Canada United States $212,500 - $255,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "staffproductmanagergovernancewebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-staff-product-manager-governance-satb4qpfxb",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Staff Product Manager, Governance Webflow Â·"
+},
+"https://freshremoteroles.com/jobs/webflow-staff-product-marketer-hks9a46754": {
+"bow": 0.2,
+"desc": "<p>freshremoteroles · Staff Product Marketer Webflow Â· Posted 19 December 2026 Remote Canada United States $191,000 - $239,000 a year Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen... HTML , CSS , JavaScript W</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "staffproductmarketerwebflow",
+"link": "https://freshremoteroles.com/jobs/webflow-staff-product-marketer-hks9a46754",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[US] Staff Product Marketer Webflow Â·"
 },
 "https://freshremoteroles.com/jobs/when-director-of-customer-success-when-choice-jtfqp7ynn7": {
 "desc": "<p>freshremoteroles · Director of Customer Success, When Choice When Â· Posted 3 December 2026 Remote United States $150,000 - $170,000 a year Every year, tens of millions of Americans go through a coverage transition: a layoff, a resignation, a move into retirement, a 65th birthday while still working. It is one of the most consequential... HubSpot , Jira</p>",
@@ -54152,6 +54570,17 @@
 "score": 0,
 "title": "[CN] 远程兼职｜招 Mac 和 Windows 测试员各 1 名，80 元/人，当天结算 Eleduck电鸭 远程 12小时27分钟前 12 小时前 订阅职位推送，开启自由职业之旅 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优"
 },
+"https://libnomad.com/job/detail/5353/": {
+"bow": 0.0,
+"desc": "<p>libnomad · 寻找长期技术合伙人｜SEO优化、网络安全、软件开发｜前期资金支持＋项目分红 \n \n \n \n \n \n \n \n \n \n \n \n Eleduck电鸭 \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 23小时25分钟前 \n 23 小时前 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 订阅职位推送，开启自由职业之旅 \n 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优质机会！ \n \n \n ★★★★★ \n 4.8/5 from 1000+ reviews \n \n 添加订阅</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "seoeleduck232523",
+"link": "https://libnomad.com/job/detail/5353/",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[CN] 寻找长期技术合伙人｜SEO优化、网络安全、软件开发｜前期资金支持＋项目分红 Eleduck电鸭 23小时25分钟前 23 小时前 订阅职位推送，开启自由职业之旅 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优质机会！ ★★"
+},
 "https://liftoff.io/job/8486735?gh_jid=8486735": {
 "bow": 0.2,
 "desc": "<p>cookllm · Liftoff Staff Product Manager, Gen AI United States (Remote) Zilliz Developer Advocate - Japan Tokyo, Japan</p>",
@@ -54203,6 +54632,17 @@
 "posted": "2026-12-06",
 "score": 0,
 "title": "[US/Global] Gravity Global: Account Director"
+},
+"https://remoteOK.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121": {
+"bow": 1.5,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "z1techaccountexecutiveadsales",
+"link": "https://remoteOK.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US] Z1 Tech: Account Executive, Ad Sales"
 },
 "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022": {
 "bow": 0.4,
@@ -54374,6 +54814,17 @@
 "score": 1,
 "title": "[US] Ensono: Associate Mainframe Systems Programmer - Network"
 },
+"https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220": {
+"bow": 0.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "thomsonreutersassociatesalesspecialistmlfgrowthteam",
+"link": "https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[US] Thomson Reuters: Associate Sales Specialist - MLF Growth Team"
+},
 "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115": {
 "bow": 0.7,
 "desc": "<p>remoteok · US Only</p>",
@@ -54524,6 +54975,28 @@
 "score": 0,
 "title": "[US] ECP: Customer Success Manager, Strategic Accounts"
 },
+"https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127": {
+"bow": 3.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 6,
+"key": "calmcomdirectordatascience",
+"link": "https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
+"posted": "2026-12-18",
+"score": 9,
+"title": "[US] Calm.com: Director, Data Science"
+},
+"https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215": {
+"bow": 0.8,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "appgatecybersecurityincdirectorofaioperations",
+"link": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US] AppGate Cybersecurity, Inc.: Director of AI Operations"
+},
 "https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961": {
 "bow": 0.6,
 "desc": "<p>remoteok · US Only</p>",
@@ -54588,6 +55061,17 @@
 "posted": "2026-12-10",
 "score": 1,
 "title": "[US] ClickHouse: Enterprise Account Executive - Midwest"
+},
+"https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221": {
+"bow": 0.8,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "redhatenterpriseaccountexecutive",
+"link": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US] Red Hat: Enterprise Account Executive"
 },
 "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877": {
 "bow": 0.8,
@@ -54733,6 +55217,17 @@
 "score": 0,
 "title": "[US] BusRight: Implementation Specialist"
 },
+"https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122": {
+"bow": 0.5,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "xsollaitprocurementspecialist",
+"link": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US] Xsolla: IT Procurement Specialist"
+},
 "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-07",
@@ -54774,6 +55269,17 @@
 "posted": "2026-12-15",
 "score": 0,
 "title": "[US] NielsenIQ: Leadership Development & Culture Lead"
+},
+"https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194": {
+"bow": 1.0,
+"desc": "<p>remoteok · Worldwide</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "duolingolicensingcoordinatorcontractor",
+"link": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[Global] Duolingo: Licensing Coordinator (Contractor)"
 },
 "https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827": {
 "bow": 1.1,
@@ -55021,6 +55527,17 @@
 "score": 5,
 "title": "[US] EVERSANA: Program Specialist II"
 },
+"https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208": {
+"bow": 0.5,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "intermediaprojectmanagerbusinessstrategycontract",
+"link": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US] Intermedia: Project Manager - Business Strategy (CONTRACT)"
+},
 "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887": {
 "bow": 1.1,
 "desc": "<p>remoteok · US Only</p>",
@@ -55095,6 +55612,17 @@
 "posted": "2026-12-13",
 "score": 0,
 "title": "[US] ClickHouse: Regional Sales Director - Commercial, New York"
+},
+"https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225": {
+"bow": 0.5,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "saglobalreqlogicprogramcoordinator",
+"link": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US/Global] sa.global: ReQlogic Program Coordinator"
 },
 "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747": {
 "desc": "<p>remoteok · US Only</p>",
@@ -55330,6 +55858,28 @@
 "posted": "2026-12-14",
 "score": 0,
 "title": "[US] Murmuration: Senior IT Program Manager"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157": {
+"bow": 0.9,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "tiltseniormanageraienabledoperations",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US] Tilt: Senior Manager, AI-Enabled Operations"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124": {
+"bow": 1.9,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "bounteousseniormanagerofnbxdecisioningstrategy",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[US] Bounteous: Senior Manager of NBX Decisioning Strategy"
 },
 "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885": {
 "bow": 1.0,
@@ -55824,6 +56374,17 @@
 "score": 1,
 "title": "[US] Red Hat: Strategic Accounts Manager 3"
 },
+"https://remoteOK.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219": {
+"bow": 0.8,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 1,
+"key": "thomsonreutersstrategicclientmanagergllf",
+"link": "https://remoteOK.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219",
+"posted": "2026-12-18",
+"score": 2,
+"title": "[US] Thomson Reuters: Strategic Client Manager, GLLF"
+},
 "https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-08",
@@ -55865,6 +56426,17 @@
 "posted": "2026-12-15",
 "score": 0,
 "title": "[US] J.S. Held LLC: Talent Development Internship (Master's or PHD)"
+},
+"https://remoteOK.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226": {
+"bow": 0.5,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-18",
+"hits": 0,
+"key": "saglobalteamcoachprojectmanagement",
+"link": "https://remoteOK.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226",
+"posted": "2026-12-18",
+"score": 0,
+"title": "[US/Global] sa.global: Team Coach (Project Management)"
 },
 "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901": {
 "desc": "<p>remoteok · US Only</p>",
@@ -59405,6 +59977,50 @@
 "score": 0,
 "title": "[CN/Global] Head of Marketing & Communications | garden3d"
 },
+"https://t.me/RemoteJobsCN/2586": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter | Language Services Associates\n\n 🌍 Remote: worldwide\n 🇨🇳 中国候选人: 可接受\n 💼 类型: contract\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-19\n\n ⚠️ 注意: 全球远程岗位，中国候选人可申请；薪资未明确，原文未提供联系方式；远程口译可能涉及保密和合规要求，签约前请核实合同条款。\n\n岗位职责:\n• 通过基于网络的平台提供有效的音视频口译服务\n• 及时接听来电\n• 提供优质的客户服务\n• 遵守职业行为准则，包括保持严格的保密标准\n• 遵守所有政策和程序，包括专业口译规程和行业特定最佳实践\n\n岗位要求:\n• 英语与台山话及普通话或粤语均完全流利\n• 熟练使用技术工具（网络平台、电子邮件、Microsoft Word）\n• 拥有安静、安全且不受外界噪音干扰的口译空间\n• 优先考虑1年以上专业口译经验\n• 优先考虑行业特定认证或培训（CMI、CCHI等）\n\n 📌 来源: Jobicy\n 🔗 申请: https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-ma</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "internationalaudiovideoremotetoisanandmandarinorcantoneseinterpreterlanguageservicesassociates",
+"link": "https://t.me/RemoteJobsCN/2586",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[CN/Global] International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter | Language Services Associates"
+},
+"https://t.me/RemoteJobsCN/2587": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · Enterprise Customer Success Manager | Canonical\n\n 🌍 Remote: 全球远程（Anywhere）\n 🇨🇳 中国候选人: 是\n 💼 类型: 全职\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-19\n\n ⚠️ 注意: 薪资未明确披露，需在面试中确认；岗位为全球招聘，中国候选人的入职与合同安排需进一步核实；公司提到每半年需线下团队集中，涉及差旅。\n\n岗位职责:\n• 负责新客户入驻，引导客户了解 Ubuntu Pro、MAAS、Landscape、OpenStack、Ceph、Kubernetes 等产品及支持流程\n• 与开发、IT 管理者和决策者协调复杂项目\n• 与销售、现场工程和支持团队协作，制定并交付满足客户目标的合作计划\n• 按区域管理客户组合，并与销售协同识别增长机会或续约风险\n• 主导每周客户与业务复盘，识别阻塞项并推动解决\n• 作为客户内部代言人，影响产品路线图、网站、文档与流程\n• 通过工单响应客户请求，并通过数字化触点创建面向多客户的营销活动\n\n岗位要求:\n• 至少 5 年与 IT 强相关的工作经验，并涉及 Linux 操作系统、数据应用、存储、云计算、网络、安全、迁移、IoT 中至少一个方向\n• 优秀的演示能力，能引导关于复杂软件的对话\n• 具备建设和改进内部流程的经验，同时保证客户项目按时交付\n• 真正的</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "enterprisecustomersuccessmanagercanonical",
+"link": "https://t.me/RemoteJobsCN/2587",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[CN/Global] Enterprise Customer Success Manager | Canonical"
+},
+"https://t.me/RemoteJobsCN/2588": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · Mantle Squad - Global | Windranger Labs\n\n 🌍 Remote: 全球远程（Anywhere）\n 🇨🇳 中国候选人: 是\n 💼 类型: 兼职\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-19\n\n ⚠️ 注意: 薪资与结算方式未在原文明确；岗位为加密/Web3 社区大使兼职，行业波动较大，请自行核实项目背景，代币激励与合规要求。\n\n岗位职责:\n• 代表 Mantle 在全球 Web3 生态中担任社区大使，连接生态与全球社区\n• 建立并积极运营本地与线上社区\n• 连接开发者、学生与早期创始人，推动生态增长\n• 推广 Mantle 的 RWA 与 AI 生态认知与采用\n• 维护活动后的关系，将参与转化为长期生态贡献\n• 支持、联合主办并参与聚会、圆桌与行业活动\n• 协助 Mantle 团队推进社区主导的活动与营销\n• 识别 RWA/AI 领域的合作、媒体与协作机会\n• 通过社区渠道与社交平台分发生态动态与活动内容\n• 为不同文化与地区受众本地化并适配内容\n• 在 Discord、Telegram、X 等平台放大 Mantle 叙事\n• 向 Mantle 反馈结构化的社区情绪与洞察\n• 发掘合作、协作与生态增长机会\n• 作为本地社区与 Mantle 核心团队之间的桥梁\n\n岗位要求:\n• 2 年以上加密/Web3 市场、社区或生态岗位经验\n</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "mantlesquadglobalwindrangerlabs",
+"link": "https://t.me/RemoteJobsCN/2588",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[CN/Global] Mantle Squad - Global | Windranger Labs"
+},
+"https://t.me/RemoteJobsCN/2589": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · Licensing Coordinator (Contractor) | Duolingo\n\n 🌍 Remote: Worldwide（全球远程）\n 🇨🇳 中国候选人: 未明确（需确认）\n 💼 类型: Freelance / 合同制（3个月，可能续约），每周20小时\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-18\n\n ⚠️ 注意: 薪资未明确；短期合同（3个月，可能续约）且为 freelance，无福利；需跨多时区工作并具备英文沟通能力；中国候选人接受度未明确，投递前建议确认。\n\n岗位职责:\n• 管理授权项目 pipeline，跟踪里程碑、截止日期和下一步行动\n• 协助被授权方入驻，分享品牌指南、创意素材和系统权限\n• 将产品提交、样品及其他材料送审，协调反馈和后续跟进\n• 维护准确记录，包括交易条款和续约日历\n• 与法务及合作伙伴跟踪合同进度\n• 与财务和被授权方收集并跟进销售预测、上架报告、发票、版税报表等\n• 准备并维护状态跟踪表、合作伙伴更新及其他 pitch 材料\n• 识别延误、缺失信息和风险，向相关方提出并推动解决\n• 随业务增长改进授权项目管理工具和流程\n\n岗位要求:\n• 至少 5 年授权、消费品、娱乐或相关行业经验\n• 出色的组织能力，能同时管理多个截止日期\n• 较强的沟通和关系建立能力，能与外部合作伙伴及内部跨职能团队协作\n• 具备创业精神和资源整</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "licensingcoordinatorcontractorduolingo",
+"link": "https://t.me/RemoteJobsCN/2589",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[CN/Global] Licensing Coordinator (Contractor) | Duolingo"
+},
 "https://t.me/remote_cn/6173": {
 "desc": "<p>tg:remote_cn · Python 开发 \n https://remote-china.com/jobs/2484 \n\n来源: 猎聘\n薪资: 17-30k\n摘要: 大数据行业，科研数据平台项目，后端开发，Python, 微服务，分布式，AWS，生成式 AI 应用开发\n\n #远程工作 #招聘 \n\n “远程工作者”不是招聘方，仅筛选整理网络信息，请自行甄别，投递请访问来源链接联系招聘方。</p>",
 "first_seen": "2026-11-20",
@@ -60048,6 +60664,17 @@
 "posted": "2026-12-18",
 "score": 0,
 "title": "[CN] 首席产品经理（L5）"
+},
+"https://t.me/remote_job_cn/1408": {
+"bow": 0.0,
+"desc": "<p>tg:remote_job_cn · 远程 IAM RACF 安全工程师（专家） \n 🏢 Huntington｜ 🌍 完全远程\n• 6年以上 RACF 管理员经验\n• 8年以上网络安全技术生产支持与设计经验\n• 3年以上云 IAM 生命周期经验（AWS/Azure/GCP）\n #远程办公 #IAM</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "iamracf",
+"link": "https://t.me/remote_job_cn/1408",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[CN] 远程 IAM RACF 安全工程师（专家）"
 },
 "https://unconv.ai/careers/?gh_jid=4559943009": {
 "bow": 0.0,
