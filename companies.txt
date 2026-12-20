@@ -1,4 +1,4 @@
-# feed ats slug (ats: ashby|greenhouse|lever|workable|smartrecruiters)   (from ../rebuild/ml-jobs-plan.md and crypto-jobs-plan.md Tier 1)
+# feed ats slug (ats: ashby|greenhouse|lever|workable|smartrecruiters|getro)   (from ../rebuild/ml-jobs-plan.md and crypto-jobs-plan.md Tier 1)
 ml ashby snowflake
 ml ashby sierra
 ml ashby notion
@@ -103,3 +103,53 @@ ml greenhouse heygen
 ml greenhouse assemblyai
 ml workable huggingface
 ml smartrecruiters Canva
+# high-pay / remote-first list (Dec 2026); Workday / in-house ATS companies are not reachable here
+ml greenhouse doordashusa
+ml greenhouse block
+ml greenhouse twilio
+ml greenhouse mongodb
+ml greenhouse careem
+ml ashby quora
+ml greenhouse affirm
+ml greenhouse okta
+ml greenhouse godaddy
+ml greenhouse groupon
+ml greenhouse samsara
+ml greenhouse sofi
+ml greenhouse gusto
+ml greenhouse learneo
+ml ashby docker
+ml ashby hopper
+ml lever veeva
+ml lever angellist
+ml greenhouse brex
+ml ashby fullstory
+ml ashby chief
+ml ashby betterup
+ml greenhouse c3iot
+ml greenhouse urbancompass
+ml greenhouse datadog
+ml greenhouse flexport
+ml greenhouse nextdoor
+ml greenhouse oscar
+ml lever palantir
+ml greenhouse peloton
+ml greenhouse qualtrics
+ml greenhouse riotgames
+ml greenhouse rockstargames
+ml greenhouse roku
+ml greenhouse waymo
+ml greenhouse lattice
+ml greenhouse newrelic
+ml ashby plaid
+ml greenhouse toast
+ml greenhouse fanaticsinc
+ml ashby kraken.com
+crypto ashby kraken.com
+# VC portfolio boards on Getro (slug = network id); last, so a company's own ATS copy wins the dedupe
+ml getro 8672
+ml getro 222
+ml getro 257
+ml getro 59492
+ml getro 246
+ml getro 1005
