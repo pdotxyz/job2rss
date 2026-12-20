@@ -29,9 +29,7 @@ state.json remembers every job already seen, so a job appears in the feed once,
 dated by its posting date (or the day found, if undated), for FEED_DAYS (10) days.
 """
 
-import csv
 import html
-import io
 import json
 import math
 import re
@@ -316,7 +314,7 @@ def get(url, **kw):
         if attempt:
             time.sleep(5 * attempt)
         try:
-            r = requests.get(url, timeout=30, headers=UA, **kw)
+            r = requests.get(url, timeout=30, **{"headers": UA, **kw})
             if r.ok:
                 return r
         except requests.RequestException as error:
@@ -453,6 +451,44 @@ def anti_job(url):
     )
 
 
+GETRO_QUERIES = ["machine learning", "data scientist", "applied scientist", "search", "ranking",
+                 "recommendation", "llm", "ai engineer", "data engineer"]
+
+
+def getro(network):
+    """VC portfolio job board on Getro (network id: props.pageProps.network.id in the board page's
+    __NEXT_DATA__). Search results are newest first: page each query until jobs are FEED_DAYS old."""
+    cutoff = time.time() - FEED_DAYS * 86400
+    for q in GETRO_QUERIES:
+        for page in range(50):
+            jobs = getro_page(network, q, page)
+            for j in jobs:
+                if int(j["created_at"]) >= cutoff:
+                    yield dict(
+                        guid=j["url"], title=j["title"], company=(j.get("organization") or {}).get("name", ""),
+                        where=" | ".join(j.get("locations") or []), remote=j.get("work_mode") == "remote",
+                        date=datetime.fromtimestamp(int(j["created_at"]), timezone.utc).strftime("%Y-%m-%d"),
+                        extra="",
+                    )
+            if len(jobs) < 20 or int(jobs[-1]["created_at"]) < cutoff:
+                break
+
+
+def getro_page(network, query, page):
+    """One page of 20; paced and retried, as Getro drops the connection on bursts."""
+    for attempt in range(4):
+        time.sleep(1 + 10 * attempt)
+        try:
+            r = requests.post(f"https://api.getro.com/api/v2/collections/{network}/search/jobs",
+                              json={"hitsPerPage": 20, "page": page, "filters": "", "query": query},
+                              headers={**BROWSER_UA, "Accept": "application/json"}, timeout=30)
+            r.raise_for_status()  # 406 with a non-browser User-Agent
+            return r.json()["results"]["jobs"]
+        except requests.RequestException as error:
+            last = error
+    raise RuntimeError(f"getro {network} {query!r} page {page}: {last}")
+
+
 def workable(slug):
     for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true").json().get("jobs", []):
         yield dict(
@@ -582,19 +618,65 @@ def rss_jobs(url):
         )
 
 
-HASHTAGWEB3 = "https://docs.google.com/spreadsheets/d/1VDi6ZdhLIWjg_s2s2JDF2E6RehMBzrQ0OqIoTQ5wQN0"
-
-
 def hashtagweb3():
-    """Google Sheet rows (Role, Company, Location) after the 'Role' header; no apply links."""
-    rows = list(csv.reader(io.StringIO(get(f"{HASHTAGWEB3}/gviz/tq", params={"tqx": "out:csv"}).text)))
-    start = next(i for i, r in enumerate(rows) if r[:2] == ["Role", "Company"]) + 1
-    for role, company, where, *_ in rows[start:]:
-        if role and company:
+    """hashtagweb3.com's own job data (listed in its openapi.json): apply links, dates, locations."""
+    for j in get("https://hashtagweb3.com/data/jobs-runtime.json").json():
+        if str(j.get("active", True)).lower() != "false" and j.get("link"):
             yield dict(
-                guid=f"{HASHTAGWEB3}#{company}|{role}|{where}", title=role, company=company,
-                where=where, remote=False, date="", extra="via hashtagweb3 sheet",
+                guid=j["link"], title=j.get("title", ""), company=j.get("company", ""),
+                where=j.get("location") or "", remote=False, date=(j.get("date") or "")[:10],
+                extra=" · ".join(str(x) for x in (j.get("department"), j.get("salary")) if x and isinstance(x, str)),
             )
+
+
+FREEHIRE_QUERIES = [  # at most 5 OR alternatives per query
+    'title:"machine learning" OR title:"data scientist" OR title:"applied scientist" OR title:search OR title:llm',
+    'title:ranking OR title:recommendation OR title:relevance OR title:"ai engineer" OR title:"research engineer"',
+]
+
+
+def freehire(days=2):
+    """freehire.me public API (free for personal, non-commercial use; 300 req/min per IP):
+    US / China / worldwide jobs first recorded in the last `days`, with the description."""
+    for q in FREEHIRE_QUERIES:
+        offset = 0
+        while True:
+            d = get("https://freehire.me/api/v1/agent/jobs/search",
+                    params={"q": q, "countries": "US,CN", "regions": "global", "open_within_days": days,
+                            "limit": 100, "offset": offset},
+                    headers={"User-Agent": "job2rss/1.0 (personal RSS feed)"}).json()
+            for j in d["data"]:
+                yield dict(
+                    guid=f"https://freehire.me/jobs/{j['public_slug']}", title=j.get("title", ""),
+                    company=j.get("company", ""), where=j.get("location") or "",
+                    remote=(j.get("work_mode") == "remote"), date=(j.get("posted_at") or "")[:10],
+                    extra="", text=strip_html(j.get("description") or ""),
+                )
+            offset += 100
+            if offset >= min(d["meta"].get("total", 0), 10000) or not d["data"]:
+                break
+
+
+def aicareeratlas(days=2):
+    """aicareeratlas.com/jobs/: 50 rows a page, newest first (cursor `before`); stop past `days`."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+    url = "https://aicareeratlas.com/jobs/"
+    for _ in range(40):
+        page = get(url, headers=BROWSER_UA).text
+        rows = re.findall(r'<a href="(https?://[^"]+)" data-umami-event="posting_click"[^>]*>(.*?)</a><div[^>]*>(.*?)</div>', page)
+        for link, title, info in rows:
+            parts = [html.unescape(x).strip() for x in info.replace("<!-- -->", "").split(" · ")]
+            seen = re.search(r"first seen (\d{4}-\d\d-\d\d)", info)
+            yield dict(
+                guid=html.unescape(link), title=html.unescape(title), company=parts[0],
+                where=parts[1] if len(parts) > 1 else "", remote=False,
+                date=seen.group(1) if seen else "", extra="",
+            )
+        more = re.findall(r'href="(/jobs/\?before=[^"]+)"', page)
+        dates = re.findall(r"first seen <!-- -->(\d{4}-\d\d-\d\d)", page)
+        if not more or not dates or min(dates) < cutoff:
+            return
+        url = "https://aicareeratlas.com" + html.unescape(more[-1])
 
 
 def kadoa_quant():
@@ -787,6 +869,7 @@ def collect_remote(seen):
     items, alive, failed = {}, set(), []
     keys = {it.get("key") for it in seen.values()}
     for name, fetch in sources:
+        start, before = time.time(), len(items)
         try:
             for job in fetch():
                 alive.add(job["guid"])
@@ -801,6 +884,7 @@ def collect_remote(seen):
         except Exception as error:
             failed.append(name)
             print(f"remote/{name}: FAILED {error}", file=sys.stderr)
+        print(f"remote/{name}: {len(items) - before} matching, {time.time() - start:.0f}s", flush=True)
     return items, alive, failed
 
 
@@ -842,7 +926,7 @@ def job_key(job):
 
 
 ATS = {"ashby": ashby, "greenhouse": greenhouse, "lever": lever,
-       "workable": workable, "smartrecruiters": smartrecruiters}
+       "workable": workable, "smartrecruiters": smartrecruiters, "getro": getro}
 
 
 def collect(feed, seen, sources, role, where_tag):
@@ -857,6 +941,7 @@ def collect(feed, seen, sources, role, where_tag):
     sources = [(f"{ats}/{slug}", lambda a=ats, s=slug: ATS[a](s), True)
                for name, ats, slug in boards if name == feed] + sources
     for name, fetch, check_role in sources:
+        start, before = time.time(), len(items)
         try:
             for job in fetch():
                 alive.add(job["guid"])
@@ -879,6 +964,7 @@ def collect(feed, seen, sources, role, where_tag):
         except Exception as error:
             failed.append(name)
             print(f"{feed}/{name}: FAILED {error}", file=sys.stderr)
+        print(f"{feed}/{name}: {len(items) - before} matching, {time.time() - start:.0f}s", flush=True)
     return items, alive, failed
 
 
@@ -889,6 +975,8 @@ def collect_ml(seen):
         ("nlppeople", lambda: nlppeople(seen), False),
         ("antijobs", lambda: antijobs(seen), True),
         ("builtin", builtin, True),
+        ("freehire", freehire, True),
+        ("aicareeratlas", aicareeratlas, True),
     ], ROLE, region)
 
 
