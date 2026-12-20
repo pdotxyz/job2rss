@@ -4049,6 +4049,17 @@
 "posted": "2026-11-26",
 "title": "[Remote] Ethena Labs — Senior/Staff DeFi Engineer (Remote)"
 },
+"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359": {
+"bow": 0.0,
+"desc": "<p>JPMorgan Chase</p><p>New York, NY, United States</p><p>JPMorgan Chase</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "jpmorganchase2027appliedresearchassociatesummerassociate",
+"link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[US] JPMorgan Chase — 2027 Applied Research Associate - Summer Associate (New York, NY, United States)"
+},
 "https://openzeppelin.com/careers/opening/?gh_jid=8236931003": {
 "bow": 0.0,
 "desc": "<p>OpenZeppelin</p><p>Remote</p><p>Secure Development</p>",
@@ -10791,6 +10802,17 @@
 "posted": "2026-12-17",
 "score": 2,
 "title": "[Bay] Amazon.com Services LLC — Machine Learning Engineer (Sunnyvale, CA)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-data-mining-ads-core-tiktok-lelfuqyz": {
+"bow": 1.9,
+"desc": "<p>TikTok</p><p>San Jose</p>",
+"first_seen": "2026-04-23",
+"hits": 2,
+"key": "tiktokmachinelearningengineerdataminingadscore",
+"link": "https://freehire.me/jobs/machine-learning-engineer-data-mining-ads-core-tiktok-lelfuqyz",
+"posted": "2026-04-23",
+"score": 3,
+"title": "[Bay] TikTok — Machine Learning Engineer, Data Mining (Ads Core) (San Jose)"
 },
 "https://freehire.me/jobs/machine-learning-engineer-pricing-and-customization-hopper-mlsyl2pd": {
 "bow": 0.8,
@@ -23645,6 +23667,17 @@
 "score": 8,
 "title": "[Bay] GC AI — Member of Technical Staff, Applied AI (San Mateo, CA, US)"
 },
+"https://www.theantijobboard.com/startups/job/member-of-technical-staff-applied-ai-at-narrative-ef00433c1ce3": {
+"bow": 0.2,
+"desc": "<p>Narrative</p><p>New York, NY, US | San Francisco, CA, US</p>",
+"first_seen": "2026-12-19",
+"hits": 1,
+"key": "narrativememberoftechnicalstaffappliedai",
+"link": "https://www.theantijobboard.com/startups/job/member-of-technical-staff-applied-ai-at-narrative-ef00433c1ce3",
+"posted": "2026-12-19",
+"score": 2,
+"title": "[Bay] Narrative — Member of Technical Staff, Applied AI (New York, NY, US | San Francisco, CA, US)"
+},
 "https://www.theantijobboard.com/startups/job/member-of-technical-staff-applied-ml-audio-at-liquid-ai-e403a421f327": {
 "bow": 1.0,
 "desc": "<p>Liquid AI</p><p>San Francisco, CA, US | Boston, MA, US | Cambridge, MA, US</p>",
@@ -24205,6 +24238,17 @@
 "posted": "2026-12-15",
 "score": 8,
 "title": "[Bay] HappyRobot — Research Engineer - Agentic RL & Post Training (San Francisco, CA, US)"
+},
+"https://www.theantijobboard.com/startups/job/research-engineer-ai-at-narrative-bd514f69e272": {
+"bow": 0.8,
+"desc": "<p>Narrative</p><p>New York, NY, US | San Francisco, CA, US</p>",
+"first_seen": "2026-12-19",
+"hits": 2,
+"key": "narrativeresearchengineerai",
+"link": "https://www.theantijobboard.com/startups/job/research-engineer-ai-at-narrative-bd514f69e272",
+"posted": "2026-12-19",
+"score": 4,
+"title": "[Bay] Narrative — Research Engineer, AI (New York, NY, US | San Francisco, CA, US)"
 },
 "https://www.theantijobboard.com/startups/job/research-engineer-ai-evals-at-clera-f4b6b596ab6c": {
 "bow": 0.2,
@@ -61955,6 +61999,17 @@
 "score": 0,
 "title": "[US] Guidewire: Principal Sales Compensation Consultant"
 },
+"https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278": {
+"bow": 1.9,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-19",
+"hits": 1,
+"key": "cdwprincipalsecurityengineerthreatdetectionresponse",
+"link": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+"posted": "2026-12-19",
+"score": 2,
+"title": "[US] CDW: Principal Security Engineer â Threat Detection & Response"
+},
 "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-08",
@@ -64713,6 +64768,83 @@
 "posted": "2026-12-20",
 "score": 0,
 "title": "[Global] Product Security Engineer - Junior+"
+},
+"https://remotecn.com/jobs/10471": {
+"bow": 0.0,
+"desc": "<p>remotecn · Senior Full-Stack Engineer (Next.js / TypeScript) 该职位旨在招聘一位资深全栈工程师，负责构建律师日常使用的 Wansom AI 产品。工作内容涵盖从 Next.js 前端到后端 API 和数据层的开发，将法律工作流程转化为快速可靠的软件。 Wansom AI · 🌍 全球 · 全职 全栈开发 1 天前</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "seniorfullstackengineernextjstypescript",
+"link": "https://remotecn.com/jobs/10471",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Global] Senior Full-Stack Engineer (Next.js / TypeScript)"
+},
+"https://remotecn.com/jobs/10473": {
+"bow": 1.3,
+"desc": "<p>remotecn · AI Engineer (LLM Applications) 该职位旨在构建和评估用于法律研究和自动化法院及监管报道的检索、起草和摘要系统。核心职责是开发数据处理管道、检索机制和评估工具，以确保模型输出的准确性，满足法律专业人士的信任需求。 Wansom AI · 🌍 全球 · 全职 AI 1 天前</p>",
+"first_seen": "2026-12-19",
+"hits": 1,
+"key": "aiengineerllmapplications",
+"link": "https://remotecn.com/jobs/10473",
+"posted": "2026-12-19",
+"score": 2,
+"title": "[Global] AI Engineer (LLM Applications)"
+},
+"https://remotecn.com/jobs/10526": {
+"bow": 0.0,
+"desc": "<p>remotecn · AI App Developer (ChatGPT, Claude &amp; Grok Connectors) – Elvoro Ltd 该职位旨在为 Elvoro 公司开发集成至 ChatGPT、Claude 和 Grok 的 AI 应用。开发者将负责构建用户界面，实现内容请求、预览、发布或下载功能，并确保与 Elvoro 现有后端技术的无缝对接。 Elvoro · 🌍 全球 · 兼职 AI 后端开发 ● 9 小时前</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "aiappdeveloperchatgptclaudegrokconnectorselvoroltd",
+"link": "https://remotecn.com/jobs/10526",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[Global] AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd"
+},
+"https://remotecn.com/jobs/10529": {
+"bow": 0.1,
+"desc": "<p>remotecn · Senior Software Engineer Distributed Systems (Singapore / China) (Singapore, SG) 该职位旨在设计、构建和支持高可用、高吞吐量的分布式后端服务，专注于解决金融交易处理中的复杂工程问题，包括服务编排、数据一致性、故障恢复和性能优化，以交付稳定可靠的银行系统。 Standard Chartered Bank · 🇨🇳 中国 · 全职 后端开发 ● 1 小时前</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "seniorsoftwareengineerdistributedsystemssingaporechinasingaporesg",
+"link": "https://remotecn.com/jobs/10529",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[CN] Senior Software Engineer Distributed Systems (Singapore / China) (Singapore, SG)"
+},
+"https://remotecn.com/jobs/10531": {
+"bow": 0.0,
+"desc": "<p>remotecn · 医疗器械审核员(CCAA持证)居家办公 该职位旨在招聘一名医疗器械审核员，负责依据 BSI 要求进行质量管理体系审核，撰写审核报告并沟通审核发现。同时，需对证书的签发、重签发或撤销提出建议，并领导审核团队，确保服务质量和客户满意度。 BSI · 🇨🇳 中国 · 全职 ● 14 小时前</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "ccaa",
+"link": "https://remotecn.com/jobs/10531",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[CN] 医疗器械审核员(CCAA持证)居家办公"
+},
+"https://remotecn.com/jobs/10535": {
+"bow": 0.3,
+"desc": "<p>remotecn · English to Belarusian Review Lead for UI, Marketing &amp; Product Content 该职位旨在寻找一位经验丰富的英语至白俄罗斯语审校负责人，负责管理语言质量，并作为主要客户对接的语言专家。核心职责是确保团队对客户质量标准的理解一致，并主动推动内容（包括UI、营销、产品等）的质量治理和持续改进。 Welo Global · 🇨🇳 中国 · 兼职 ● 22 小时前</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "englishtobelarusianreviewleadforuimarketingproductcontent",
+"link": "https://remotecn.com/jobs/10535",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[CN/Global] English to Belarusian Review Lead for UI, Marketing & Product Content"
+},
+"https://remotecn.com/jobs/10537": {
+"bow": 0.0,
+"desc": "<p>remotecn · [Remote/HK/SZ/SG] AI/web3公司诚聘 AI BD总监/硬件行业商务总监/高级服务端（Goalng）/做市系统后端（Goalng）/高级安全工程师/C++低延迟/C++交易系统专家 薪水 HKD/RMB/USD 本次招聘旨在为一家AI/Web3公司寻找多位技术和商务人才，以支持其在去中心化交易协议领域的深度发展。核心职责包括拓展AI及硬件行业的全球客户资源，设计和开发高性能交易系统，以及构建和优化信息安全体系，以期为机构和零售用户提供先进的交易产品和服务。 🇨🇳 中国 · 全职 AI 后端开发 安全 ● 1 小时前</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "remotehkszsgaiweb3aibdgoalnggoalngcchkdrmbusd",
+"link": "https://remotecn.com/jobs/10537",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[CN/Global] [Remote/HK/SZ/SG] AI/web3公司诚聘 AI BD总监/硬件行业商务总监/高级服务端（Goalng）/做市系统后端（Goalng）/高级安全工程师/C++低延迟/C++交易系统专家 薪水 HKD/RMB/USD 本次招聘"
 },
 "https://remotecn.com/jobs/9631": {
 "desc": "<p>remotecn · 【全球远程 远程办公 居家办公 FineStar】 高级运维工程师 SRE k8s 【各类开发 AI短剧剪辑 生成师 职能类】30-40k 该职位旨在招聘一名高级运维工程师（SRE），负责混合云架构的整合与资源调度，包括公有云（AWS）和私有数据中心。核心职责涵盖容器化运维（K8s）、GPU集群管理、自动化流水线建设、网络规划以及可观测性体系的搭建与维护，以保障全球业务的高可用性和效率。 各类开发 AI短剧剪辑 生成师 职能类 · 🌍 全球 · 全职 2026/11/9 已显示 20 / 291 个职位 加载更多职位 © 2025–2026 RemoteCN 网站导航 远程指南 数据洞察 关于 联系我们 隐私政策 热门方向 AI 后端开发 前端开发 全栈开发 DevOps 区块链 (self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null]) self.__next_f.push([1,&quot;1:HL[\\&quot;/_next/static/media/36966cca54120369-s.p.woff2\\&quot;,\\&quot;font\\&quot;,{\\&quot;crossOrigin\\&quot;:\\&quot;\\&quot;,\\&quot;type\\&quot;:\\&quot;font/woff2\\&quot;}]\\n2:HL[\\&quot;/_next/static/media/bb3ef058b751a6ad-s</p>",
@@ -70728,6 +70860,17 @@
 "posted": "2026-12-20",
 "score": 0,
 "title": "[CN] 日本科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签"
+},
+"https://www.v2ex.com/t/1266086": {
+"bow": 0.0,
+"desc": "<p>v2ex:tab/jobs · @ AI \n\n硅谷 AI 背景团队，业务模式已跑通，现因业务扩张急招人才。\n\nPosition 一：BD Director, Partnerships｜AI 客户合作总监\n\nJob Type: Full-Time ，Remote （中国或美国）\n\nSalary：RMB 50-70K/m +回款提成，上不封顶\n\nPS：\n\n1、负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。\n\n2、开拓全球 AI 客户资源，推动商务洽谈、签约及回款。\n\n3、维护客户长期关系，负责首单合作、复购及持续业务拓展。\n\n4、拓展 VC、孵化器及创始人社群渠道，挖掘优质 AI 项目。\n\n5、要求具备 AI 行业客户资源、To B 商务拓展或海外营销经验，熟悉 X、GTM、广告投放或 KOL 营销，英语可作为工作语言者优先。\n\nPosition 二：BD Director｜硬件行业商务拓展总监（深圳）\n\nJob Type: Full-Time ，Remote （常驻深圳可远程）\n\nSalary：RMB 50-70K/m +回款提成，上不封顶\n\nPS：\n\n1、负责深圳及大湾区出海硬件品牌的客户开拓与决策人关系维护，推动消费电子、智能硬件及 AI 硬件品牌接入公司的 X（Twitter）推广平台。\n\n2、对接硬</p>",
+"first_seen": "2026-12-20",
+"hits": 1,
+"key": "aibddirectorgogoevmcc",
+"link": "https://www.v2ex.com/t/1266086",
+"posted": "2026-12-20",
+"score": 2,
+"title": "[US/CN/Global] 招聘： AI BD Director 硬件拓展总监（深圳） 高级服务端（Go） 做市系统后端（Go），头部互联网大厂也可 高级安全 链上数据开发 EVM 交易路由 C++低延迟交易系统 C++交易系统专家"
 },
 "https://www.wujiework.com/jobs/22d38f76934cdd1deea3d8d8/": {
 "desc": "<p>wujiework · 中文翻译 今日新增 \n 约 ¥53.36/小时 原价 8 美元/小时 \n Bellatrix: Japanese &gt; Simplified Chinese Lyric Translation Reviewer · Welo Global \n \n 明确接受中国 \n 未写明 \n 要求中文、日语 详情 › \n ☆ 收藏</p>",
