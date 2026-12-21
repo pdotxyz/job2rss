@@ -1687,7 +1687,7 @@
 "title": "[China] Binance — Fraud & AML Investigation Analyst (Geofencing) — 12-Month Contract (Australia; Hong Kong; New Zealand; Singapore; Taiwan; United Arab Emirates)"
 },
 "https://job-boards.eu.greenhouse.io/binance/jobs/5021408101": {
-"bow": 1.3,
+"bow": 1.1,
 "desc": "<p>Binance</p><p>Hong Kong; Singapore; Taiwan</p>",
 "first_seen": "2026-11-24",
 "hits": 1,
@@ -3040,6 +3040,17 @@
 "posted": "2026-12-18",
 "score": 0,
 "title": "[China] OKX — Senior/Staff Software Engineer, Liquidity Platform, Risk & Analytics (Hong Kong, Hong Kong SAR)"
+},
+"https://job-boards.greenhouse.io/okx/jobs/8239904003": {
+"bow": 2.9,
+"desc": "<p>OKX</p><p>Hong Kong, Hong Kong SAR</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "okxfraudriskstrategyexpertantiscam",
+"link": "https://job-boards.greenhouse.io/okx/jobs/8239904003",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[China] OKX — Fraud Risk Strategy Expert, Anti-Scam (Hong Kong, Hong Kong SAR)"
 },
 "https://job-boards.greenhouse.io/ondofinance/jobs/4290673009": {
 "bow": 0.6,
@@ -7375,6 +7386,17 @@
 "score": 2,
 "title": "[Remote] HP — Principal AI Data Scientist (VA, USA | Spring, TX, USA)"
 },
+"https://builtin.com/job/principal-ai-engineer-ai-systems-remote/13810349": {
+"bow": 0.7,
+"desc": "<p>CrowdStrike</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "crowdstrikeprincipalaiengineeraisystemsremote",
+"link": "https://builtin.com/job/principal-ai-engineer-ai-systems-remote/13810349",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Bay] CrowdStrike — Principal AI Engineer, AI Systems (Remote) (San Francisco Bay Area, CA)"
+},
 "https://builtin.com/job/principal-ai-security-scientist-remote/13520770": {
 "bow": 1.2,
 "desc": "<p>CrowdStrike</p><p>San Francisco Bay Area, CA</p><p>via Built In</p>",
@@ -7985,6 +8007,17 @@
 "posted": "2026-12-17",
 "score": 5,
 "title": "[Bay] Uber — Sr Applied Scientist (San Francisco Bay Area, CA)"
+},
+"https://builtin.com/job/sr-data-scientist-ii-applied-ai-ml-remote/13808960": {
+"bow": 2.5,
+"desc": "<p>CrowdStrike</p><p>TX, USA</p><p>via Built In</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "crowdstrikesrdatascientistiiappliedaimlremote",
+"link": "https://builtin.com/job/sr-data-scientist-ii-applied-ai-ml-remote/13808960",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[Remote] CrowdStrike — Sr. Data Scientist II, Applied AI/ML (Remote) (TX, USA)"
 },
 "https://builtin.com/job/sr-data-scientist/12940064": {
 "bow": 1.1,
@@ -10022,6 +10055,17 @@
 "score": 0,
 "title": "[Bay] Energy Jobline ZR — Agentic AI Automation Engineer in Menlo Park (Menlo Park, US)"
 },
+"https://freehire.me/jobs/ai-and-electronic-design-automation-research-engineer-deepmind-deepmind-5275a4n5": {
+"bow": 0.8,
+"desc": "<p>DeepMind</p><p>Mountain View, CA</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "deepmindaiandelectronicdesignautomationresearchengineerdeepmind",
+"link": "https://freehire.me/jobs/ai-and-electronic-design-automation-research-engineer-deepmind-deepmind-5275a4n5",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[Bay] DeepMind — AI and Electronic Design Automation Research Engineer, DeepMind (Mountain View, CA)"
+},
 "https://freehire.me/jobs/ai-automation-engineer-in-san-jose-energy-jobline-zr-lna3vy73": {
 "bow": 0.5,
 "desc": "<p>Energy Jobline ZR</p><p>San Jose, US</p>",
@@ -10044,6 +10088,17 @@
 "score": 9,
 "title": "[China] Intel — AI Box Software Engineer (PRC, Shanghai)"
 },
+"https://freehire.me/jobs/ai-cloud-platform-engineer-allstate-e237d7aq": {
+"bow": 0.5,
+"desc": "<p>Allstate</p>",
+"first_seen": "2026-12-15",
+"hits": 0,
+"key": "allstateaicloudplatformengineer",
+"link": "https://freehire.me/jobs/ai-cloud-platform-engineer-allstate-e237d7aq",
+"posted": "2026-12-15",
+"score": 0,
+"title": "[Remote] Allstate — AI Cloud Platform Engineer"
+},
 "https://freehire.me/jobs/ai-data-engineer-clubessential-holdings-sgrqubii": {
 "bow": 1.0,
 "desc": "<p>Clubessential Holdings</p>",
@@ -10054,6 +10109,17 @@
 "posted": "2026-12-16",
 "score": 2,
 "title": "[Remote] Clubessential Holdings — AI Data Engineer"
+},
+"https://freehire.me/jobs/ai-data-infrastructure-engineer-apple-mhh2espy": {
+"bow": 1.8,
+"desc": "<p>Apple</p><p>Cupertino</p>",
+"first_seen": "2026-10-17",
+"hits": 5,
+"key": "appleaidatainfrastructureengineer",
+"link": "https://freehire.me/jobs/ai-data-infrastructure-engineer-apple-mhh2espy",
+"posted": "2026-10-17",
+"score": 10,
+"title": "[Bay] Apple — AI Data & Infrastructure Engineer (Cupertino)"
 },
 "https://freehire.me/jobs/ai-enabled-full-stack-engineer-think-of-us-stm6t3hp": {
 "bow": 0.7,
@@ -10187,17 +10253,6 @@
 "score": 11,
 "title": "[Remote] IFS Nexus Black — AI Engineer (United States)"
 },
-"https://freehire.me/jobs/ai-engineer-koniag-management-solutions-blu4sxax": {
-"bow": 1.8,
-"desc": "<p>Koniag Management Solutions</p>",
-"first_seen": "2026-12-16",
-"hits": 6,
-"key": "koniagmanagementsolutionsaiengineer",
-"link": "https://freehire.me/jobs/ai-engineer-koniag-management-solutions-blu4sxax",
-"posted": "2026-12-16",
-"score": 12,
-"title": "[Remote] Koniag Management Solutions — AI Engineer"
-},
 "https://freehire.me/jobs/ai-engineer-mid-general-dynamics-information-technology-lmp6e5tr": {
 "bow": 1.7,
 "desc": "<p>General Dynamics Information Technology</p><p>Any Location / Remote</p>",
@@ -10319,6 +10374,17 @@
 "score": 0,
 "title": "[Remote] Divine Talent — AI/ML Engineer - Entry Level (United States)"
 },
+"https://freehire.me/jobs/ai-ml-engineer-ii-jobgether-bifc7ebf": {
+"bow": 1.1,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "jobgetheraimlengineerii",
+"link": "https://freehire.me/jobs/ai-ml-engineer-ii-jobgether-bifc7ebf",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[Remote] Jobgether — AI/ML Engineer II (US)"
+},
 "https://freehire.me/jobs/ai-ops-engineer-mks2-technologies-jw26n5rm": {
 "bow": 1.7,
 "desc": "<p>MKS2 Technologies</p><p>United States</p>",
@@ -10329,6 +10395,17 @@
 "posted": "2026-12-20",
 "score": 2,
 "title": "[Remote] MKS2 Technologies — AI Ops Engineer (United States)"
+},
+"https://freehire.me/jobs/ai-ops-research-engineer-mid-level-jobgether-thxpwvxz": {
+"bow": 1.4,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "jobgetheraiopsresearchengineermidlevel",
+"link": "https://freehire.me/jobs/ai-ops-research-engineer-mid-level-jobgether-thxpwvxz",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[Remote] Jobgether — AI Ops Research Engineer-Mid -Level (US)"
 },
 "https://freehire.me/jobs/ai-platform-engineer-devry-university-ybm7cegr": {
 "bow": 2.3,
@@ -10451,6 +10528,17 @@
 "score": 4,
 "title": "[Remote] languageline — Applied AI Engineer (US Remote)"
 },
+"https://freehire.me/jobs/applied-ai-engineer-real-time-agents-remote-the-french-sourcer-gq4c5hcv": {
+"bow": 0.0,
+"desc": "<p>The French Sourcer</p><p>San Francisco, CA</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "thefrenchsourcerappliedaiengineerrealtimeagentsremote",
+"link": "https://freehire.me/jobs/applied-ai-engineer-real-time-agents-remote-the-french-sourcer-gq4c5hcv",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Bay] The French Sourcer — Applied AI Engineer, Real-Time Agents — Remote (San Francisco, CA)"
+},
 "https://freehire.me/jobs/applied-ai-engineer-vor-systems-3lpggasv": {
 "bow": 0.9,
 "desc": "<p>Vor Systems</p><p>USA</p>",
@@ -10528,6 +10616,17 @@
 "score": 8,
 "title": "[Bay] Energy Jobline ZR — Backend & Agent Engineer AI/Agentic Automation in Santa Clara (Santa Clara, US)"
 },
+"https://freehire.me/jobs/backend-engineer-ai-training-contributor-ypai-wmvj2c5b": {
+"bow": 0.0,
+"desc": "<p>YPAI</p><p>USA</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "ypaibackendengineeraitrainingcontributor",
+"link": "https://freehire.me/jobs/backend-engineer-ai-training-contributor-ypai-wmvj2c5b",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Remote] YPAI — Backend Engineer: AI Training Contributor (USA)"
+},
 "https://freehire.me/jobs/biomedical-engineer-ai-trainer-remote-afterquery-experts-7fszcnnz": {
 "bow": 0.0,
 "desc": "<p>AfterQuery Experts</p><p>Sugar Land</p>",
@@ -10560,6 +10659,17 @@
 "posted": "2026-12-18",
 "score": 6,
 "title": "[Remote] Infosys — Cisco - 4A - SEO & AI Search Specialist (Remote)"
+},
+"https://freehire.me/jobs/civil-engineer-ai-trainer-remote-in-orem-energy-jobline-zr-6t6kz4qc": {
+"bow": 0.3,
+"desc": "<p>Energy Jobline ZR</p><p>Orem, US</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "energyjoblinezrcivilengineeraitrainerremoteinorem",
+"link": "https://freehire.me/jobs/civil-engineer-ai-trainer-remote-in-orem-energy-jobline-zr-6t6kz4qc",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Energy Jobline ZR — Civil Engineer - AI Trainer (Remote) in Orem (Orem, US)"
 },
 "https://freehire.me/jobs/computer-vision-ai-and-ml-engineer-hfbac-virpp2c7": {
 "bow": 2.4,
@@ -10660,6 +10770,17 @@
 "score": 4,
 "title": "[Bay] Finezi Inc. — Data Scientist (San Francisco, CA, us)"
 },
+"https://freehire.me/jobs/data-scientist-hint-csj4ljx6": {
+"bow": 0.0,
+"desc": "<p>hint</p><p>Palo Alto, Ca, United States</p>",
+"first_seen": "2013-11-07",
+"hits": 0,
+"key": "hintdatascientist",
+"link": "https://freehire.me/jobs/data-scientist-hint-csj4ljx6",
+"posted": "2013-11-07",
+"score": 0,
+"title": "[Bay] hint — Data Scientist (Palo Alto, Ca, United States)"
+},
 "https://freehire.me/jobs/data-scientist-iii-centene-corporation-qy5fqz5y": {
 "bow": 1.4,
 "desc": "<p>Centene Corporation</p>",
@@ -10704,6 +10825,17 @@
 "score": 6,
 "title": "[Remote] SOSi (SOS International) — Data Scientist"
 },
+"https://freehire.me/jobs/data-scientist-swag-b6rvujim": {
+"bow": 1.7,
+"desc": "<p>SWAG</p><p>Menlo Park, California, United States</p>",
+"first_seen": "2015-11-24",
+"hits": 1,
+"key": "swagdatascientist",
+"link": "https://freehire.me/jobs/data-scientist-swag-b6rvujim",
+"posted": "2015-11-24",
+"score": 1,
+"title": "[Bay] SWAG — Data Scientist (Menlo Park, California, United States)"
+},
 "https://freehire.me/jobs/data-scientist-xsolla-hpryhqu2": {
 "bow": 2.3,
 "desc": "<p>Xsolla</p><p>CA; CN</p>",
@@ -10726,6 +10858,17 @@
 "score": 14,
 "title": "[Remote] Dynanet — Databricks Data Scientist (Remote, MD)"
 },
+"https://freehire.me/jobs/distinguished-ai-engineer-netapp-2cilafq5": {
+"bow": 1.8,
+"desc": "<p>NetApp</p><p>San Jose</p>",
+"first_seen": "2026-12-21",
+"hits": 4,
+"key": "netappdistinguishedaiengineer",
+"link": "https://freehire.me/jobs/distinguished-ai-engineer-netapp-2cilafq5",
+"posted": "2026-12-21",
+"score": 8,
+"title": "[Bay] NetApp — Distinguished AI Engineer (San Jose)"
+},
 "https://freehire.me/jobs/distinguished-data-scientist-walmart-3v6gkghv": {
 "bow": 2.8,
 "desc": "<p>walmart</p><p>(USA) Crossman Integrity Building CA SUNNYVALE Home Office</p>",
@@ -10737,6 +10880,17 @@
 "score": 8,
 "title": "[Bay] walmart — Distinguished, Data Scientist ((USA) Crossman Integrity Building CA SUNNYVALE Home Office)"
 },
+"https://freehire.me/jobs/distinguished-engineer-ai-netapp-mtzms2ab": {
+"bow": 1.3,
+"desc": "<p>NetApp</p><p>San Jose</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "netappdistinguishedengineerai",
+"link": "https://freehire.me/jobs/distinguished-engineer-ai-netapp-mtzms2ab",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[Bay] NetApp — Distinguished Engineer, AI (San Jose)"
+},
 "https://freehire.me/jobs/distinguished-software-engineer-ai-ml-engineer-agentic-systems-walmart-fvhuygyl": {
 "bow": 2.0,
 "desc": "<p>walmart</p><p>(USA) Crossman Excellence Building CA SUNNYVALE Home Office</p>",
@@ -10747,6 +10901,17 @@
 "posted": "2026-09-03",
 "score": 6,
 "title": "[Bay] walmart — Distinguished, Software Engineer -AI/ML Engineer – Agentic Systems ((USA) Crossman Excellence Building CA SUNNYVALE Home Office)"
+},
+"https://freehire.me/jobs/electrical-engineer-ai-trainer-remote-in-san-leandro-energy-jobline-zr-ojx2bsid": {
+"bow": 0.0,
+"desc": "<p>Energy Jobline ZR</p><p>San Leandro, US</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "energyjoblinezrelectricalengineeraitrainerremoteinsanleandro",
+"link": "https://freehire.me/jobs/electrical-engineer-ai-trainer-remote-in-san-leandro-energy-jobline-zr-ojx2bsid",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Energy Jobline ZR — Electrical Engineer - AI Trainer (Remote) in San Leandro (San Leandro, US)"
 },
 "https://freehire.me/jobs/environment-engineer-ai-agent-evaluation-mercor-stek2zaa": {
 "bow": 0.0,
@@ -10792,6 +10957,17 @@
 "score": 6,
 "title": "[Bay] Pivot Point Solutions — Expert AI Engineer (Forward Deployed) (Oakland, CA)"
 },
+"https://freehire.me/jobs/expert-ai-engineer-genai-llm-thecorporate-llc-wxb7fddz": {
+"bow": 4.3,
+"desc": "<p>TheCorporate LLC</p><p>Oakland, Alameda County</p>",
+"first_seen": "2026-12-20",
+"hits": 5,
+"key": "thecorporatellcexpertaiengineergenaillm",
+"link": "https://freehire.me/jobs/expert-ai-engineer-genai-llm-thecorporate-llc-wxb7fddz",
+"posted": "2026-12-20",
+"score": 9,
+"title": "[Bay] TheCorporate LLC — Expert AI Engineer – GenAI / LLM (Oakland, Alameda County)"
+},
 "https://freehire.me/jobs/expert-ai-engineer-llmops-agentic-ai-evaluation-pivot-point-solutions-z6iirzht": {
 "bow": 3.8,
 "desc": "<p>Pivot Point Solutions</p><p>Oakland, CA</p>",
@@ -10802,6 +10978,28 @@
 "posted": "2026-12-19",
 "score": 9,
 "title": "[Bay] Pivot Point Solutions — Expert AI Engineer – LLMOps & Agentic AI Evaluation (Oakland, CA)"
+},
+"https://freehire.me/jobs/expert-ai-engineer-llmops-agentic-ai-evaluation-thecorporate-llc-avowvhnc": {
+"bow": 3.5,
+"desc": "<p>TheCorporate LLC</p><p>Oakland, Alameda County</p>",
+"first_seen": "2026-12-20",
+"hits": 4,
+"key": "thecorporatellcexpertaiengineerllmopsagenticaievaluation",
+"link": "https://freehire.me/jobs/expert-ai-engineer-llmops-agentic-ai-evaluation-thecorporate-llc-avowvhnc",
+"posted": "2026-12-20",
+"score": 7,
+"title": "[Bay] TheCorporate LLC — Expert AI Engineer – LLMOps & Agentic AI Evaluation (Oakland, Alameda County)"
+},
+"https://freehire.me/jobs/expert-ai-engineer-thecorporate-llc-aq7vjfj4": {
+"bow": 2.8,
+"desc": "<p>TheCorporate LLC</p><p>Oakland, Alameda County</p>",
+"first_seen": "2026-12-20",
+"hits": 4,
+"key": "thecorporatellcexpertaiengineer",
+"link": "https://freehire.me/jobs/expert-ai-engineer-thecorporate-llc-aq7vjfj4",
+"posted": "2026-12-20",
+"score": 8,
+"title": "[Bay] TheCorporate LLC — Expert AI Engineer (Oakland, Alameda County)"
 },
 "https://freehire.me/jobs/forward-deployed-ai-engineer-agentic-systems-lead-epam-vfynorv6": {
 "bow": 0.8,
@@ -10924,6 +11122,17 @@
 "score": 4,
 "title": "[Remote] Target — Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid) (Brooklyn Park, MN 55445)"
 },
+"https://freehire.me/jobs/lead-ai-ops-engineer-application-jobgether-bbphgrtp": {
+"bow": 0.4,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "jobgetherleadaiopsengineerapplication",
+"link": "https://freehire.me/jobs/lead-ai-ops-engineer-application-jobgether-bbphgrtp",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[Remote] Jobgether — Lead AI Ops Engineer - Application (US)"
+},
 "https://freehire.me/jobs/lead-data-scientist-join-capgemini-com-aspry2fu": {
 "bow": 0.5,
 "desc": "<p>join.capgemini.com</p><p>San Francisco</p>",
@@ -10945,6 +11154,17 @@
 "posted": "2026-10-16",
 "score": 8,
 "title": "[Remote] EPAM — Lead Python AI Engineer (US)"
+},
+"https://freehire.me/jobs/llm-llm-hou-xun-lian-suan-fa-gong-cheng-shi-post-training-bj-sh-she-zhao-shopee-2963-6lqm2oxy": {
+"bow": 2.1,
+"desc": "<p>shopee/2963</p><p>Shanghai; Beijing</p>",
+"first_seen": "2026-12-20",
+"hits": 2,
+"key": "shopee2963llmllmposttrainingbjsh",
+"link": "https://freehire.me/jobs/llm-llm-hou-xun-lian-suan-fa-gong-cheng-shi-post-training-bj-sh-she-zhao-shopee-2963-6lqm2oxy",
+"posted": "2026-12-20",
+"score": 4,
+"title": "[China] shopee/2963 — 【LLM】LLM-后训练算法工程师（Post-training）-BJ/SH-社招 (Shanghai; Beijing)"
 },
 "https://freehire.me/jobs/machine-learning-engineer-5-protingent-inc-mb26374x": {
 "bow": 1.5,
@@ -11144,6 +11364,17 @@
 "score": 4,
 "title": "[Remote] Sondera, Inc. — Principal AI Engineer (United States)"
 },
+"https://freehire.me/jobs/principal-ai-ml-engineer-be-the-match-mqsoxms5": {
+"bow": 2.0,
+"desc": "<p>Be The Match</p>",
+"first_seen": "2026-12-15",
+"hits": 7,
+"key": "bethematchprincipalaimlengineer",
+"link": "https://freehire.me/jobs/principal-ai-ml-engineer-be-the-match-mqsoxms5",
+"posted": "2026-12-15",
+"score": 14,
+"title": "[Remote] Be The Match — Principal AI/ML Engineer"
+},
 "https://freehire.me/jobs/principal-ai-ml-engineer-remote-nationwide-or-office-based-in-mn-dc-optum-ivh6hwxj": {
 "bow": 0.4,
 "desc": "<p>Optum</p><p>Minnetonka, MN</p>",
@@ -11187,6 +11418,17 @@
 "posted": "2026-12-19",
 "score": 0,
 "title": "[Remote] Harnham — Principal Data Scientist (United States)"
+},
+"https://freehire.me/jobs/principal-data-scientist-jobgether-voncs7sb": {
+"bow": 2.0,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 6,
+"key": "jobgetherprincipaldatascientist",
+"link": "https://freehire.me/jobs/principal-data-scientist-jobgether-voncs7sb",
+"posted": "2026-12-21",
+"score": 10,
+"title": "[Remote] Jobgether — Principal Data Scientist (US)"
 },
 "https://freehire.me/jobs/principal-data-scientist-remote-optum-enterprise-ss-3gl6iftu": {
 "bow": 0.4,
@@ -11232,6 +11474,17 @@
 "score": 2,
 "title": "[Remote] Sondera, Inc. — Principal Research Engineer (United States)"
 },
+"https://freehire.me/jobs/professional-engineer-pe-ai-trainer-remote-afterquery-experts-zgbgn7fe": {
+"bow": 0.0,
+"desc": "<p>AfterQuery Experts</p><p>Arlington</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "afterqueryexpertsprofessionalengineerpeaitrainerremote",
+"link": "https://freehire.me/jobs/professional-engineer-pe-ai-trainer-remote-afterquery-experts-zgbgn7fe",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[Remote] AfterQuery Experts — Professional Engineer (PE) - AI Trainer (Remote) (Arlington)"
+},
 "https://freehire.me/jobs/python-ai-engineer-epam-ggjcgjju": {
 "bow": 5.3,
 "desc": "<p>EPAM</p><p>CA</p>",
@@ -11275,6 +11528,17 @@
 "posted": "2026-12-18",
 "score": 6,
 "title": "[Bay] TikTok — Research Engineer Graduate (Privacy Innovation Lab) - 2027 Start (PhD) (San Jose, California, USA)"
+},
+"https://freehire.me/jobs/research-engineer-molecular-data-terray-therapeutics-2kw5fk7t": {
+"bow": 2.6,
+"desc": "<p>Terray Therapeutics</p><p>United States</p>",
+"first_seen": "2026-12-21",
+"hits": 5,
+"key": "terraytherapeuticsresearchengineermoleculardata",
+"link": "https://freehire.me/jobs/research-engineer-molecular-data-terray-therapeutics-2kw5fk7t",
+"posted": "2026-12-21",
+"score": 8,
+"title": "[Remote] Terray Therapeutics — Research Engineer, Molecular Data (United States)"
 },
 "https://freehire.me/jobs/research-engineer-post-training-raydar-wz6fizmq": {
 "bow": 0.6,
@@ -11341,6 +11605,17 @@
 "posted": "2026-12-18",
 "score": 1,
 "title": "[Bay] Amazon — Robotics Data Engineer, Frontier AI & Robotics (FAR) (San Francisco, California, USA)"
+},
+"https://freehire.me/jobs/senior-ai-and-analytics-engineer-cedars-sinai-prqqitbe": {
+"bow": 1.3,
+"desc": "<p>Cedars-Sinai</p>",
+"first_seen": "2026-12-19",
+"hits": 6,
+"key": "cedarssinaisenioraiandanalyticsengineer",
+"link": "https://freehire.me/jobs/senior-ai-and-analytics-engineer-cedars-sinai-prqqitbe",
+"posted": "2026-12-19",
+"score": 10,
+"title": "[Remote] Cedars-Sinai — Senior AI and Analytics Engineer"
 },
 "https://freehire.me/jobs/senior-ai-and-analytics-engineer-remote-cedars-sinai-medical-center-evajkbkz": {
 "bow": 1.3,
@@ -11518,6 +11793,17 @@
 "score": 4,
 "title": "[Bay] Alix — Senior Applied AI Engineer (San Francisco, California)"
 },
+"https://freehire.me/jobs/senior-applied-ml-scientist-grid-modeling-whisker-labs-6gulg2dl": {
+"bow": 1.5,
+"desc": "<p>Whisker Labs</p><p>United States</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "whiskerlabsseniorappliedmlscientistgridmodeling",
+"link": "https://freehire.me/jobs/senior-applied-ml-scientist-grid-modeling-whisker-labs-6gulg2dl",
+"posted": "2026-12-21",
+"score": 3,
+"title": "[Remote] Whisker Labs — Senior Applied ML Scientist, Grid Modeling (United States)"
+},
 "https://freehire.me/jobs/senior-backend-engineer-yc-backed-ai-startup-hartleyco-3s64yfwr": {
 "bow": 0.3,
 "desc": "<p>HartleyCo</p><p>San Francisco Bay Area</p>",
@@ -11561,6 +11847,17 @@
 "posted": "2026-12-19",
 "score": 3,
 "title": "[Bay] Apera — Senior Data Scientist (San Francisco Bay Area)"
+},
+"https://freehire.me/jobs/senior-data-scientist-chemtreat-albtfyh2": {
+"bow": 0.8,
+"desc": "<p>ChemTreat</p>",
+"first_seen": "2026-12-11",
+"hits": 1,
+"key": "chemtreatseniordatascientist",
+"link": "https://freehire.me/jobs/senior-data-scientist-chemtreat-albtfyh2",
+"posted": "2026-12-11",
+"score": 2,
+"title": "[Remote] ChemTreat — Senior Data Scientist"
 },
 "https://freehire.me/jobs/senior-data-scientist-cloud-capital-dyo3zb6x": {
 "bow": 2.2,
@@ -11694,6 +11991,17 @@
 "score": 0,
 "title": "[Bay] Hysitech Com — Senior Fullstack Engineer (AI Focused) (San Francisco, California, United States)"
 },
+"https://freehire.me/jobs/senior-hardware-engineer-ai-for-board-design-platforms-infrastructure-engineering-google-kml5nkhb": {
+"bow": 0.2,
+"desc": "<p>Google</p><p>Sunnyvale, CA</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "googleseniorhardwareengineeraiforboarddesignplatformsinfrastructureengineering",
+"link": "https://freehire.me/jobs/senior-hardware-engineer-ai-for-board-design-platforms-infrastructure-engineering-google-kml5nkhb",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[Bay] Google — Senior Hardware Engineer, AI for Board Design, Platforms Infrastructure Engineering (Sunnyvale, CA)"
+},
 "https://freehire.me/jobs/senior-machine-learning-engineer-clear-capital-cubicasa-iopq2o2p": {
 "bow": 1.5,
 "desc": "<p>Clear Capital | CubiCasa</p><p>United States</p>",
@@ -11748,6 +12056,17 @@
 "posted": "2026-12-17",
 "score": 0,
 "title": "[Bay] Swift Hire LLC — Senior MarTech Engineer / Web AI Systems Builder (Mountain View, CA)"
+},
+"https://freehire.me/jobs/senior-ml-research-engineer-perception-offboard-3d-perception-rivian-automotive-wz4ftve5": {
+"bow": 2.4,
+"desc": "<p>Rivian Automotive</p><p>Palo Alto, Santa Clara County</p>",
+"first_seen": "2026-12-21",
+"hits": 5,
+"key": "rivianautomotiveseniormlresearchengineerperceptionoffboard3dperception",
+"link": "https://freehire.me/jobs/senior-ml-research-engineer-perception-offboard-3d-perception-rivian-automotive-wz4ftve5",
+"posted": "2026-12-21",
+"score": 9,
+"title": "[Bay] Rivian Automotive — Senior ML Research Engineer, Perception: Offboard 3D Perception (Palo Alto, Santa Clara County)"
 },
 "https://freehire.me/jobs/senior-physical-ai-data-engineer-2100-nvidia-usa-w3szkca2": {
 "bow": 2.2,
@@ -11859,6 +12178,17 @@
 "score": 0,
 "title": "[Bay] Energy Jobline ZR — Senior/Staff Research Scientist, Applied Science in Palo Alto (Palo Alto, US)"
 },
+"https://freehire.me/jobs/senior-staff-security-engineer-ai-security-standards-deepmind-google-eolv7pc7": {
+"bow": 0.3,
+"desc": "<p>Google</p><p>Mountain View, Santa Clara County</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "googleseniorstaffsecurityengineeraisecuritystandardsdeepmind",
+"link": "https://freehire.me/jobs/senior-staff-security-engineer-ai-security-standards-deepmind-google-eolv7pc7",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Bay] Google — Senior Staff Security Engineer, AI Security Standards, DeepMind (Mountain View, Santa Clara County)"
+},
 "https://freehire.me/jobs/senior-staff-security-engineer-ai-software-security-tooling-universal-products-experiences-57xkhiut": {
 "bow": 1.0,
 "desc": "<p>Universal Products &amp; Experiences</p>",
@@ -11892,6 +12222,39 @@
 "score": 12,
 "title": "[Bay] Apple — SoC Machine Learning Software Engineer (Sunnyvale)"
 },
+"https://freehire.me/jobs/software-engineer-ai-agents-molex-bpgrhn36": {
+"bow": 0.0,
+"desc": "<p>Molex</p><p>Fremont, CA</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "molexsoftwareengineeraiagents",
+"link": "https://freehire.me/jobs/software-engineer-ai-agents-molex-bpgrhn36",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Bay] Molex — Software Engineer (AI Agents) (Fremont, CA)"
+},
+"https://freehire.me/jobs/software-engineer-ai-code-evaluation-remote-us-contract-40-60-hr-turing-via-ai-gig-scout-turing-via-ai-gig-scout-rpjckvpi": {
+"bow": 0.4,
+"desc": "<p>Turing (via AI Gig Scout)</p><p>Worldwide</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "turingviaaigigscoutsoftwareengineeraicodeevaluationremoteuscontract4060hrturingviaaigigscout",
+"link": "https://freehire.me/jobs/software-engineer-ai-code-evaluation-remote-us-contract-40-60-hr-turing-via-ai-gig-scout-turing-via-ai-gig-scout-rpjckvpi",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[Remote] Turing (via AI Gig Scout) — Software Engineer, AI Code Evaluation (Remote US, Contract, $40.60/hr) — Turing via AI Gig Scout (Worldwide)"
+},
+"https://freehire.me/jobs/software-engineer-ai-evaluation-remote-us-contract-90-hr-turing-via-ai-gig-scout-turing-via-ai-gig-scout-4573jli7": {
+"bow": 0.2,
+"desc": "<p>Turing (via AI Gig Scout)</p><p>Worldwide</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "turingviaaigigscoutsoftwareengineeraievaluationremoteuscontract90hrturingviaaigigscout",
+"link": "https://freehire.me/jobs/software-engineer-ai-evaluation-remote-us-contract-90-hr-turing-via-ai-gig-scout-turing-via-ai-gig-scout-4573jli7",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Turing (via AI Gig Scout) — Software Engineer, AI Evaluation (Remote US, Contract, $90/hr) — Turing via AI Gig Scout (Worldwide)"
+},
 "https://freehire.me/jobs/software-engineer-ai-expert-weekday-yc-w21-tiklolha": {
 "bow": 0.1,
 "desc": "<p>Weekday (YC W21)</p>",
@@ -11913,6 +12276,28 @@
 "posted": "2026-12-17",
 "score": 0,
 "title": "[Bay] Meta — Software Engineer, AI Kernels & Performance Optimization — MTIA Software (Technical Leadership) (Menlo Park, CA)"
+},
+"https://freehire.me/jobs/software-engineer-ai-machine-learning-geo-data-quality-google-gxfb4p3d": {
+"bow": 1.5,
+"desc": "<p>Google</p><p>Mountain View, CA</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "googlesoftwareengineeraimachinelearninggeodataquality",
+"link": "https://freehire.me/jobs/software-engineer-ai-machine-learning-geo-data-quality-google-gxfb4p3d",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[Bay] Google — Software Engineer, AI/Machine Learning, Geo Data Quality (Mountain View, CA)"
+},
+"https://freehire.me/jobs/software-engineer-ai-ml-ops-google-maps-google-6i2ds56r": {
+"bow": 1.6,
+"desc": "<p>Google</p><p>Mountain View, CA</p>",
+"first_seen": "2026-12-21",
+"hits": 4,
+"key": "googlesoftwareengineeraimlopsgooglemaps",
+"link": "https://freehire.me/jobs/software-engineer-ai-ml-ops-google-maps-google-6i2ds56r",
+"posted": "2026-12-21",
+"score": 8,
+"title": "[Bay] Google — Software Engineer, AI/ML Ops, Google Maps (Mountain View, CA)"
 },
 "https://freehire.me/jobs/software-engineer-ai-products-premier-global-links-sxcewreo": {
 "bow": 0.2,
@@ -11969,6 +12354,28 @@
 "score": 0,
 "title": "[Bay] TikTok USDS JV — Software Engineer, Applied Machine Learning (San Jose, CA)"
 },
+"https://freehire.me/jobs/software-engineer-ce-ai-foundations-google-jzoxouvp": {
+"bow": 1.9,
+"desc": "<p>Google</p><p>Mountain View, Santa Clara County</p>",
+"first_seen": "2026-12-21",
+"hits": 5,
+"key": "googlesoftwareengineerceaifoundations",
+"link": "https://freehire.me/jobs/software-engineer-ce-ai-foundations-google-jzoxouvp",
+"posted": "2026-12-21",
+"score": 10,
+"title": "[Bay] Google — Software Engineer, CE AI Foundations (Mountain View, Santa Clara County)"
+},
+"https://freehire.me/jobs/software-engineer-data-services-is-t-ai-data-platforms-apple-x4lkjttl": {
+"bow": 0.9,
+"desc": "<p>Apple</p><p>Shanghai</p>",
+"first_seen": "2026-10-17",
+"hits": 1,
+"key": "applesoftwareengineerdataservicesistaidataplatforms",
+"link": "https://freehire.me/jobs/software-engineer-data-services-is-t-ai-data-platforms-apple-x4lkjttl",
+"posted": "2026-10-17",
+"score": 2,
+"title": "[China] Apple — Software Engineer, Data Services, IS&T Ai & Data Platforms (Shanghai)"
+},
 "https://freehire.me/jobs/software-engineer-i-product-engineering-discovery-recommendations-amazon-x3jd2xr2": {
 "bow": 2.6,
 "desc": "<p>Amazon</p><p>San Francisco, California, USA</p>",
@@ -11990,6 +12397,17 @@
 "posted": "2026-12-18",
 "score": 11,
 "title": "[Bay] Twitch Interactive, Inc. — Software Engineer I, Product Engineering - Discovery & Recommendations (San Francisco, CA)"
+},
+"https://freehire.me/jobs/software-engineer-ii-ai-enabled-product-modernization-jeppesen-foreflight-careers-hzwb4cjx": {
+"bow": 0.6,
+"desc": "<p>Jeppesen ForeFlight Careers</p><p>US</p>",
+"first_seen": "2026-12-19",
+"hits": 0,
+"key": "jeppesenforeflightcareerssoftwareengineeriiaienabledproductmodernization",
+"link": "https://freehire.me/jobs/software-engineer-ii-ai-enabled-product-modernization-jeppesen-foreflight-careers-hzwb4cjx",
+"posted": "2026-12-19",
+"score": 0,
+"title": "[Remote] Jeppesen ForeFlight Careers — Software Engineer II, AI-Enabled Product Modernization (US)"
 },
 "https://freehire.me/jobs/software-engineer-ii-ai-enabled-product-modernization-jeppesen-foreflight-zwf26cn6": {
 "bow": 0.6,
@@ -12101,6 +12519,28 @@
 "score": 6,
 "title": "[Remote] Sony — Sr. Software Engineer, AI Native (Remote - Texas)"
 },
+"https://freehire.me/jobs/sr-software-engineer-ii-ai-enabled-product-modernization-jobgether-iopsftru": {
+"bow": 0.5,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "jobgethersrsoftwareengineeriiaienabledproductmodernization",
+"link": "https://freehire.me/jobs/sr-software-engineer-ii-ai-enabled-product-modernization-jobgether-iopsftru",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Jobgether — Sr Software Engineer II, AI-Enabled Product Modernization (US)"
+},
+"https://freehire.me/jobs/staff-ai-engineer-new-york-capital-one-fvlc66tv": {
+"bow": 0.9,
+"desc": "<p>Capital One</p><p>New York</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "capitalonestaffaiengineernewyork",
+"link": "https://freehire.me/jobs/staff-ai-engineer-new-york-capital-one-fvlc66tv",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[Remote] Capital One — Staff AI Engineer - New York (New York)"
+},
 "https://freehire.me/jobs/staff-ai-ml-engineer-foundation-models-of-medicine-glaxosmithkline-bd2nbwjp": {
 "bow": 0.0,
 "desc": "<p>GlaxoSmithKline</p><p>San Francisco, CA</p>",
@@ -12134,6 +12574,17 @@
 "score": 8,
 "title": "[Bay] Harnham — Staff AI Software Engineer (San Francisco County, CA)"
 },
+"https://freehire.me/jobs/staff-applied-research-scientist-vision-jobgether-3upn5d5m": {
+"bow": 2.2,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 3,
+"key": "jobgetherstaffappliedresearchscientistvision",
+"link": "https://freehire.me/jobs/staff-applied-research-scientist-vision-jobgether-3upn5d5m",
+"posted": "2026-12-21",
+"score": 5,
+"title": "[Remote] Jobgether — Staff Applied Research Scientist, Vision (US)"
+},
 "https://freehire.me/jobs/staff-data-scientist-ai-evaluation-data-quality-thomson-reuters-rdgtqpua": {
 "bow": 3.2,
 "desc": "<p>Thomson Reuters</p><p>United States</p>",
@@ -12144,6 +12595,50 @@
 "posted": "2026-12-19",
 "score": 5,
 "title": "[Remote] Thomson Reuters — Staff Data Scientist – AI Evaluation & Data Quality (United States)"
+},
+"https://freehire.me/jobs/staff-data-scientist-linkedin-scaeyico": {
+"bow": 1.9,
+"desc": "<p>Linkedin</p><p>Mountain View, Santa Clara County</p>",
+"first_seen": "2026-12-21",
+"hits": 4,
+"key": "linkedinstaffdatascientist",
+"link": "https://freehire.me/jobs/staff-data-scientist-linkedin-scaeyico",
+"posted": "2026-12-21",
+"score": 6,
+"title": "[Bay] Linkedin — Staff Data Scientist (Mountain View, Santa Clara County)"
+},
+"https://freehire.me/jobs/staff-data-scientist-machine-learning-fraud-risk-sunnyvale-walmart-4paiwu6v": {
+"bow": 2.6,
+"desc": "<p>walmart</p><p>(USA) SUNNYVALE TECH CORNERS BLDG 6 CA SUNNYVALE Home Office</p>",
+"first_seen": "2026-11-10",
+"hits": 6,
+"key": "walmartstaffdatascientistmachinelearningfraudrisksunnyvale",
+"link": "https://freehire.me/jobs/staff-data-scientist-machine-learning-fraud-risk-sunnyvale-walmart-4paiwu6v",
+"posted": "2026-11-10",
+"score": 11,
+"title": "[Bay] walmart — Staff, Data Scientist | Machine Learning (Fraud & Risk) | Sunnyvale ((USA) SUNNYVALE TECH CORNERS BLDG 6 CA SUNNYVALE Home Office)"
+},
+"https://freehire.me/jobs/staff-data-scientist-ml-engineer-jobgether-5j5pmwil": {
+"bow": 3.1,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 5,
+"key": "jobgetherstaffdatascientistmlengineer",
+"link": "https://freehire.me/jobs/staff-data-scientist-ml-engineer-jobgether-5j5pmwil",
+"posted": "2026-12-21",
+"score": 7,
+"title": "[Remote] Jobgether — Staff Data Scientist / ML Engineer (US)"
+},
+"https://freehire.me/jobs/staff-data-scientist-otis-elevator-co-ekhebqjn": {
+"bow": 4.8,
+"desc": "<p>Otis Elevator Co.</p><p>LOC3347:9-10/F, Building N1, Fusion New Bund, No. 8, Lane 131, New Bund Avenue, Pudong, Shanghai, China</p>",
+"first_seen": "2026-12-21",
+"hits": 12,
+"key": "otiselevatorcostaffdatascientist",
+"link": "https://freehire.me/jobs/staff-data-scientist-otis-elevator-co-ekhebqjn",
+"posted": "2026-12-21",
+"score": 21,
+"title": "[China] Otis Elevator Co. — Staff Data Scientist (LOC3347:9-10/F, Building N1, Fusion New Bund, No. 8, Lane 131, New Bund Avenue, )"
 },
 "https://freehire.me/jobs/staff-data-scientist-paypal-of7qrblx": {
 "bow": 1.1,
@@ -12211,6 +12706,17 @@
 "score": 0,
 "title": "[Bay] Unity Technologies — Staff Machine Learning Engineer (Mountain View, CA)"
 },
+"https://freehire.me/jobs/staff-machine-learning-infrastructure-engineer-research-platform-engineering-grail-fva7wnzw": {
+"bow": 0.4,
+"desc": "<p>Grail</p><p>Sunnyvale, CA</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "grailstaffmachinelearninginfrastructureengineerresearchplatformengineering",
+"link": "https://freehire.me/jobs/staff-machine-learning-infrastructure-engineer-research-platform-engineering-grail-fva7wnzw",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[Bay] Grail — Staff Machine Learning Infrastructure Engineer | Research Platform Engineering (Sunnyvale, CA)"
+},
 "https://freehire.me/jobs/staff-machine-learning-researcher-health-ai-samsung-electronics-america-ybqi7ikv": {
 "bow": 3.2,
 "desc": "<p>Samsung Electronics America</p><p>Mountain View, California, USA</p>",
@@ -12243,6 +12749,28 @@
 "posted": "2026-12-20",
 "score": 2,
 "title": "[Remote] Headway.co — Staff Software Engineer, AI Platform (Remote)"
+},
+"https://freehire.me/jobs/staff-software-engineer-ai-platform-jobgether-k2mbzrvt": {
+"bow": 0.5,
+"desc": "<p>Jobgether</p><p>US</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "jobgetherstaffsoftwareengineeraiplatform",
+"link": "https://freehire.me/jobs/staff-software-engineer-ai-platform-jobgether-k2mbzrvt",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Jobgether — Staff Software Engineer, AI Platform (US)"
+},
+"https://freehire.me/jobs/structural-engineer-ai-trainer-remote-in-trenton-energy-jobline-zr-v6qjqqgh": {
+"bow": 0.0,
+"desc": "<p>Energy Jobline ZR</p><p>Trenton, US</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "energyjoblinezrstructuralengineeraitrainerremoteintrenton",
+"link": "https://freehire.me/jobs/structural-engineer-ai-trainer-remote-in-trenton-energy-jobline-zr-v6qjqqgh",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Energy Jobline ZR — Structural Engineer - AI Trainer (Remote) in Trenton (Trenton, US)"
 },
 "https://freehire.me/jobs/task-and-run-engineer-ai-agent-evaluation-mercor-tjhqcy52": {
 "bow": 0.0,
@@ -17351,6 +17879,17 @@
 "score": 6,
 "title": "[Bay] modal — Inference Engineering and Product Lead  (San Francisco)"
 },
+"https://jobs.ashbyhq.com/montecarlo.ai/bee6315c-3bc5-49b8-a6c0-1c36b3b59de6": {
+"bow": 0.0,
+"desc": "<p>Monte Carlo</p><p>United States | Remote</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "montecarlosenioraiengineeragenticproducts",
+"link": "https://jobs.ashbyhq.com/montecarlo.ai/bee6315c-3bc5-49b8-a6c0-1c36b3b59de6",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] Monte Carlo — Senior AI Engineer, Agentic Products (United States | Remote)"
+},
 "https://jobs.ashbyhq.com/nomic/2de875f4-2d28-4284-94a3-db071b8431be": {
 "bow": 1.5,
 "desc": "<p>nomic</p><p>Remote (Canada or US)</p>",
@@ -19377,6 +19916,17 @@
 "posted": "2026-04-22",
 "score": 7,
 "title": "[Remote] tavus — Conversational Modelling Research Engineer  (Remote)"
+},
+"https://jobs.ashbyhq.com/vClusterLabs/19a7f22e-ee7d-419b-bc9e-e2fa61dff2d1": {
+"bow": 0.0,
+"desc": "<p>vCluster</p><p>United States | Remote</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "vclusteraiinfrastructureengineer",
+"link": "https://jobs.ashbyhq.com/vClusterLabs/19a7f22e-ee7d-419b-bc9e-e2fa61dff2d1",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Remote] vCluster — AI Infrastructure Engineer (United States | Remote)"
 },
 "https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1": {
 "bow": 1.3,
@@ -22435,6 +22985,17 @@
 "score": 2,
 "title": "[Remote] Upgrade — AI Experience Engineer (Conversational AI) (QC, CA)"
 },
+"https://www.theantijobboard.com/startups/job/ai-first-full-stack-developer-at-first-crypto-exchange-dda04e8ce9e6": {
+"bow": 0.7,
+"desc": "<p>First Crypto Exchange</p>",
+"first_seen": "2026-11-12",
+"hits": 0,
+"key": "firstcryptoexchangeaifirstfullstackdeveloper",
+"link": "https://www.theantijobboard.com/startups/job/ai-first-full-stack-developer-at-first-crypto-exchange-dda04e8ce9e6",
+"posted": "2026-11-12",
+"score": 0,
+"title": "[Remote] First Crypto Exchange — AI-first Full Stack Developer"
+},
 "https://www.theantijobboard.com/startups/job/ai-forward-deployed-engineer-at-dtact-56813db2bc40": {
 "bow": 0.5,
 "desc": "<p>DTACT</p>",
@@ -22445,6 +23006,17 @@
 "posted": "2026-12-15",
 "score": 0,
 "title": "[Remote] DTACT — AI Forward Deployed Engineer"
+},
+"https://www.theantijobboard.com/startups/job/ai-implementation-specialist-ai-engineer-at-godaddy-e624519a3f55": {
+"bow": 0.9,
+"desc": "<p>GoDaddy</p><p>Bengaluru, IN</p>",
+"first_seen": "2026-11-26",
+"hits": 3,
+"key": "godaddyaiimplementationspecialistaiengineer",
+"link": "https://www.theantijobboard.com/startups/job/ai-implementation-specialist-ai-engineer-at-godaddy-e624519a3f55",
+"posted": "2026-11-26",
+"score": 5,
+"title": "[Remote] GoDaddy — AI Implementation Specialist - AI Engineer (Bengaluru, IN)"
 },
 "https://www.theantijobboard.com/startups/job/ai-infrastructure-co-founder-coo-100-remote-m-f-d-at-ewor-165e4faa3ef7": {
 "bow": 0.1,
@@ -22489,6 +23061,17 @@
 "posted": "2026-12-17",
 "score": 6,
 "title": "[Remote] NiCE — AI Interactions Engineer, CX"
+},
+"https://www.theantijobboard.com/startups/job/ai-ml-and-prompt-engineer-llm-rag-and-voice-agent-at-quantumloopai-e19fc08c22be": {
+"bow": 1.9,
+"desc": "<p>QuantumLoopAI</p>",
+"first_seen": "2026-04-02",
+"hits": 4,
+"key": "quantumloopaiaimlpromptengineerllmragvoiceagent",
+"link": "https://www.theantijobboard.com/startups/job/ai-ml-and-prompt-engineer-llm-rag-and-voice-agent-at-quantumloopai-e19fc08c22be",
+"posted": "2026-04-02",
+"score": 8,
+"title": "[Remote] QuantumLoopAI — AI/ML & Prompt Engineer LLM, RAG & Voice Agent"
 },
 "https://www.theantijobboard.com/startups/job/ai-ml-engineer-at-kyivstar-0089d8842e13": {
 "bow": 1.7,
@@ -22731,6 +23314,17 @@
 "posted": "2026-12-09",
 "score": 2,
 "title": "[Remote] Grafana Labs — AI Staff Application Security Engineer | Ireland | Remote"
+},
+"https://www.theantijobboard.com/startups/job/ai-staff-application-security-engineer-uk-remote-at-grafana-labs-2d66651ec8aa": {
+"bow": 0.7,
+"desc": "<p>Grafana Labs</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "grafanalabsaistaffapplicationsecurityengineerukremote",
+"link": "https://www.theantijobboard.com/startups/job/ai-staff-application-security-engineer-uk-remote-at-grafana-labs-2d66651ec8aa",
+"posted": "2026-12-09",
+"score": 2,
+"title": "[Remote] Grafana Labs — AI Staff Application Security Engineer | UK | Remote"
 },
 "https://www.theantijobboard.com/startups/job/ai-systems-engineer-agents-at-radical-numerics-7a89c04198a4": {
 "bow": 0.9,
@@ -23150,6 +23744,17 @@
 "score": 0,
 "title": "[Remote] Irth Solutions — Data Engineer"
 },
+"https://www.theantijobboard.com/startups/job/data-engineer-at-kody-152b83265691": {
+"bow": 0.9,
+"desc": "<p>Kody</p><p>Shenzhen, CN</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "kodydataengineer",
+"link": "https://www.theantijobboard.com/startups/job/data-engineer-at-kody-152b83265691",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[China] Kody — Data Engineer (Shenzhen, CN)"
+},
 "https://www.theantijobboard.com/startups/job/data-engineer-at-plaid-a1fff0b32dd3": {
 "bow": 1.0,
 "desc": "<p>Plaid</p><p>San Francisco, CA, US | Seattle, WA, US</p>",
@@ -23568,6 +24173,17 @@
 "score": 4,
 "title": "[Bay] Bretton AI — Founding Research Engineer, Synthetic Data and Post-Training (San Francisco, CA, US)"
 },
+"https://www.theantijobboard.com/startups/job/founding-scientist-binder-discovery-and-engineering-at-continuity-1838e5faaeff": {
+"bow": 0.2,
+"desc": "<p>Continuity</p><p>San Francisco, CA, US</p>",
+"first_seen": "2026-12-08",
+"hits": 1,
+"key": "continuityfoundingscientistbinderdiscoveryengineering",
+"link": "https://www.theantijobboard.com/startups/job/founding-scientist-binder-discovery-and-engineering-at-continuity-1838e5faaeff",
+"posted": "2026-12-08",
+"score": 2,
+"title": "[Bay] Continuity — Founding Scientist - Binder Discovery & Engineering (San Francisco, CA, US)"
+},
 "https://www.theantijobboard.com/startups/job/fraud-analyst-at-datadome-315f992cf57b": {
 "bow": 2.4,
 "desc": "<p>DataDome</p>",
@@ -23600,6 +24216,17 @@
 "posted": "2026-12-12",
 "score": 2,
 "title": "[Remote] SentiLink — Fraud Intelligence Analyst, Public Sector"
+},
+"https://www.theantijobboard.com/startups/job/fraud-risk-strategy-expert-anti-scam-at-okx-e11aa40a6502": {
+"bow": 2.9,
+"desc": "<p>OKX</p><p>Hong Kong SAR, HK | Singapore, SG</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "okxfraudriskstrategyexpertantiscam",
+"link": "https://www.theantijobboard.com/startups/job/fraud-risk-strategy-expert-anti-scam-at-okx-e11aa40a6502",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[China] OKX — Fraud Risk Strategy Expert, Anti-Scam (Hong Kong SAR, HK | Singapore, SG)"
 },
 "https://www.theantijobboard.com/startups/job/fraud-surveillance-analyst-ii-at-alpaca-239a7d623adc": {
 "bow": 2.2,
@@ -23721,6 +24348,17 @@
 "posted": "2026-12-15",
 "score": 7,
 "title": "[Remote] Ocrolus — Lead Credit & Risk Data Science / Analytics"
+},
+"https://www.theantijobboard.com/startups/job/lead-cyber-security-engineer-ai-and-cloud-security-remote-uk-only-at-immersive-labs-9fc695dbad59": {
+"bow": 1.4,
+"desc": "<p>Immersive Labs</p>",
+"first_seen": "2026-11-24",
+"hits": 3,
+"key": "immersivelabsleadcybersecurityengineeraicloudsecurityremoteukonly",
+"link": "https://www.theantijobboard.com/startups/job/lead-cyber-security-engineer-ai-and-cloud-security-remote-uk-only-at-immersive-labs-9fc695dbad59",
+"posted": "2026-11-24",
+"score": 5,
+"title": "[Remote] Immersive Labs — Lead Cyber Security Engineer - AI & Cloud Security - Remote (UK Only)"
 },
 "https://www.theantijobboard.com/startups/job/lead-data-engineer-at-forbes-advisor-e433edf31bec": {
 "bow": 0.6,
@@ -24282,6 +24920,17 @@
 "posted": "2026-11-13",
 "score": 4,
 "title": "[Bay] TensorWave — ML Engineer, Developer Ecosystem (San Francisco, CA, US)"
+},
+"https://www.theantijobboard.com/startups/job/ml-research-engineer-speech-bci-at-kaon-f063c52e5534": {
+"bow": 2.1,
+"desc": "<p>Kaon</p><p>San Francisco, CA, US</p>",
+"first_seen": "2026-12-21",
+"hits": 4,
+"key": "kaonmlresearchengineerspeechbci",
+"link": "https://www.theantijobboard.com/startups/job/ml-research-engineer-speech-bci-at-kaon-f063c52e5534",
+"posted": "2026-12-21",
+"score": 7,
+"title": "[Bay] Kaon — ML Research Engineer (Speech BCI) (San Francisco, CA, US)"
 },
 "https://www.theantijobboard.com/startups/job/ml-researcher-at-conduit-0ad29a490cca": {
 "bow": 0.6,
@@ -25141,6 +25790,17 @@
 "score": 4,
 "title": "[Remote] JoVE — Senior AI Search & GEO Growth Specialist (Bengaluru, IN)"
 },
+"https://www.theantijobboard.com/startups/job/senior-ai-software-engineer-rd271-at-defense-unicorns-e0719d2ffb24": {
+"bow": 0.4,
+"desc": "<p>Defense Unicorns</p>",
+"first_seen": "2026-10-27",
+"hits": 1,
+"key": "defenseunicornssenioraisoftwareengineerrd271",
+"link": "https://www.theantijobboard.com/startups/job/senior-ai-software-engineer-rd271-at-defense-unicorns-e0719d2ffb24",
+"posted": "2026-10-27",
+"score": 2,
+"title": "[Remote] Defense Unicorns — Senior AI Software Engineer (RD271)"
+},
 "https://www.theantijobboard.com/startups/job/senior-analyst-fraud-and-aml-at-rocket-money-bafe8574cf03": {
 "bow": 1.4,
 "desc": "<p>Rocket Money</p>",
@@ -25889,6 +26549,28 @@
 "score": 2,
 "title": "[Remote] AssemblyAI — Senior Research Engineer, Evaluations (New York, NY, US)"
 },
+"https://www.theantijobboard.com/startups/job/senior-research-engineer-on-device-at-assemblyai-b43093c2e8b6": {
+"bow": 0.6,
+"desc": "<p>AssemblyAI</p><p>New York, NY, US</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "assemblyaiseniorresearchengineerondevice",
+"link": "https://www.theantijobboard.com/startups/job/senior-research-engineer-on-device-at-assemblyai-b43093c2e8b6",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[Remote] AssemblyAI — Senior Research Engineer, On-Device (New York, NY, US)"
+},
+"https://www.theantijobboard.com/startups/job/senior-research-engineer-performance-at-assemblyai-4e016a9b310d": {
+"bow": 1.5,
+"desc": "<p>AssemblyAI</p><p>New York, NY, US</p>",
+"first_seen": "2026-12-21",
+"hits": 5,
+"key": "assemblyaiseniorresearchengineerperformance",
+"link": "https://www.theantijobboard.com/startups/job/senior-research-engineer-performance-at-assemblyai-4e016a9b310d",
+"posted": "2026-12-21",
+"score": 9,
+"title": "[Remote] AssemblyAI — Senior Research Engineer, Performance (New York, NY, US)"
+},
 "https://www.theantijobboard.com/startups/job/senior-research-scientist-at-aledade-5d793e5d48b1": {
 "bow": 1.3,
 "desc": "<p>Aledade</p><p>Washington DC, DC, US</p>",
@@ -26075,6 +26757,17 @@
 "posted": "2026-12-18",
 "score": 3,
 "title": "[Remote] Hamsa — Senior Software Engineer - AI Platform"
+},
+"https://www.theantijobboard.com/startups/job/senior-software-engineer-ai-sdlc-platform-at-fanatics-commerce-37ebe7d61421": {
+"bow": 1.2,
+"desc": "<p>Fanatics Commerce</p><p>Boulder, CO, US | Jacksonville, FL, US</p>",
+"first_seen": "2026-10-20",
+"hits": 2,
+"key": "fanaticscommerceseniorsoftwareengineeraisdlcplatform",
+"link": "https://www.theantijobboard.com/startups/job/senior-software-engineer-ai-sdlc-platform-at-fanatics-commerce-37ebe7d61421",
+"posted": "2026-10-20",
+"score": 4,
+"title": "[Remote] Fanatics Commerce — Senior Software Engineer- AI SDLC Platform (Boulder, CO, US | Jacksonville, FL, US)"
 },
 "https://www.theantijobboard.com/startups/job/senior-software-engineer-ai-security-enterprise-security-at-gusto-8e8e4e36f348": {
 "bow": 0.8,
@@ -26428,6 +27121,28 @@
 "score": 10,
 "title": "[Bay] Aria Networks — Software Engineering, Agentic AI (Bangalore, IN | Sunnyvale, CA, US | Bengaluru, IN)"
 },
+"https://www.theantijobboard.com/startups/job/solution-advisor-expert-ai-expertise-at-sap-79a71332974c": {
+"bow": 0.1,
+"desc": "<p>SAP IT Business Systeme</p><p>Shanghai, CN</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "sapitbusinesssystemesolutionadvisorexpertaiexpertise",
+"link": "https://www.theantijobboard.com/startups/job/solution-advisor-expert-ai-expertise-at-sap-79a71332974c",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[China] SAP IT Business Systeme — Solution Advisor Expert (AI Expertise) (Shanghai, CN)"
+},
+"https://www.theantijobboard.com/startups/job/solution-advisor-expert-baip-ai-expertise-at-sap-cbbd0b402eac": {
+"bow": 0.1,
+"desc": "<p>SAP IT Business Systeme</p><p>Shanghai, CN</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "sapitbusinesssystemesolutionadvisorexpertbaipaiexpertise",
+"link": "https://www.theantijobboard.com/startups/job/solution-advisor-expert-baip-ai-expertise-at-sap-cbbd0b402eac",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[China] SAP IT Business Systeme — Solution Advisor Expert (BAIP) AI Expertise (Shanghai, CN)"
+},
 "https://www.theantijobboard.com/startups/job/sr-data-scientist-at-dataiku-e52676988490": {
 "bow": 0.6,
 "desc": "<p>Dataiku</p>",
@@ -26713,6 +27428,17 @@
 "posted": "2026-11-03",
 "score": 10,
 "title": "[Remote] Ethos — Staff Data Scientist, Machine Learning"
+},
+"https://www.theantijobboard.com/startups/job/staff-engineer-ai-ad-creative-at-reign-94eec7b0401e": {
+"bow": 1.3,
+"desc": "<p>Reign</p>",
+"first_seen": "2026-12-21",
+"hits": 3,
+"key": "reignstaffengineeraiadcreative",
+"link": "https://www.theantijobboard.com/startups/job/staff-engineer-ai-ad-creative-at-reign-94eec7b0401e",
+"posted": "2026-12-21",
+"score": 6,
+"title": "[Remote] Reign — Staff Engineer, AI Ad Creative"
 },
 "https://www.theantijobboard.com/startups/job/staff-engineer-ai-native-commerce-at-reign-9e32043449b6": {
 "bow": 1.0,
@@ -27350,6 +28076,28 @@
 "score": 0,
 "title": "[US] [machine_learning] Balyasny Asset Management — AI Engineer, Multi-Asset Arbitrage (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Americas-Facilities-and-Corporate-Services-Manager_REQ8595": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified</p>",
+"first_seen": "2026-09-14",
+"hits": 0,
+"key": "balyasnyassetmanagementamericasfacilitiesandcorporateservicesmanager",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Americas-Facilities-and-Corporate-Services-Manager_REQ8595",
+"posted": "2026-09-14",
+"score": 0,
+"title": "[US] [other] Balyasny Asset Management — Americas Facilities and Corporate Services Manager (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Analyst--Tech-Solutions_REQ8768": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, SQL</p>",
+"first_seen": "2026-11-05",
+"hits": 1,
+"key": "balyasnyassetmanagementanalysttechsolutions",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Analyst--Tech-Solutions_REQ8768",
+"posted": "2026-11-05",
+"score": 1,
+"title": "[US] [data_science] Balyasny Asset Management — Analyst, Tech Solutions (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Applied-AI-Engineer---Data-Scientist---Austin_REQ8844": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>Austin</p><p>mid · not_specified · Python, SQL</p>",
@@ -27360,6 +28108,17 @@
 "posted": "2026-12-05",
 "score": 0,
 "title": "[US] [machine_learning] Balyasny Asset Management — Applied AI Engineer / Data Scientist - Austin (Austin)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Applied-AI-Scientist---AI-Fellowship-Program_REQ8519": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python</p>",
+"first_seen": "2026-08-24",
+"hits": 0,
+"key": "balyasnyassetmanagementappliedaiscientistaifellowshipprogram",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Applied-AI-Scientist---AI-Fellowship-Program_REQ8519",
+"posted": "2026-08-24",
+"score": 0,
+"title": "[US] [machine_learning] Balyasny Asset Management — Applied AI Scientist – AI Fellowship Program (New York)"
 },
 "https://bambusdev.my.site.com/s/details?jobReq=Associate--Back-Office_REQ8824": {
 "bow": 0.0,
@@ -27372,6 +28131,39 @@
 "score": 0,
 "title": "[US] [operations] Balyasny Asset Management — Associate, Back Office (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Associate--Middle-Office---Asia-Equity_REQ8557": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>junior · not_specified</p>",
+"first_seen": "2026-09-23",
+"hits": 0,
+"key": "balyasnyassetmanagementassociatemiddleofficeasiaequity",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Associate--Middle-Office---Asia-Equity_REQ8557",
+"posted": "2026-09-23",
+"score": 0,
+"title": "[China] [operations] Balyasny Asset Management — Associate, Middle Office - Asia Equity (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Associate-Director--Corporate-Strategy_REQ8203": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>vp_director · not_specified</p>",
+"first_seen": "2026-09-01",
+"hits": 0,
+"key": "balyasnyassetmanagementassociatedirectorcorporatestrategy",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Associate-Director--Corporate-Strategy_REQ8203",
+"posted": "2026-09-01",
+"score": 0,
+"title": "[US] [other] Balyasny Asset Management — Associate Director, Corporate Strategy (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Associate-General-Counsel_REQ8809": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>senior · not_specified</p>",
+"first_seen": "2026-11-18",
+"hits": 0,
+"key": "balyasnyassetmanagementassociategeneralcounsel",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Associate-General-Counsel_REQ8809",
+"posted": "2026-11-18",
+"score": 0,
+"title": "[China] [compliance] Balyasny Asset Management — Associate General Counsel (Hong Kong)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Associate-Portfolio-Manager---Index-Rebal_REQ8862": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python</p>",
@@ -27383,6 +28175,28 @@
 "score": 0,
 "title": "[US] [quantitative_trading] Balyasny Asset Management — Associate Portfolio Manager - Index Rebal (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Business-Manager--Core-Technology_REQ8708": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified</p>",
+"first_seen": "2026-10-29",
+"hits": 0,
+"key": "balyasnyassetmanagementbusinessmanagercoretechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Business-Manager--Core-Technology_REQ8708",
+"posted": "2026-10-29",
+"score": 0,
+"title": "[US] [operations] Balyasny Asset Management — Business Manager, Core Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Catalyst-Equities-Associate-Summer-Intern-Program--Summer-2028-Internship-_REQ8715": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified</p>",
+"first_seen": "2026-11-12",
+"hits": 0,
+"key": "balyasnyassetmanagementcatalystequitiesassociatesummerinternprogramsummer2028internship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Catalyst-Equities-Associate-Summer-Intern-Program--Summer-2028-Internship-_REQ8715",
+"posted": "2026-11-12",
+"score": 0,
+"title": "[US] [portfolio_management] Balyasny Asset Management — Catalyst Equities Associate Summer Intern Program (Summer 2028 Internship) (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Commodities-Business-Manager--EU-Physicals_REQ8762": {
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified</p>",
 "first_seen": "2026-11-25",
@@ -27390,6 +28204,39 @@
 "link": "https://bambusdev.my.site.com/s/details?jobReq=Commodities-Business-Manager--EU-Physicals_REQ8762",
 "posted": "2026-11-25",
 "title": "[US] [operations] Balyasny Asset Management — Commodities Business Manager, EU Physicals (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Compute-Engineer_REQ8701": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python</p>",
+"first_seen": "2026-10-15",
+"hits": 0,
+"key": "balyasnyassetmanagementcomputeengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Compute-Engineer_REQ8701",
+"posted": "2026-10-15",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Compute Engineer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Compute-Engineering-Lead_REQ8351": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Chicago</p><p>lead · not_specified · Python</p>",
+"first_seen": "2026-08-20",
+"hits": 0,
+"key": "balyasnyassetmanagementcomputeengineeringlead",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Compute-Engineering-Lead_REQ8351",
+"posted": "2026-08-20",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Compute Engineering Lead (Chicago)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Corporate-Business-Operations--Summer-Internship-_REQ8725": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York, Chicago</p><p>intern · not_specified</p>",
+"first_seen": "2026-10-23",
+"hits": 0,
+"key": "balyasnyassetmanagementcorporatebusinessoperationssummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Corporate-Business-Operations--Summer-Internship-_REQ8725",
+"posted": "2026-10-23",
+"score": 0,
+"title": "[US] [operations] Balyasny Asset Management — Corporate Business Operations (Summer Internship) (New York, Chicago)"
 },
 "https://bambusdev.my.site.com/s/details?jobReq=Credit-Analyst---Investment-Grade_REQ8545": {
 "bow": 0.0,
@@ -27424,6 +28271,28 @@
 "score": 0,
 "title": "[US] [data_science] Balyasny Asset Management — Data Analyst, L/S Equities - Miami (Miami)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Data-Analyst--L-S-Equities_REQ8771": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified</p>",
+"first_seen": "2026-11-18",
+"hits": 0,
+"key": "balyasnyassetmanagementdataanalystlsequities",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Data-Analyst--L-S-Equities_REQ8771",
+"posted": "2026-11-18",
+"score": 0,
+"title": "[US] [data_science] Balyasny Asset Management — Data Analyst, L/S Equities (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Data-Engineer--Multi-Asset-Arbitrage_REQ8518": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, Rust, C++, SQL</p>",
+"first_seen": "2026-09-16",
+"hits": 0,
+"key": "balyasnyassetmanagementdataengineermultiassetarbitrage",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Data-Engineer--Multi-Asset-Arbitrage_REQ8518",
+"posted": "2026-09-16",
+"score": 0,
+"title": "[US] [data_science] Balyasny Asset Management — Data Engineer, Multi-Asset Arbitrage (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified · Python, SQL</p>",
@@ -27435,6 +28304,127 @@
 "score": 0,
 "title": "[US] [data_science] Balyasny Asset Management — Data Scientist - Systematic (Summer Internship) (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist--Enterprise-Data-Technology_REQ8727": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, SQL</p>",
+"first_seen": "2026-10-23",
+"hits": 0,
+"key": "balyasnyassetmanagementdatascientistenterprisedatatechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist--Enterprise-Data-Technology_REQ8727",
+"posted": "2026-10-23",
+"score": 0,
+"title": "[US] [data_science] Balyasny Asset Management — Data Scientist, Enterprise Data Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist_REQ8738": {
+"bow": 2.7,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong, Singapore</p><p>mid · not_specified · Python, SQL</p>",
+"first_seen": "2026-11-12",
+"hits": 1,
+"key": "balyasnyassetmanagementdatascientist",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist_REQ8738",
+"posted": "2026-11-12",
+"score": 1,
+"title": "[China] [data_science] Balyasny Asset Management — Data Scientist (Hong Kong, Singapore)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Datacenter-Engineer_REQ8695": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Philadelphia</p><p>mid · not_specified</p>",
+"first_seen": "2026-10-14",
+"hits": 0,
+"key": "balyasnyassetmanagementdatacenterengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Datacenter-Engineer_REQ8695",
+"posted": "2026-10-14",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Datacenter Engineer (Philadelphia)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Director--Corporate-Strategy_REQ8410": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>vp_director · not_specified</p>",
+"first_seen": "2026-10-22",
+"hits": 0,
+"key": "balyasnyassetmanagementdirectorcorporatestrategy",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Director--Corporate-Strategy_REQ8410",
+"posted": "2026-10-22",
+"score": 0,
+"title": "[US] [other] Balyasny Asset Management — Director, Corporate Strategy (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Director--Multi-Asset-Arbitrage-Risk-Manager_REQ7989": {
+"bow": 0.6,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>vp_director · not_specified · Python, C++, C#, C, Java, SQL</p>",
+"first_seen": "2026-09-28",
+"hits": 0,
+"key": "balyasnyassetmanagementdirectormultiassetarbitrageriskmanager",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Director--Multi-Asset-Arbitrage-Risk-Manager_REQ7989",
+"posted": "2026-09-28",
+"score": 0,
+"title": "[US] [risk_management] Balyasny Asset Management — Director, Multi Asset Arbitrage Risk Manager (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=End-User-Experience-Engineer_REQ8420": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python</p>",
+"first_seen": "2026-07-21",
+"hits": 0,
+"key": "balyasnyassetmanagementenduserexperienceengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=End-User-Experience-Engineer_REQ8420",
+"posted": "2026-07-21",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — End User Experience Engineer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Engineer---Multi-Asset-Arbitrage-Technology_REQ8079": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · JavaScript, Python</p>",
+"first_seen": "2026-09-16",
+"hits": 0,
+"key": "balyasnyassetmanagementengineermultiassetarbitragetechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Engineer---Multi-Asset-Arbitrage-Technology_REQ8079",
+"posted": "2026-09-16",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Engineer – Multi-Asset Arbitrage Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Engineer--Desktop-Support_REQ8438": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · onsite</p>",
+"first_seen": "2026-08-10",
+"hits": 0,
+"key": "balyasnyassetmanagementengineerdesktopsupport",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Engineer--Desktop-Support_REQ8438",
+"posted": "2026-08-10",
+"score": 0,
+"title": "[US] [other] Balyasny Asset Management — Engineer, Desktop Support (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Engineer--Execution-Technology_REQ8309": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Java, C#</p>",
+"first_seen": "2026-06-11",
+"hits": 0,
+"key": "balyasnyassetmanagementengineerexecutiontechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Engineer--Execution-Technology_REQ8309",
+"posted": "2026-06-11",
+"score": 0,
+"title": "[US] [hft_systems] Balyasny Asset Management — Engineer, Execution Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Engineer--Multi-Asset-Arbitrage_REQ8037": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, Rust, C++, SQL</p>",
+"first_seen": "2026-11-04",
+"hits": 0,
+"key": "balyasnyassetmanagementengineermultiassetarbitrage",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Engineer--Multi-Asset-Arbitrage_REQ8037",
+"posted": "2026-11-04",
+"score": 0,
+"title": "[US] [quantitative_development] Balyasny Asset Management — Engineer, Multi-Asset Arbitrage (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Engineer--Trading-Operations--Execution-Technology_REQ8795": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>mid · not_specified · Python</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "balyasnyassetmanagementengineertradingoperationsexecutiontechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Engineer--Trading-Operations--Execution-Technology_REQ8795",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[China] [software_engineering] Balyasny Asset Management — Engineer, Trading Operations, Execution Technology (Hong Kong)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Engineering-Manager--Reference-Data-Engineering_REQ8850": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>lead · not_specified</p>",
@@ -27445,6 +28435,61 @@
 "posted": "2026-12-14",
 "score": 0,
 "title": "[US] [data_science] Balyasny Asset Management — Engineering Manager, Reference Data Engineering (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Equity-Volatility-Quantitative-Researcher_REQ6905": {
+"bow": 1.1,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, C++</p>",
+"first_seen": "2026-09-16",
+"hits": 1,
+"key": "balyasnyassetmanagementequityvolatilityquantitativeresearcher",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Equity-Volatility-Quantitative-Researcher_REQ6905",
+"posted": "2026-09-16",
+"score": 1,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Equity Volatility Quantitative Researcher (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Execution-and-Trading-Services_REQ8268": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, SQL</p>",
+"first_seen": "2026-11-07",
+"hits": 0,
+"key": "balyasnyassetmanagementexecutionandtradingservices",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Execution-and-Trading-Services_REQ8268",
+"posted": "2026-11-07",
+"score": 0,
+"title": "[US] [operations] Balyasny Asset Management — Execution and Trading Services (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Fundamental-L-S-Analyst---Equities-Investment-Teams--Summer-Internship-_REQ8475": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Singapore, Hong Kong</p><p>intern · not_specified</p>",
+"first_seen": "2026-08-14",
+"hits": 0,
+"key": "balyasnyassetmanagementfundamentallsanalystequitiesinvestmentteamssummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Fundamental-L-S-Analyst---Equities-Investment-Teams--Summer-Internship-_REQ8475",
+"posted": "2026-08-14",
+"score": 0,
+"title": "[China] [portfolio_management] Balyasny Asset Management — Fundamental L/S Analyst - Equities Investment Teams (Summer Internship) (Singapore, Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Geopolitical-Policy-Strategist---Global-Affairs--Winter---Summer-Internship-_REQ8626": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · onsite</p>",
+"first_seen": "2026-09-24",
+"hits": 0,
+"key": "balyasnyassetmanagementgeopoliticalpolicystrategistglobalaffairswintersummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Geopolitical-Policy-Strategist---Global-Affairs--Winter---Summer-Internship-_REQ8626",
+"posted": "2026-09-24",
+"score": 0,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Geopolitical Policy Strategist - Global Affairs (Winter & Summer Internship) (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Index-Analyst--Based-in-the-US-_REQ8031": {
+"bow": 1.1,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python</p>",
+"first_seen": "2026-11-04",
+"hits": 1,
+"key": "balyasnyassetmanagementindexanalystbasedintheus",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Index-Analyst--Based-in-the-US-_REQ8031",
+"posted": "2026-11-04",
+"score": 1,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Index Analyst (Based in the US) (New York)"
 },
 "https://bambusdev.my.site.com/s/details?jobReq=Investment-Coordinator_REQ8458": {
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified</p>",
@@ -27478,6 +28523,17 @@
 "score": 0,
 "title": "[China] [software_engineering] Balyasny Asset Management — Lead Production Engineer (Hong Kong)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Macro-AI-Engineer_REQ7949": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python</p>",
+"first_seen": "2026-09-16",
+"hits": 0,
+"key": "balyasnyassetmanagementmacroaiengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Macro-AI-Engineer_REQ7949",
+"posted": "2026-09-16",
+"score": 0,
+"title": "[US] [machine_learning] Balyasny Asset Management — Macro AI Engineer (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Macro-Software-Engineer_REQ8856": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, Java, C#, C++, Rust</p>",
@@ -27500,6 +28556,39 @@
 "score": 0,
 "title": "[US] [data_science] Balyasny Asset Management — Market Data Engineer (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Mid-Level-Quant-Trader---Researcher---Developer---Merger-Arbitrage-Pod_REQ8702": {
+"bow": 1.5,
+"desc": "<p>Balyasny Asset Management</p><p>Chicago</p><p>mid · not_specified · Python, C++, R</p>",
+"first_seen": "2026-11-12",
+"hits": 1,
+"key": "balyasnyassetmanagementmidlevelquanttraderresearcherdevelopermergerarbitragepod",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Mid-Level-Quant-Trader---Researcher---Developer---Merger-Arbitrage-Pod_REQ8702",
+"posted": "2026-11-12",
+"score": 1,
+"title": "[US] [quantitative_trading] Balyasny Asset Management — Mid-Level Quant Trader / Researcher / Developer – Merger Arbitrage Pod (Chicago)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quant-Researcher--Commodities_REQ8180": {
+"bow": 1.0,
+"desc": "<p>Balyasny Asset Management</p><p>Houston</p><p>senior · not_specified · C++, Python, SQL</p>",
+"first_seen": "2026-09-16",
+"hits": 1,
+"key": "balyasnyassetmanagementquantresearchercommodities",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quant-Researcher--Commodities_REQ8180",
+"posted": "2026-09-16",
+"score": 1,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Quant Researcher, Commodities (Houston)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro-Investment-Team--Summer-Internship-_REQ8453": {
+"bow": 1.2,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified · Python</p>",
+"first_seen": "2026-08-14",
+"hits": 1,
+"key": "balyasnyassetmanagementquantitativeanalystmacroinvestmentteamsummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro-Investment-Team--Summer-Internship-_REQ8453",
+"posted": "2026-08-14",
+"score": 1,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Quantitative Analyst – Macro Investment Team (Summer Internship) (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified · Python, C++</p>",
@@ -27511,6 +28600,105 @@
 "score": 0,
 "title": "[US] [quantitative_development] Balyasny Asset Management — Quantitative Developer - Alpha Capture (Summer Internship) (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Systematic-Research-Technology_REQ8621": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, C++</p>",
+"first_seen": "2026-09-24",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativedevelopersystematicresearchtechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Systematic-Research-Technology_REQ8621",
+"posted": "2026-09-24",
+"score": 0,
+"title": "[US] [quantitative_development] Balyasny Asset Management — Quantitative Developer - Systematic Research Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Systematic-Strategies--Summer-Internship-_REQ8625": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>San Francisco</p><p>intern · not_specified · Python, C++</p>",
+"first_seen": "2026-09-24",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativedevelopersystematicstrategiessummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Systematic-Strategies--Summer-Internship-_REQ8625",
+"posted": "2026-09-24",
+"score": 0,
+"title": "[US] [quantitative_development] Balyasny Asset Management — Quantitative Developer - Systematic Strategies (Summer Internship) (San Francisco)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Hong-Kong---Singapore_REQ7700": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>mid · not_specified · Python</p>",
+"first_seen": "2026-07-23",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativeresearcherhongkongsingapore",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Hong-Kong---Singapore_REQ7700",
+"posted": "2026-07-23",
+"score": 0,
+"title": "[China] [quantitative_research] Balyasny Asset Management — Quantitative Researcher - Hong Kong / Singapore (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Multi-Asset-Arbitrage_REQ8089": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York, London</p><p>mid · not_specified · Python, C++</p>",
+"first_seen": "2026-09-16",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativeresearchermultiassetarbitrage",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Multi-Asset-Arbitrage_REQ8089",
+"posted": "2026-09-16",
+"score": 0,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Quantitative Researcher – Multi-Asset Arbitrage (New York, London)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Systematic--Multi-Asset-Arbitrage--Summer-Internship-_REQ8461": {
+"bow": 1.1,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified · Python</p>",
+"first_seen": "2026-12-01",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativeresearchersystematicmultiassetarbitragesummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Systematic--Multi-Asset-Arbitrage--Summer-Internship-_REQ8461",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Quantitative Researcher - Systematic, Multi-Asset Arbitrage (Summer Internship) (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Systematic-Strategies--Summer-Internship---PhD-_REQ8460": {
+"bow": 1.8,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified · Python</p>",
+"first_seen": "2026-12-01",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativeresearchersystematicstrategiessummerinternshipphd",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Systematic-Strategies--Summer-Internship---PhD-_REQ8460",
+"posted": "2026-12-01",
+"score": 0,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Quantitative Researcher - Systematic Strategies (Summer Internship - PhD) (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058": {
+"bow": 1.9,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>intern · not_specified · Python, SQL</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativeresearcheroffcycleinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[China] [quantitative_research] Balyasny Asset Management — Quantitative Researcher (Off Cycle Internship) (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Summer-Internship-_REQ8057": {
+"bow": 2.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>intern · not_specified · Python, SQL</p>",
+"first_seen": "2026-11-20",
+"hits": 0,
+"key": "balyasnyassetmanagementquantitativeresearchersummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Summer-Internship-_REQ8057",
+"posted": "2026-11-20",
+"score": 0,
+"title": "[China] [quantitative_research] Balyasny Asset Management — Quantitative Researcher (Summer Internship) (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Risk-Engineer_REQ7792": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · remote · C#, SQL</p>",
+"first_seen": "2026-12-08",
+"hits": 0,
+"key": "balyasnyassetmanagementriskengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Risk-Engineer_REQ7792",
+"posted": "2026-12-08",
+"score": 0,
+"title": "[Remote] [software_engineering] Balyasny Asset Management — Risk Engineer (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Data-Sourcing---Strategy---Equities_REQ8599": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified</p>",
@@ -27521,6 +28709,17 @@
 "posted": "2026-12-04",
 "score": 0,
 "title": "[US] [data_science] Balyasny Asset Management — Senior Associate, Data Sourcing & Strategy - Equities (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Multi-Asset-Arbitrage-Risk_REQ8071": {
+"bow": 0.6,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>senior · not_specified · Python, C++, C#, C, Java, SQL</p>",
+"first_seen": "2026-11-07",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorassociatemultiassetarbitragerisk",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Multi-Asset-Arbitrage-Risk_REQ8071",
+"posted": "2026-11-07",
+"score": 0,
+"title": "[China] [risk_management] Balyasny Asset Management — Senior Associate, Multi Asset Arbitrage Risk (Hong Kong)"
 },
 "https://bambusdev.my.site.com/s/details?jobReq=Senior-Associate--Treasury-COO-Team_REQ8769": {
 "bow": 0.0,
@@ -27544,6 +28743,149 @@
 "score": 0,
 "title": "[US] [operations] Balyasny Asset Management — Senior Associate, Treasury (New York)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Cloud-Engineer_REQ8772": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Chicago</p><p>senior · not_specified · Python, Go</p>",
+"first_seen": "2026-11-05",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorcloudengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Cloud-Engineer_REQ8772",
+"posted": "2026-11-05",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Senior Cloud Engineer (Chicago)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Data-Scientist---Equities_REQ8450": {
+"bow": 1.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, SQL</p>",
+"first_seen": "2026-10-06",
+"hits": 0,
+"key": "balyasnyassetmanagementseniordatascientistequities",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Data-Scientist---Equities_REQ8450",
+"posted": "2026-10-06",
+"score": 0,
+"title": "[US] [data_science] Balyasny Asset Management — Senior Data Scientist - Equities (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Database-Platform-Engineer_REQ8278": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, Go</p>",
+"first_seen": "2026-11-02",
+"hits": 0,
+"key": "balyasnyassetmanagementseniordatabaseplatformengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Database-Platform-Engineer_REQ8278",
+"posted": "2026-11-02",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Senior Database Platform Engineer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-DevOps-Engineer_REQ8418": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, Go</p>",
+"first_seen": "2026-09-09",
+"hits": 0,
+"key": "balyasnyassetmanagementseniordevopsengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-DevOps-Engineer_REQ8418",
+"posted": "2026-09-09",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Senior DevOps Engineer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Emerging-Markets-Risk-Manager_REQ7774": {
+"bow": 0.9,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python</p>",
+"first_seen": "2026-10-15",
+"hits": 0,
+"key": "balyasnyassetmanagementsenioremergingmarketsriskmanager",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Emerging-Markets-Risk-Manager_REQ7774",
+"posted": "2026-10-15",
+"score": 0,
+"title": "[US] [risk_management] Balyasny Asset Management — Senior Emerging Markets Risk Manager (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Commodities-Operations-Technology_REQ7404": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Houston</p><p>senior · not_specified · SQL</p>",
+"first_seen": "2026-09-04",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorengineercommoditiesoperationstechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Commodities-Operations-Technology_REQ7404",
+"posted": "2026-09-04",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Senior Engineer, Commodities Operations Technology (Houston)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Data-Platform-Technology_REQ8404": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, SQL, Go</p>",
+"first_seen": "2026-10-20",
+"hits": 1,
+"key": "balyasnyassetmanagementseniorengineerdataplatformtechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Data-Platform-Technology_REQ8404",
+"posted": "2026-10-20",
+"score": 1,
+"title": "[US] [data_science] Balyasny Asset Management — Senior Engineer, Data Platform Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Execution-Technology_REQ8310": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Chicago</p><p>senior · not_specified · Java, C#</p>",
+"first_seen": "2026-06-12",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorengineerexecutiontechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Execution-Technology_REQ8310",
+"posted": "2026-06-12",
+"score": 0,
+"title": "[US] [hft_systems] Balyasny Asset Management — Senior Engineer, Execution Technology (Chicago)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Production-Engineering_REQ8796": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>senior · not_specified · Rust, C#, Python, SQL</p>",
+"first_seen": "2026-11-17",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorengineerproductionengineering",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Engineer--Production-Engineering_REQ8796",
+"posted": "2026-11-17",
+"score": 0,
+"title": "[China] [software_engineering] Balyasny Asset Management — Senior Engineer, Production Engineering (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Equities-Data-Engineer_REQ8765": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · SQL, Python, Rust, C++</p>",
+"first_seen": "2026-11-04",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorequitiesdataengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Equities-Data-Engineer_REQ8765",
+"posted": "2026-11-04",
+"score": 0,
+"title": "[US] [data_science] Balyasny Asset Management — Senior Equities Data Engineer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Low-Latency-C-plus-plus-Developer_REQ8336": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · C++, Python, Rust</p>",
+"first_seen": "2026-06-24",
+"hits": 1,
+"key": "balyasnyassetmanagementseniorlowlatencycdeveloper",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Low-Latency-C-plus-plus-Developer_REQ8336",
+"posted": "2026-06-24",
+"score": 2,
+"title": "[US] [hft_systems] Balyasny Asset Management — Senior Low Latency C++ Developer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Quantitative-Developer--Commodities-_REQ8776": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python</p>",
+"first_seen": "2026-11-07",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorquantitativedevelopercommodities",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Quantitative-Developer--Commodities-_REQ8776",
+"posted": "2026-11-07",
+"score": 0,
+"title": "[US] [quantitative_development] Balyasny Asset Management — Senior Quantitative Developer, Commodities (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Quantitative-Researcher--PM-Engagement---Equities_REQ8049": {
+"bow": 3.8,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, SQL</p>",
+"first_seen": "2026-10-26",
+"hits": 1,
+"key": "balyasnyassetmanagementseniorquantitativeresearcherpmengagementequities",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Quantitative-Researcher--PM-Engagement---Equities_REQ8049",
+"posted": "2026-10-26",
+"score": 1,
+"title": "[US] [quantitative_research] Balyasny Asset Management — Senior Quantitative Researcher, PM Engagement - Equities (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Senior-Quantitative-Researcher--PM-Engagement_REQ8042": {
 "bow": 1.7,
 "desc": "<p>Balyasny Asset Management</p><p>Hong Kong, London</p><p>senior · not_specified · Python, SQL</p>",
@@ -27555,6 +28897,50 @@
 "score": 1,
 "title": "[China] [quantitative_research] Balyasny Asset Management — Senior Quantitative Researcher, PM Engagement (Hong Kong, London)"
 },
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Recruiter_REQ8666": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>senior · not_specified</p>",
+"first_seen": "2026-10-06",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorrecruiter",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Recruiter_REQ8666",
+"posted": "2026-10-06",
+"score": 0,
+"title": "[China] [other] Balyasny Asset Management — Senior Recruiter (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Software-Engineer---Equity-Technology_REQ8315": {
+"bow": 0.7,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · C#, Java, Python</p>",
+"first_seen": "2026-06-11",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorsoftwareengineerequitytechnology",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Software-Engineer---Equity-Technology_REQ8315",
+"posted": "2026-06-11",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Senior Software Engineer – Equity Technology (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Systematic-Risk-Manager_REQ8003": {
+"bow": 0.7,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · C#, C++, Python</p>",
+"first_seen": "2026-07-17",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorsystematicriskmanager",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Systematic-Risk-Manager_REQ8003",
+"posted": "2026-07-17",
+"score": 0,
+"title": "[US] [risk_management] Balyasny Asset Management — Senior Systematic Risk Manager (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Senior-Webscraping-Engineer-_REQ8797": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python, SQL, JavaScript</p>",
+"first_seen": "2026-11-14",
+"hits": 0,
+"key": "balyasnyassetmanagementseniorwebscrapingengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Senior-Webscraping-Engineer-_REQ8797",
+"posted": "2026-11-14",
+"score": 0,
+"title": "[US] [data_science] Balyasny Asset Management — Senior Webscraping Engineer (New York)"
+},
 "https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer--Commodities-Risk---PnL_REQ8865": {
 "bow": 0.0,
 "desc": "<p>Balyasny Asset Management</p><p>New York</p><p>mid · not_specified · Python, Rust, C++</p>",
@@ -27565,6 +28951,61 @@
 "posted": "2026-12-14",
 "score": 1,
 "title": "[US] [software_engineering] Balyasny Asset Management — Software Engineer, Commodities Risk & PnL (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Software-Engineering--Summer-Internship-_REQ8445": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>intern · not_specified · Python, C#, C++, Java</p>",
+"first_seen": "2026-08-14",
+"hits": 0,
+"key": "balyasnyassetmanagementsoftwareengineeringsummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Software-Engineering--Summer-Internship-_REQ8445",
+"posted": "2026-08-14",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Software Engineering (Summer Internship) (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Software-Engineering--Summer-Internship-_REQ8446": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>Hong Kong</p><p>intern · not_specified · Python, C#, C++, Java</p>",
+"first_seen": "2026-08-14",
+"hits": 0,
+"key": "balyasnyassetmanagementsoftwareengineeringsummerinternship",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Software-Engineering--Summer-Internship-_REQ8446",
+"posted": "2026-08-14",
+"score": 0,
+"title": "[China] [software_engineering] Balyasny Asset Management — Software Engineering (Summer Internship) (Hong Kong)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Storage-Engineer_REQ8648": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified · Python</p>",
+"first_seen": "2026-10-01",
+"hits": 0,
+"key": "balyasnyassetmanagementstorageengineer",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Storage-Engineer_REQ8648",
+"posted": "2026-10-01",
+"score": 0,
+"title": "[US] [software_engineering] Balyasny Asset Management — Storage Engineer (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Systematic-Technology-Senior-Project-Manager_REQ8347": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified</p>",
+"first_seen": "2026-10-01",
+"hits": 0,
+"key": "balyasnyassetmanagementsystematictechnologyseniorprojectmanager",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Systematic-Technology-Senior-Project-Manager_REQ8347",
+"posted": "2026-10-01",
+"score": 0,
+"title": "[US] [other] Balyasny Asset Management — Systematic Technology Senior Project Manager (New York)"
+},
+"https://bambusdev.my.site.com/s/details?jobReq=Technology-Business-Manager_REQ8812": {
+"bow": 0.0,
+"desc": "<p>Balyasny Asset Management</p><p>New York</p><p>senior · not_specified</p>",
+"first_seen": "2026-11-19",
+"hits": 0,
+"key": "balyasnyassetmanagementtechnologybusinessmanager",
+"link": "https://bambusdev.my.site.com/s/details?jobReq=Technology-Business-Manager_REQ8812",
+"posted": "2026-11-19",
+"score": 0,
+"title": "[US] [other] Balyasny Asset Management — Technology Business Manager (New York)"
 },
 "https://bambusdev.my.site.com/s/details?jobReq=Trading-Operations-Engineer_REQ8820": {
 "bow": 0.0,
@@ -27947,17 +29388,6 @@
 "posted": "2026-11-04",
 "score": 0,
 "title": "[US] [software_engineering] BlackRock — AI and Security Architect, Director (New York)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Active-ETF-Portfolio-Management-Solutions-Architect--Vice-President_R266741": {
-"bow": 0.6,
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · Python · $182,500</p>",
-"first_seen": "2026-11-05",
-"hits": 0,
-"key": "blackrockactiveetfportfoliomanagementsolutionsarchitectvicepresident",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Active-ETF-Portfolio-Management-Solutions-Architect--Vice-President_R266741",
-"posted": "2026-11-05",
-"score": 0,
-"title": "[US] [quantitative_development] BlackRock — Active ETF Portfolio Management Solutions Architect, Vice President (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Administrative-Business-Partner--Portfolio-Management-Group--PMG-_R267397": {
 "bow": 0.8,
@@ -28540,17 +29970,6 @@
 "score": 0,
 "title": "[US] [sales_trading] BlackRock — Relationship Manager - Endowments & Foundations - Managing Director (New York)"
 },
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Rust--AI-Engineer--Director_R264770-1": {
-"bow": 0.5,
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · Rust, C, Python · $247,500</p>",
-"first_seen": "2026-09-10",
-"hits": 0,
-"key": "blackrockrustaiengineerdirector",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Rust--AI-Engineer--Director_R264770-1",
-"posted": "2026-09-10",
-"score": 0,
-"title": "[US] [machine_learning] BlackRock — Rust, AI Engineer, Director (New York)"
-},
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Senior-Backend-Engineer---Aladdin-Engineering--VP_R267472": {
 "bow": 0.6,
 "desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · Java, Python · $188,500</p>",
@@ -28660,17 +30079,6 @@
 "posted": "2026-12-07",
 "score": 0,
 "title": "[US] [operations] BlackRock — Treasury Associate, Liquidity & Public Credit - PFS (New York)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Business-Audit_R266693-1": {
-"bow": 1.1,
-"desc": "<p>BlackRock</p><p>New York</p><p>vp_director · hybrid · $165,750</p>",
-"first_seen": "2026-11-11",
-"hits": 0,
-"key": "blackrockvicepresidentbusinessaudit",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Business-Audit_R266693-1",
-"posted": "2026-11-11",
-"score": 0,
-"title": "[US] [operations] BlackRock — Vice President, Business Audit (New York)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Vice-President--Capital-Markets-Liaison---ETF_R267118": {
 "bow": 1.0,
@@ -28901,17 +30309,6 @@
 "posted": "2026-11-25",
 "score": 0,
 "title": "[US] [quantitative_trading] BlackRock — Associate, Credit Trader (San Francisco)"
-},
-"https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Full-Stack-Engineer---SMA-Solutions_R266215": {
-"bow": 0.5,
-"desc": "<p>BlackRock</p><p>San Francisco</p><p>senior · hybrid · Python, Java, Go, SQL · $147,250</p>",
-"first_seen": "2026-08-29",
-"hits": 0,
-"key": "blackrockassociatefullstackengineersmasolutions",
-"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Full-Stack-Engineer---SMA-Solutions_R266215",
-"posted": "2026-08-29",
-"score": 0,
-"title": "[US] [software_engineering] BlackRock — Associate, Full Stack Engineer - SMA Solutions (San Francisco)"
 },
 "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Director--Institutional---Defined-Benefit---Defined-Contribution-Plans_R266874": {
 "bow": 0.8,
@@ -30349,17 +31746,6 @@
 "score": 0,
 "title": "[US] [other] PEAK6 — Pricing & Revenue Strategy Analyst (Austin)"
 },
-"https://careers.peak6.com/jobs/business-operation-services/chicago-illinois-united-states-of-america/financial-analyst/JR105391": {
-"bow": 0.9,
-"desc": "<p>PEAK6</p><p>Chicago</p><p>junior · hybrid · $90,615</p>",
-"first_seen": "2026-11-04",
-"hits": 0,
-"key": "peak6financialanalyst",
-"link": "https://careers.peak6.com/jobs/business-operation-services/chicago-illinois-united-states-of-america/financial-analyst/JR105391",
-"posted": "2026-11-04",
-"score": 0,
-"title": "[US] [other] PEAK6 — Financial Analyst (Chicago)"
-},
 "https://careers.peak6.com/jobs/business-operation-services/chicago-illinois-united-states-of-america/trading-bootcamp-micro-internship-summer-2027/JR105057": {
 "bow": 0.0,
 "desc": "<p>PEAK6</p><p>Chicago</p><p>intern · not_specified</p>",
@@ -31492,17 +32878,6 @@
 "posted": "2026-09-04",
 "score": 0,
 "title": "[US] [software_engineering] Point72 — IT Operations Engineer, End User Computing (New York, Stamford)"
-},
-"https://careers.point72.com/CSJobDetail?jobName=it-operations-engineer-end-user-computing&jobCode=PIT-0015307&location=San%20Francisco&locale=English&retURL=/CSCareerSearch": {
-"bow": 0.0,
-"desc": "<p>Point72</p><p>San Francisco</p><p>senior · not_specified · $140,000</p>",
-"first_seen": "2026-09-15",
-"hits": 0,
-"key": "point72itoperationsengineerendusercomputing",
-"link": "https://careers.point72.com/CSJobDetail?jobName=it-operations-engineer-end-user-computing&jobCode=PIT-0015307&location=San%20Francisco&locale=English&retURL=/CSCareerSearch",
-"posted": "2026-09-15",
-"score": 0,
-"title": "[US] [software_engineering] Point72 — IT Operations Engineer, End User Computing (San Francisco)"
 },
 "https://careers.point72.com/CSJobDetail?jobName=legal-operations-and-innovation-manager&jobCode=IVS-0015266&location=Stamford&locale=English&retURL=/CSCareerSearch": {
 "bow": 0.0,
@@ -36031,17 +37406,6 @@
 "score": 0,
 "title": "[China] [operations] Qube RT (QRT) — Market Data Analyst (Hong Kong)"
 },
-"https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8286658002": {
-"bow": 0.0,
-"desc": "<p>Qube RT (QRT)</p><p>Hong Kong</p><p>mid · not_specified · Python, C#, SQL</p>",
-"first_seen": "2026-05-08",
-"hits": 0,
-"key": "qubertqrtsoftwareengineerdatalifecyclederivatives",
-"link": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8286658002",
-"posted": "2026-05-08",
-"score": 0,
-"title": "[China] [quantitative_development] Qube RT (QRT) — Software Engineer - Data & Lifecycle (Derivatives) (Hong Kong)"
-},
 "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8339642002": {
 "bow": 0.0,
 "desc": "<p>Qube RT (QRT)</p><p>Hong Kong</p><p>mid · not_specified · Python</p>",
@@ -39492,17 +40856,6 @@
 "score": 0,
 "title": "[US] [quantitative_trading] Marquette — Experienced Trader (Chicago)"
 },
-"https://mlp.eightfold.ai/careers/job/755942215829": {
-"bow": 1.5,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified · R, Python, KDB+/Q</p>",
-"first_seen": "2026-09-11",
-"hits": 1,
-"key": "millenniumquantitativedevelopertradersystematicequities",
-"link": "https://mlp.eightfold.ai/careers/job/755942215829",
-"posted": "2026-09-11",
-"score": 1,
-"title": "[China] [quantitative_development] Millennium — Quantitative Developer/Trader, Systematic Equities (Hong Kong)"
-},
 "https://mlp.eightfold.ai/careers/job/755942682361": {
 "bow": 0.0,
 "desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · $115,000</p>",
@@ -39536,28 +40889,6 @@
 "score": 0,
 "title": "[US] [compliance] Millennium — Senior Compliance Officer (Old Greenwich)"
 },
-"https://mlp.eightfold.ai/careers/job/755943559825": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>senior · not_specified · Python</p>",
-"first_seen": "2026-09-17",
-"hits": 0,
-"key": "millenniumanalystsenioranalystportfoliomanagerfundamentalequity",
-"link": "https://mlp.eightfold.ai/careers/job/755943559825",
-"posted": "2026-09-17",
-"score": 0,
-"title": "[China] [portfolio_management] Millennium — Analyst / Senior Analyst / Portfolio Manager, Fundamental Equity (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755943671775": {
-"bow": 1.1,
-"desc": "<p>Millennium</p><p>New York</p><p>junior · not_specified · Python · $175,000</p>",
-"first_seen": "2026-09-21",
-"hits": 0,
-"key": "millenniumquantitativeresearchersystematicmacro",
-"link": "https://mlp.eightfold.ai/careers/job/755943671775",
-"posted": "2026-09-21",
-"score": 0,
-"title": "[US] [quantitative_research] Millennium — Quantitative Researcher, Systematic Macro (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755952876477": {
 "bow": 1.6,
 "desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python, C, Java, C#, SQL · $207,500</p>",
@@ -39580,17 +40911,6 @@
 "score": 0,
 "title": "[US] [software_engineering] Millennium — Software Engineer - Learning Engineering and Data (LEaD) Program (Miami)"
 },
-"https://mlp.eightfold.ai/careers/job/755953938404": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified · Python, JavaScript, C, Rust</p>",
-"first_seen": "2026-09-28",
-"hits": 0,
-"key": "millenniumoptionsquantitativedeveloper",
-"link": "https://mlp.eightfold.ai/careers/job/755953938404",
-"posted": "2026-09-28",
-"score": 0,
-"title": "[China] [quantitative_development] Millennium — Options Quantitative Developer (Hong Kong)"
-},
 "https://mlp.eightfold.ai/careers/job/755954183338": {
 "bow": 0.9,
 "desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · Python, C, Rust · $205,000</p>",
@@ -39602,28 +40922,6 @@
 "score": 0,
 "title": "[US] [quantitative_development] Millennium — Quantitative Developer (Python) -  Central Liquidity Strategies (New York)"
 },
-"https://mlp.eightfold.ai/careers/job/755954333809": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified</p>",
-"first_seen": "2026-09-16",
-"hits": 0,
-"key": "millenniumquantitativetrader",
-"link": "https://mlp.eightfold.ai/careers/job/755954333809",
-"posted": "2026-09-16",
-"score": 0,
-"title": "[China] [quantitative_trading] Millennium — Quantitative Trader (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755954367614": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Miami</p><p>senior · not_specified · Java, TypeScript, JavaScript, SQL</p>",
-"first_seen": "2026-09-28",
-"hits": 0,
-"key": "millenniumfullstackengineerequitiesautocallables",
-"link": "https://mlp.eightfold.ai/careers/job/755954367614",
-"posted": "2026-09-28",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — Full Stack Engineer - Equities Autocallables (Miami)"
-},
 "https://mlp.eightfold.ai/careers/job/755954374057": {
 "bow": 0.0,
 "desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · C++, C, Python · $205,000</p>",
@@ -39634,17 +40932,6 @@
 "posted": "2026-11-24",
 "score": 0,
 "title": "[US] [hft_systems] Millennium — Quantitative Developer (C++) -  Central Liquidity Strategies (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755954587117": {
-"bow": 0.7,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · JavaScript · $212,500</p>",
-"first_seen": "2026-11-10",
-"hits": 0,
-"key": "millenniumseniorsoftwareengineereqderivativespricingrisk",
-"link": "https://mlp.eightfold.ai/careers/job/755954587117",
-"posted": "2026-11-10",
-"score": 0,
-"title": "[US] [quantitative_development] Millennium — Senior Software Engineer - EQ Derivatives Pricing & Risk (New York)"
 },
 "https://mlp.eightfold.ai/careers/job/755954694645": {
 "bow": 0.0,
@@ -39679,39 +40966,6 @@
 "score": 0,
 "title": "[US] [software_engineering] Millennium — Portfolio Manager Engagement - Fixed Income Technology (New York)"
 },
-"https://mlp.eightfold.ai/careers/job/755954777342": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · $205,000</p>",
-"first_seen": "2026-09-28",
-"hits": 0,
-"key": "millenniumaccountingmanagertransactionaccountingadvisory",
-"link": "https://mlp.eightfold.ai/careers/job/755954777342",
-"posted": "2026-09-28",
-"score": 0,
-"title": "[US] [other] Millennium — Accounting Manager, Transaction Accounting Advisory (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755955306170": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · Java, KDB+/Q · $212,500</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumseniorsoftwareengineeralgodevelopment",
-"link": "https://mlp.eightfold.ai/careers/job/755955306170",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[US] [quantitative_development] Millennium — Senior Software Engineer - Algo Development (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755955682418": {
-"bow": 1.6,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · C++, KDB+/Q, Python · $212,500</p>",
-"first_seen": "2026-09-24",
-"hits": 0,
-"key": "millenniumfeatureframeworkengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755955682418",
-"posted": "2026-09-24",
-"score": 0,
-"title": "[US] [hft_systems] Millennium — Feature Framework Engineer (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755955753377": {
 "bow": 0.8,
 "desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · Python, SQL · $205,000</p>",
@@ -39722,17 +40976,6 @@
 "posted": "2026-12-14",
 "score": 0,
 "title": "[US] [quantitative_research] Millennium — Portfolio Researcher (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755955914481": {
-"bow": 1.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>senior · not_specified · Python, KDB+/Q</p>",
-"first_seen": "2026-09-28",
-"hits": 0,
-"key": "millenniumseniorquantitativeresearcher",
-"link": "https://mlp.eightfold.ai/careers/job/755955914481",
-"posted": "2026-09-28",
-"score": 0,
-"title": "[China] [quantitative_research] Millennium — Senior Quantitative Researcher (Hong Kong)"
 },
 "https://mlp.eightfold.ai/careers/job/755955930293": {
 "bow": 0.0,
@@ -39811,72 +41054,6 @@
 "score": 0,
 "title": "[China] [quantitative_research] Millennium — Quantitative Analyst (Hong Kong)"
 },
-"https://mlp.eightfold.ai/careers/job/755956327081": {
-"bow": 0.9,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python · $205,000</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumriskassociateequityvolatility",
-"link": "https://mlp.eightfold.ai/careers/job/755956327081",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[US] [risk_management] Millennium — Risk Associate -  Equity Volatility (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755956328628": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python · $175,000</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumquantitativeresearcherquantitativestrategies",
-"link": "https://mlp.eightfold.ai/careers/job/755956328628",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[US] [quantitative_research] Millennium — Quantitative Researcher, Quantitative Strategies (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755956338275": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>junior · not_specified</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumequityresearchanalystchinaindustrials",
-"link": "https://mlp.eightfold.ai/careers/job/755956338275",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[China] [portfolio_management] Millennium — Equity Research Analyst, China Industrials (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755956348410": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · KDB+/Q, Python · $172,500</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumquantitativespecialist",
-"link": "https://mlp.eightfold.ai/careers/job/755956348410",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[US] [quantitative_trading] Millennium — Quantitative Specialist (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755956443536": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Chicago</p><p>senior · not_specified · $212,500</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumtradefloorsupportengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755956443536",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[US] [operations] Millennium — Trade Floor Support Engineer (Chicago)"
-},
-"https://mlp.eightfold.ai/careers/job/755956478721": {
-"bow": 1.2,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified · Python, C++, Java</p>",
-"first_seen": "2026-09-24",
-"hits": 0,
-"key": "millenniumquantitativeresearcher",
-"link": "https://mlp.eightfold.ai/careers/job/755956478721",
-"posted": "2026-09-24",
-"score": 0,
-"title": "[China] [quantitative_research] Millennium — Quantitative Researcher (Hong Kong)"
-},
 "https://mlp.eightfold.ai/careers/job/755956531966": {
 "bow": 0.7,
 "desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python, C, KDB+/Q · $175,000</p>",
@@ -39898,17 +41075,6 @@
 "posted": "2026-11-24",
 "score": 2,
 "title": "[US] [quantitative_research] Millennium — ML Research Scientist -Deep Learning & Transformer Architectures (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755956532578": {
-"bow": 0.8,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · C++, Python, Rust, KDB+/Q · $175,000</p>",
-"first_seen": "2026-09-22",
-"hits": 1,
-"key": "millenniumquantitativedevelopercilowlatencysystems",
-"link": "https://mlp.eightfold.ai/careers/job/755956532578",
-"posted": "2026-09-22",
-"score": 2,
-"title": "[US] [hft_systems] Millennium — Quantitative Developer, C++ I Low-Latency Systems (New York)"
 },
 "https://mlp.eightfold.ai/careers/job/755957274122": {
 "bow": 1.1,
@@ -39976,39 +41142,6 @@
 "score": 0,
 "title": "[China] [quantitative_research] Millennium — Deep Learning Quantitative Researcher (Hong Kong)"
 },
-"https://mlp.eightfold.ai/careers/job/755957593943": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · $115,000</p>",
-"first_seen": "2026-10-18",
-"hits": 0,
-"key": "millenniumcomplianceanalyst",
-"link": "https://mlp.eightfold.ai/careers/job/755957593943",
-"posted": "2026-10-18",
-"score": 0,
-"title": "[US] [compliance] Millennium — Compliance Analyst (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755957640548": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified · C, Python, SQL</p>",
-"first_seen": "2026-09-26",
-"hits": 0,
-"key": "millenniumquantresearchengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755957640548",
-"posted": "2026-09-26",
-"score": 0,
-"title": "[China] [quantitative_development] Millennium — Quant Research Engineer (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755957773457": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · C++, Python · $212,500</p>",
-"first_seen": "2026-10-18",
-"hits": 0,
-"key": "millenniumseniorquantitativedeveloper",
-"link": "https://mlp.eightfold.ai/careers/job/755957773457",
-"posted": "2026-10-18",
-"score": 0,
-"title": "[US] [hft_systems] Millennium — Senior Quantitative Developer (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755957819771": {
 "bow": 1.6,
 "desc": "<p>Millennium</p><p>New York</p><p>junior · not_specified · Python · $212,500</p>",
@@ -40042,17 +41175,6 @@
 "score": 0,
 "title": "[US] [quantitative_research] Millennium — Quantitative Researcher (New York)"
 },
-"https://mlp.eightfold.ai/careers/job/755957924406": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>senior · not_specified</p>",
-"first_seen": "2026-10-23",
-"hits": 0,
-"key": "millenniumseniorrelationshipmanager",
-"link": "https://mlp.eightfold.ai/careers/job/755957924406",
-"posted": "2026-10-23",
-"score": 0,
-"title": "[China] [operations] Millennium — Senior Relationship Manager (Hong Kong)"
-},
 "https://mlp.eightfold.ai/careers/job/755957931077": {
 "bow": 0.0,
 "desc": "<p>Millennium</p><p>Hong Kong</p><p>lead · not_specified</p>",
@@ -40074,17 +41196,6 @@
 "posted": "2026-11-24",
 "score": 0,
 "title": "[US] [other] Millennium — AV Support Engineer (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755958016731": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · Java, C · $137,500</p>",
-"first_seen": "2026-10-08",
-"hits": 0,
-"key": "millenniummarketconnectivitydeveloperexternalonboarding",
-"link": "https://mlp.eightfold.ai/careers/job/755958016731",
-"posted": "2026-10-08",
-"score": 0,
-"title": "[US] [hft_systems] Millennium — Market Connectivity Developer – External Onboarding (New York)"
 },
 "https://mlp.eightfold.ai/careers/job/755958044949": {
 "bow": 1.0,
@@ -40129,39 +41240,6 @@
 "score": 0,
 "title": "[China] [other] Millennium — Executive Assistant (Hong Kong)"
 },
-"https://mlp.eightfold.ai/careers/job/755958190805": {
-"bow": 1.2,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>junior · not_specified · Python, SQL</p>",
-"first_seen": "2026-09-28",
-"hits": 1,
-"key": "millenniumdataanalyst",
-"link": "https://mlp.eightfold.ai/careers/job/755958190805",
-"posted": "2026-09-28",
-"score": 1,
-"title": "[China] [data_science] Millennium — Data Analyst (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755958192608": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>junior · not_specified</p>",
-"first_seen": "2026-10-05",
-"hits": 0,
-"key": "millenniumaiengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755958192608",
-"posted": "2026-10-05",
-"score": 0,
-"title": "[China] [machine_learning] Millennium — AI Engineer (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755958200661": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>lead · not_specified · SQL · $212,500</p>",
-"first_seen": "2026-11-05",
-"hits": 0,
-"key": "millenniumexecutivesupportopslead",
-"link": "https://mlp.eightfold.ai/careers/job/755958200661",
-"posted": "2026-11-05",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — Executive Support Ops Lead (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755958538872": {
 "bow": 0.0,
 "desc": "<p>Millennium</p><p>Houston</p><p>senior · not_specified · $137,500</p>",
@@ -40194,17 +41272,6 @@
 "score": 0,
 "title": "[US] [software_engineering] Millennium — WorldQuant Aligned Software Engineer (New York)"
 },
-"https://mlp.eightfold.ai/careers/job/755958687152": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · $115,000</p>",
-"first_seen": "2026-10-01",
-"hits": 0,
-"key": "millenniumpeoplebusinesspartner",
-"link": "https://mlp.eightfold.ai/careers/job/755958687152",
-"posted": "2026-10-01",
-"score": 0,
-"title": "[US] [other] Millennium — People Business Partner (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755958689208": {
 "bow": 0.0,
 "desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · $212,500</p>",
@@ -40226,28 +41293,6 @@
 "posted": "2026-11-24",
 "score": 0,
 "title": "[US] [software_engineering] Millennium — Security Engineer – Network Detection & Defense (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755958689251": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · $212,500</p>",
-"first_seen": "2026-09-21",
-"hits": 0,
-"key": "millenniumthirdpartyriskmanagement1",
-"link": "https://mlp.eightfold.ai/careers/job/755958689251",
-"posted": "2026-09-21",
-"score": 0,
-"title": "[US] [risk_management] Millennium — Third-Party Risk Management 1 (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755958691121": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>lead · not_specified · Python, Bash · $212,500</p>",
-"first_seen": "2026-10-02",
-"hits": 0,
-"key": "millenniumdcmoperationslead",
-"link": "https://mlp.eightfold.ai/careers/job/755958691121",
-"posted": "2026-10-02",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — DCM Operations Lead (New York)"
 },
 "https://mlp.eightfold.ai/careers/job/755958772828": {
 "bow": 0.0,
@@ -40431,17 +41476,6 @@
 "score": 0,
 "title": "[China] [hft_systems] Millennium — Market Data Real-Time Developer (Hong Kong)"
 },
-"https://mlp.eightfold.ai/careers/job/755959137086": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · $212,500</p>",
-"first_seen": "2026-10-11",
-"hits": 0,
-"key": "millenniuminfrastructuretechnologyrelationshipmanager",
-"link": "https://mlp.eightfold.ai/careers/job/755959137086",
-"posted": "2026-10-11",
-"score": 0,
-"title": "[US] [other] Millennium — Infrastructure Technology Relationship Manager (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755959155608": {
 "bow": 0.9,
 "desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · C, Python · $212,500</p>",
@@ -40475,28 +41509,6 @@
 "score": 0,
 "title": "[US] [software_engineering] Millennium — C++ Software Engineer – Trade Capture (New York)"
 },
-"https://mlp.eightfold.ai/careers/job/755959162771": {
-"bow": 0.7,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · Python, SQL · $212,500</p>",
-"first_seen": "2026-10-16",
-"hits": 0,
-"key": "millenniumquantitativebusinessanalystequityfactormodels",
-"link": "https://mlp.eightfold.ai/careers/job/755959162771",
-"posted": "2026-10-16",
-"score": 0,
-"title": "[US] [risk_management] Millennium — Quantitative Business Analyst - Equity Factor Models (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959165172": {
-"bow": 0.3,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · SQL · $115,000</p>",
-"first_seen": "2026-10-13",
-"hits": 0,
-"key": "millenniumhumanresourcesproductmanager",
-"link": "https://mlp.eightfold.ai/careers/job/755959165172",
-"posted": "2026-10-13",
-"score": 0,
-"title": "[US] [other] Millennium — Human Resources Product Manager (New York)"
-},
 "https://mlp.eightfold.ai/careers/job/755959193812": {
 "bow": 0.0,
 "desc": "<p>Millennium</p><p>New York</p><p>mid · onsite · $75,000</p>",
@@ -40518,83 +41530,6 @@
 "posted": "2026-11-24",
 "score": 0,
 "title": "[US] [other] Millennium — People Business Partner (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959285873": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>senior · not_specified · Python, SQL</p>",
-"first_seen": "2026-10-20",
-"hits": 0,
-"key": "millenniumaianalyst",
-"link": "https://mlp.eightfold.ai/careers/job/755959285873",
-"posted": "2026-10-20",
-"score": 0,
-"title": "[China] [machine_learning] Millennium — AI Analyst (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755959286638": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>senior · not_specified · Python, Java</p>",
-"first_seen": "2026-10-22",
-"hits": 0,
-"key": "millenniumproductionsupportengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755959286638",
-"posted": "2026-10-22",
-"score": 0,
-"title": "[China] [software_engineering] Millennium — Production Support Engineer (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755959294924": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>senior · not_specified · Java</p>",
-"first_seen": "2026-10-22",
-"hits": 0,
-"key": "millenniumquantdeveloperequityderivatives",
-"link": "https://mlp.eightfold.ai/careers/job/755959294924",
-"posted": "2026-10-22",
-"score": 0,
-"title": "[China] [quantitative_development] Millennium — Quant Developer - Equity Derivatives (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755959311955": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified · Python, Java, Scala</p>",
-"first_seen": "2026-11-19",
-"hits": 0,
-"key": "millenniumsoftwareengineersystematicdataplatform",
-"link": "https://mlp.eightfold.ai/careers/job/755959311955",
-"posted": "2026-11-19",
-"score": 0,
-"title": "[China] [data_science] Millennium — Software Engineer - Systematic Data Platform (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755959321326": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Hong Kong</p><p>mid · not_specified · Python, KDB+/Q</p>",
-"first_seen": "2026-10-27",
-"hits": 0,
-"key": "millenniumquantitativedevelopercentralliquiditystrategies",
-"link": "https://mlp.eightfold.ai/careers/job/755959321326",
-"posted": "2026-10-27",
-"score": 0,
-"title": "[China] [quantitative_development] Millennium — Quantitative Developer - Central Liquidity Strategies (Hong Kong)"
-},
-"https://mlp.eightfold.ai/careers/job/755959397090": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Miami</p><p>senior · not_specified · Java, Python, Go</p>",
-"first_seen": "2026-10-30",
-"hits": 0,
-"key": "millenniumsoftwareengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755959397090",
-"posted": "2026-10-30",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — Software Engineer (Miami)"
-},
-"https://mlp.eightfold.ai/careers/job/755959468240": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Miami</p><p>senior · not_specified · Python · $212,500</p>",
-"first_seen": "2026-10-29",
-"hits": 0,
-"key": "millenniumseniorforwarddeployedsoftwareengineerequitiestechnology",
-"link": "https://mlp.eightfold.ai/careers/job/755959468240",
-"posted": "2026-10-29",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — Senior Forward Deployed Software Engineer - Equities Technology (Miami)"
 },
 "https://mlp.eightfold.ai/careers/job/755959471860": {
 "bow": 1.4,
@@ -40716,83 +41651,6 @@
 "posted": "2026-11-24",
 "score": 0,
 "title": "[US] [quantitative_development] Millennium — Quantitative Developer (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959731614": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>San Francisco</p><p>mid · not_specified</p>",
-"first_seen": "2026-11-12",
-"hits": 0,
-"key": "millenniumanalystsenioranalystprivatecrossoverinvestmentstechnologyfocused",
-"link": "https://mlp.eightfold.ai/careers/job/755959731614",
-"posted": "2026-11-12",
-"score": 0,
-"title": "[US] [portfolio_management] Millennium — Analyst/Senior Analyst, Private & Crossover Investments (Technology focused) (San Francisco)"
-},
-"https://mlp.eightfold.ai/careers/job/755959737397": {
-"bow": 1.3,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python, SQL, KDB+/Q, C · $205,000</p>",
-"first_seen": "2026-11-14",
-"hits": 1,
-"key": "millenniumquantriskresearcher",
-"link": "https://mlp.eightfold.ai/careers/job/755959737397",
-"posted": "2026-11-14",
-"score": 1,
-"title": "[US] [risk_management] Millennium — Quant Risk Researcher (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959741110": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · $137,500</p>",
-"first_seen": "2026-11-14",
-"hits": 0,
-"key": "millenniumtradefloorsupportengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755959741110",
-"posted": "2026-11-14",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — Trade Floor Support Engineer (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959744855": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>Miami</p><p>senior · not_specified · SQL</p>",
-"first_seen": "2026-11-14",
-"hits": 0,
-"key": "millenniumreferencedataoperationsspecialist",
-"link": "https://mlp.eightfold.ai/careers/job/755959744855",
-"posted": "2026-11-14",
-"score": 0,
-"title": "[US] [operations] Millennium — Reference Data Operations Specialist (Miami)"
-},
-"https://mlp.eightfold.ai/careers/job/755959763916": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python · $115,000</p>",
-"first_seen": "2026-11-19",
-"hits": 0,
-"key": "millenniumriskanalyst",
-"link": "https://mlp.eightfold.ai/careers/job/755959763916",
-"posted": "2026-11-19",
-"score": 0,
-"title": "[US] [risk_management] Millennium — Risk Analyst (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959763994": {
-"bow": 0.8,
-"desc": "<p>Millennium</p><p>New York</p><p>mid · not_specified · Python, SQL · $115,000</p>",
-"first_seen": "2026-11-15",
-"hits": 0,
-"key": "millenniumquantarbriskanalyst",
-"link": "https://mlp.eightfold.ai/careers/job/755959763994",
-"posted": "2026-11-15",
-"score": 0,
-"title": "[US] [risk_management] Millennium — Quant Arb Risk Analyst (New York)"
-},
-"https://mlp.eightfold.ai/careers/job/755959764171": {
-"bow": 0.0,
-"desc": "<p>Millennium</p><p>New York</p><p>senior · not_specified · Bash, Python · $212,500</p>",
-"first_seen": "2026-11-15",
-"hits": 0,
-"key": "millenniumworkspacemacengineer",
-"link": "https://mlp.eightfold.ai/careers/job/755959764171",
-"posted": "2026-11-15",
-"score": 0,
-"title": "[US] [software_engineering] Millennium — Workspace Mac Engineer (New York)"
 },
 "https://mlp.eightfold.ai/careers/job/755959852394": {
 "bow": 0.0,
@@ -41255,17 +42113,6 @@
 "posted": "2026-12-18",
 "score": 0,
 "title": "[China] [sales_trading] PIMCO — Senior Private Bank Account Manager – Hong Kong Global Wealth Management (Hong Kong)"
-},
-"https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Hong-Kong/VP--Regulatory-Compliance_R106619": {
-"bow": 0.0,
-"desc": "<p>PIMCO</p><p>Hong Kong</p><p>vp_director · not_specified</p>",
-"first_seen": "2026-08-16",
-"hits": 0,
-"key": "pimcovpcomplianceregulatory",
-"link": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Hong-Kong/VP--Regulatory-Compliance_R106619",
-"posted": "2026-08-16",
-"score": 0,
-"title": "[China] [compliance] PIMCO — VP,  Compliance - Regulatory (Hong Kong)"
 },
 "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/AI-Enablement---Solutions-Engineer_R107147": {
 "bow": 0.0,
@@ -53876,6 +54723,17 @@
 "score": 0,
 "title": "[CN] 【小红书代运营公司】线上远程 · 视频剪辑师（招募3名）"
 },
+"https://eleduck.com/posts/VvfkAV": {
+"bow": 3.5,
+"desc": "<p>eleduck · 线下兼职 企业直招 AI工程师 南京 AI/人工智能 技术/开源 区块链&amp;Web3 | 岗位类型：长期项目制、可线下/可远程、优先南京本地（在校生/在职工程师均可） 工作性质：个人技术深度学习项目、非商业产品、无资金/私钥风险 一、工作内容（核心重点） 1. 带教 Dify 完整私有化部署 从零带我完成服务器环境搭建、Docker部署、基础配置、版本管理、服务启停、异常排错。 2. 全程实战 RAG 知识库搭建+精细化调优 文档解析、智能切片策略、向量库配置、混合检索、重排优化、召回</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "aidifyrag",
+"link": "https://eleduck.com/posts/VvfkAV",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[CN] 南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职"
+},
 "https://eleduck.com/posts/W9fpYR": {
 "bow": 0.0,
 "desc": "<p>eleduck · 企业直招 设计 内容/媒体 全职远程 | 一、 项目简介（无需想创意，照图描线 + 简单排版）   本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容  Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按</p>",
@@ -56051,6 +56909,17 @@
 "score": 0,
 "title": "[US] Operations Lead Clera Â·"
 },
+"https://freshremoteroles.com/jobs/clera-senior-data-integration-engineer-ard4nzw7n4": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Senior Data Integration Engineer Clera Â· Posted 21 December 2026 Remote United States $140,000 - $180,000 a year Join a small engineering team at a Series A logistics software company, building the data integrations that support shipment visibility and risk management. You will own how external shipment, device... Python , SQL , Azure + 6 more technologies &lt;a class=&quot;button button--lg button--primary min-h-12 w-full gap-2 font-bold md:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "seniordataintegrationengineerclera",
+"link": "https://freshremoteroles.com/jobs/clera-senior-data-integration-engineer-ard4nzw7n4",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Senior Data Integration Engineer Clera Â·"
+},
 "https://freshremoteroles.com/jobs/clera-senior-product-engineer-hyg91nmkjb": {
 "bow": 0.7,
 "desc": "<p>freshremoteroles · Senior Product Engineer Clera Â· Posted 20 December 2026 Remote United States Europe $150,000 - $240,000 a year Join a data and infrastructure team building open-source observability and analytics tools for LLM applications. You will own product features from user research through implementation and... TypeScript , React , ClickHouse + 2 more technologies</p>",
@@ -56061,6 +56930,28 @@
 "posted": "2026-12-20",
 "score": 2,
 "title": "[US] Senior Product Engineer Clera Â·"
+},
+"https://freshremoteroles.com/jobs/clera-senior-software-engineer-agdftax7ch": {
+"bow": 0.1,
+"desc": "<p>freshremoteroles · Senior Software Engineer Clera Â· Posted 21 December 2026 Remote United States Europe $150,000 - $240,000 a year Join a data and infrastructure software company as a senior engineer, with opportunities across product, backend and data engineering, AI/ML, cloud infrastructure, SDKs, and frontend platform work... TypeScript , React , Next.js + 8 more technologies</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "seniorsoftwareengineerclera",
+"link": "https://freshremoteroles.com/jobs/clera-senior-software-engineer-agdftax7ch",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Senior Software Engineer Clera Â·"
+},
+"https://freshremoteroles.com/jobs/clera-senior-structural-engineer-272fdyftyw": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Senior Structural Engineer Clera Â· Posted 21 December 2026 Remote United States $118,000 - $148,000 a year Lead structural design for industrial and agribusiness facilities at an established engineering consulting firm. As part of the Heavy Industrial Group, you will serve as Engineer of Record on assigned...</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "seniorstructuralengineerclera",
+"link": "https://freshremoteroles.com/jobs/clera-senior-structural-engineer-272fdyftyw",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Senior Structural Engineer Clera Â·"
 },
 "https://freshremoteroles.com/jobs/clickhouse-regional-sales-director-commercial-denver-208w42ec3s": {
 "desc": "<p>freshremoteroles · Regional Sales Director - Commercial, Denver ClickHouse Â· Posted 1 December 2026 Remote United States $290,000 - $330,000 a year Location: Denver, CO Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and technical founders...</p>",
@@ -56577,6 +57468,17 @@
 "posted": "2026-12-07",
 "title": "[US] Recruiting Coordinator Leap Â·"
 },
+"https://freshremoteroles.com/jobs/lemlist-inside-sales-rep-latam-psp59vrprd": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Inside Sales Rep LATAM lemlist Â· Posted 21 December 2026 Remote Latin America North America Salary not stated lemlist is the outbound platform for sales teams: find leads, run multichannel campaigns (email, LinkedIn, calls), personalize with AI and book meetings. lempire also builds lemwarm (deliverability)...</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "insidesalesreplatamlemlist",
+"link": "https://freshremoteroles.com/jobs/lemlist-inside-sales-rep-latam-psp59vrprd",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[US] Inside Sales Rep LATAM lemlist Â·"
+},
 "https://freshremoteroles.com/jobs/lemon-io-senior-sales-development-representative-inbound-and-outbound-dfc8tgaw3e": {
 "bow": 0.0,
 "desc": "<p>freshremoteroles · Senior Sales Development Representative: Inbound &amp; Outbound Lemon.io Â· Posted 16 December 2026 Remote Latin America North America Salary not stated Hey there! Lemon.io is looking for a Sales Development Representative (SDR) who owns pipeline from both ends. You&#x27;ll qualify inbound leads fast, and you&#x27;ll build and run our outbound engine yourself... Apollo.io , Outreach , Salesloft + 7 more technologies</p>",
@@ -56669,6 +57571,17 @@
 "score": 0,
 "title": "[US] GTM Engineer Mento Â·"
 },
+"https://freshremoteroles.com/jobs/mimica-technical-support-specialist-zzktcq9zdk": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Technical Support Specialist Mimica Â· Posted 21 December 2026 Remote United States Latin America Salary not stated Mimica is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We&#x27;ve all seen repetitive tasks and redundant processes... JSON , SQL</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "technicalsupportspecialistmimica",
+"link": "https://freshremoteroles.com/jobs/mimica-technical-support-specialist-zzktcq9zdk",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Technical Support Specialist Mimica Â·"
+},
 "https://freshremoteroles.com/jobs/mira-mace-account-executive-primary-care-partnerships-4e24rmca7d": {
 "desc": "<p>freshremoteroles · Account Executive, Primary Care Partnerships Mira Mace Â· Posted 30 November 2026 Remote United States Salary not stated Location: Boston or San Francisco, open to remote Commitment: Full-time Type: W-2 employee Mira Mace pairs Medicare beneficiaries with a dedicated healthcare advocate who navigates appointments... Epic , athenahealth , eClinicalWorks</p>",
 "first_seen": "2026-11-30",
@@ -56687,6 +57600,17 @@
 "posted": "2026-12-17",
 "score": 0,
 "title": "[US] Enterprise Account Executive, Government and SLED (SouthEast) monday.com Â·"
+},
+"https://freshremoteroles.com/jobs/multiplymii-payroll-and-account-payable-specialist-e9zd9mvc5m": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Payroll &amp; Account Payable Specialist MultiplyMii Â· Posted 21 December 2026 Remote Philippines â±80,000 - â±90,000 a month Position Type: Full-time Location: Philippines (Remote) Schedule: US business hours, overlap with Central time Our client is a US-based, multi-market fitness and wellness operator managing a growing... Excel , Sheets , UKG</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "payrollaccountpayablespecialistmultiplymii",
+"link": "https://freshremoteroles.com/jobs/multiplymii-payroll-and-account-payable-specialist-e9zd9mvc5m",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Payroll & Account Payable Specialist MultiplyMii Â·"
 },
 "https://freshremoteroles.com/jobs/neighborly-software-national-director-mid-market-sales-ewrmy7n2ez": {
 "desc": "<p>freshremoteroles · National Director, Mid-Market Sales Neighborly Software Â· Posted 11 December 2026 Remote United States Salary not stated Neighborly Software was built to help communities make a difference in the lives of low-income families and vulnerable populations. Our mission is simple, âHelping Communities, Help People.â...</p>",
@@ -56760,6 +57684,17 @@
 "posted": "2026-12-11",
 "score": 0,
 "title": "[US] Testing Proctor for In-Person Indiana Testing OpenEd Â·"
+},
+"https://freshremoteroles.com/jobs/optro-enterprise-account-executive-west-jc070sertw": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Enterprise Account Executive (West) Optro Â· Posted 21 December 2026 Remote United States $120,000 - $150,000 a year Having surpassed $300M ARR and continuing to grow, Optro helps enterprises transform risk into opportunity through its AI-powered GRC Intelligence Platform. More than 50% of the Fortune 500, including...</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "enterpriseaccountexecutivewestoptro",
+"link": "https://freshremoteroles.com/jobs/optro-enterprise-account-executive-west-jc070sertw",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Enterprise Account Executive (West) Optro Â·"
 },
 "https://freshremoteroles.com/jobs/outcapped-operations-lead-uk-7y3fbxayj7": {
 "bow": 0.0,
@@ -57226,6 +58161,17 @@
 "score": 0,
 "title": "[US] Technical Hardware Recruitment Manager Talentful Â·"
 },
+"https://freshremoteroles.com/jobs/teleport-senior-product-security-engineer-7x1hkpxjkn": {
+"bow": 0.2,
+"desc": "<p>freshremoteroles · Senior Product Security Engineer Teleport Â· Posted 21 December 2026 Remote United States $189,000 - $278,000 a year Don&#x27;t wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We&#x27;re solving one of the hardest problems in security: giving every human, machine... AWS , Claude</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "seniorproductsecurityengineerteleport",
+"link": "https://freshremoteroles.com/jobs/teleport-senior-product-security-engineer-7x1hkpxjkn",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Senior Product Security Engineer Teleport Â·"
+},
 "https://freshremoteroles.com/jobs/tembo-health-director-market-activation-40c0884saa": {
 "bow": 0.0,
 "desc": "<p>freshremoteroles · Director, Market Activation Tembo Health Â· Posted 18 December 2026 Remote United States Salary not stated Location: Remote, United States. You can live anywhere with access to a major airport. Travel: Up to 100%, as required to accomplish the goal. Reports to: VP, Patient Access &amp; Enrollment. This role is...</p>",
@@ -57376,6 +58322,17 @@
 "link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-founding-field-sales-representative-physician-practices-1qna6w5nsf",
 "posted": "2026-12-06",
 "title": "[US] Founding Field Sales Representative, Physician Practices True Talent Solutions Partners Â·"
+},
+"https://freshremoteroles.com/jobs/true-talent-solutions-partners-head-of-engineering-wwfz7rkfmg": {
+"bow": 0.1,
+"desc": "<p>freshremoteroles · Head of Engineering True Talent Solutions Partners Â· Posted 21 December 2026 Remote United States $220,000 - $270,000 a year Lead engineering for an AI-powered consumer product, shaping the technical platform and growing the engineering team. This hands-on leadership role is central to building trusted, reliable products... T</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "headofengineeringtruetalentsolutionspartners",
+"link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-head-of-engineering-wwfz7rkfmg",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Head of Engineering True Talent Solutions Partners Â·"
 },
 "https://freshremoteroles.com/jobs/true-talent-solutions-partners-implementation-specialist-0xh85rgarj": {
 "desc": "<p>freshremoteroles · Implementation Specialist True Talent Solutions Partners Â· Posted 8 December 2026 Remote United States $70,000 - $90,000 a year Join a financial services software team helping bookkeeping and accounting firms get value from a SaaS product. In this individual contributor role, you will guide small and midsize business customers... QuickBooks , Xero T</p>",
@@ -61458,6 +62415,39 @@
 "score": 0,
 "title": "[CN] 找可以兼职挣钱的剪辑活 Eleduck电鸭 兼职 14小时35分钟前 14 小时前 订阅职位推送，开启自由职业之旅 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优质机会！ ★★★★★ 4.8/5 from 1000+ re"
 },
+"https://libnomad.com/job/detail/5365/": {
+"bow": 0.0,
+"desc": "<p>libnomad · 🌐 \n \n \n \n \n Motion Designer \n \n \n \n \n \n \n \n \n \n \n \n weworkremotely \n \n\n \n \n \n 💰 $60-100/小时 \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 22小时47分钟前 \n 22 小时前</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "motiondesignerweworkremotely60100224722",
+"link": "https://libnomad.com/job/detail/5365/",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN] 🌐 Motion Designer weworkremotely 💰 $60-100/小时 22小时47分钟前 22 小时前"
+},
+"https://libnomad.com/job/detail/5366/": {
+"bow": 0.0,
+"desc": "<p>libnomad · TikTok 星探（兼职） \n \n \n \n \n \n \n \n \n \n \n \n Eleduck电鸭 \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n 远程 \n \n \n 兼职 \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 13小时42分钟前 \n 13 小时前</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "tiktokeleduck134213",
+"link": "https://libnomad.com/job/detail/5366/",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN] TikTok 星探（兼职） Eleduck电鸭 远程 兼职 13小时42分钟前 13 小时前"
+},
+"https://libnomad.com/job/detail/5367/": {
+"bow": 0.0,
+"desc": "<p>libnomad · 远程招聘 跨境电商招人啦 时间你来定！ \n \n \n \n \n \n \n \n \n \n \n \n Eleduck电鸭 \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 13小时13分钟前 \n 13 小时前</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "eleduck131313",
+"link": "https://libnomad.com/job/detail/5367/",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN] 远程招聘 跨境电商招人啦 时间你来定！ Eleduck电鸭 13小时13分钟前 13 小时前"
+},
 "https://liftoff.io/job/8486735?gh_jid=8486735": {
 "bow": 0.2,
 "desc": "<p>cookllm · Liftoff Staff Product Manager, Gen AI United States (Remote) Zilliz Developer Advocate - Japan Tokyo, Japan</p>",
@@ -61713,6 +62703,17 @@
 "posted": "2026-12-06",
 "score": 0,
 "title": "[US] Meltzer Hellrung LLC: Associate Attorney"
+},
+"https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317": {
+"bow": 0.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "gileadassociatedirectorsystemsandprocessexcellence",
+"link": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[US] Gilead: Associate Director, Systems and Process Excellence"
 },
 "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906": {
 "desc": "<p>remoteok · US Only</p>",
@@ -62332,6 +63333,17 @@
 "score": 0,
 "title": "[US] Everpure: National Partner Manager - Managed Services Providers (Northeast )"
 },
+"https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326": {
+"bow": 0.8,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "unisysnexthinkexperiencedeliverylead",
+"link": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[US] Unisys: Nexthink Experience Delivery Lead"
+},
 "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277": {
 "bow": 0.6,
 "desc": "<p>remoteok · North America</p>",
@@ -62838,6 +63850,17 @@
 "score": 0,
 "title": "[US] Informa Group Plc.: Senior Consultant - Enterprise Consulting"
 },
+"https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315": {
+"bow": 1.0,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 1,
+"key": "gileadseniorcounseliidevelopmentlegalbusinesspartner",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
+"posted": "2026-12-20",
+"score": 2,
+"title": "[US] Gilead: Senior Counsel II â Development Legal Business Partner"
+},
 "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798": {
 "bow": 0.6,
 "desc": "<p>remoteok · US Only</p>",
@@ -62989,6 +64012,17 @@
 "score": 2,
 "title": "[US] Bounteous: Senior Manager of NBX Decisioning Strategy"
 },
+"https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332": {
+"bow": 0.8,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "buildertrendseniormanagerproductdesignai",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[US] Buildertrend: Senior Manager, Product Design - AI"
+},
 "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263": {
 "bow": 0.8,
 "desc": "<p>remoteok · US Only</p>",
@@ -63054,6 +64088,17 @@
 "posted": "2026-12-17",
 "score": 2,
 "title": "[US] CDW: Senior Product Manager - AI Services"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341": {
+"bow": 0.9,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "buildertrendseniorproductmanagerfinancials",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[US] Buildertrend: Senior Product Manager - Financials"
 },
 "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853": {
 "bow": 0.5,
@@ -63216,6 +64261,28 @@
 "score": 0,
 "title": "[US] Grafana Labs: Senior Solutions Engineer, Acquisition | West Coast | Remote"
 },
+"https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310": {
+"bow": 0.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 2,
+"key": "thomsonreutersseniorspecialistlegaleditorcapitalmarketscorporategovernancestartups",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
+"posted": "2026-12-20",
+"score": 4,
+"title": "[US] Thomson Reuters: Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups)"
+},
+"https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309": {
+"bow": 0.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 1,
+"key": "thomsonreutersseniorspecialistlegaleditorcorpmaprivateequity",
+"link": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
+"posted": "2026-12-20",
+"score": 2,
+"title": "[US] Thomson Reuters: Senior Specialist Legal Editor, Corp & M&A (Private Equity)"
+},
 "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915": {
 "bow": 0.6,
 "desc": "<p>remoteok · US Only</p>",
@@ -63377,6 +64444,17 @@
 "score": 3,
 "title": "[US] EVERSANA: Sr. Financial Analyst"
 },
+"https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319": {
+"bow": 0.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 0,
+"key": "cdwsrmanagertransformation",
+"link": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
+"posted": "2026-12-20",
+"score": 0,
+"title": "[US] CDW: Sr. Manager, Transformation"
+},
 "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678": {
 "desc": "<p>remoteok · US Only</p>",
 "first_seen": "2026-12-06",
@@ -63471,6 +64549,17 @@
 "posted": "2026-12-11",
 "score": 2,
 "title": "[US] BETSOL: Staff Engineer - Contact Center Call Routing Engineer"
+},
+"https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336": {
+"bow": 0.7,
+"desc": "<p>remoteok · US Only</p>",
+"first_seen": "2026-12-20",
+"hits": 1,
+"key": "guidewirestaffengineertechleadhazardhub",
+"link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+"posted": "2026-12-20",
+"score": 2,
+"title": "[US] Guidewire: Staff Engineer / Tech Lead- HazardHub"
 },
 "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685": {
 "desc": "<p>remoteok · US Only</p>",
@@ -67371,6 +68460,72 @@
 "score": 0,
 "title": "[CN/Global] 市场总监 | Z·X"
 },
+"https://t.me/RemoteJobsCN/2596": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · Conceptual Copywriter | Superside\n\n 🌍 Remote: 全球远程（worldwide，Anywhere）\n 🇨🇳 中国候选人: 是（全球招聘，不限制国籍）\n 💼 类型: 合同制（contract）\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-21\n\n ⚠️ 注意: 薪资未明确披露，需在面试阶段确认合同条款，结算方式与税务安排；全球远程岗位请自行核实所在地区的合同与税务合规要求。\n\n岗位职责:\n• 为数字广告、落地页、邮件和社交媒体开发以创意概念驱动的文案与活动创意\n• 将复杂技术概念转化为面向企业客户的清晰、有吸引力的信息\n• 撰写适配营销漏斗不同阶段的短文案和长文案\n• 与设计师、UX 专家和效果营销团队紧密协作，推动创意落地\n• 支持活动、产品发布和营销项目的传播信息框架搭建\n• 参与创意提案，协助构建 360° 整合营销活动概念\n• 通过实验、A/B 测试和效果数据迭代文案\n• 同时管理多个项目并保持高创意标准\n\n岗位要求:\n• 4 年以上创意机构或快节奏营销环境经验\n• 具备体现活动思维与数字执行力的概念文案作品集\n• 有撰写技术类或复杂产品文案的经验\n• 能将复杂概念简化为清晰、有说服力的信息\n• 有付费社交、邮件营销和落地页等效果渠道文案经验\n• 深入理解全漏斗传播与客户旅程框架\n• 有与设计师、UX 专家和营销团队协作</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "conceptualcopywritersuperside",
+"link": "https://t.me/RemoteJobsCN/2596",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN/Global] Conceptual Copywriter | Superside"
+},
+"https://t.me/RemoteJobsCN/2597": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · BD负责人 | MyToken\n\n 🌍 Remote: 全球远程\n 🇨🇳 中国候选人: 未明确\n 💼 类型: 全职/兼职\n 💰 薪资: 面议（固定薪资），带薪年假\n 🗓 源发布日期: 2026-12-21\n\n ⚠️ 注意: 加密/Meme 交易行业波动较大，渠道分成与返佣类岗位涉及合规风险，请自行评估；原文同时提及远程与实地（吉隆坡），远程范围及中国候选人接受度建议投递前确认。\n\n岗位职责:\n• 主动发掘并拓展链上meme交易方向的KOL、KOC、社群负责人、交易群组、meme生态及推荐奖励合作方\n• 统筹管理小队负责人、KOC及社群长，推动TG Bot接入更多外部Telegram社群\n• 通过线下线上等多渠道推进社区、KOL进行网页交易合作\n• 为每位合作KOL及社群长单独配置专属邀请链接或专属Code\n• 跟踪并分析各渠道带来的邀请量、注册量、交易人数及交易量数据\n• 持续维护合作关系，提升社群交易氛围，促进用户持续活跃与交易\n• 基于实际数据对渠道效果进行复盘，将资源集中投入能够稳定产出注册与交易的渠道\n• 负责运营平台自有分成社群，策划并执行注册引导、交易激励、晒单、推荐奖励类等活动\n\n岗位要求:\n• 具备1年以上链上、meme领域交易KOL拓展、BD或Affiliate相关经验\n• 必须有meme交易工具渠道拓展工作经验（gmgn、axiom、debot、based bo</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "bdmytoken",
+"link": "https://t.me/RemoteJobsCN/2597",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN/Global] BD负责人 | MyToken"
+},
+"https://t.me/RemoteJobsCN/2598": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · 美国电商公司招聘｜AI运营助理｜8K起｜全职远程｜双休\n\n 🌍 Remote: 中国境内居家远程办公\n 🇨🇳 中国候选人: 明确（中国境内远程）\n 💼 类型: 全职\n 💰 薪资: 人民币 8,000 元/月起\n 🗓 源发布日期: 2026-12-21\n\n ⚠️ 注意: 公司名称未明确披露，具体签约与付款方式需面试时沟通，雇佣关系与薪资发放形式存在不确定性；工作时间需使用计时软件记录，请自行核实合同与合规性。\n\n岗位职责:\n• 在 AI Director 指导下参与企业内部 AI 项目\n• 参与企业自动化实践\n\n岗位要求:\n• 欢迎应届毕业生\n• 具体任职要求原文未完整披露，请以申请页面为准\n\n 📌 来源: 电鸭社区（eleduck）\n 🔗 申请: https://eleduck.com/posts/kRfr5l \n\n #RemoteJobs #eleduck #AI运营</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "ai8k",
+"link": "https://t.me/RemoteJobsCN/2598",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US/CN] 美国电商公司招聘｜AI运营助理｜8K起｜全职远程｜双休"
+},
+"https://t.me/RemoteJobsCN/2599": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · Go/Golang | Deepcoin\n\n 🌍 Remote: 全球远程\n 🇨🇳 中国候选人: 是\n 💼 类型: 全职\n 💰 薪资: $面议\n 🗓 源发布日期: 2026-12-21\n\n ⚠️ 注意: 该岗位来自加密货币交易所行业，行业波动较大，合规与监管风险需自行评估；薪资为面议，具体待遇需与招聘方确认；源数据发布日期异常（2026-12-21），请核实岗位时效性。\n\n岗位职责:\n• 根据产品需求独立完成模块设计与开发，参与接口设计、数据库建模、核心逻辑实现。\n• 负责业务系统的功能开发、优化与Bug修复，确保稳定性与性能。\n• 编写高质量、可读性强、可测试的 Go 代码。\n• 参与接口联调、单元测试、集成测试，支持上线与发布。\n• 在指导下完成系统拆分、模块重构、性能优化任务。\n• 主动发现问题并提出改进方案，关注代码可维护性和可扩展性。\n\n岗位要求:\n• 计算机相关专业本科及以上学历，具备后端开发经验。\n• 熟悉 Go 语言基础、标准库及常用框架（GoZero、Gorm、GoFrame）。\n• 熟悉数据库（MySQL、Redis）、消息队列（Kafka / RabbitMQ）及缓存机制。\n• 理解微服务架构思想，了解 gRPC、RESTful、API 网关等。\n• 掌握 Linux 环境下开发与部署，熟悉 Git、CI/CD 流程。\n• 有良好的代码习惯、单元测试意识和文档</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "gogolangdeepcoin",
+"link": "https://t.me/RemoteJobsCN/2599",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN/Global] Go/Golang | Deepcoin"
+},
+"https://t.me/RemoteJobsCN/2600": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · QA测试工程师 | Deepcoin\n\n 🌍 Remote: 全球远程\n 🇨🇳 中国候选人: 是\n 💼 类型: 全职\n 💰 薪资: $面议\n 🗓 源发布日期: 2026-12-21\n\n ⚠️ 注意: 加密货币/交易所行业存在行业波动与合规风险；薪资仅标注面议，具体范围未明确，需自行核实；公司主体与雇佣合同信息未披露，请确认用工与结算方式。\n\n岗位职责:\n• 熟悉质量保障（QA）全生命周期，包括编写测试计划、设计测试用例、执行新功能与回归测试，并进行缺陷管理与复盘\n• 负责并推动手动测试、自动化测试和性能测试工作\n• 完整记录测试发现的缺陷或异常，并附上复现步骤\n• 准确记录测试结果，持续跟踪问题解决进展\n• 与客户服务团队协作，协助分析生产环境问题的根本原因\n• 在软件开发全过程中发现并提出改进建议\n• 能够快速应对优先级或环境变化，以满足业务需求\n• 持续提升测试流程、测试质量和测试效率\n• 保持良好的文档编写习惯\n\n岗位要求:\n• 工程、计算机科学或其他相关领域学士及以上学位\n• 至少3年软件测试开发相关工作经验\n• 具备自学能力，熟悉测试流程与测试用例设计方法，并有主动进行技术研究的意识\n• 熟练使用 Selenium、Appium、Pytest 等自动化测试框架\n• 具备 API 测试经验，深入理解并掌握 HTTP、WebSocket、JSON\n• 熟悉数据库和 SQL\n•</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "qadeepcoin",
+"link": "https://t.me/RemoteJobsCN/2600",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN/Global] QA测试工程师 | Deepcoin"
+},
+"https://t.me/RemoteJobsCN/2601": {
+"bow": 0.0,
+"desc": "<p>tg:RemoteJobsCN · Streaming Engineering Lead | Triton One\n\n 🌍 Remote: 全球远程\n 🇨🇳 中国候选人: 是\n 💼 类型: 未明确\n 💰 薪资: 未明确\n 🗓 源发布日期: 2026-12-21\n\n ⚠️ 注意: 薪资与雇佣类型未明确，需向招聘方确认；Solana/加密基础设施行业存在市场波动和合规风险，中国候选人需自行评估相关法律与合规要求。\n\n岗位职责:\n• 编写并审查生产级 Rust 代码，阅读库源码，在 Linux 上分析网络密集型服务性能，排查流延迟、丢数据或高负载下行为异常的问题\n• 决定流媒体团队后续开发方向，与客户和业务团队沟通，在速度、可靠性和成本之间做权衡\n• 领导工程师团队，给予成员真正的自主权，指导解决难题，在关键决策或事故时介入\n• 安全地将变更上线，评估变更对客户的影响、衡量指标和通知方式\n\n岗位要求:\n• 拥有丰富的生产环境异步 Rust 经验，以及低延迟网络或分布式系统经验\n• 具备 Linux 上基准测试和调试经验，包括延迟分析、网络协议检查与优化，熟悉背压、顺序、重连和尾延迟等问题\n• 具备作为技术负责人或管理者带领工程师完成设计决策、发布和事故处理的经验\n• 具备良好的产品判断力，能从客户请求推导其真实问题，判断优先级并解释原因\n• 主要以英语工作\n• 加分项：Solana 验证器或 Geyser 经验（含 Aga</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "streamingengineeringleadtritonone",
+"link": "https://t.me/RemoteJobsCN/2601",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[CN/Global] Streaming Engineering Lead | Triton One"
+},
 "https://t.me/remote_cn/6173": {
 "desc": "<p>tg:remote_cn · Python 开发 \n https://remote-china.com/jobs/2484 \n\n来源: 猎聘\n薪资: 17-30k\n摘要: 大数据行业，科研数据平台项目，后端开发，Python, 微服务，分布式，AWS，生成式 AI 应用开发\n\n #远程工作 #招聘 \n\n “远程工作者”不是招聘方，仅筛选整理网络信息，请自行甄别，投递请访问来源链接联系招聘方。</p>",
 "first_seen": "2026-11-20",
@@ -68606,6 +69761,28 @@
 "score": 0,
 "title": "[US] CrowdStrike: Director, Corporate Development: M&A Integration & Operations (Remote)"
 },
+"https://weworkremotely.com/remote-jobs/crowdstrike-global-security-intelligence-analyst-remote": {
+"bow": 0.5,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 3,
+"key": "crowdstrikeglobalsecurityintelligenceanalystremote",
+"link": "https://weworkremotely.com/remote-jobs/crowdstrike-global-security-intelligence-analyst-remote",
+"posted": "2026-12-21",
+"score": 5,
+"title": "[US/Global] CrowdStrike: Global Security Intelligence Analyst (Remote)"
+},
+"https://weworkremotely.com/remote-jobs/crowdstrike-principal-security-researcher-agentic-red-teaming-remote": {
+"bow": 1.0,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "crowdstrikeprincipalsecurityresearcheragenticredteamingremote",
+"link": "https://weworkremotely.com/remote-jobs/crowdstrike-principal-security-researcher-agentic-red-teaming-remote",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[US] CrowdStrike: Principal Security Researcher, Agentic Red Teaming (Remote)"
+},
 "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time": {
 "bow": 0.1,
 "desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
@@ -69530,6 +70707,17 @@
 "score": 0,
 "title": "[Global] NoGigiddy: Remote Data Entry Clerk"
 },
+"https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote": {
+"bow": 0.1,
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "norbecktechnologiesincautotransportdispatcheroperationscoordinatorremote",
+"link": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Norbeck Technologies Inc: Auto Transport Dispatcher & Operations Coordinator (Remote)"
+},
 "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist": {
 "desc": "<p>weworkremotely · Anywhere in the World · Sales and Marketing</p>",
 "first_seen": "2026-12-08",
@@ -69539,6 +70727,17 @@
 "posted": "2026-12-08",
 "score": 0,
 "title": "[Global] Noventra Group Europe: Paid Media Specialist"
+},
+"https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-agent-infrastructure": {
+"bow": 0.3,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "nvidiaseniorsoftwareengineeragentinfrastructure",
+"link": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-agent-infrastructure",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] NVIDIA: Senior Software Engineer, Agent Infrastructure"
 },
 "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist": {
 "bow": 0.0,
@@ -69807,6 +71006,17 @@
 "posted": "2026-11-29",
 "score": 0,
 "title": "[Global] QuickMail: Growth Marketer"
+},
+"https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer": {
+"bow": 0.1,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "redhatsitereliabilityengineer",
+"link": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Red Hat: Site Reliability Engineer"
 },
 "https://weworkremotely.com/remote-jobs/reddit-associate-general-counsel-tech-transactions": {
 "desc": "<p>weworkremotely · Anywhere in the World · Full-Stack Programming</p>",
@@ -70283,6 +71493,28 @@
 "score": 2,
 "title": "[US] Thomson Reuters: Customer Success Manager Remote (NY, IN, OH) - Direct Tax"
 },
+"https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai": {
+"bow": 0.6,
+"desc": "<p>weworkremotely · USA Only · Full-Stack Programming</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "thomsonreutersdirectorsolutionarchitectmarketingai",
+"link": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[US] Thomson Reuters: Director, Solution Architect, Marketing AI"
+},
+"https://weworkremotely.com/remote-jobs/thomson-reuters-director-technology-partner-architecture-solutions-legal": {
+"bow": 0.7,
+"desc": "<p>weworkremotely · USA Only · Product</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "thomsonreutersdirectortechnologypartnerarchitecturesolutionslegal",
+"link": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-technology-partner-architecture-solutions-legal",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[US] Thomson Reuters: Director, Technology Partner Architecture Solutions – Legal"
+},
 "https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers": {
 "bow": 0.4,
 "desc": "<p>weworkremotely · USA Only · Customer Support</p>",
@@ -70294,6 +71526,17 @@
 "score": 2,
 "title": "[US] Thomson Reuters: Manager, Customer Success Managers"
 },
+"https://weworkremotely.com/remote-jobs/thomson-reuters-practice-innovation-advisor-government": {
+"bow": 0.6,
+"desc": "<p>weworkremotely · USA Only · Product</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "thomsonreuterspracticeinnovationadvisorgovernment",
+"link": "https://weworkremotely.com/remote-jobs/thomson-reuters-practice-innovation-advisor-government",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[US] Thomson Reuters: Practice Innovation Advisor, Government"
+},
 "https://weworkremotely.com/remote-jobs/thomson-reuters-sales-executive-partnerships-alliances-small-law": {
 "desc": "<p>weworkremotely · USA Only · Customer Support</p>",
 "first_seen": "2026-12-14",
@@ -70303,6 +71546,17 @@
 "posted": "2026-12-14",
 "score": 2,
 "title": "[US] Thomson Reuters: Sales Executive, Partnerships & Alliances - Small Law"
+},
+"https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica": {
+"bow": 1.0,
+"desc": "<p>weworkremotely · USA Only · Product</p>",
+"first_seen": "2026-12-21",
+"hits": 3,
+"key": "thomsonreuterssenioraisolutionsarchitectnoetica",
+"link": "https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica",
+"posted": "2026-12-21",
+"score": 6,
+"title": "[US] Thomson Reuters: Senior AI Solutions Architect - Noetica"
 },
 "https://weworkremotely.com/remote-jobs/tithely-product-designer": {
 "bow": 0.3,
@@ -70396,6 +71650,39 @@
 "posted": "2026-12-10",
 "score": 0,
 "title": "[Global] Twilio: Senior Manager, Customer Success"
+},
+"https://weworkremotely.com/remote-jobs/unisys-assoc-eng-syst-admin-incident-response-support-team": {
+"bow": 0.3,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "unisysassocengsystadminincidentresponsesupportteam",
+"link": "https://weworkremotely.com/remote-jobs/unisys-assoc-eng-syst-admin-incident-response-support-team",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Unisys: Assoc Eng Syst Admin - Incident Response Support Team"
+},
+"https://weworkremotely.com/remote-jobs/unisys-cloud-architect": {
+"bow": 1.5,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 2,
+"key": "unisyscloudarchitect",
+"link": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+"posted": "2026-12-21",
+"score": 4,
+"title": "[US] Unisys: Cloud Architect"
+},
+"https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations": {
+"bow": 0.7,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "unisysseniordeliverymanagercloudandinframanagedservicesoperations",
+"link": "https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] Unisys: Senior Delivery Manager - Cloud and Infra Managed Services Operations"
 },
 "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning": {
 "desc": "<p>weworkremotely · Anywhere in the World · Back-End Programming</p>",
@@ -70572,6 +71859,17 @@
 "score": 1,
 "title": "[US/Global] Working Solutions: Intuit TurboTax, Customer Support Representative (US-REMOTE)"
 },
+"https://weworkremotely.com/remote-jobs/worldvia-customer-support-representative": {
+"bow": 0.1,
+"desc": "<p>weworkremotely · USA Only · Customer Support</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "worldviacustomersupportrepresentative",
+"link": "https://weworkremotely.com/remote-jobs/worldvia-customer-support-representative",
+"posted": "2026-12-21",
+"score": 1,
+"title": "[US] WorldVia: Customer Support Representative"
+},
 "https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager": {
 "desc": "<p>weworkremotely · Anywhere in the World 🇬🇧 United Kingdom of Great Britain and Northern Ireland and 🇺🇸 United States of America · All Other Remote</p>",
 "first_seen": "2026-12-04",
@@ -70603,6 +71901,17 @@
 "posted": "2026-05-06",
 "score": 0,
 "title": "[Global] Your Resource Group LLC: Remote Inside Sales"
+},
+"https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer": {
+"bow": 0.7,
+"desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
+"first_seen": "2026-12-21",
+"hits": 1,
+"key": "zoomstaffproductsecurityengineer",
+"link": "https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer",
+"posted": "2026-12-21",
+"score": 2,
+"title": "[US] Zoom: Staff Product Security Engineer"
 },
 "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai": {
 "desc": "<p>weworkremotely · Anywhere in the World · Front-End Programming</p>",
@@ -71968,6 +73277,28 @@
 "score": 0,
 "title": "[CN] 资深技术 SEO 专家 新 15k-25k"
 },
+"https://yuancheng.work/7735.html": {
+"bow": 0.0,
+"desc": "<p>yuancheng.work · Senior Blockchain Engineer \n 新 \n \n \n 10k-15k \n --&gt;\n 远程全职 \n --&gt;\n 远程工作 \n \n \n \n \n Yuice Labs \n \n \n \n EVM \n Solidity \n Web3 \n 区块链 \n 智能合约 \n \n \n \n 登录后申请 \n \n \n \n \n 职位详情 --&gt;\n 岗位职责（Key Responsibilities） \n \n \n 参与公司 区块链 底层技术及相关基础设施的设计、开发与持续优化。 \n \n \n 负责 智能合约 的设计、开发、部署及维护，确保合约的安全性、稳定性和可扩展性。 \n \n \n 参与现实世界资产（RWA）代币化相关技术方案的设计与实施。 \n \n \n 负责区块链网络及链上、链下系统的集成，确保数据交互和交易流程的可靠性。 \n \n \n 参与稳定币支付、数字资产交易及链上金融业务相关系统的研发。 \n \n \n 优化区块链系统的性能、安全性及可扩展性，解决复杂的技术问题。 \n \n \n 与产品、前端及其他技术团队紧密协作，将业务需求转化为可落地的技术解决方案。 \n \n \n 持续跟进区块链行业前沿技术及发展趋势，探索新技术在公司产品和业务中的应用。 \n \n \n 任职要求（Requirements） \n \n \n 具有扎实的计算机科学、软件工程或相关领域的专业基础。 \n \n \n 具备丰富的区块链开发经验，有 智能合</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "seniorblockchainengineer10k15k",
+"link": "https://yuancheng.work/7735.html",
+"posted": "",
+"score": 0,
+"title": "[CN] Senior Blockchain Engineer 新 10k-15k"
+},
+"https://yuancheng.work/7742.html": {
+"bow": 0.0,
+"desc": "<p>yuancheng.work · SEO 工程师 \n 新 \n \n \n 25k-50k \n --&gt;\n 远程全职 \n --&gt;\n 远程工作 \n \n \n \n \n Binky \n \n \n Node.js \n Nuxt \n SEO \n TypeScript \n Vue.js \n \n \n \n 登录后申请 \n \n \n \n \n 职位详情 --&gt;\n 岗位职责 \n \n 负责百万以上大流量网站的 SEO 优化与策略制定 \n 利用 Vue 和 Nuxt 技术栈进行前端开发与性能调优 \n 排查并解决 SSR 相关问题，优化缓存策略 \n \n 任职要求 \n \n 本科及以上学历，计算机相关专业优先 \n 具备大型 C 端流量型网站独立负责经验 \n 精通 Vue 3、 Nuxt 3+ 及 TypeScript \n 熟悉 Node.js 运行时机制，有 SSR 排障经验 \n 掌握 CDN 缓存策略与 Redis 服务端缓存设计 \n \n \n \n\n \n \n \n 如何申请 \n\n \n \n \n \n 登录后申请</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "seo25k50k",
+"link": "https://yuancheng.work/7742.html",
+"posted": "",
+"score": 0,
+"title": "[CN] SEO 工程师 新 25k-50k"
+},
 "https://yuanchengdao.com/job/100-remote-part-time-sr-technical-writer-editor-36403-myticas-consulting-749963": {
 "bow": 0.0,
 "desc": "<p>yuanchengdao · 100%远程兼职高级技术写作编辑 \n Myticas Consulting \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 角色\n\n我们的客户正在寻找一位兼职技术写作和编辑人员加入我们的团队！在这个角色中，成功的候选人将成为客户的绩效、质量和保证（PQA）团队的一部分。成功的候选人将：\n\n撰写和/或编辑政策、程序、手册和表格与主题专家合作，清晰地解释工作流程协调和整合这些材料的技术审查、批准和发布\n\n持续时间：9个月以上 100%远程\n\n职责\n\n能够分析和理解复杂的技术和科学信息及流程。擅长分析和理解复杂的技术和科学信息及流程。对各种政策、程序、手册、表格和类似文件进行复制编辑、校对和质量保证。对各种文件进行重写、实质性编辑、校对和质量保证。在技术写作和编辑方面应用最佳实践的经验和技能。确保语言、表格和图表、插图和数据展示的清晰性、正确性和有效性。展示遵… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -72247,6 +73578,17 @@
 "posted": "2026-11-30",
 "title": "[US] 数据架构师 100% 远程 Apetan Consulting"
 },
+"https://yuanchengdao.com/job/data-architect-remote-carefirst-752192": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 数据架构师（远程） \n CareFirst \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥77万 - ¥154万/年 \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 职责与资格\n\n目的：\n\n领域架构师负责定义和管理企业数据架构，以支持跨分析、运营和合规领域的可扩展、安全和可重用的数据解决方案。该角色建立架构标准、数据模型、集成模式和技术框架，指导在Snowflake、Azure Data Factory (ADF)、Microsoft Fabric、Informatica IDMC/IICS和健康支付平台等平台上的解决方案交付。领域架构师与业务、产品、工程、治理和企业架构团队合作，确保数据解决方案与企业能力、合规要求和长期现代化目标保持一致，同时促进一致性、互操作性和数据作为产品的原则。\n\n基本职能：\n\n与其他团队（业务和技术）、关键利益相关者和合作伙伴合作，了解需求，以最大化架构影响并解决技术… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "carefirst",
+"link": "https://yuanchengdao.com/job/data-architect-remote-carefirst-752192",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 数据架构师（远程） CareFirst"
+},
 "https://yuanchengdao.com/job/data-architect-snowflake-remote-diverse-lynx-llc-745722": {
 "desc": "<p>yuanchengdao · 数据架构师 (Snowflake) \n Diverse Lynx, LLC \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥4.1k+/时 \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 职位：数据架构师 (Snowflake)\n\n地点 - 远程\n\nC2C 费率 - 每小时 $60\n\nW2 费率 - 每小时 $45\n\n要求 - 数据架构师 (Snowflake)\n\n详细职位描述如下：数据架构师在所有数据环境中工作，包括数据设计、数据库架构、元数据和存储库创建。数据架构师的工作任务多样，通常需要解释和顾问判断适当的行动方案。数据架构师负责为所有数据存储库开发蓝图，评估硬件和软件平台，并整合系统。将业务需求转化为长期数据架构解决方案。定义、设计并构建维度数据库模式。评估当前数据的可重用性以进行单独分析。进行数据清理，以清除系统中的旧数据、未使用的数据或重复数据。审查对象和数据模型以及元数据存储库，以更好地管理数据并加快访… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;</p>",
 "first_seen": "2026-12-07",
@@ -72488,6 +73830,17 @@
 "posted": "2026-12-01",
 "title": "[US] 前端部署工程师（Python + AI） - 远程 - 美国 FullStack"
 },
+"https://yuanchengdao.com/job/frontend-desktop-engineer-100-remote-worldwide-tether-operations-limited-752219": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 前端桌面工程师（100%远程 - 全球） \n Tether Operations Limited \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 加入Tether，塑造数字金融的未来\n\n在Tether，我们不仅仅是在构建产品，我们正在开创全球金融革命。我们的尖端解决方案使企业能够无缝地将储备支持的代币集成到区块链中，从交易所和钱包到支付处理器和ATM。通过利用区块链技术的力量，Tether使您能够即时、安全和全球地存储、发送和接收数字代币，所有这一切的成本都只是微不足道的。透明性是我们所做一切的基石，确保每一笔交易的信任。\n\n\n\n与Tether一起创新\n\n稳定金融：我们的创新产品套件包括全球最受信任的稳定币USDT，数亿人依赖的稳定币，以及开创性的数字资产代币化服务。\n\n但这只是个开始：\n\n稳定智能：在用户自己的设备上本地运行的AI，私有且归用户所有。我们相信，连接点对点的本… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "100tetheroperationslimited",
+"link": "https://yuanchengdao.com/job/frontend-desktop-engineer-100-remote-worldwide-tether-operations-limited-752219",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Global] 前端桌面工程师（100%远程 - 全球） Tether Operations Limited"
+},
 "https://yuanchengdao.com/job/frontend-developer-blockchain-remote-worldwide-yeah-global-745721": {
 "desc": "<p>yuanchengdao · 前端开发工程师，区块链（全球远程） \n Yeah! Global \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 职位职责：\n\n使用 React 和 Next.js 编写干净高效的代码\n实施强类型实践，使用 TypeScript 确保代码可靠性\n使用 CSS 和 Tailwind CSS 设计响应式用户界面，并集成区块链技术\n该角色还涉及利用 Next.js 中的服务器端渲染和静态站点生成技术\n管理异步状态，使用高级库，并为跨链技术项目做出贡献\n候选人需要使用 AWS 服务进行应用程序的部署和维护，维护代码版本控制，积极参与开源项目，展示强大的以往工作作品集。\n\n候选人要求：\n\nReact：非常好的知识，包括最新的最佳实践（例如，高效使用 useEffect，使用像 tanstack-query 这样的库）\nNext.js：优秀的知识，深入理解… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
 "first_seen": "2026-12-07",
@@ -72652,6 +74005,17 @@
 "link": "https://yuanchengdao.com/job/google-cloud-platform-cloud-engineer-architect-remote-august-schell-enterprises-733769",
 "posted": "2026-12-04",
 "title": "[US] 谷歌云平台云工程师/架构师（远程） August Schell Enterprises"
+},
+"https://yuanchengdao.com/job/healthcare-data-scientist-remote-international-john-snow-labs-752235": {
+"bow": 0.9,
+"desc": "<p>yuanchengdao · 医疗数据科学家（远程，国际） \n John Snow Labs \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 实习 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 公司简介\n\nJohn Snow Labs正在寻找高级医疗数据科学家，为500多家医疗和生命科学企业客户构建临床LLM和NLP管道。这是一个每周至少30小时的远程合同，开放给大多数国家的个人。\n\n您将加入一个跨越28个国家的团队，其中33%的成员拥有博士或医学博士学位，75%的成员至少拥有硕士学位。我们的软件包括医疗NLP、医学LLM、视觉语言模型、多模态去标识化、OMOP协调和患者旅程智能平台。\n\nJohn Snow Labs获得了50多个行业奖项，包括Frost &amp; Sullivan的2026年医疗大型语言模型客户价值领导奖，并在MarketsandMarkets的医疗和生命科学NLP领域中排名第一。\n\n\n\n职位描述\n\n您将参与客… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div cla</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "johnsnowlabs",
+"link": "https://yuanchengdao.com/job/healthcare-data-scientist-remote-international-john-snow-labs-752235",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 医疗数据科学家（远程，国际） John Snow Labs"
 },
 "https://yuanchengdao.com/job/healthcare-qa-analyst-test-analyst-remote-bcforward-a-global-consulting-and-work-748883": {
 "desc": "<p>yuanchengdao · 医疗质量分析师 / 测试分析师-远程 \n BCforward a Global Consulting and Workforce Fulfilment firm \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 合同 \n 💰 ¥175/时 \n \n \n \n \n \n 查看人数 \n \n 50分钟前 \n \n \n\n \n \n 50分钟前\n \n \n \n\n \n \n 职位名称：医疗质量分析师 / 测试分析师\n\n\n地点：远程\n持续时间：合同\n行业：医疗保健 / 医疗补助 / 医疗索赔\n雇佣类型：合同\n\n\n关于该职位\n\n\n我们正在寻找具有医疗补助、医疗补助管理信息系统（MMIS）或医疗索赔处理强大背景的经验丰富的医疗质量分析师 / 测试分析师。\n\n\n理想的候选人应具有软件测试、医疗索赔处理和测试管理的实际经验。他们应能够进行系统测试、系统集成测试、回归测试和接口测试，同时准备测试用例、执行测试场景、跟踪缺陷并确保整体应用程序质量。\n\n\n具有直接医疗补助或MMIS经验的候选人将优先考虑，其次是具有医疗保险或商业医疗索赔经验的候选人。\n\n\n主要职责\n\n\n\n 执行医疗应用程序的系统测试、系统集成测试（SI… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; strok</p>",
@@ -73146,6 +74510,17 @@
 "posted": "2026-12-16",
 "score": 1,
 "title": "[US] 远程航空航天嵌入式固件工程师 Axiom Space"
+},
+"https://yuanchengdao.com/job/remote-ai-agent-development-internship-wfh-em-seattle-united-states-752190": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 人工智能代理开发 - 实习（远程工作） \n EM (Seattle, United States) \n \n \n \n 🇺🇸 任意地点, 美国 \n ⏱ 实习 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 关于实习：\n\n选定实习生的日常职责包括：\n\n\n\n1. 根据分配的角色和项目优先级，开发和改进EM的前端或后端功能。\n\n2. 为会员入职、健康检查、长期健康记录和从业者审查构建工作流程。\n\n3. 使用合成或批准的测试数据，协助可穿戴设备、健康数据服务和AI工具的API集成。\n\n4. 支持数据处理，连接症状、测量、治疗和随时间变化的反应。\n\n5. 实施AI辅助功能，包括为从业者审查准备的摘要和建议。\n\n6. 创建测试用例并运行AI评估，以检查准确性、来源基础、一致性、缺失信息的处理以及遵循隐私和人工审查边界。\n\n7. 记录评估失败，比较不同版本的结果，并在提示、模型或工作流程发生变化时运行回归测试。\n\n8. 编写可维护的代码，排除问题，… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "emseattleunitedstates",
+"link": "https://yuanchengdao.com/job/remote-ai-agent-development-internship-wfh-em-seattle-united-states-752190",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 人工智能代理开发 - 实习（远程工作） EM (Seattle, United States)"
 },
 "https://yuanchengdao.com/job/remote-ai-agent-ops-lead-developer-e-commerce-collections-747142": {
 "desc": "<p>yuanchengdao · AI代理运营首席开发者 \n E-Commerce Collections \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥2.9k - ¥3.7k/月 \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 关于我们\n\n我们是一家创业工厂，从零开始建立一个微型企业组合：电子商务商店、B2B服务、治疗实践管理和数字媒体。我们研究机会，构建精益MVP，并扩展有效的业务。我们是一个小型、快速增长的远程团队。如果你想从零开始构建东西，这里就是正确的地方。\n\n关于这个角色\n\n我们正在构建能够独立运行业务任务的AI驱动操作，包括市场研究、内容生成、数据分析、商店管理等。你将领导团队构建、测试和运行这些自主代理系统，团队由AI代理开发人员、广泛的开发团队和实习生组成。你将负责技术方向，设定标准，并对这些代理在每个业务中的可靠运行负责。这是一个动手的领导角色。你仍然会编写代码，但你的主要工作是让团队和代理变得更好。\n\n你将要做的事情\n\n你将领导AI代理… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -74072,6 +75447,17 @@
 "posted": "2026-12-05",
 "title": "[Global] EverPro - 高级网页工程师 Evercommerce 🇨🇦 任何地方, 加拿大 ⏱ 全职 💰 ¥60万 - ¥75万/年 📍 仅限加拿大 查看人数 10小时前 10小时前 EverPro - 高级网页工程师 - 远程（加拿大） Ev"
 },
+"https://yuanchengdao.com/job/remote-field-application-engineer-ai-infrastructure-emea-axelera-ai-752242": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 现场应用工程师 AI 基础设施 (EMEA) \n Axelera AI \n \n \n \n 🇬🇧 任何地方, 英国 \n ⏱ 全职 \n \n \n 🗣️ 需英语流利 \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 关于我们\n\nAxelera AI 不是您常规的深科技公司。我们正在创建下一代 AI 平台，以支持任何希望推动人类进步和改善周围世界的人。\n\n在短短五年内，我们已筹集了总计 4.5 亿美元，并建立了一支由 250 多名员工（包括 60 多名博士，引用次数超过 40,000 次）组成的世界级团队，团队成员来自 20 个不同国家，并在比利时、法国、瑞士、意大利和英国设有办公室，总部位于荷兰埃因霍温的高科技园区。\n\n我们还推出了 Metis™ AI 平台，该平台实现了 3-5 倍的效率和性能提升，并且我们有超过 1 亿美元的强大业务管道。\n\n我们对创新的坚定承诺使我们在全球行业中确立了先驱地位。\n\n您准备好迎接挑战了吗？\n\n职位概述\n\n您是… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n &lt;</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "aiemeaaxeleraai",
+"link": "https://yuanchengdao.com/job/remote-field-application-engineer-ai-infrastructure-emea-axelera-ai-752242",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Global] 现场应用工程师 AI 基础设施 (EMEA) Axelera AI"
+},
 "https://yuanchengdao.com/job/remote-field-engineer-robotics-automation-installations-symbotic-llc-746490": {
 "desc": "<p>yuanchengdao · 远程现场工程师 – 机器人与自动化安装 \n Symbotic LLC \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥56万 - ¥82万/年 \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Symbotic正在寻找一名动手能力强的现场工程师，担任安装质量和问题解决的技术负责人，负责指定区域内Symbotic站点的工作。您将消除障碍，推动工程问题的解决，并领导质量验收，以确认承包商的工作符合Symbotic标准，然后再移交。\n\n这个角色结合了现场问题解决和设计质量改进，要求强大的图纸阅读能力、RFI处理能力，以及与工程、项目团队的协作。 \n\n \n \n \n \n 职责 \n \n Symbotic正在寻找一名动手能力强的现场工程师，担任安装质量和问题解决的技术负责人，负责指定区域内Symbotic站点的工作 您将消除障碍，推动工程问题的解决，并领导质量验收，以确认承包商的工作符合Symbotic标准，然后再移交 这个角色结合了现场问题解决和设计质量改进，要求强大的图纸阅读能力、RFI处理能力，以及与工程、项目团队的协作 \n \n \n \n \n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n &lt;a href=&quot;/job/remote-field-engineer-robotics-automation-installa</p>",
 "first_seen": "2026-12-09",
@@ -74457,6 +75843,17 @@
 "posted": "2026-12-20",
 "score": 0,
 "title": "[Global] 区块链安全工程师，产品安全 Circle 新"
+},
+"https://yuanchengdao.com/job/remote-lead-data-analyst-hire-hangar-752223": {
+"bow": 1.0,
+"desc": "<p>yuanchengdao · 首席数据分析师 \n Hire Hangar \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 加入Hire Hangar，与快速增长的全球公司合作，同时建立长期职业生涯。\n\n首席数据分析师\n\n地点：远程\n\n工作时间：美国时区（PST - EST）\n\n主要职责：\n\n领导分析框架的开发和执行，以支持业务目标\n\n与利益相关者合作，将业务问题转化为数据项目\n\n设计和维护仪表板、报告和高级分析模型\n\n指导初级分析师，确保数据质量和讲故事的高标准\n\n根据数据驱动的见解推荐流程改进\n\n保持对行业趋势、工具和最佳实践的领先地位\n\n资格要求：\n\n3年以上数据分析或商业智能角色的经验\n\n精通SQL和Python/R进行分析和建模\n\n具备使用BI工具（如Tableau、Power BI或Looker）的实际经验\n\n有领导项目和团队的良好记录\n\n优… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n &lt;</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "hirehangar",
+"link": "https://yuanchengdao.com/job/remote-lead-data-analyst-hire-hangar-752223",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US/Global] 首席数据分析师 Hire Hangar"
 },
 "https://yuanchengdao.com/job/remote-lead-data-scientist-100-hr-begun-738278": {
 "desc": "<p>yuanchengdao · 首席数据科学家（$100/小时） \n Begun \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n 💰 ¥700/时 \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n Ethos 已重新品牌为 Begun\n\n关于这个机会\n\n我们正在与一家领先的基础 AI 实验室合作，寻找经验丰富的数据科学家，帮助他们在专业任务上训练最新的语言模型。\n\n我们正在寻找数据科学家、应用科学家和分析负责人，他们选择分析方法并解释结果的含义，以审查、评估和改进 AI 生成的分析工作：A/B 测试结果、分析报告和发现文档、预测分析和模型评估报告。您将检查每一项工作是否符合其简报和数据，找出错误、缺乏支持或遗漏的部分，并判断决策者是否可以依赖它。您将加入一个小型、选择性强的高级从业者团队。\n\n薪酬：$100/小时。您工作每小时都将获得报酬。所有小时必须反映真实工作时间，并遵循我们的工作记录政策。\n\n承诺：可以与全职工作相结合。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;d</p>",
@@ -74958,6 +76355,17 @@
 "posted": "2026-12-10",
 "title": "[Global] 平台/站点可靠性工程师（英国） ALTREN AI"
 },
+"https://yuanchengdao.com/job/remote-platform-system-engineer-luxoft-752177": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 平台系统工程师 \n Luxoft \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n 🗣️ 需英语C1 \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 项目描述\n此职位是为一家知名OEM的ADAS域控制器项目而设，Luxoft正在与OEM团队合作，交付基于AUTOSAR Classic、AUTOSAR Adaptive和QNX的下一代平台解决方案，这些系统与一系列摄像头、超声波传感器、内部和外部雷达进行交互。\n\nLuxoft正在与OEM直接合作，涉及信号和服务管理、诊断、软件更新、车辆配置、QNX/中间件和软件架构等领域。\n\nLuxoft预计在上述领域提供质量和专业支持，独立推动主题，与其他OEM利益相关者联系以消除障碍。理想的候选人需要具备无尽的好奇心，能够将全球思维与本地相关执行相结合。您应该是一个顽强的问题解决者，具有永不放弃的态度，并且是一个能够提出创新解决方案的自我启动者… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "luxoft",
+"link": "https://yuanchengdao.com/job/remote-platform-system-engineer-luxoft-752177",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Global] 平台系统工程师 Luxoft"
+},
 "https://yuanchengdao.com/job/remote-power-platform-platform-solution-architect-technical-lead-with-10-yrs-ms--749416": {
 "bow": 0.0,
 "desc": "<p>yuanchengdao · 远程 - Power Platform 解决方案架构师 / 技术负责人，拥有10年以上MS Dynamics CRM开发经验 - 纽约市，纽约 \n Spruce Technology Inc. \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 亲爱的申请者，\n\n您好！\n\n我们目前有一个Power Platform解决方案架构师 / 技术负责人的职位空缺。候选人必须具有与政府机构合作的丰富经验。\n\n如果您感兴趣并符合要求，请分享您的最新简历以及您的联系方式 - 电子邮件：shahATsprucetechDOTcom或电话 - 九七三 - 五二七 - 五七七八。\n\n职位：Power Platform解决方案架构师 / 技术负责人，拥有10年以上MS Dynamics CRM开发经验\n地点：强烈偏好纽约大都会地区。大部分时间远程，但在需要时必须能够到现场。\n必须具备的技能\n客户：纽约警察局 - NYPD\n开始日期：待定，但很快。我们的目标是1月，因此我们应该现在开始筛选。\n持续… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; s</p>",
@@ -74984,6 +76392,17 @@
 "link": "https://yuanchengdao.com/job/remote-principal-security-engineer-ctem-continuous-threat-exposure-management-idexx-737478",
 "posted": "2026-12-05",
 "title": "[US] 首席安全工程师，CTEM/持续威胁暴露管理 IDEXX"
+},
+"https://yuanchengdao.com/job/remote-principal-security-engineer-threat-detection-response-cdw-752267": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 首席安全工程师 – 威胁检测与响应 \n CDW \n 新 \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥65万 - ¥115.2万/年 \n \n \n \n \n \n 查看人数 \n \n 16分钟前 \n \n \n\n \n \n 16分钟前\n \n \n \n\n \n \n 职位概述\n首席安全工程师 – 威胁检测与响应是CDW的威胁检测与响应（TDR）团队中的一个高级、动手的技术领导角色。该角色有两个主要领域：领导CDW如何处理、响应和从网络安全事件和事故中学习，以及通过主动的、以情报为导向的猎杀，设定CDW的威胁猎杀计划的方向，以在对手活动成为事件之前发现它。\n\n该角色位于威胁情报、对手技艺和安全操作的交汇处。作为团队在对手行为方面的技术权威，您将超越指标匹配，了解谁在针对CDW以及他们是如何运作的，利用威胁归因和行为分析来预测对手的下一步行动，并推动预防措施，以在攻击路径被利用之前关闭它们。\n\n在威胁检测和响应中，您将制定事件响应方法论。\n立即申请并在CDW远程工作。 \n\n \n \n \n \n 职责 \n \n 首席安全工程师 – 威胁检测与响应是CDW的威胁检测与响应（TDR）团队中的一个高级、动手的技术领导角色 该角色有两个主要领域：领导CDW如何处理、响应和从网络安全事件和事故中学习，以及通过主动的、以情报为导向的猎杀，设定CDW的威胁猎杀计划的方向，以在对手活动成为事件之前发现它 该角色位于威胁情</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "cdw",
+"link": "https://yuanchengdao.com/job/remote-principal-security-engineer-threat-detection-response-cdw-752267",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 首席安全工程师 – 威胁检测与响应 CDW 新"
 },
 "https://yuanchengdao.com/job/remote-principal-software-engineer-e2e-performance-and-goodput-csp-engagements-nvidia-c-747991": {
 "desc": "<p>yuanchengdao · 首席软件工程师，E2E性能与吞吐量 — CSP参与 Nvidia Corporation · ¥198万 - ¥396万/年 \n \n \n 本周新雇主 全部企业 → \n Writing Writing Work Global 11 个职位 Testers Testers Remote 9 个职位 H HirexLabs &lt;spa</p>",
@@ -75476,6 +76895,17 @@
 "link": "https://yuanchengdao.com/job/remote-senior-analyst-security-operations-and-assurance-brookfield-global-asset-managem-747059",
 "posted": "2026-12-10",
 "title": "[Global] 高级分析师 - 安全运营与保障 Brookfield Global Asset Management Limited 新"
+},
+"https://yuanchengdao.com/job/remote-senior-back-end-software-engineer-compliance-marcura-752249": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 高级后端软件工程师 - 合规 \n Marcura \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 关于Marcura：\n\nMarcura是海事技术和运营的全球领导者，支持近三分之一的全球海运商品贸易。我们的可信平台涵盖软件、数据智能和支付，处于海事行业数字化转型的中心。我们现在正在寻找一位高级后端软件工程师，加入我们高影响力的团队，为该行业最具前瞻性的组织之一的成功做出贡献。\n\n\n\n角色目的\n\n作为一名高级后端软件工程师，您负责可扩展合规和RegTech解决方案的架构、设计、开发和测试。您使用Django REST Framework/Python（后端）构建和维护安全、高性能的应用程序，以简化对方的入职、风险评估和合规筛查。\n\n您拥有代码和测试，确保强大的API、无缝的集成和符合行业标准（GDPR、ISO 27001）。您推动… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id=&quot;46451&quot; data</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "marcura",
+"link": "https://yuanchengdao.com/job/remote-senior-back-end-software-engineer-compliance-marcura-752249",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Global] 高级后端软件工程师 - 合规 Marcura"
 },
 "https://yuanchengdao.com/job/remote-senior-backend-engineer-iii-net-m-kopa-745815": {
 "desc": "<p>yuanchengdao · 高级后端工程师 III (.NET) \n M Kopa \n 新 \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 14分钟前 \n \n \n\n \n \n 14分钟前\n \n \n \n\n \n \n 加入我们不断扩展的工程团队！\n\n我们正在招聘一名高级后端工程师 III，加入我们的资产销售团队，因为我们正在扩展 M-KOPA 金融科技平台中最重要的部分之一。构建分布式、事件驱动的微服务，并帮助塑造 M-KOPA 的 AI 原生工程。\n\n您可能现在在领导或首席工程师级别，或者您可能是一名准备晋升的高级工程师。无论如何，我们都希望听到您的消息。\n\n影响\n\n您的代码将直接驱动将智能手机和电动摩托车送到非洲每一个日常收入者手中的系统。我们已经帮助超过 1000 万客户获得超过 20 亿美元的信贷。您有机会成为改变整个大陆生活的一部分。\n\n机会\n\n以使命为驱动的工程：您构建的每个服务都有助于扩大对未充分银行化人群的金融包容性。\n\n全球认可… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b bo</p>",
@@ -76030,6 +77460,17 @@
 "posted": "2026-12-08",
 "title": "[Global] 高级软件工程师，嵌入式测量的网络接口 SYMPHONI HR"
 },
+"https://yuanchengdao.com/job/remote-senior-staff-data-scientist-community-engagement-inference-airbnb-752236": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 高级员工数据科学家 - 社区参与（推断） \n Airbnb \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n Airbnb成立于2007年，当时两位房东欢迎三位客人来到他们位于旧金山的家中，至今已发展到超过500万房东，接待了超过20亿次客人到访，几乎覆盖全球每个国家。每天，房东提供独特的住宿和体验，使客人能够以更真实的方式与社区连接。\n\n您将加入的社区：\n\nAirbnb服务于全球各地的社区，专注于支持这些社区、居住在那里的居民以及对他们重要的问题。我们正在接受高级员工数据科学家（Airbnb数据科学组织的一部分，经济与政策数据科学团队）的申请，您将成为这一重要社区参与工作的专职数据合作伙伴，与声誉副总裁及声誉领导团队合作。\n\n候选人应具备影响评估、数据建模、情感分析和测量的扎实背景，包括通过调查和因果推断方法。候选人还必须具备组织、沟通和… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l7-7 7</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "airbnb",
+"link": "https://yuanchengdao.com/job/remote-senior-staff-data-scientist-community-engagement-inference-airbnb-752236",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US/Global] 高级员工数据科学家 - 社区参与（推断） Airbnb"
+},
 "https://yuanchengdao.com/job/remote-senior-systems-engineer-vsphere-esx-windows-server-conference-technology-gartner-749970": {
 "bow": 0.0,
 "desc": "<p>yuanchengdao · 高级系统工程师（vSphere，ESX，Windows Server） - 会议技术 \n Gartner, Inc. \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 我们正在寻找一位技术熟练且经验丰富的高级系统管理员，以支持我们的全球会议技术团队。在这个角色中，您将负责部署、维护和支持在全球各地场馆远程安装的多个系统。您将与我们的网络团队密切合作，以确保每个地点的基础设施稳健、安全且一致，并帮助维护企业标准和最佳实践。\n理想的候选人将具备强大的技术专长和系统管理的成功经验。您将确保所有系统稳健、可扩展，并与业务目标和供应商要求保持一致。\n此角色需要国内和可能的国际旅行，以支持我们在多个地点的系统和服务。\n部署、管理和支持VMware vSphere和ESX环境，确保全球会议系统的资源利用、性能和可扩展性最优。\n\n部署、管理和排除物理硬件故障，以确保活动中的所有服务完全正常运行。\n\n管理和支持Wi… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l7-</p>",
@@ -76325,6 +77766,17 @@
 "posted": "2026-12-16",
 "score": 6,
 "title": "[US] [远程] 软件工程师 (MLOps & 应用人工智能 / LLM 评估) Uber AI Solutions"
+},
+"https://yuanchengdao.com/job/remote-software-engineer-robotics-circuithub-752277": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 软件工程师，机器人技术 \n CircuitHub \n 新 \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n 💰 ¥68万 - ¥102.5万/年 \n 📍 仅限英国 \n \n \n \n \n 查看人数 \n \n 1分钟前 \n \n \n\n \n \n 1分钟前\n \n \n \n\n \n \n 这是一个完全远程的工作，职位可在：英国\n\n关于CircuitHub\nCircuitHub正在重塑电子制造业，利用The Grid，一个工厂规模的机器人平台，使小批量、高混合的电子组装变得极为高效。想象一下半导体制造精度应用于原型设计和低产量生产的混乱世界：在全球最基础的行业之一实现10倍的生产效率提升。\n\n我们已经从顶级投资者那里筹集了4500万美元，包括Plural、Y Combinator和Google Ventures，并且我们已经盈利。我们的客户包括一家主要的电动汽车制造商、一家顶尖的人工智能实验室和许多全球最大的公司。\n\nThe Grid不是一个原型。它正在运行，快速扩展并产生实际收入，我们正在建立将其进一步扩展的团队。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-l</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "circuithub",
+"link": "https://yuanchengdao.com/job/remote-software-engineer-robotics-circuithub-752277",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[Global] 软件工程师，机器人技术 CircuitHub 新"
 },
 "https://yuanchengdao.com/job/remote-software-engineer-sde-3-carwow-750040": {
 "bow": 0.0,
@@ -76685,6 +78137,17 @@
 "posted": "2026-12-08",
 "title": "[US] 系统工程师 (MacOS, 现代 C++, 传感器工程) HCLTech"
 },
+"https://yuanchengdao.com/job/remote-systems-support-analyst-us-citizen-or-green-card-only-no-sponsored-candidates-re-752205": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 系统支持分析师 - 仅限美国公民或绿卡持有者 | 不接受赞助候选人 \n Revolution Technologies \n \n \n \n 🇺🇸 密尔沃基, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 系统支持分析师 - 远程：优先考虑位于密尔沃基或周边地区的人选 | | 仅限美国公民或绿卡持有者 | 不接受赞助候选人\n\n\n\n\n汇报对象：IT系统负责人\n\n地点：密尔沃基 - 优先考虑位于密尔沃基地区的人选\n\n出差要求：少于5%\n\n\n\n\n职位概述\n\n我们正在寻找一位积极进取、以客户为中心的系统支持分析师加入我们的IT系统团队。该职位将为企业软件、硬件、内部开发的应用程序、第三方软件平台和IT基础设施提供前线技术支持。\n\n该角色的主要责任是对收到的支持请求进行分类、评估技术问题、独立解决分析师能力范围内的请求，并与高级IT团队成员合作确定更复杂问题的适当升级路径。\n\n理想的候选人将具备较强的技术能力、出色的沟通和解决问题的能力，以及主… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "revolutiontechnologies",
+"link": "https://yuanchengdao.com/job/remote-systems-support-analyst-us-citizen-or-green-card-only-no-sponsored-candidates-re-752205",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 系统支持分析师 - 仅限美国公民或绿卡持有者 | 不接受赞助候选人 Revolution Technologies"
+},
 "https://yuanchengdao.com/job/remote-talent-acquisition-data-engineering-analytics-specialist-contract-cube-hub-inc-745920": {
 "desc": "<p>yuanchengdao · 人才招聘数据工程与分析专家（合同） \n Cube Hub, Inc. \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 人才招聘数据工程与分析专家（合同）\n\n工作地点：加利福尼亚州兰乔科多瓦95670 – 远程\n\n\n\n\n职位概述\n\n在合同基础上构建和交付人才招聘的生产报告层。负责从原始招聘数据到自动化、面向领导的仪表板的完整路径——建立云数据仓库连接和自动刷新，设计和部署查询就绪的维度数据模型，并开发涵盖人才招聘指标框架的完整Power BI仪表板套件。\n\n作为数据工程、数据建模、仪表板开发和报告自动化的技术负责人。此角色不包括操作招聘活动。\n\n商业目的\n\n为人才招聘领导建立可扩展的、受管控的报告基础。自动化手动报告流程，提高数据完整性和可信度。交付文档化的分析解决方案和知识转移，以便内部团队能够独立操作和扩展解决方案。\n\n主要职责\n\n数据管道和基础… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;</p>",
 "first_seen": "2026-12-08",
@@ -77012,6 +78475,17 @@
 "link": "https://yuanchengdao.com/job/remote-workday-integrations-and-security-analyst-international-rescue-committee-741515",
 "posted": "2026-12-06",
 "title": "[US/Global] Workday集成与安全分析师 International Rescue Committee"
+},
+"https://yuanchengdao.com/job/robotics-architect-clouds-remote-softserve-752269": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 机器人架构师（云） - 远程 \n SoftServe \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥140万 - ¥175万/年 \n \n \n \n \n \n 查看人数 \n \n 12分钟前 \n \n \n\n \n \n 12分钟前\n \n \n \n\n \n \n 机器人架构师将领导先进机器人和自主系统的架构和集成。该角色专注于自主炮塔卡车、AMR、机器人托盘机和其他仓库自动化技术之间的FMS/WMS集成。您将架起机器人架构、软件工程、测试和交付之间的桥梁，为客户团队、供应商和开发合作伙伴提供技术监督，从试点到生产。\n\n这是一个美国本土的角色，预计年薪范围为200,000美元至250,000美元。\n\n职责\n\n拥有复杂机器人和自主仓库解决方案的技术架构和集成策略\n定义和管理自主炮塔卡车、AMR、托盘机和其他机器人平台的FMS/WMS集成要求\n作为客户工程团队、机器人供应商和软件开发合作伙伴的技术负责人\n将操作和测试目标转化为软件功能、集成要求、验收标准和开发优先级\n与测试工程师合作，识别差距并将… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stro</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "softserve",
+"link": "https://yuanchengdao.com/job/robotics-architect-clouds-remote-softserve-752269",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 机器人架构师（云） - 远程 SoftServe 新"
 },
 "https://yuanchengdao.com/job/robotics-field-service-engineer-teradyne-robotics-georgia-east-coast-remote-tera-746764": {
 "desc": "<p>yuanchengdao · 机器人现场服务工程师（Teradyne Robotics，乔治亚州；东海岸远程） \n Teradyne Inc \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥50万 - ¥80万/年 \n \n \n \n \n \n 查看人数 \n \n 51分钟前 \n \n \n\n \n \n 51分钟前\n \n \n \n\n \n \n 您准备好在机器人领域产生真正的影响了吗？在Teradyne Robotics，Teradyne的一个部门，我们正在通过尖端的协作和自主移动机器人技术来革命化各个行业。作为我们团队的一部分，您将与全球领导者Universal Robots (UR)和Mobile Industrial Robots (MiR)合作，推动创新，提升全球制造、物流和工作场所。\n\n我们的使命：\n\nTERADYNE，经验与创新相结合，在每一次连接中推动卓越。我们受到创造力和思想多样性的激励，并在我们的员工中得到支持，以便每天创新和学习新事物。\n\n我们培养一种包容的文化，尊重所有员工的个人优势、观点和经历。我们相信我们的差异使我们成为更好的团队——一个做出更好决… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;svg class=&quot;w-5</p>",
@@ -77501,6 +78975,17 @@
 "score": 0,
 "title": "[US] 社交媒体平面设计师（远程） Phoebe's Safe Haven"
 },
+"https://yuanchengdao.com/job/social-media-specialist-100-remote-us-foods-752244": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 社交媒体专员（100% 远程） \n US Foods \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥52.5万 - ¥84万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n [您是当前的 US Foods 员工吗？请直接通过我们的内部 Workday 职业网站申请](https://www.myworkday.com/usfoods/d/task/2998$47185.htmld)\n\n加入我们的食品人社区！\n\n社交媒体专员的主要职责是领导公司的社交媒体工作。不断提升和完善我们的社交媒体策略，寻找与客户在各种社交媒体渠道上互动的新方式，创建引人注目的内容，并衡量和报告我们的成功。\n\n**该职位为虚拟/远程工作，这意味着工作可以在美国的任何地方完成，但不包括夏威夷或美国领土。**\n\n**职责：**\n\n* 制定、创建和执行传达一致品牌声音的社交媒体策略，突出我们的差异化，并将公司定位为行业领导者。\n* 管理日… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l7-7 7</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "100usfoods",
+"link": "https://yuanchengdao.com/job/social-media-specialist-100-remote-us-foods-752244",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 社交媒体专员（100% 远程） US Foods"
+},
 "https://yuanchengdao.com/job/social-media-specialist-remote-steel-sky-studio-719643": {
 "desc": "<p>yuanchengdao · 社交媒体专员（远程） \n Steel Sky Studio \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 社交媒体专员我们正在寻找一位富有创意、前瞻性思维和组织能力的社交媒体专员加入我们不断壮大的团队。在这个职位上，您将与目标虚拟社区和网络用户互动，以推广我们的产品并为新受众提供客户服务。您必须能够在所有社交媒体平台上创建一致且有意义的内容，并迅速而优雅地解决社交媒体上发布的任何客户投诉或批评。\n\n社交媒体专员的职责和责任建立并执行社交媒体策略，通过研究、基准测试、信息传递和受众识别撰写、开发和策划在线内容的生产和调度协助危机管理、负面评论和负面新闻沟通每天生成、编辑、发布和分享内容（原创文本、图像、视频和HTML）建立有意义的联系，通过对话和信息传递鼓励社区成员创建和维护公司社交媒体页面和个人资料根据公司和社区政策适当地审核用户生成的… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n H</p>",
 "first_seen": "2026-11-30",
@@ -77613,6 +79098,17 @@
 "score": 0,
 "title": "[US] 解决方案架构师 L3 100% 远程 Apetan Consulting"
 },
+"https://yuanchengdao.com/job/solutions-architect-insurance-fully-remote-covergo-752254": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 解决方案架构师（保险） - 完全远程 \n Covergo \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 加入我们的三大理由\n\n国际环境\n100% 远程\n为保险科技市场领导者工作，使用最新技术\n\n关于我们\n\n在 CoverGo，我们的使命是赋能所有保险公司实现保险的 100% 数字化和人人可及。\n\n我们是一个领先的全球无代码保险平台，涵盖健康、生命和财产险。\n我们是整个亚洲的年度保险科技奖得主，并在全球获得其他奖项。\n我们与 AXA、Bupa、MSIG、大和、银行中国集团保险等保险企业客户合作。\n我们是一个国际化、多元化的团队，拥有超过 120 名员工，来自 30 个国家，团队成员分布在世界各地远程工作。\n我们获得了知名风险投资基金和战略机构投资者的全额资金支持。\n我们在亚洲、EMEA 和美洲拥有全球业务。\n自 2021 年 1 月以来… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b border-surface-100&quot; data-job-id=&quot;46453&quot; data-des</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "covergo",
+"link": "https://yuanchengdao.com/job/solutions-architect-insurance-fully-remote-covergo-752254",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US/CN/Global] 解决方案架构师（保险） - 完全远程 Covergo"
+},
 "https://yuanchengdao.com/job/solutions-architect-insurance-fully-remote-covergo-insurtech-747248": {
 "desc": "<p>yuanchengdao · 解决方案架构师（保险） - 完全远程 \n CoverGo | Insurtech \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 加入我们的三大理由\n\n国际环境 100% 远程工作 在保险科技市场领导者的最新技术上工作\n\n关于我们\n\n在 CoverGo，我们的使命是赋能所有保险公司实现保险的 100% 数字化和人人可及。\n\n我们是全球领先的无代码保险平台，涵盖健康、生命和财产险。我们是亚洲年度保险科技奖的获奖者，并在全球获得其他奖项。我们与 AXA、Bupa、MSIG、大和、银行中国集团保险等保险企业客户合作。我们是一个国际化、多元化的团队，拥有超过 120 名来自 30 个国家的团队成员，远程工作遍布全球。我们获得了知名风险投资基金和战略机构投资者的全额资金支持。我们在亚洲、EMEA 和美洲拥有全球业务。自 2021 年 1 月以来，我们的年化收入增长超过… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n &lt;/di</p>",
 "first_seen": "2026-12-11",
@@ -77655,6 +79151,17 @@
 "link": "https://yuanchengdao.com/job/sr-ai-security-engineer-remote-crowdstrike-inc-743575",
 "posted": "2026-12-06",
 "title": "[US/Global] 高级人工智能安全工程师（远程） CrowdStrike Inc"
+},
+"https://yuanchengdao.com/job/sr-ios-native-developer-100-remote-vgreen-technology-solutions-vgreentek-752201": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 资深 iOS 原生开发者 - 100% 远程 \n VGreen Technology Solutions (VGreenTEK) \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 资深 iOS 原生开发者 - 100% 远程\n\n经验：5-7 年\n\n持续时间：3 个月\n\n工作时间：印度标准时间上午 09:00 至下午 06:00\n\n地点：100% 远程\n\n所需经验：\n\n• 至少 5 年以上原生 iOS 应用开发的实际经验，精通 Swift。擅长应用架构和设计模式，如 MVVM / Clean Architecture，能够使用 CocoaPods 或 Swift Package Manager 集成第三方库。\n\n• 具备使用 XCTest 编写单元测试和 UI 测试的经验，并能够提供端到端的解决方案，包括设计、开发、测试、部署和 App Store 发布管理。\n\n• 能够指导、设定编码标准，并推动分布式团队的技… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "ios100vgreentechnologysolutionsvgreentek",
+"link": "https://yuanchengdao.com/job/sr-ios-native-developer-100-remote-vgreen-technology-solutions-vgreentek-752201",
+"posted": "2026-12-21",
+"score": 0,
+"title": "[US] 资深 iOS 原生开发者 - 100% 远程 VGreen Technology Solutions (VGreenTEK)"
 },
 "https://yuanchengdao.com/job/sr-site-reliability-engineer-federal-security-clearance-remote-telecommute-jobs--749757": {
 "bow": 0.0,
@@ -77845,6 +79352,17 @@
 "link": "https://yuanchengdao.com/job/web-engineer-iii-remote-onx-742890",
 "posted": "2026-12-06",
 "title": "[US] 网络工程师 III [远程] onX"
+},
+"https://zhaopin.meituan.com/web/position/detail?jobUnionId=5003885623": {
+"bow": 0.0,
+"desc": "<p>cookllm · Meituan 消费医疗 - AI全栈工程师 上海市 Bmdigital Director of AI Remote</p>",
+"first_seen": "2026-12-21",
+"hits": 0,
+"key": "meituanaibmdigitaldirectorofairemote",
+"link": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5003885623",
+"posted": "",
+"score": 0,
+"title": "[CN] Meituan 消费医疗 - AI全栈工程师 上海市 Bmdigital Director of AI Remote"
 }
 }
 }
