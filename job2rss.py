@@ -430,22 +430,46 @@ def antijobs(seen, days=2):
             if mod >= cutoff and ROLE.search(title) and not NOT_ROLE.search(title) and not LEADERSHIP.search(title):
                 todo.append(url)
     with ThreadPoolExecutor(8) as pool:  # a few hundred pages a day
-        yield from filter(None, pool.map(anti_job, todo))
+        yield from filter(None, pool.map(jobposting_page, todo))
 
 
-def anti_job(url):
+def jobspresso(seen, days=2):
+    """jobspresso.co (remote jobs, ~100 a day; its RSS keeps only the latest 10): sitemaps ->
+    job pages updated in the last `days` whose slug (title + company) passes the ml filters."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+    todo = []
+    for sitemap in re.findall(r"<loc>(https://jobspresso\.co/job_listing-sitemap\d*\.xml)",
+                              get("https://jobspresso.co/sitemap_index.xml").text):
+        for url, slug, mod in re.findall(r"<loc>(https://jobspresso\.co/job/([a-z0-9-]+)/)</loc>\s*<lastmod>([\d-]{10})",
+                                         get(sitemap).text):
+            if url in seen:
+                yield dict(guid=url)  # still listed; keep state alive
+                continue
+            title = slug.replace("-", " ")
+            if mod >= cutoff and ROLE.search(title) and not NOT_ROLE.search(title) and not LEADERSHIP.search(title):
+                todo.append(url)
+    with ThreadPoolExecutor(4) as pool:
+        yield from filter(None, pool.map(jobposting_page, todo))
+
+
+def jobposting_page(url):
+    """Job dict from the schema.org JobPosting in a job page (anti.jobs, jobspresso)."""
     try:
         d = next(x for b in re.findall(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", get(url).text, re.S)
                  for x in json.loads(b).get("@graph", [json.loads(b)]) if x.get("@type") == "JobPosting")
     except Exception as error:  # one broken page should not fail the source
-        print(f"antijobs {url}: {error}", file=sys.stderr)
+        print(f"jobposting {url}: {error}", file=sys.stderr)
         return None
     places = d.get("jobLocation") or []
     addresses = (x.get("address") or {} for x in (places if isinstance(places, list) else [places]))
+    where = " | ".join(", ".join(filter(None, [a.get("addressLocality"), a.get("addressRegion"),
+                                               a.get("addressCountry")])) for a in addresses)
+    if not where:  # remote postings name the countries applicants may live in instead
+        allowed = d.get("applicantLocationRequirements") or []
+        where = " | ".join(x.get("name", "") for x in (allowed if isinstance(allowed, list) else [allowed]))
     return dict(
-        guid=url, title=d.get("title", ""), company=(d.get("hiringOrganization") or {}).get("name", ""),
-        where=" | ".join(", ".join(filter(None, [a.get("addressLocality"), a.get("addressRegion"),
-                                                 a.get("addressCountry")])) for a in addresses),
+        guid=url, title=html.unescape(d.get("title", "")),
+        company=html.unescape((d.get("hiringOrganization") or {}).get("name", "")), where=where,
         remote=d.get("jobLocationType") == "TELECOMMUTE",
         date=(d.get("datePosted") or "")[:10], extra="", text=strip_html(d.get("description") or ""),
     )
@@ -974,6 +998,7 @@ def collect_ml(seen):
         ("hn", hn, True),  # first line of each comment
         ("nlppeople", lambda: nlppeople(seen), False),
         ("antijobs", lambda: antijobs(seen), True),
+        ("jobspresso", lambda: jobspresso(seen), True),
         ("builtin", builtin, True),
         ("freehire", freehire, True),
         ("aicareeratlas", aicareeratlas, True),
