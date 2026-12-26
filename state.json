@@ -924,6 +924,50 @@
 "score": 0,
 "title": "[上海] 小红书 — Product Engineer产品工程师-大种草技术-种草&品牌广告 (上海市，北京市)"
 },
+"https://jobs.bilibili.com/social/positions/28663": {
+"bow": 1.3,
+"desc": "<p>哔哩哔哩</p><p>上海</p><p>技术类</p>",
+"first_seen": "2026-11-24",
+"hits": 5,
+"key": "push",
+"link": "https://jobs.bilibili.com/social/positions/28663",
+"posted": "2026-11-24",
+"score": 8,
+"title": "[上海] 哔哩哔哩 — 资深推荐算法工程师-PUSH方向 (上海)"
+},
+"https://jobs.bilibili.com/social/positions/29977": {
+"bow": 6.0,
+"desc": "<p>哔哩哔哩</p><p>上海</p><p>AI类</p>",
+"first_seen": "2026-08-13",
+"hits": 6,
+"key": "bilibili",
+"link": "https://jobs.bilibili.com/social/positions/29977",
+"posted": "2026-08-13",
+"score": 11,
+"title": "[上海] 哔哩哔哩 — bilibili-音视频理解算法工程师 (上海)"
+},
+"https://jobs.bilibili.com/social/positions/31225": {
+"bow": 2.5,
+"desc": "<p>哔哩哔哩</p><p>上海</p><p>技术类</p>",
+"first_seen": "2026-11-06",
+"hits": 5,
+"key": "nlpllm",
+"link": "https://jobs.bilibili.com/social/positions/31225",
+"posted": "2026-11-06",
+"score": 10,
+"title": "[上海] 哔哩哔哩 — NLP/LLM算法工程师-搜索业务 (上海)"
+},
+"https://jobs.bilibili.com/social/positions/31298": {
+"bow": 6.6,
+"desc": "<p>哔哩哔哩</p><p>上海</p><p>AI类</p>",
+"first_seen": "2026-11-17",
+"hits": 6,
+"key": "rlrm",
+"link": "https://jobs.bilibili.com/social/positions/31298",
+"posted": "2026-11-17",
+"score": 11,
+"title": "[上海] 哔哩哔哩 — 大模型强化学习算法工程师（RL/RM） (上海)"
+},
 "https://jobs.bytedance.com/experienced/position/6851863577901549831/detail": {
 "bow": 1.8,
 "desc": "<p>字节跳动</p><p>上海</p><p>大数据</p>",
@@ -1386,17 +1430,6 @@
 "score": 5,
 "title": "[北京] 字节跳动 — AIGC后训练算法专家-智能创作 (北京)"
 },
-"https://jobs.bytedance.com/experienced/position/7414430517616429363/detail": {
-"bow": 0.0,
-"desc": "<p>字节跳动</p><p>北京</p><p>研发</p>",
-"first_seen": "2024-09-14",
-"hits": 1,
-"key": "olap",
-"link": "https://jobs.bytedance.com/experienced/position/7414430517616429363/detail",
-"posted": "2024-09-14",
-"score": 2,
-"title": "[北京] 字节跳动 — 广告系统OLAP引擎开发工程师 (北京)"
-},
 "https://jobs.bytedance.com/experienced/position/7428111025540663589/detail": {
 "bow": 0.0,
 "desc": "<p>字节跳动</p><p>深圳</p><p>后端</p>",
@@ -1737,17 +1770,6 @@
 "posted": "2025-04-29",
 "score": 10,
 "title": "[上海] 字节跳动 — LLM Agent算法工程师 - Commercial AI (上海、北京)"
-},
-"https://jobs.bytedance.com/experienced/position/7501321900251105554/detail": {
-"bow": 1.2,
-"desc": "<p>字节跳动</p><p>北京</p><p>研发</p>",
-"first_seen": "2025-05-06",
-"hits": 1,
-"key": "aipippitcapcut",
-"link": "https://jobs.bytedance.com/experienced/position/7501321900251105554/detail",
-"posted": "2025-05-06",
-"score": 2,
-"title": "[北京] 字节跳动 — AI应用开发工程师（Pippit）-剪映CapCut（北京/广州/深圳） (北京)"
 },
 "https://jobs.bytedance.com/experienced/position/7503902591853676818/detail": {
 "bow": 1.3,
@@ -3212,17 +3234,6 @@
 "score": 5,
 "title": "[北京] 字节跳动 — AI研发工程师（CodeAgent应用场景） - 火山引擎 (北京、上海、深圳、杭州)"
 },
-"https://jobs.bytedance.com/experienced/position/7676008098977745157/detail": {
-"bow": 1.2,
-"desc": "<p>字节跳动</p><p>上海、北京</p><p>研发</p>",
-"first_seen": "2026-08-20",
-"hits": 2,
-"key": "aiagentfdetiktokshop",
-"link": "https://jobs.bytedance.com/experienced/position/7676008098977745157/detail",
-"posted": "2026-08-20",
-"score": 4,
-"title": "[上海] 字节跳动 — AI Agent FDE工程师（东南亚业务）-TikTok Shop (上海、北京)"
-},
 "https://jobs.bytedance.com/experienced/position/7677537801236203829/detail": {
 "bow": 2.7,
 "desc": "<p>字节跳动</p><p>北京</p><p>后端</p>",
@@ -3310,17 +3321,6 @@
 "posted": "2026-09-23",
 "score": 0,
 "title": "[北京] 字节跳动 — AI Native全栈工程师 - 抖音直播 (北京)"
-},
-"https://jobs.bytedance.com/experienced/position/7688945717848803589/detail": {
-"bow": 0.0,
-"desc": "<p>字节跳动</p><p>北京、上海、杭州、西安</p><p>硬件</p>",
-"first_seen": "2026-09-24",
-"hits": 1,
-"key": "emuai",
-"link": "https://jobs.bytedance.com/experienced/position/7688945717848803589/detail",
-"posted": "2026-09-24",
-"score": 2,
-"title": "[北京] 字节跳动 — EMU验证工程（存算与AI） - 芯片研发 (北京、上海、杭州、西安)"
 },
 "https://jobs.bytedance.com/experienced/position/7688945926161303861/detail": {
 "bow": 0.0,
@@ -3475,17 +3475,6 @@
 "posted": "2026-10-16",
 "score": 1,
 "title": "[上海] 字节跳动 — 数据科学家（User Growth） - TikTok (上海、北京)"
-},
-"https://jobs.bytedance.com/experienced/position/7698225079235217717/detail": {
-"bow": 0.0,
-"desc": "<p>字节跳动</p><p>北京</p><p>算法</p>",
-"first_seen": "2026-10-19",
-"hits": 2,
-"key": "pgcshortdramatiktok",
-"link": "https://jobs.bytedance.com/experienced/position/7698225079235217717/detail",
-"posted": "2026-10-19",
-"score": 4,
-"title": "[北京] 字节跳动 — 短剧创作算法工程师（PGC Short Drama） - TikTok研发 (北京)"
 },
 "https://jobs.bytedance.com/experienced/position/7698583687236520197/detail": {
 "bow": 1.1,
@@ -69851,6 +69840,17 @@
 "posted": "2026-12-07",
 "title": "[CN] 【志愿者发布】PR招募 · 线上远程 · 长期合作"
 },
+"https://eleduck.com/posts/5Bfxlz": {
+"bow": 0.0,
+"desc": "<p>eleduck · 线上兼职 外包零活 开发 技术/开源 | 项目介绍 我们正在开展一项选择性波峰焊设备的控制系统及程序优化项目。设备目前已正常运行，希望通过软件及控制系统优化，进一步提升生产效率、设备稳定性和操作体验。 主要工作 优化上位机程序、多轴运动控制及电机运行参数； 在保证设备安全的前提下，实现整机提速； 优化助焊剂喷涂系统及焊接工艺控制； 改进 HMI 操作界面、调机参数及工艺补偿功能； 参与锡炉、电磁泵等相关设备调试。 技术要求 熟悉工业自动化</p>",
+"first_seen": "2026-12-26",
+"hits": 0,
+"key": "ethercat",
+"link": "https://eleduck.com/posts/5Bfxlz",
+"posted": "2026-12-26",
+"score": 0,
+"title": "[CN] 【接受远程】工业自动化控制工程师（上位机 / EtherCAT 方向）"
+},
 "https://eleduck.com/posts/74f8Qb": {
 "desc": "<p>eleduck · 企业直招 AI工程师 广州 AI/人工智能 全职远程 | 本人正在开发一款名为「摇钱树」的多平台优惠券聚合APP。 项目已有手机端、运营中控、数据库及部分电商平台接口功能，现招聘1名有经验的全栈工程师，继续完善现有系统，不需要从零开发。 主要工作：  接手现有Python项目代码，维护手机端及运营中控。  对接京东联盟、淘宝联盟等官方API，实现商品获取、优惠券管理、推广链接生成。  开发AI自动生成商品图片和推广文案功能。  完善人工审核、定时发布、商</p>",
 "first_seen": "2026-12-06",
@@ -79170,6 +79170,17 @@
 "posted": "2026-12-26",
 "score": 0,
 "title": "[CN] AI安全运营助理-深圳现场一次面试 Eleduck电鸭 远程 全职 22小时23分钟前 22 小时前"
+},
+"https://libnomad.com/job/detail/5432/": {
+"bow": 0.0,
+"desc": "<p>libnomad · 寻找能提供思路和见解的投资人 \n \n \n \n \n \n \n \n \n \n \n \n Eleduck电鸭 \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 12小时14分钟前 \n 12 小时前 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n 订阅职位推送，开启自由职业之旅 \n 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优质机会！ \n \n \n ★★★★★ \n 4.8/5 from 1000+ reviews \n \n 添加订阅</p>",
+"first_seen": "2026-12-26",
+"hits": 0,
+"key": "eleduck121412485from1000re",
+"link": "https://libnomad.com/job/detail/5432/",
+"posted": "2026-12-26",
+"score": 0,
+"title": "[CN] 寻找能提供思路和见解的投资人 Eleduck电鸭 12小时14分钟前 12 小时前 订阅职位推送，开启自由职业之旅 订阅后，最新远程职位将第一时间发送到您的邮箱，让您不再错过任何优质机会！ ★★★★★ 4.8/5 from 1000+ re"
 },
 "https://liftoff.io/job/8486735?gh_jid=8486735": {
 "bow": 0.2,
@@ -92584,6 +92595,17 @@
 "score": 0,
 "title": "[US] AI培训师 – 嵌入式系统/固件工程师 AIremotejobs.live"
 },
+"https://yuanchengdao.com/job/ai-trainer-embedded-systems-firmware-engineer-airemotejobs-live-754360": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 人工智能培训师 – 嵌入式系统 / 固件工程师 \n AIremotejobs.live \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 兼职 / 合同 \n 💰 ¥1k - ¥2.1k/时 \n \n \n \n \n \n 查看人数 \n \n 42分钟前 \n \n \n\n \n \n 42分钟前\n \n \n \n\n \n \n 嵌入式系统 / 固件工程师\n\n招聘：人工智能培训师 – 嵌入式系统 / 固件工程师。\n\n人工智能培训 | 人工智能数据贡献者 | 硬件人工智能项目。\n\n📍 远程 🌍\n🔄 项目制（灵活工作时间）。\n📅 持续进行。\n💰 以美元支付（每个接受的任务$150–$300+）。\n\n关于这个角色：\n- 我们正在寻找熟练的嵌入式系统工程师，担任人工智能培训师 / 人工智能数据贡献者。\n- 您将使用提供的预配置环境创建真实的工程场景（人工智能模型通常失败的地方）。\n- 这个机会面向具有微控制器和固件开发实际经验的专业人士。\n\n您将做什么：\n- 为特定板（如Arduino Nano Matter (EFR32MG24)或STM32H5）编写或… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M</p>",
+"first_seen": "2026-12-26",
+"hits": 0,
+"key": "airemotejobslive",
+"link": "https://yuanchengdao.com/job/ai-trainer-embedded-systems-firmware-engineer-airemotejobs-live-754360",
+"posted": "2026-12-26",
+"score": 0,
+"title": "[US] 人工智能培训师 – 嵌入式系统 / 固件工程师 AIremotejobs.live"
+},
 "https://yuanchengdao.com/job/application-integration-engineer-100-remote-w-2-only-system-one-739278": {
 "desc": "<p>yuanchengdao · 应用集成工程师 - 100% 远程 - 仅限 W-2 \n System One \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 合同 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 10小时前 \n \n \n\n \n \n 10小时前\n \n \n \n\n \n \n 应用集成工程师\n100% 远程\n联邦政府最终客户要求美国公民身份\n薪资 $60-65/小时 W-2\n\n应用集成工程师是一名动手工程师，负责在支持客户现代化计划的遗留应用程序、供应商平台和 AWS 托管服务之间交付安全的、生产就绪的集成。与解决方案架构师合作，工程师负责 API、事件驱动工作流、消息集成和数据交换的详细设计、实施、测试、部署和操作准备。该角色要求具备构建和操作弹性 AWS 解决方案的实际经验，逐步现代化基于 Java 和 Oracle 的系统，并与安全、平台、数据、产品和供应商团队在受监管的联邦环境中进行协作。\n\n您将要做的事情：\n我们正在寻找一名中级应用集成工程师，以实施大规模客户平台现代化工作的集成功能。该角色将通… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n &lt;/button</p>",
 "first_seen": "2026-12-05",
@@ -93528,6 +93550,17 @@
 "link": "https://yuanchengdao.com/job/machine-learning-engineer-fully-remote-upto-85-hr-mercor-746994",
 "posted": "2026-12-10",
 "title": "[US] 机器学习工程师 - 完全远程 | 每小时最高 $85 Mercor"
+},
+"https://yuanchengdao.com/job/mainframe-technical-lead-system-programmer-100-remote-dms-vision-754347": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 大型机技术负责人 - 系统程序员 :: 100% 远程 \n DMS Vision \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 合同 \n \n \n \n \n \n \n 查看人数 \n \n 57分钟前 \n \n \n\n \n \n 57分钟前\n \n \n \n\n \n \n 概述：**\n大型机技术负责人将负责领导和管理大型机系统编程活动，确保 z/OS 环境的高可用性、性能和安全性。此角色涉及技术领导、指导团队成员以及与利益相关者合作以交付基础设施解决方案。**职责：**\n* 系统编程与管理：\n + 安装、配置和维护 IBM z/OS 操作系统及相关子系统。 + 执行升级、补丁和迁移（例如，从 Z14 硬件提升到 Z16）。 + 管理 SMP/E、PARMLIB、PROCLIB 和系统数据集。 * 性能与容量管理：\n + 监控系统性能并优化资源利用。 + 进行容量规划并实施调优策略。 * 安全与合规：\n + 实施 RACF 安全策略并确保符合标准。 + 执行审计和漏洞评估。 * 灾难恢复与高可用性：… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2026-12-26",
+"hits": 0,
+"key": "100dmsvision",
+"link": "https://yuanchengdao.com/job/mainframe-technical-lead-system-programmer-100-remote-dms-vision-754347",
+"posted": "2026-12-26",
+"score": 0,
+"title": "[US] 大型机技术负责人 - 系统程序员 :: 100% 远程 DMS Vision"
 },
 "https://yuanchengdao.com/job/managing-engineer-software-engineering-remote-allstate-insurance-co-743081": {
 "desc": "<p>yuanchengdao · 管理工程师，软件工程 - 远程 \n Allstate Insurance Co. \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥82万 - ¥130万/年 \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 在Allstate，当我们的员工共同努力保护家庭及其财产免受生活的不确定性时，伟大的事情就会发生。在过去的90多年里，我们的创新驱动力使我们始终走在客户不断变化的需求之前。从倡导安全带、气囊和分级驾驶法，到成为定价复杂性、远程信息处理以及最近的设备和身份保护的行业领导者。职位描述管理工程师使用现代工具、技术、框架和系统架构和设计他们的数字产品。他们将科学和技术知识、方法和经验系统地应用于软件的设计、实施、测试和文档编制。他们拥有并管理其应用程序在生产中的运行，并最终对通过实现KPI来确保其数字产品的成功负责。管理工程师计划、指导、设计和执行复杂且关键的IT相关活动和程序。管理工程师选择、领导、辅导、激励、设定期望并评估中到大型团队。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stro</p>",
@@ -99083,6 +99116,17 @@
 "posted": "2026-12-22",
 "score": 0,
 "title": "[US] 高级业务解决方案架构师/主题专家 - 远程 Chandra Technologies, Inc."
+},
+"https://yuanchengdao.com/job/senior-cloud-engineer-fully-remote-revybe-it-recruitment-ltd-754352": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 高级云工程师（完全远程） \n Revybe IT Recruitment Ltd \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 / 合同 \n 💰 ¥4.5k - ¥5k/天 \n \n \n \n \n \n 查看人数 \n \n 49分钟前 \n \n \n\n \n \n 49分钟前\n \n \n \n\n \n \n 高级云工程师（AWS 和 Azure）\n\n地点：完全远程（英国）\n\n薪资：每天最高 £550（不在 IR35 之内）\n\n合同：6 个月\n\n职位：3\n\n开始日期：优先考虑立即开始（最多 2 周通知期）\n\n机会\n我们正在寻找三位经验丰富的高级云工程师加入一个成熟的团队，初始合同为 6 个月。\n\n这是一个极好的机会，适合具有强大 AWS 专业知识和扎实运营背景的实践云工程师。您将在支持和交付云基础设施方面发挥关键作用，跨 AWS 和 Azure 环境工作。\n\n我们特别希望找到了解云环境运营方面的工程师，具备强大的网络、基础设施和自动化知识。\n\nAWS 将是主要的云平台，尽管也需要有 Azure 的经验。具备云无关思维和与全球团队协作的能力… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l7-7 7 7&quot;/</p>",
+"first_seen": "2026-12-26",
+"hits": 0,
+"key": "revybeitrecruitmentltd",
+"link": "https://yuanchengdao.com/job/senior-cloud-engineer-fully-remote-revybe-it-recruitment-ltd-754352",
+"posted": "2026-12-26",
+"score": 0,
+"title": "[Global] 高级云工程师（完全远程） Revybe IT Recruitment Ltd"
 },
 "https://yuanchengdao.com/job/senior-data-engineer-analyst-scientist-remote-kake-749163": {
 "bow": 0.0,
