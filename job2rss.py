@@ -153,6 +153,31 @@ def place_picker(order):
     return pick
 
 
+# HighPayCN.xml: Chinese titles. Same idea as ROLE / NOT_ROLE + LEADERSHIP, in one regex.
+CN_ROLE = re.compile(
+    r"^(?!.*(?:实习|校招|校园|应届|届|管培|产品经理|运营|销售|商务|市场营销|设计师|美术|招聘|法务|财务|"
+    r"测试(开发)?工程师|前端|客户端|iOS|Android|安卓|标注员|策划|嵌入式|运维|主管|总监|负责人|经理|leader|BP\b))"
+    r".*(?:" + ROLE.pattern + r"|算法|机器学习|深度学习|大模型|自然语言|多模态|人工智能|数据科学|数据挖掘|"
+    r"推荐|搜索|广告|排序|召回|研究员|科学家|(?<![a-z])(?:AI|ML|LLM|NLP|AGI|AIGC)(?![a-z]))",  # \b fails next to 汉字
+    re.I,
+)
+CN_FOREIGN = re.compile(
+    r"新加坡|美国|日本|东京|韩国|首尔|英国|伦敦|德国|法国|巴黎|澳大利亚|悉尼|加拿大|印度|巴西|墨西哥|阿联酋|"
+    r"迪拜|沙特|利雅得|马来西亚|吉隆坡|印尼|雅加达|泰国|曼谷|越南|菲律宾|荷兰|爱尔兰|西班牙|波兰|土耳其|"
+    r"以色列|硅谷|圣何塞|西雅图|洛杉矶|旧金山|纽约|海外",
+)
+
+
+def cn_city(where, remote=False):
+    """HighPayCN tag: first mainland / HK city of the job (e.g. 北京); jobs only abroad are dropped."""
+    cities = [c for c in re.split(r"[、,，;|/]+\s*", where) if c.strip()]
+    if not cities:
+        return "China"
+    home = [c.strip() for c in cities if not (CN_FOREIGN.search(c) or BAY.search(c) or US_ONSITE.search(c)
+                                            or NON_US.search(c) and not CHINA.search(c))]
+    return home[0].removesuffix("市") if home else None
+
+
 # Allowed locations: US, remote (US/China), China. ML is stricter: onsite only in the Bay Area.
 region = place_picker(["Bay", "Remote", "China"])  # ml
 crypto_region = place_picker(["Remote", "Bay", "US", "China"])
@@ -185,66 +210,66 @@ CAT_RANK = {"Search/Rec/Ads": 0, "ML": 1, "LLM": 2, "Data/SWE": 3, "Infra": 4, "
 # (?-i:...) marks case-sensitive acronyms.
 SKILLS = [(label, w, re.compile(rx, re.I)) for label, w, rx in [
     # Search / Ranking / Recommendation
-    ("Search Ranking", 2, r"search ranking|ranking (model|system|algorithm)s?|learning.to.rank"),
-    ("Relevance", 2, r"relevan(ce|cy)"),
-    ("Query Understanding", 2, r"query understanding|query (intent|rewrit|expansion)"),
-    ("Semantic Retrieval", 2, r"semantic (retrieval|search)"),
-    ("Information Retrieval", 2, r"information retrieval"),
-    ("Product Search", 2, r"product search"),
-    ("Vector Search", 2, r"vector (search|database|db|index)|\bANN\b|approximate nearest"),
+    ("Search Ranking", 2, r"search ranking|ranking (model|system|algorithm)s?|learning.to.rank|排序|精排|粗排|重排"),
+    ("Relevance", 2, r"relevan(ce|cy)|相关性"),
+    ("Query Understanding", 2, r"query understanding|query (intent|rewrit|expansion)|query ?理解|意图识别|query ?改写"),
+    ("Semantic Retrieval", 2, r"semantic (retrieval|search)|语义(检索|搜索)"),
+    ("Information Retrieval", 2, r"information retrieval|信息检索|召回"),
+    ("Product Search", 2, r"product search|商品搜索|电商搜索"),
+    ("Vector Search", 2, r"vector (search|database|db|index)|\bANN\b|approximate nearest|向量(检索|数据库)"),
     ("Dense Retrieval", 2, r"dense retrieval"),
     ("Hybrid Retrieval", 2, r"hybrid (retrieval|search)"),
     ("Cross-encoder", 2, r"cross.?encoder"),
     ("Dual-encoder", 2, r"(dual|two|bi).?(encoder|tower)"),
-    ("Personalization", 2, r"personali[sz]"),
-    ("Recommendation Systems", 1, r"recommend(ation|er) (system|engine|model)|recommenders?\b|recsys"),
+    ("Personalization", 2, r"personali[sz]|个性化"),
+    ("Recommendation Systems", 1, r"recommend(ation|er) (system|engine|model)|recommenders?\b|recsys|推荐(系统|算法|模型)"),
     ("p13n", 1, r"\bp13n\b"),
-    ("Cold-Start", 1, r"cold.?start"),
-    ("CTR/Conversion Prediction", 1, r"(?-i:\bCTR\b)|click.?through|conversion (rate )?predict|\bCVR\b"),
-    ("Multi-Task Learning", 1, r"multi.?task"),
+    ("Cold-Start", 1, r"cold.?start|冷启动"),
+    ("CTR/Conversion Prediction", 1, r"(?-i:\bCTR\b)|click.?through|conversion (rate )?predict|\bCVR\b|点击率|转化率预估"),
+    ("Multi-Task Learning", 1, r"multi.?task|多任务|多目标"),
     ("Uplift Modeling", 1, r"uplift"),
     ("Ad Relevance", 1, r"ads? relevance"),
-    ("Bidding", 1, r"\bbidding|auto.?bid"),
+    ("Bidding", 1, r"\bbidding|auto.?bid|出价|竞价"),
     ("Entity Resolution", 1, r"entity (resolution|matching|linking)"),
-    ("Knowledge Graph", 1, r"knowledge graph"),
+    ("Knowledge Graph", 1, r"knowledge graph|知识图谱"),
     ("Item Understanding", 1, r"item understanding"),
-    ("Diversity-aware Ranking", 1, r"diversity.{0,30}(rank|recommend|retriev|result)|(rank|recommend)\w*.{0,30}diversity"),
+    ("Diversity-aware Ranking", 1, r"diversity.{0,30}(rank|recommend|retriev|result)|(rank|recommend)\w*.{0,30}diversity|多样性"),
     # LLM / GenAI / Agents
-    ("LLM", 2, r"\bLLMs?\b|large language model"),
-    ("RAG", 2, r"(?-i:\bRAG\b)|retrieval.augmented"),
+    ("LLM", 2, r"\bLLMs?\b|large language model|大模型|大语言模型"),
+    ("RAG", 2, r"(?-i:\bRAG\b)|retrieval.augmented|检索增强"),
     ("LLM-as-a-judge", 2, r"llm.as.a.judge|llm.judge"),
-    ("Prompting", 2, r"prompt(ing| engineering| design| tuning|s\b)"),
-    ("Fine-tuning", 2, r"fine.?tun"),
-    ("Knowledge Distillation", 2, r"distillation"),
-    ("Mixture of Experts", 1, r"mixture.of.experts|(?-i:\bMoE\b)"),
+    ("Prompting", 2, r"prompt(ing| engineering| design| tuning|s\b)|提示词"),
+    ("Fine-tuning", 2, r"fine.?tun|微调|\bSFT\b"),
+    ("Knowledge Distillation", 2, r"distillation|蒸馏"),
+    ("Mixture of Experts", 1, r"mixture.of.experts|(?-i:\bMoE\b)|混合专家"),
     ("Golden Datasets", 1, r"golden (data|set)"),
     ("LLM-Assisted Labeling", 1, r"(llm|ai|model).assisted (label|annotat)|auto.?label"),
     # Multimodal / Models
     ("Transformer", 2, r"transformer"),
-    ("Contrastive Learning", 2, r"contrastive"),
-    ("Embeddings", 2, r"embedding"),
-    ("Representation Learning", 2, r"representation learning"),
-    ("Multimodal", 2, r"multi.?modal"),
-    ("VLM", 1, r"\bVLMs?\b|vision.language"),
+    ("Contrastive Learning", 2, r"contrastive|对比学习"),
+    ("Embeddings", 2, r"embedding|向量表示"),
+    ("Representation Learning", 2, r"representation learning|表征学习|表示学习"),
+    ("Multimodal", 2, r"multi.?modal|多模态"),
+    ("VLM", 1, r"\bVLMs?\b|vision.language|视觉语言"),
     ("Gemma", 1, r"\bgemma\b"),
     ("CLIP", 1, r"(?-i:\bCLIP\b)"),
-    ("GNN", 1, r"\bGNNs?\b|graph neural"),
+    ("GNN", 1, r"\bGNNs?\b|graph neural|图神经网络"),
     # Infra / MLOps
-    ("Low-latency Serving", 2, r"low.?latency|(model|online) serving"),
-    ("Feature Pipelines", 2, r"feature (pipeline|store|engineering)"),
-    ("Drift Detection", 2, r"drift"),
+    ("Low-latency Serving", 2, r"low.?latency|(model|online) serving|低延迟|在线推理"),
+    ("Feature Pipelines", 2, r"feature (pipeline|store|engineering)|特征(工程|平台)"),
+    ("Drift Detection", 2, r"drift|漂移"),
     # Statistics / Data Science
     ("NDCG", 2, r"\bNDCG\b"),
-    ("Ph.D. Statistics", 2, r"ph\.?d\.?[^.]{0,40}statistic|statistic[^.]{0,40}ph\.?d"),
-    ("Statistical Modeling", 2, r"statistical model"),
-    ("Bayesian", 1, r"bayesian"),
-    ("Time-Series", 1, r"time.?series|forecasting"),
-    ("Causal", 1, r"causal"),
-    ("LTV", 1, r"(?-i:\bLTV\b)|lifetime value"),
+    ("Ph.D. Statistics", 2, r"ph\.?d\.?[^.]{0,40}statistic|statistic[^.]{0,40}ph\.?d|统计学?博士|博士[^。]{0,20}统计"),
+    ("Statistical Modeling", 2, r"statistical model|统计建模"),
+    ("Bayesian", 1, r"bayesian|贝叶斯"),
+    ("Time-Series", 1, r"time.?series|forecasting|时间序列|时序预测"),
+    ("Causal", 1, r"causal|因果"),
+    ("LTV", 1, r"(?-i:\bLTV\b)|lifetime value|生命周期价值"),
     ("R", 1, r"(?-i:\bR\b)(?![&/-])"),
     # Safety / Fraud / Moderation
-    ("Fraud Detection", 2, r"fraud"),
-    ("Anomaly Detection", 2, r"anomal"),
+    ("Fraud Detection", 2, r"fraud|欺诈|反作弊"),
+    ("Anomaly Detection", 2, r"anomal|异常检测"),
 ]]
 
 
@@ -304,6 +329,17 @@ RANK = {
     "ml": {"[Bay]": 0, "[Remote]": 1, "[China]": 2},
     "crypto": {"[Remote]": 0, "[Bay]": 1, "[US]": 2, "[China]": 3},
 }
+RANK["HighPayUS"] = RANK["ml"]
+
+# HighPayUS.xml = ml jobs (Bay / Remote) at the levels.fyi staff SWE top-50 pay companies (Dec 23, 2026).
+HIGH_PAY = re.compile(
+    r"(databricks|openai|ramp|anthropic|stripe|snowflake|linkedin|coupang|moloco|valon|plaid|"
+    r"pinterest|snap|uber|notion|stubhub|netflix|meta|cloudkitchens|waymo|coreweave|roblox|"
+    r"airbnb|dropbox|harvey|scale ?ai|figma|rippling|google|broadcom|reddit|datadog|tesla|nuro|"
+    r"airtable|zoox|applovin|whatnot|bytedance|vercel|robinhood|coinbase|faire|brex|confluent|"
+    r"credit ?karma|mongodb|houzz|apple|thumbtack)\b",
+    re.I,
+)
 
 
 # --- sources: each yields dicts {guid, title, company, where, remote, date, extra} ---
@@ -723,6 +759,156 @@ def kadoa_quant():
         )
 
 
+# --- HighPayCN.xml: own career sites of the "worth it" companies in the 最难进的公司 chart ---
+# Not reachable: DeepSeek / 智谱 (Feishu forms only), 月之暗面 (empty board), DJI / 携程 / quant
+# firms (Moka, encrypted responses), 华为, state-owned firms. Keyword searches, deduped by guid.
+
+CN_QUERIES = ["算法", "机器学习", "大模型", "数据科学"]
+
+
+def ms_date(ms):
+    return datetime.fromtimestamp(int(ms) / 1000, timezone.utc).strftime("%Y-%m-%d") if ms else ""
+
+
+def cn_post(url, session=requests, **kw):
+    return session.post(url, timeout=30, **{"headers": BROWSER_UA, **kw}).json()
+
+
+def feishu(host, path, company):
+    """ByteDance-style Feishu career sites (jobs.bytedance.com, *.jobs.feishu.cn)."""
+    s = requests.Session()
+    s.headers.update({**BROWSER_UA, "Portal-Channel": "saas-career", "Portal-Platform": "pc", "website-path": path})
+    s.post(f"https://{host}/api/v1/csrf/token", json={"portal_entrance": 1}, timeout=30)
+    s.headers["x-csrf-token"] = requests.utils.unquote(s.cookies.get("atsx-csrf-token", ""))
+    site = "experienced" if host == "jobs.bytedance.com" else path
+    for q in CN_QUERIES:
+        for offset in range(0, 3000, 100):
+            d = s.post(f"https://{host}/api/v1/search/job/posts", timeout=30, json=dict(
+                keyword=q, limit=100, offset=offset, portal_type=2, portal_entrance=1)).json()["data"]
+            for p in d["job_post_list"]:
+                cities = [c.get("name", "") for c in p.get("city_list") or []] or [(p.get("city_info") or {}).get("name", "")]
+                yield dict(guid=f"https://{host}/{site}/position/{p['id']}/detail", title=p["title"], company=company,
+                           where="、".join(filter(None, cities)), remote=False, date=ms_date(p.get("publish_time")),
+                           extra=(p.get("job_category") or {}).get("name", ""),
+                           text=f"{p.get('description') or ''} {p.get('requirement') or ''}")
+            if offset + 100 >= d["count"]:
+                break
+            time.sleep(0.5)
+
+
+def tencent():
+    for q in CN_QUERIES:
+        for page in range(1, 40):
+            d = get("https://careers.tencent.com/tencentcareer/api/post/Query", headers=BROWSER_UA, params=dict(
+                timestamp=int(time.time() * 1000), keyword=q, pageIndex=page, pageSize=100,
+                language="zh-cn", area="cn", attrId=1)).json()["Data"]  # attrId 1 = 社招
+            for p in d.get("Posts") or []:
+                yield dict(guid=f"https://careers.tencent.com/jobdesc.html?postId={p['PostId']}", title=p["RecruitPostName"],
+                           company="腾讯", where=p.get("LocationName") or "", remote=False,
+                           date=re.sub(r"(\d+)年(\d+)月(\d+)日", r"\1-\2-\3", p.get("LastUpdateTime") or ""),
+                           extra=p.get("BGName") or "", text=p.get("Responsibility") or "")
+            if page * 100 >= d["Count"]:
+                break
+
+
+def alibaba():
+    s = requests.Session()
+    s.headers.update(BROWSER_UA)
+    ref = "https://talent.alibaba.com/off-campus/position-list?lang=zh"  # off-campus = 社招
+    s.get(ref, timeout=30)
+    for q in CN_QUERIES:
+        for page in range(1, 40):
+            d = cn_post(f"https://talent.alibaba.com/position/search?_csrf={s.cookies.get('XSRF-TOKEN')}", s,
+                        headers={"Referer": ref}, json=dict(channel="group_official_site", language="zh",
+                                                            key=q, pageIndex=page, pageSize=100))["content"]
+            for p in d["datas"]:
+                yield dict(guid=f"https://talent.alibaba.com/off-campus/position-detail?positionId={p['id']}",
+                           title=p["name"], company="阿里巴巴", where="、".join(p.get("workLocations") or []),
+                           remote=False, date=ms_date(p.get("publishTime")), extra="",
+                           text=f"{p.get('description') or ''} {p.get('requirement') or ''}")
+            if page * 100 >= d["totalCount"]:
+                break
+
+
+def netease():
+    for q in CN_QUERIES:
+        for page in range(1, 40):
+            d = cn_post("https://hr.163.com/api/hr163/position/queryPage",
+                        json=dict(currentPage=page, pageSize=100, keyword=q))["data"]
+            for p in d["list"]:
+                yield dict(guid=f"https://hr.163.com/job-detail.html?id={p['id']}", title=p["name"], company="网易",
+                           where="、".join(p.get("workPlaceNameList") or []), remote=False,
+                           date=ms_date(p.get("updateTime")), extra=p.get("productName") or "",
+                           text=f"{p.get('description') or ''} {p.get('requirement') or ''}")
+            if page >= d["pages"]:
+                break
+
+
+def xiaohongshu():
+    for q in CN_QUERIES:
+        for page in range(1, 40):
+            d = cn_post("https://job.xiaohongshu.com/websiterecruit/position/pageQueryPosition",
+                        json=dict(pageNum=page, pageSize=100, recruitType="social", positionName=q))["data"]
+            for p in d["list"]:
+                yield dict(guid=f"https://job.xiaohongshu.com/social/position/{p['positionId']}", title=p["positionName"],
+                           company="小红书", where=p.get("workplace") or "", remote=False, date=p.get("publishTime") or "",
+                           extra=p.get("subDirectionName") or "", text=f"{p.get('duty') or ''} {p.get('qualification') or ''}")
+            if page >= d["totalPage"]:
+                break
+
+
+def jd():
+    for q in CN_QUERIES:
+        for page in range(1, 40):
+            rows = requests.post("https://zhaopin.jd.com/web/job/job_list", headers=BROWSER_UA, timeout=30, data=dict(
+                pageIndex=page, pageSize=100, workCityJson="[]", jobTypeJson="[]", jobSearch=q)).json()
+            for p in rows:
+                yield dict(guid=f"https://zhaopin.jd.com/web/job/job_info_list/3#{p['positionId']}",  # no per-job page
+                           title=p.get("positionNameOpen") or p["positionName"], company="京东",
+                           where=p.get("workCity") or "", remote=False, date=p.get("formatPublishTime") or "",
+                           extra=p.get("positionDeptName") or "",
+                           text=f"{p.get('workContent') or ''} {p.get('qualification') or ''}")
+            if len(rows) < 100:
+                break
+
+
+def mihoyo():
+    """Whole 社招 list (hireType 0; ~650 jobs, its keyword filter is ignored); JD fetched for new jobs."""
+    api = "https://ats.openout.mihoyo.com/ats-portal/v1/job"
+    for page in range(1, 20):
+        d = cn_post(f"{api}/list", json=dict(channelDetailIds=[1], pageNo=page, pageSize=100, hireType=0))["data"]
+        for p in d["list"]:
+            if p.get("jobNature") != "全职":
+                continue
+            yield dict(guid=f"https://jobs.mihoyo.com/#/position/{p['id']}", title=p["title"], company="米哈游",
+                       where="、".join(a["addressDetail"] for a in p.get("addressDetailList") or []), remote=False,
+                       date="", extra=p.get("competencyType") or "",
+                       fetch_jd=lambda i=p["id"]: " ".join(str(v) for k, v in cn_post(
+                           f"{api}/info", json=dict(id=i, channelDetailIds=[1]))["data"].items()
+                           if k in ("description", "jobRequire")))
+        if page * 100 >= int(d["total"]):
+            break
+
+
+def bilibili():
+    s = requests.Session()
+    s.headers.update({**BROWSER_UA, "X-AppKey": "ops.ehr-api.auth", "X-UserType": "2"})  # the site's public app key
+    s.headers["X-Csrf"] = s.get("https://jobs.bilibili.com/api/auth/v1/csrf/token", timeout=30).json()["data"]
+    for q in CN_QUERIES:
+        for page in range(1, 40):
+            d = s.post("https://jobs.bilibili.com/api/srs/position/positionList", timeout=30,
+                       json=dict(pageSize=100, pageNum=page, positionName=q)).json()["data"]
+            for p in d["list"]:
+                if p.get("positionTypeName") not in (None, "全职"):
+                    continue
+                yield dict(guid=f"https://jobs.bilibili.com/social/positions/{p['id']}", title=p["positionName"],
+                           company="哔哩哔哩", where=p.get("workLocation") or "", remote=False,
+                           date=(p.get("pushTime") or "")[:10], extra=p.get("postCodeName") or "",
+                           text=p.get("positionDescription") or "")
+            if page >= d["pages"]:
+                break
+
+
 # --- remote.xml: job channels listed in greatghoul/remote-working, location filter only ---
 
 
@@ -1023,6 +1209,21 @@ def collect_quant():
     return items, alive
 
 
+def collect_cn(seen):
+    return collect("HighPayCN", seen, [
+        ("bytedance", lambda: feishu("jobs.bytedance.com", "society", "字节跳动"), True),
+        ("xiaomi", lambda: feishu("xiaomi.jobs.f.mioffice.cn", "index", "小米"), True),
+        ("lixiang", lambda: feishu("li.jobs.feishu.cn", "index", "理想汽车"), True),
+        ("tencent", tencent, True),
+        ("alibaba", alibaba, True),
+        ("netease", netease, True),
+        ("xiaohongshu", xiaohongshu, True),
+        ("jd", jd, True),
+        ("mihoyo", mihoyo, True),
+        ("bilibili", bilibili, True),
+    ], CN_ROLE, cn_city)
+
+
 def merge(state, items, alive, today, first_run, prune=True):
     """Add new jobs to state, drop vanished old ones (skipped if a source failed)."""
     for guid, item in items.items():
@@ -1095,6 +1296,7 @@ def main():
         ("crypto", "Crypto jobs (remote / Bay Area)", collect_crypto),
         ("quant", "Quant firm jobs", lambda s: (*collect_quant(), [])),
         ("remote", "Remote jobs (US / China / worldwide)", collect_remote),
+        ("HighPayCN", "HighPayCN", collect_cn),
     ):
         sub = state.setdefault(name, {})
         for guid in [g for g, it in sub.items()
@@ -1112,6 +1314,11 @@ def main():
         merge(sub, items, alive, today, first_run=not sub and name != "remote", prune=not failed)
         count = write_feed(name, title, sub, today)
         print(f"{name}: {len(items)} matching, wrote {count} items to docs/{name}.xml", flush=True)
+        if name == "ml":
+            high = {g: it for g, it in sub.items() if it["title"].startswith(("[Bay] ", "[Remote] "))
+                    and HIGH_PAY.match(it["title"].split("] ", 1)[1])}
+            count = write_feed("HighPayUS", "HighPayUS", high, today)
+            print(f"HighPayUS: wrote {count} items to docs/HighPayUS.xml", flush=True)
 
     with open(STATE, "w") as f:
         json.dump(state, f, indent=0, sort_keys=True, ensure_ascii=False)
