@@ -1002,6 +1002,25 @@ def eleduck(pages=4):
         yield job
 
 
+def ruanyf(months=2):
+    """ruanyf/weekly monthly "谁在招人" issue: one comment = one team's post. This month's and last
+    month's issues (posts there stay valid). 3-4 unauthenticated GitHub API calls."""
+    api = "https://api.github.com"
+    issues = get(f"{api}/search/issues", params={"q": "repo:ruanyf/weekly 谁在招人 in:title author:ruanyf",
+                                                 "sort": "created", "order": "desc", "per_page": months}).json()["items"]
+    for issue in issues:
+        for page in range(1, 10):
+            comments = get(f"{api}/repos/ruanyf/weekly/issues/{issue['number']}/comments",
+                           params={"per_page": 100, "page": page}).json()
+            for c in comments:
+                body = c.get("body") or ""
+                first = next((line for line in body.splitlines() if line.strip()), "")
+                yield remote_job("ruanyf", c["html_url"], re.sub(r"^[#*\s]+|[*\s]+$", "", first),
+                                 strip_html(body), c["created_at"][:10])
+            if len(comments) < 100:
+                break
+
+
 def weworkremotely():
     """Region field ('Anywhere in the World', 'USA Only', ...) decides the tag."""
     for it in ET.fromstring(get("https://weworkremotely.com/remote-jobs.rss").content).iter("item"):
@@ -1111,7 +1130,7 @@ def remote_region(job):
 def collect_remote(seen):
     sources = [(f"tg:{c}", lambda c=c: telegram(c)) for c in ("remote_cn", "remote_job_cn", "RemoteJobsCN")]
     sources += [("v2ex:remote", lambda: v2ex("remote")), ("v2ex:jobs", lambda: v2ex("tab/jobs")),
-                ("eleduck", eleduck), ("weworkremotely", weworkremotely), ("remoteok", remoteok)]
+                ("eleduck", eleduck), ("ruanyf", ruanyf), ("weworkremotely", weworkremotely), ("remoteok", remoteok)]
     sources += [(s, lambda a=(s, u, b, p): cards(*a)) for s, u, b, p in CARD_SITES]
     items, alive, failed = {}, set(), []
     keys = {it.get("key") for it in seen.values()}
