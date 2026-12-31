@@ -146,6 +146,15 @@ ml greenhouse toast
 ml greenhouse fanaticsinc
 ml ashby kraken.com
 crypto ashby kraken.com
+# levels.fyi staff SWE top-50 pay (Dec 23, 2026); the rest are in-house/Workday or have 0 ML roles
+ml greenhouse coupang
+ml greenhouse moloco
+ml greenhouse nuro
+ml greenhouse faire
+ml greenhouse applovin
+ml greenhouse vercel
+ml ashby valon
+ml ashby thumbtack
 # VC portfolio boards on Getro (slug = network id); last, so a company's own ATS copy wins the dedupe
 ml getro 8672
 ml getro 222
