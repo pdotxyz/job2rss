@@ -32,6 +32,7 @@ dated by its posting date (or the day found, if undated), for FEED_DAYS (10) day
 import html
 import json
 import math
+import os
 import re
 import sys
 import time
@@ -739,6 +740,42 @@ def aicareeratlas(days=2):
         url = "https://aicareeratlas.com" + html.unescape(more[-1])
 
 
+def linkedin_alerts():
+    """LinkedIn job alert emails, forwarded into a kill-the-newsletter.com Atom feed.
+
+    The feed URL is the LINKEDIN_FEED secret (it is readable by anyone who has it). Each
+    email holds ~6 cards: title link, then "Company · Location [$pay] ...". Title only, no JD.
+    """
+    feed = os.environ.get("LINKEDIN_FEED")
+    if not feed:
+        return
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    for entry in ET.fromstring(get(feed).content).findall("a:entry", ns):
+        if "linkedin.com" not in (entry.findtext("a:author/a:email", "", ns) + entry.findtext("a:author/a:name", "", ns)):
+            continue
+        body = re.sub(r"<style.*?</style>", "", entry.findtext("a:content", "", ns), flags=re.S)
+        cards = []  # (offset, job id), first link of each job
+        for m in re.finditer(r"linkedin\.com/comm/jobs/view/(\d+)", body):
+            if m.group(1) not in {i for _, i in cards}:
+                cards.append((m.start(), m.group(1)))
+        for (start, jid), (end, _) in zip(cards, cards[1:] + [(len(body), None)]):
+            seg = body[body.rfind("<", 0, start):end]
+            title = next((t for t in (" ".join(strip_html(x).split()) for x in re.findall(
+                rf'jobs/view/{jid}[^"]*"[^>]*>(.*?)</a>', seg, re.S)) if t), "")
+            rest = " ".join(strip_html(seg).split()).split(title, 1)[-1].strip() if title else ""
+            if not title or " · " not in rest:
+                continue
+            company, info = rest.split(" · ", 1)
+            where = re.split(r"\s+(?:\$|Actively recruiting|Easy Apply|\d+ (?:school )?alumni|\d+ connections?|View jobs|<)", info)[0]
+            pay = re.search(r"\$[\d.,]+K?\s*-\s*\$[\d.,]+K?\s*/\s*\w+", info)
+            yield dict(
+                guid=f"https://www.linkedin.com/jobs/view/{jid}/",  # no email tracking / login tokens
+                title=html.unescape(title), company=html.unescape(company.strip()), where=where.strip(),
+                remote="(Remote)" in where, date=entry.findtext("a:published", "", ns)[:10],
+                extra=pay.group(0) if pay else "",
+            )
+
+
 def kadoa_quant():
     url = "https://raw.githubusercontent.com/kadoa-org/quant-jobs/main/public/data/jobs.json"
     for j in get(url).json():
@@ -1188,6 +1225,7 @@ def collect_ml(seen):
         ("builtin", builtin, True),
         ("freehire", freehire, True),
         ("aicareeratlas", aicareeratlas, True),
+        ("linkedin", linkedin_alerts, True),
     ], ROLE, region)
 
 
