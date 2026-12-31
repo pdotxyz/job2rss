@@ -20,6 +20,8 @@ jobs:
       - uses: astral-sh/setup-uv@v5
       - name: Generate RSS feeds
         run: mkdir -p docs && uv run job2rss.py
+        env:
+          LINKEDIN_FEED: ${{ secrets.LINKEDIN_FEED }} # kill-the-newsletter Atom feed of LinkedIn job alerts
       - name: Commit updated feeds
         if: always()
         uses: stefanzweifel/git-auto-commit-action@v5
