@@ -1804,6 +1804,17 @@
 "score": 4,
 "title": "[北京] 字节跳动 — Agentic Lead-广告业务 (北京)"
 },
+"https://jobs.bytedance.com/experienced/position/7506433042170743047/detail": {
+"bow": 0.0,
+"desc": "<p>字节跳动</p><p>杭州</p><p>基础架构</p>",
+"first_seen": "2025-05-20",
+"hits": 2,
+"key": "sreaisre",
+"link": "https://jobs.bytedance.com/experienced/position/7506433042170743047/detail",
+"posted": "2025-05-20",
+"score": 4,
+"title": "[杭州] 字节跳动 — SRE高级工程师（AI基础设施方向） - SRE (杭州)"
+},
 "https://jobs.bytedance.com/experienced/position/7508565455486077191/detail": {
 "bow": 0.0,
 "desc": "<p>字节跳动</p><p>北京</p><p>算法</p>",
@@ -1979,17 +1990,6 @@
 "posted": "2025-08-27",
 "score": 10,
 "title": "[北京] 字节跳动 — Pangle算法工程师（Adscore） - Pangle (北京、上海、杭州)"
-},
-"https://jobs.bytedance.com/experienced/position/7545051719739115783/detail": {
-"bow": 1.4,
-"desc": "<p>字节跳动</p><p>杭州</p><p>后端</p>",
-"first_seen": "2025-09-01",
-"hits": 0,
-"key": "aiagenttiktokshop",
-"link": "https://jobs.bytedance.com/experienced/position/7545051719739115783/detail",
-"posted": "2025-09-01",
-"score": 0,
-"title": "[杭州] 字节跳动 — 后端/资深后端研发工程师（AI Agent方向）-TikTok Shop (杭州)"
 },
 "https://jobs.bytedance.com/experienced/position/7547297302650554631/detail": {
 "bow": 0.0,
@@ -3278,17 +3278,6 @@
 "score": 8,
 "title": "[北京] 字节跳动 — 推荐算法工程师（ECPP方向）-抖音电商 (北京、上海)"
 },
-"https://jobs.bytedance.com/experienced/position/7684210155764631861/detail": {
-"bow": 0.0,
-"desc": "<p>字节跳动</p><p>深圳、杭州</p><p>研发</p>",
-"first_seen": "2026-09-11",
-"hits": 1,
-"key": "aiinfratiktok",
-"link": "https://jobs.bytedance.com/experienced/position/7684210155764631861/detail",
-"posted": "2026-09-11",
-"score": 2,
-"title": "[深圳] 字节跳动 — AI Infra效率工程专家 - TikTok研发 (深圳、杭州)"
-},
 "https://jobs.bytedance.com/experienced/position/7688279769523849525/detail": {
 "bow": 2.2,
 "desc": "<p>字节跳动</p><p>北京</p><p>大数据</p>",
@@ -3310,17 +3299,6 @@
 "posted": "2026-09-23",
 "score": 0,
 "title": "[北京] 字节跳动 — AI Native全栈工程师 - 抖音直播 (北京)"
-},
-"https://jobs.bytedance.com/experienced/position/7688945717848803589/detail": {
-"bow": 0.0,
-"desc": "<p>字节跳动</p><p>北京、上海、杭州、西安</p><p>硬件</p>",
-"first_seen": "2026-09-24",
-"hits": 1,
-"key": "emuai",
-"link": "https://jobs.bytedance.com/experienced/position/7688945717848803589/detail",
-"posted": "2026-09-24",
-"score": 2,
-"title": "[北京] 字节跳动 — EMU验证工程（存算与AI） - 芯片研发 (北京、上海、杭州、西安)"
 },
 "https://jobs.bytedance.com/experienced/position/7688945926161303861/detail": {
 "bow": 0.0,
@@ -9717,7 +9695,7 @@
 "title": "[US] Ripple  — Senior Software Engineer (Chicago, Illinois, United States)"
 },
 "https://ripple.com/careers/all-jobs/job/8129139?gh_jid=8129139": {
-"bow": 1.6,
+"bow": 1.5,
 "desc": "<p>Ripple </p><p>Chicago, Illinois, United States</p>",
 "first_seen": "2026-08-14",
 "hits": 4,
@@ -17262,6 +17240,17 @@
 "score": 0,
 "title": "[Remote] jobs.hii-tsd.com — AI-Enabled Solutions Developer (Cloud Engineer 3)- 31572 (Fairfax, VA, Remote, United States)"
 },
+"https://freehire.me/jobs/ai-engineer-100-remote-u-s-eastern-core-hours-tempexperts-tvwfih4s": {
+"bow": 0.2,
+"desc": "<p>TempExperts</p><p>Florida</p>",
+"first_seen": "2026-12-31",
+"hits": 0,
+"key": "tempexpertsaiengineer100remoteuseasterncorehours",
+"link": "https://freehire.me/jobs/ai-engineer-100-remote-u-s-eastern-core-hours-tempexperts-tvwfih4s",
+"posted": "2026-12-31",
+"score": 0,
+"title": "[Remote] TempExperts — AI Engineer 100% Remote (U.S., Eastern core hours) (Florida)"
+},
 "https://freehire.me/jobs/ai-engineer-250k-375k-coderound-ai-kj4t5dsd": {
 "bow": 1.1,
 "desc": "<p>CodeRound AI</p><p>San Francisco Bay Area</p>",
@@ -17701,6 +17690,39 @@
 "posted": "2026-12-30",
 "score": 2,
 "title": "[Bay] Prodapt ASIC services (Formerly Innovative Logic) — AI & HPC Infrastructure Engineer (San Jose, CA)"
+},
+"https://freehire.me/jobs/ai-infra-engineer-graduate-recommendation-llm-2027-start-phd-tiktok-6efcob3x": {
+"bow": 2.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-11",
+"hits": 4,
+"key": "tiktokaiinfraengineergraduaterecommendationllm2027startphd",
+"link": "https://freehire.me/jobs/ai-infra-engineer-graduate-recommendation-llm-2027-start-phd-tiktok-6efcob3x",
+"posted": "2026-08-11",
+"score": 7,
+"title": "[Bay] TikTok — AI Infra Engineer Graduate (Recommendation & LLM) 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/ai-infra-engineer-graduate-recommendation-llm-2027-start-tiktok-x3b2i2ef": {
+"bow": 2.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-11",
+"hits": 4,
+"key": "tiktokaiinfraengineergraduaterecommendationllm2027start",
+"link": "https://freehire.me/jobs/ai-infra-engineer-graduate-recommendation-llm-2027-start-tiktok-x3b2i2ef",
+"posted": "2026-08-11",
+"score": 7,
+"title": "[Bay] TikTok — AI Infra Engineer Graduate (Recommendation & LLM) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/ai-infrastructure-engineer-graduate-algorithm-infrastructure-2027-start-phd-tiktok-dkualxam": {
+"bow": 1.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-20",
+"hits": 4,
+"key": "tiktokaiinfrastructureengineergraduatealgorithminfrastructure2027startphd",
+"link": "https://freehire.me/jobs/ai-infrastructure-engineer-graduate-algorithm-infrastructure-2027-start-phd-tiktok-dkualxam",
+"posted": "2026-07-20",
+"score": 6,
+"title": "[Bay] TikTok — AI Infrastructure Engineer Graduate (Algorithm Infrastructure) - 2027 Start (PhD) (San Jose, California)"
 },
 "https://freehire.me/jobs/ai-infrastructure-engineer-recommendation-llm-tiktok-qjqzct7h": {
 "bow": 1.6,
@@ -18175,6 +18197,17 @@
 "score": 14,
 "title": "[Bay] CrowdStrike — AI Security Engineer III (Hybrid) (USA - Sunnyvale, CA)"
 },
+"https://freehire.me/jobs/ai-software-engineer-100-remote-tempexperts-7x4blm5v": {
+"bow": 0.0,
+"desc": "<p>TempExperts</p><p>Florida</p>",
+"first_seen": "2026-12-31",
+"hits": 0,
+"key": "tempexpertsaisoftwareengineer100remote",
+"link": "https://freehire.me/jobs/ai-software-engineer-100-remote-tempexperts-7x4blm5v",
+"posted": "2026-12-31",
+"score": 0,
+"title": "[Remote] TempExperts — AI Software Engineer 100% Remote (Florida)"
+},
 "https://freehire.me/jobs/ai-software-engineer-agentic-ai-java-backend-photon-zg55l4l5": {
 "bow": 2.0,
 "desc": "<p>Photon</p><p>Sunnyvale, California, USA</p>",
@@ -18505,6 +18538,17 @@
 "score": 8,
 "title": "[Bay] Cerebras Systems — Applied AI/ML Scientist (Sunnyvale, Santa Clara County)"
 },
+"https://freehire.me/jobs/applied-ai-research-scientist-graduate-tiktok-content-ecology-2027-start-phd-tiktok-yupp4qe2": {
+"bow": 3.1,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 4,
+"key": "tiktokappliedairesearchscientistgraduatetiktokcontentecology2027startphd",
+"link": "https://freehire.me/jobs/applied-ai-research-scientist-graduate-tiktok-content-ecology-2027-start-phd-tiktok-yupp4qe2",
+"posted": "2026-07-31",
+"score": 7,
+"title": "[Bay] TikTok — Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) (San Jose, California)"
+},
 "https://freehire.me/jobs/applied-ai-scientist-stellent-it-3dpxcboh": {
 "bow": 0.0,
 "desc": "<p>Stellent IT</p><p>San Francisco, CA</p>",
@@ -18724,6 +18768,17 @@
 "posted": "2026-12-19",
 "score": 0,
 "title": "[Remote] YPAI — Backend Engineer: AI Training Contributor (USA)"
+},
+"https://freehire.me/jobs/backend-software-engineer-graduate-emerging-products-ai-safety-2027-start-tiktok-offkgt44": {
+"bow": 0.9,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-16",
+"hits": 0,
+"key": "tiktokbackendsoftwareengineergraduateemergingproductsaisafety2027start",
+"link": "https://freehire.me/jobs/backend-software-engineer-graduate-emerging-products-ai-safety-2027-start-tiktok-offkgt44",
+"posted": "2026-07-16",
+"score": 0,
+"title": "[Bay] TikTok — Backend Software Engineer Graduate (Emerging Products & AI Safety) - 2027 Start (San Jose, California)"
 },
 "https://freehire.me/jobs/battery-machine-learning-algorithm-engineer-apple-7i73wneo": {
 "bow": 1.0,
@@ -18989,6 +19044,17 @@
 "score": 4,
 "title": "[Remote] TechStarsGroup — Data Engineer (AI) (United States)"
 },
+"https://freehire.me/jobs/data-knowledge-system-research-scientist-graduate-data-platform-global-live-2027-start-phd-tiktok-dvd2ikys": {
+"bow": 3.2,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-04-13",
+"hits": 5,
+"key": "tiktokdataknowledgesystemresearchscientistgraduatedataplatformgloballive2027startphd",
+"link": "https://freehire.me/jobs/data-knowledge-system-research-scientist-graduate-data-platform-global-live-2027-start-phd-tiktok-dvd2ikys",
+"posted": "2026-04-13",
+"score": 9,
+"title": "[Bay] TikTok — Data Knowledge System Research Scientist Graduate (Data Platform-Global Live) - 2027 Start (PhD) (San Jose, California)"
+},
 "https://freehire.me/jobs/data-science-ai-engineer-advisor-gainwell-technologies-llc-givmt3sg": {
 "bow": 1.0,
 "desc": "<p>Gainwell Technologies LLC</p>",
@@ -19186,6 +19252,17 @@
 "posted": "2026-12-23",
 "score": 0,
 "title": "[Bay] Genpact — Data Scientist (San Jose, Costa Rica)"
+},
+"https://freehire.me/jobs/data-scientist-graduate-multimedia-2027-start-tiktok-acw4d7j3": {
+"bow": 0.7,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-14",
+"hits": 3,
+"key": "tiktokdatascientistgraduatemultimedia2027start",
+"link": "https://freehire.me/jobs/data-scientist-graduate-multimedia-2027-start-tiktok-acw4d7j3",
+"posted": "2026-08-14",
+"score": 5,
+"title": "[Bay] TikTok — Data Scientist Graduate (Multimedia) - 2027 Start (San Jose, California)"
 },
 "https://freehire.me/jobs/data-scientist-graduate-tiktok-product-2027-start-phd-tiktok-2ojcohzp": {
 "bow": 1.3,
@@ -19506,6 +19583,17 @@
 "score": 3,
 "title": "[Bay] TikTok — Data Scientist - TikTok Ads, Ads Measurement, Signal and Identity (San Jose)"
 },
+"https://freehire.me/jobs/data-scientist-tiktok-ads-tiktok-wyzkn2fb": {
+"bow": 1.6,
+"desc": "<p>TikTok</p><p>San Jose</p>",
+"first_seen": "2024-07-24",
+"hits": 2,
+"key": "tiktokdatascientisttiktokads",
+"link": "https://freehire.me/jobs/data-scientist-tiktok-ads-tiktok-wyzkn2fb",
+"posted": "2024-07-24",
+"score": 2,
+"title": "[Bay] TikTok — Data Scientist - TikTok Ads (San Jose)"
+},
 "https://freehire.me/jobs/data-scientist-usa-twin-staffing-xkmf235b": {
 "bow": 3.5,
 "desc": "<p>Twin-Staffing</p><p>Remote – United StatesAnnual...</p>",
@@ -19725,6 +19813,17 @@
 "posted": "2026-12-30",
 "score": 4,
 "title": "[Bay] Black Sesame Technologies Inc — Engineer, AI Compiler (San Jose, CA)"
+},
+"https://freehire.me/jobs/entry-level-ai-engineer-red-hawk-technologies-w2isgptq": {
+"bow": 1.6,
+"desc": "<p>Red Hawk Technologies</p><p>United States</p>",
+"first_seen": "2027-01-02",
+"hits": 4,
+"key": "redhawktechnologiesentrylevelaiengineer",
+"link": "https://freehire.me/jobs/entry-level-ai-engineer-red-hawk-technologies-w2isgptq",
+"posted": "2027-01-02",
+"score": 8,
+"title": "[Remote] Red Hawk Technologies — Entry Level AI Engineer (United States)"
 },
 "https://freehire.me/jobs/environment-engineer-ai-agent-evaluation-mercor-stek2zaa": {
 "bow": 0.0,
@@ -20100,6 +20199,17 @@
 "score": 14,
 "title": "[Bay] Acunor — Forward Deployed Engineer – Generative AI & Agentic AI (San Francisco Bay Area)"
 },
+"https://freehire.me/jobs/forward-deployed-engineer-healthcare-ai-san-francisco-cowen-enterprises-group-mwxokamx": {
+"bow": 0.5,
+"desc": "<p>Cowen Enterprises Group</p><p>San Francisco, California</p>",
+"first_seen": "2027-01-02",
+"hits": 1,
+"key": "cowenenterprisesgroupforwarddeployedengineerhealthcareaisanfrancisco",
+"link": "https://freehire.me/jobs/forward-deployed-engineer-healthcare-ai-san-francisco-cowen-enterprises-group-mwxokamx",
+"posted": "2027-01-02",
+"score": 2,
+"title": "[Bay] Cowen Enterprises Group — Forward Deployed Engineer | Healthcare AI | San Francisco (San Francisco, California)"
+},
 "https://freehire.me/jobs/forward-deployed-engineer-iv-applied-ai-google-cloud-google-wvsxoi7m": {
 "bow": 0.8,
 "desc": "<p>Google</p><p>San Francisco, California</p>",
@@ -20176,6 +20286,17 @@
 "posted": "2026-12-26",
 "score": 3,
 "title": "[Bay] Clera — Founding Applied AI Engineer (San Francisco)"
+},
+"https://freehire.me/jobs/founding-applied-research-engineer-rox-caj2pwaj": {
+"bow": 1.6,
+"desc": "<p>Rox</p><p>San Francisco</p>",
+"first_seen": "2026-05-28",
+"hits": 3,
+"key": "roxfoundingappliedresearchengineer",
+"link": "https://freehire.me/jobs/founding-applied-research-engineer-rox-caj2pwaj",
+"posted": "2026-05-28",
+"score": 5,
+"title": "[Bay] Rox — Founding Applied Research Engineer (San Francisco)"
 },
 "https://freehire.me/jobs/founding-engineer-ai-platform-clera-cpjunhve": {
 "bow": 0.4,
@@ -20298,6 +20419,17 @@
 "score": 2,
 "title": "[Bay] Clera-US — Founding Product Engineer (Food Tech AI) (San Francisco, USA)"
 },
+"https://freehire.me/jobs/founding-research-engineer-researcher-talentsignal-apnorpka": {
+"bow": 1.0,
+"desc": "<p>TalentSignal</p><p>San Francisco, CA, United States; New York, NY, United States</p>",
+"first_seen": "2027-01-02",
+"hits": 1,
+"key": "talentsignalfoundingresearchengineerresearcher",
+"link": "https://freehire.me/jobs/founding-research-engineer-researcher-talentsignal-apnorpka",
+"posted": "2027-01-02",
+"score": 2,
+"title": "[Bay] TalentSignal — Founding Research Engineer/Researcher (San Francisco, CA, United States; New York, NY, United States)"
+},
 "https://freehire.me/jobs/founding-robotics-embodied-ai-engineer-ground-kinetics-3xkzuteb": {
 "bow": 0.1,
 "desc": "<p>Ground Kinetics</p><p>San Francisco, CA</p>",
@@ -20364,6 +20496,28 @@
 "score": 12,
 "title": "[Bay] Javen Technologies, Inc — Full Stack AI/ML Software Engineer (Mountain View, California, USA)"
 },
+"https://freehire.me/jobs/full-stack-ai-software-engineer-archwell-essentials-freedom-mortgage-roles-rbk2xnpw": {
+"bow": 1.5,
+"desc": "<p>Archwell Essentials / Freedom Mortgage roles</p><p>Remote (USA)</p>",
+"first_seen": "2026-11-02",
+"hits": 6,
+"key": "archwellessentialsfreedommortgagerolesfullstackaisoftwareengineer",
+"link": "https://freehire.me/jobs/full-stack-ai-software-engineer-archwell-essentials-freedom-mortgage-roles-rbk2xnpw",
+"posted": "2026-11-02",
+"score": 12,
+"title": "[Remote] Archwell Essentials / Freedom Mortgage roles — Full Stack AI Software Engineer (Remote (USA))"
+},
+"https://freehire.me/jobs/full-stack-engineer-ai-agents-accruetalent-rff5t4ej": {
+"bow": 0.4,
+"desc": "<p>AccrueTalent</p><p>San Francisco, California</p>",
+"first_seen": "2027-01-02",
+"hits": 1,
+"key": "accruetalentfullstackengineeraiagents",
+"link": "https://freehire.me/jobs/full-stack-engineer-ai-agents-accruetalent-rff5t4ej",
+"posted": "2027-01-02",
+"score": 2,
+"title": "[Bay] AccrueTalent — Full-Stack Engineer, AI Agents (San Francisco, California)"
+},
 "https://freehire.me/jobs/full-stack-engineer-ai-native-zorba-q4zuyyuw": {
 "bow": 0.4,
 "desc": "<p>Zorba</p><p>Remote, Worldwide</p>",
@@ -20407,6 +20561,72 @@
 "posted": "2026-07-14",
 "score": 7,
 "title": "[Bay] TikTok — (General Hire) Machine Learning Engineer (all levels) , TikTok Recommendation (San Jose)"
+},
+"https://freehire.me/jobs/general-hire-machine-learning-engineer-graduate-performance-monetization-2027-start-phd-tiktok-io5rmh53": {
+"bow": 1.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 0,
+"key": "tiktokgeneralhiremachinelearningengineergraduateperformancemonetization2027startphd",
+"link": "https://freehire.me/jobs/general-hire-machine-learning-engineer-graduate-performance-monetization-2027-start-phd-tiktok-io5rmh53",
+"posted": "2026-08-03",
+"score": 0,
+"title": "[Bay] TikTok — (General Hire) Machine Learning Engineer Graduate (Performance Monetization) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/general-hire-machine-learning-engineer-graduate-performance-monetization-2027-start-tiktok-bcsy675b": {
+"bow": 1.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 0,
+"key": "tiktokgeneralhiremachinelearningengineergraduateperformancemonetization2027start",
+"link": "https://freehire.me/jobs/general-hire-machine-learning-engineer-graduate-performance-monetization-2027-start-tiktok-bcsy675b",
+"posted": "2026-08-03",
+"score": 0,
+"title": "[Bay] TikTok — (General Hire) Machine Learning Engineer Graduate (Performance Monetization) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/general-hire-machine-learning-engineer-graduate-tiktok-recommendation-2027-start-tiktok-l7qbzjmf": {
+"bow": 1.1,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-17",
+"hits": 1,
+"key": "tiktokgeneralhiremachinelearningengineergraduatetiktokrecommendation2027start",
+"link": "https://freehire.me/jobs/general-hire-machine-learning-engineer-graduate-tiktok-recommendation-2027-start-tiktok-l7qbzjmf",
+"posted": "2026-07-17",
+"score": 1,
+"title": "[Bay] TikTok — (General Hire)Machine Learning Engineer Graduate (TikTok Recommendation) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/general-hire-machine-learning-scientist-graduate-tiktok-recommendation-2027-start-phd-tiktok-saz7sf5b": {
+"bow": 1.5,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-17",
+"hits": 1,
+"key": "tiktokgeneralhiremachinelearningscientistgraduatetiktokrecommendation2027startphd",
+"link": "https://freehire.me/jobs/general-hire-machine-learning-scientist-graduate-tiktok-recommendation-2027-start-phd-tiktok-saz7sf5b",
+"posted": "2026-07-17",
+"score": 1,
+"title": "[Bay] TikTok — (General Hire) Machine Learning Scientist Graduate (TikTok Recommendation) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/general-hire-research-scientist-graduate-tiktok-recommendation-2027-start-phd-tiktok-4ew36p6f": {
+"bow": 2.1,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-17",
+"hits": 3,
+"key": "tiktokgeneralhireresearchscientistgraduatetiktokrecommendation2027startphd",
+"link": "https://freehire.me/jobs/general-hire-research-scientist-graduate-tiktok-recommendation-2027-start-phd-tiktok-4ew36p6f",
+"posted": "2026-07-17",
+"score": 6,
+"title": "[Bay] TikTok — (General Hire) Research Scientist Graduate(TikTok Recommendation) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/general-hire-research-scientist-graduate-tiktok-recommendation-2027-start-tiktok-tyi6hrkd": {
+"bow": 1.1,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-17",
+"hits": 1,
+"key": "tiktokgeneralhireresearchscientistgraduatetiktokrecommendation2027start",
+"link": "https://freehire.me/jobs/general-hire-research-scientist-graduate-tiktok-recommendation-2027-start-tiktok-tyi6hrkd",
+"posted": "2026-07-17",
+"score": 1,
+"title": "[Bay] TikTok — (General Hire) Research Scientist Graduate (TikTok Recommendation) - 2027 Start (San Jose, California)"
 },
 "https://freehire.me/jobs/general-hire-tech-lead-machine-learning-engineer-tiktok-recommendation-tiktok-pwrk4bcd": {
 "bow": 1.0,
@@ -20991,6 +21211,17 @@
 "score": 4,
 "title": "[China] shopee/2963 — 【LLM】LLM-后训练算法工程师（Post-training）-BJ/SH-社招 (Shanghai; Beijing)"
 },
+"https://freehire.me/jobs/llm-post-training-engineer-graduate-research-product-2027-start-tiktok-a6nblkyq": {
+"bow": 2.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-14",
+"hits": 4,
+"key": "tiktokllmposttrainingengineergraduateresearchproduct2027start",
+"link": "https://freehire.me/jobs/llm-post-training-engineer-graduate-research-product-2027-start-tiktok-a6nblkyq",
+"posted": "2026-08-14",
+"score": 8,
+"title": "[Bay] TikTok — LLM Post-Training Engineer Graduate (Research & Product) - 2027 Start (San Jose, California)"
+},
 "https://freehire.me/jobs/llm-post-training-solutions-bd-lead-silicon-valley-xian-lu-zi-xun-xianluconsulting-4abujxp7": {
 "bow": 0.8,
 "desc": "<p>先路咨询XianluConsulting</p><p>San Francisco, CA</p>",
@@ -21167,6 +21398,83 @@
 "score": 11,
 "title": "[Bay] ServiceNow, Inc. — Machine Learning Engineer, GAI Search Platform - Moveworks (Mountain View, California, USA)"
 },
+"https://freehire.me/jobs/machine-learning-engineer-gatik-l22qqd6n": {
+"bow": 1.0,
+"desc": "<p>Gatik</p><p>Santa Clara, CA</p>",
+"first_seen": "2026-09-10",
+"hits": 2,
+"key": "gatikmachinelearningengineer",
+"link": "https://freehire.me/jobs/machine-learning-engineer-gatik-l22qqd6n",
+"posted": "2026-09-10",
+"score": 4,
+"title": "[Bay] Gatik — Machine Learning Engineer (Santa Clara, CA)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-ads-delivery-2027-start-tiktok-s6afb6iw": {
+"bow": 2.7,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 6,
+"key": "tiktokmachinelearningengineergraduateadsdelivery2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-ads-delivery-2027-start-tiktok-s6afb6iw",
+"posted": "2026-07-31",
+"score": 10,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Ads Delivery) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-ads-signal-measurement-2027-start-tiktok-n2gje2q3": {
+"bow": 7.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 7,
+"key": "tiktokmachinelearningengineergraduateadssignalmeasurement2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-ads-signal-measurement-2027-start-tiktok-n2gje2q3",
+"posted": "2026-08-03",
+"score": 10,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Ads Signal & Measurement) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-ads-targeting-2027-start-tiktok-q5yqzcxd": {
+"bow": 7.8,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 11,
+"key": "tiktokmachinelearningengineergraduateadstargeting2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-ads-targeting-2027-start-tiktok-q5yqzcxd",
+"posted": "2026-07-31",
+"score": 17,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Ads Targeting)- 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-app-ads-and-gaming-2027-start-tiktok-aqrs7y7s": {
+"bow": 1.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 1,
+"key": "tiktokmachinelearningengineergraduateappadsandgaming2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-app-ads-and-gaming-2027-start-tiktok-aqrs7y7s",
+"posted": "2026-08-03",
+"score": 2,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (App Ads and Gaming) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-brand-ads-2027-start-phd-tiktok-he4fzmto": {
+"bow": 3.5,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatebrandads2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-brand-ads-2027-start-phd-tiktok-he4fzmto",
+"posted": "2026-07-31",
+"score": 6,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Brand Ads) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-brand-ads-2027-start-tiktok-klfri2gx": {
+"bow": 3.9,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatebrandads2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-brand-ads-2027-start-tiktok-klfri2gx",
+"posted": "2026-07-31",
+"score": 6,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Brand Ads) - 2027 Start (San Jose, California)"
+},
 "https://freehire.me/jobs/machine-learning-engineer-graduate-commerce-ads-2027-start-tiktok-zyz4tlgy": {
 "bow": 4.5,
 "desc": "<p>TikTok</p><p>San Jose</p>",
@@ -21178,6 +21486,39 @@
 "score": 5,
 "title": "[Bay] TikTok — Machine Learning Engineer Graduate (Commerce Ads) - 2027 Start (San Jose)"
 },
+"https://freehire.me/jobs/machine-learning-engineer-graduate-commercial-ai-crm-and-transaction-2027-start-tiktok-s65updd2": {
+"bow": 1.6,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 3,
+"key": "tiktokmachinelearningengineergraduatecommercialaicrmandtransaction2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-commercial-ai-crm-and-transaction-2027-start-tiktok-s65updd2",
+"posted": "2026-08-03",
+"score": 6,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Commercial AI-CRM and Transaction) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-conversational-ai-2027-start-tiktok-6haqd6ub": {
+"bow": 3.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-05",
+"hits": 10,
+"key": "tiktokmachinelearningengineergraduateconversationalai2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-conversational-ai-2027-start-tiktok-6haqd6ub",
+"posted": "2026-08-05",
+"score": 17,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Conversational AI) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-content-recommendation-generative-large-recommendation-model-2027-start-phd-tiktok-vry6ff46": {
+"bow": 6.8,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-09-15",
+"hits": 7,
+"key": "tiktokmachinelearningengineergraduateecommercecontentrecommendationgenerativelargerecommendationmodel2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-content-recommendation-generative-large-recommendation-model-2027-start-phd-tiktok-vry6ff46",
+"posted": "2026-09-15",
+"score": 11,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Content Recommendation - Generative & Large Recommendation Model) - 2027 Start (PhD) (San Jose, California)"
+},
 "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-governance-2027-start-phd-tiktok-mn4sd436": {
 "bow": 1.5,
 "desc": "<p>TikTok</p><p>San Jose</p>",
@@ -21188,6 +21529,105 @@
 "posted": "2026-08-13",
 "score": 8,
 "title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Governance) - 2027 Start (PhD) (San Jose)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-governance-2027-start-tiktok-vawum3v5": {
+"bow": 1.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-14",
+"hits": 4,
+"key": "tiktokmachinelearningengineergraduateecommercegovernance2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-governance-2027-start-tiktok-vawum3v5",
+"posted": "2026-08-14",
+"score": 8,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Governance) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-foundation-2027-start-tiktok-if2dmvhj": {
+"bow": 4.9,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-11",
+"hits": 4,
+"key": "tiktokmachinelearningengineergraduateecommercerecommendationfoundation2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-foundation-2027-start-tiktok-if2dmvhj",
+"posted": "2026-08-11",
+"score": 6,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-live-2027-start-tiktok-6rjtwtkk": {
+"bow": 6.9,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-04",
+"hits": 10,
+"key": "tiktokmachinelearningengineergraduateecommercerecommendationlive2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-live-2027-start-tiktok-6rjtwtkk",
+"posted": "2026-08-04",
+"score": 16,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Recommendation Live) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-mall-2027-start-tiktok-4lcp2d55": {
+"bow": 8.0,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-11",
+"hits": 13,
+"key": "tiktokmachinelearningengineergraduateecommercerecommendationmall2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-mall-2027-start-tiktok-4lcp2d55",
+"posted": "2026-08-11",
+"score": 21,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Recommendation Mall) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-search-alliance-2027-start-phd-tiktok-prazftl3": {
+"bow": 3.0,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduateecommercerecommendationsearchalliance2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-search-alliance-2027-start-phd-tiktok-prazftl3",
+"posted": "2026-08-03",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-search-alliance-2027-start-tiktok-5prvivrr": {
+"bow": 2.8,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduateecommercerecommendationsearchalliance2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-search-alliance-2027-start-tiktok-5prvivrr",
+"posted": "2026-08-03",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-video-2027-start-tiktok-v4g4tlyy": {
+"bow": 5.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-09-18",
+"hits": 9,
+"key": "tiktokmachinelearningengineergraduateecommercerecommendationvideo2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-recommendation-video-2027-start-tiktok-v4g4tlyy",
+"posted": "2026-09-18",
+"score": 12,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce Recommendation Video) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-user-growth-2027-start-phd-tiktok-sn5rc7ci": {
+"bow": 3.2,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-10-08",
+"hits": 7,
+"key": "tiktokmachinelearningengineergraduateecommerceusergrowth2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-user-growth-2027-start-phd-tiktok-sn5rc7ci",
+"posted": "2026-10-08",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce User Growth) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-user-growth-2027-start-tiktok-6fyy3rjz": {
+"bow": 2.9,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-10-08",
+"hits": 7,
+"key": "tiktokmachinelearningengineergraduateecommerceusergrowth2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-e-commerce-user-growth-2027-start-tiktok-6fyy3rjz",
+"posted": "2026-10-08",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (E-Commerce User Growth) - 2027 Start (San Jose, California)"
 },
 "https://freehire.me/jobs/machine-learning-engineer-graduate-monetization-technology-ads-core-global-2027-start-phd-graduate-global-monetization-product-and-technology-2027-start-phd-tiktok-fcvwb2ml": {
 "bow": 4.4,
@@ -21210,6 +21650,94 @@
 "posted": "2026-08-03",
 "score": 9,
 "title": "[Bay] TikTok — Machine Learning Engineer Graduate (Monetization Technology - Ads Core Global) - 2027 Start (San Jose)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-search-ads-2027-start-tiktok-iuinwe5a": {
+"bow": 6.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatesearchads2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-search-ads-2027-start-tiktok-iuinwe5a",
+"posted": "2026-08-03",
+"score": 8,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (Search Ads) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-basic-ranking-2027-start-phd-tiktok-hr6cqlrl": {
+"bow": 9.1,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-27",
+"hits": 9,
+"key": "tiktokmachinelearningengineergraduatetiktokdatasearchbasicranking2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-basic-ranking-2027-start-phd-tiktok-hr6cqlrl",
+"posted": "2026-07-27",
+"score": 17,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok-Data-Search-Basic Ranking) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-basic-ranking-2027-start-tiktok-og3sphsn": {
+"bow": 5.8,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-27",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatetiktokdatasearchbasicranking2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-basic-ranking-2027-start-tiktok-og3sphsn",
+"posted": "2026-07-27",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok-Data-Search-Basic Ranking) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-recommendation-2027-start-tiktok-3reka4zq": {
+"bow": 5.6,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-27",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatetiktokdatasearchrecommendation2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-recommendation-2027-start-tiktok-3reka4zq",
+"posted": "2026-07-27",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok-Data-Search-Recommendation) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-search-quality-2027-start-tiktok-v636ax6m": {
+"bow": 5.8,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-23",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatetiktokdatasearchsearchquality2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-search-quality-2027-start-tiktok-v636ax6m",
+"posted": "2026-07-23",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok - Data - Search - Search Quality) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-visual-search-2027-start-tiktok-sutrwoib": {
+"bow": 5.6,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-27",
+"hits": 5,
+"key": "tiktokmachinelearningengineergraduatetiktokdatasearchvisualsearch2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-data-search-visual-search-2027-start-tiktok-sutrwoib",
+"posted": "2026-07-27",
+"score": 9,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok-Data-Search-Visual Search) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-trust-and-safety-2027-start-tiktok-li6gbfsh": {
+"bow": 1.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-24",
+"hits": 3,
+"key": "tiktokmachinelearningengineergraduatetiktoktrustandsafety2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-trust-and-safety-2027-start-tiktok-li6gbfsh",
+"posted": "2026-07-24",
+"score": 5,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok Trust and Safety) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-vertical-recommendation-2027-start-tiktok-plqt7dmm": {
+"bow": 3.7,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-10",
+"hits": 6,
+"key": "tiktokmachinelearningengineergraduatetiktokverticalrecommendation2027start",
+"link": "https://freehire.me/jobs/machine-learning-engineer-graduate-tiktok-vertical-recommendation-2027-start-tiktok-plqt7dmm",
+"posted": "2026-08-10",
+"score": 10,
+"title": "[Bay] TikTok — Machine Learning Engineer Graduate (TikTok Vertical Recommendation) - 2027 Start (San Jose, California)"
 },
 "https://freehire.me/jobs/machine-learning-engineer-hybrid-aptask-global-workforce-l2hizmbz": {
 "bow": 0.9,
@@ -21442,6 +21970,28 @@
 "score": 15,
 "title": "[Remote] Parallel Partners — Machine Learning (ML) Engineer, Ranking & Retrieval, Machine Learning (ML) and A (United States)"
 },
+"https://freehire.me/jobs/machine-learning-mlops-engineer-graduate-mlops-2027-start-tiktok-6bbwjtt6": {
+"bow": 1.0,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 0,
+"key": "tiktokmachinelearningmlopsengineergraduatemlops2027start",
+"link": "https://freehire.me/jobs/machine-learning-mlops-engineer-graduate-mlops-2027-start-tiktok-6bbwjtt6",
+"posted": "2026-07-31",
+"score": 0,
+"title": "[Bay] TikTok — Machine Learning MLOps Engineer Graduate (MLOps) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/machine-learning-research-engineer-graduate-monetization-technology-ads-core-global-2027-start-phd-tiktok-ppqnq3ua": {
+"bow": 4.5,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 5,
+"key": "tiktokmachinelearningresearchengineergraduatemonetizationtechnologyadscoreglobal2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-research-engineer-graduate-monetization-technology-ads-core-global-2027-start-phd-tiktok-ppqnq3ua",
+"posted": "2026-07-31",
+"score": 7,
+"title": "[Bay] TikTok — Machine Learning/Research Engineer Graduate (Monetization Technology-Ads Core Global) - 2027 Start (PhD) (San Jose, California)"
+},
 "https://freehire.me/jobs/machine-learning-researcher-24-mag-3zzstsvu": {
 "bow": 1.1,
 "desc": "<p>24-MAG</p>",
@@ -21463,6 +22013,17 @@
 "posted": "2027-01-01",
 "score": 2,
 "title": "[Remote] Career Launch — Machine Learning Researcher - New York (United States)"
+},
+"https://freehire.me/jobs/machine-learning-scientist-graduate-tiktok-trust-and-safety-2027-start-phd-tiktok-5vsk5xj4": {
+"bow": 1.4,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-24",
+"hits": 3,
+"key": "tiktokmachinelearningscientistgraduatetiktoktrustandsafety2027startphd",
+"link": "https://freehire.me/jobs/machine-learning-scientist-graduate-tiktok-trust-and-safety-2027-start-phd-tiktok-5vsk5xj4",
+"posted": "2026-07-24",
+"score": 5,
+"title": "[Bay] TikTok — Machine Learning Scientist Graduate (TikTok Trust and Safety) - 2027 Start (PhD) (San Jose, California)"
 },
 "https://freehire.me/jobs/machine-learning-scientist-ii-sr-machine-learning-scientist-clinical-prediction-iambic-therapeutics-inc-neoicwmz": {
 "bow": 2.8,
@@ -21639,6 +22200,17 @@
 "posted": "2026-12-21",
 "score": 7,
 "title": "[Bay] Echo Neurotechnologies — ML Research Engineer (Speech BCI) (San Francisco, CA)"
+},
+"https://freehire.me/jobs/neural-graphics-and-world-models-research-scientist-software-engineer-graduate-tiktok-engine-tools-2027-start-phd-tiktok-7h3lzhil": {
+"bow": 1.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 3,
+"key": "tiktokneuralgraphicsandworldmodelsresearchscientistsoftwareengineergraduatetiktokenginetools2027startphd",
+"link": "https://freehire.me/jobs/neural-graphics-and-world-models-research-scientist-software-engineer-graduate-tiktok-engine-tools-2027-start-phd-tiktok-7h3lzhil",
+"posted": "2026-07-31",
+"score": 6,
+"title": "[Bay] TikTok — Neural Graphics and World Models Research Scientist/Software Engineer Graduate (TikTok, Engine&Tools) - 2027 Start (PhD) (San Jose, California)"
 },
 "https://freehire.me/jobs/nlp-research-engineer-bright-vision-technologies-gwtpq3q3": {
 "bow": 0.4,
@@ -22465,6 +23037,61 @@
 "score": 2,
 "title": "[Remote] 24-MAG — Remote | Machine Learning Engineer — $80–$140/hour (New York, New York, United States)"
 },
+"https://freehire.me/jobs/remote-renewable-energy-ai-evaluation-engineer-contract-in-united-states-energy-jobline-attb-i2rgaz6d": {
+"bow": 0.4,
+"desc": "<p>Energy Jobline ATTB</p><p>US</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "energyjoblineattbremoterenewableenergyaievaluationengineercontractinunitedstates",
+"link": "https://freehire.me/jobs/remote-renewable-energy-ai-evaluation-engineer-contract-in-united-states-energy-jobline-attb-i2rgaz6d",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Remote] Energy Jobline ATTB — Remote Renewable Energy AI Evaluation Engineer (Contract) in , United States (US)"
+},
+"https://freehire.me/jobs/remote-senior-ai-ml-engineer-generative-ai-energy-in-united-states-energy-jobline-attb-whkwfx65": {
+"bow": 0.9,
+"desc": "<p>Energy Jobline ATTB</p><p>US</p>",
+"first_seen": "2027-01-02",
+"hits": 2,
+"key": "energyjoblineattbremotesenioraimlengineergenerativeaienergyinunitedstates",
+"link": "https://freehire.me/jobs/remote-senior-ai-ml-engineer-generative-ai-energy-in-united-states-energy-jobline-attb-whkwfx65",
+"posted": "2027-01-02",
+"score": 3,
+"title": "[Remote] Energy Jobline ATTB — Remote Senior AI/ML Engineer, Generative AI & Energy in , United States (US)"
+},
+"https://freehire.me/jobs/remote-senior-generative-ai-engineer-energy-systems-in-united-states-energy-jobline-attb-vpk2k3kq": {
+"bow": 0.3,
+"desc": "<p>Energy Jobline ATTB</p><p>US</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "energyjoblineattbremoteseniorgenerativeaiengineerenergysystemsinunitedstates",
+"link": "https://freehire.me/jobs/remote-senior-generative-ai-engineer-energy-systems-in-united-states-energy-jobline-attb-vpk2k3kq",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Remote] Energy Jobline ATTB — Remote Senior Generative AI Engineer – Energy Systems in , United States (US)"
+},
+"https://freehire.me/jobs/remote-senior-generative-ai-engineer-energy-systems-in-us-energy-jobline-attb-exqu26yj": {
+"bow": 0.2,
+"desc": "<p>Energy Jobline ATTB</p><p>Us, FR</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "energyjoblineattbremoteseniorgenerativeaiengineerenergysystemsinus",
+"link": "https://freehire.me/jobs/remote-senior-generative-ai-engineer-energy-systems-in-us-energy-jobline-attb-exqu26yj",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Remote] Energy Jobline ATTB — Remote Senior Generative AI Engineer — Energy Systems in , us (Us, FR)"
+},
+"https://freehire.me/jobs/renewable-energy-engineer-ai-evaluation-role-in-united-states-energy-jobline-attb-ifltu6ai": {
+"bow": 1.1,
+"desc": "<p>Energy Jobline ATTB</p><p>US</p>",
+"first_seen": "2027-01-02",
+"hits": 1,
+"key": "energyjoblineattbrenewableenergyengineeraievaluationroleinunitedstates",
+"link": "https://freehire.me/jobs/renewable-energy-engineer-ai-evaluation-role-in-united-states-energy-jobline-attb-ifltu6ai",
+"posted": "2027-01-02",
+"score": 2,
+"title": "[Remote] Energy Jobline ATTB — Renewable Energy Engineer AI Evaluation Role in , United States (US)"
+},
 "https://freehire.me/jobs/research-engineer-ai-evals-clera-btvuoutp": {
 "bow": 0.2,
 "desc": "<p>Clera</p><p>Palo Alto</p>",
@@ -22486,6 +23113,28 @@
 "posted": "2026-12-22",
 "score": 8,
 "title": "[Bay] IntelliPro Group Inc. — Research Engineer, Auto-labeling & Annotation (San Francisco, CA)"
+},
+"https://freehire.me/jobs/research-engineer-formal-methods-harmonic-group-ltd-oizplwbl": {
+"bow": 0.2,
+"desc": "<p>Harmonic Group Ltd</p><p>Palo Alto</p>",
+"first_seen": "2026-08-24",
+"hits": 0,
+"key": "harmonicgroupltdresearchengineerformalmethods",
+"link": "https://freehire.me/jobs/research-engineer-formal-methods-harmonic-group-ltd-oizplwbl",
+"posted": "2026-08-24",
+"score": 0,
+"title": "[Bay] Harmonic Group Ltd — Research Engineer, Formal Methods (Palo Alto)"
+},
+"https://freehire.me/jobs/research-engineer-graduate-agentic-arch-2027-start-phd-tiktok-d27ngepg": {
+"bow": 0.8,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-03",
+"hits": 1,
+"key": "tiktokresearchengineergraduateagenticarch2027startphd",
+"link": "https://freehire.me/jobs/research-engineer-graduate-agentic-arch-2027-start-phd-tiktok-d27ngepg",
+"posted": "2026-08-03",
+"score": 2,
+"title": "[Bay] TikTok — Research Engineer Graduate (Agentic Arch) - 2027 Start (PhD) (San Jose, California)"
 },
 "https://freehire.me/jobs/research-engineer-graduate-privacy-innovation-lab-2027-start-phd-tiktok-yznur2jq": {
 "bow": 1.2,
@@ -22541,6 +23190,17 @@
 "posted": "2026-12-19",
 "score": 2,
 "title": "[Bay] Raydar — Research Engineer, Post-Training (San Francisco, California, United States)"
+},
+"https://freehire.me/jobs/research-engineer-pre-training-assemblyai-wpemgpyy": {
+"bow": 0.7,
+"desc": "<p>AssemblyAI</p><p>New York City, United States</p>",
+"first_seen": "2026-12-31",
+"hits": 2,
+"key": "assemblyairesearchengineerpretraining",
+"link": "https://freehire.me/jobs/research-engineer-pre-training-assemblyai-wpemgpyy",
+"posted": "2026-12-31",
+"score": 4,
+"title": "[Remote] AssemblyAI — Research Engineer, Pre-training (New York City, United States)"
 },
 "https://freehire.me/jobs/research-engineer-privacy-and-anonymization-clera-2fp4r5hy": {
 "bow": 2.8,
@@ -22618,6 +23278,28 @@
 "posted": "2026-10-16",
 "score": 2,
 "title": "[Bay] Apple — Research Scientist/Engineer - LLM Efficiency (Santa Clara)"
+},
+"https://freehire.me/jobs/research-scientist-graduate-tiktok-data-search-search-quality-2027-start-phd-tiktok-cqdhszf3": {
+"bow": 9.3,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-23",
+"hits": 9,
+"key": "tiktokresearchscientistgraduatetiktokdatasearchsearchquality2027startphd",
+"link": "https://freehire.me/jobs/research-scientist-graduate-tiktok-data-search-search-quality-2027-start-phd-tiktok-cqdhszf3",
+"posted": "2026-07-23",
+"score": 17,
+"title": "[Bay] TikTok — Research Scientist Graduate (TikTok - Data - Search - Search Quality) - 2027 Start (PhD) (San Jose, California)"
+},
+"https://freehire.me/jobs/research-scientist-graduate-tiktok-data-search-visual-search-2027-start-phd-tiktok-wassqwfb": {
+"bow": 9.5,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-27",
+"hits": 9,
+"key": "tiktokresearchscientistgraduatetiktokdatasearchvisualsearch2027startphd",
+"link": "https://freehire.me/jobs/research-scientist-graduate-tiktok-data-search-visual-search-2027-start-phd-tiktok-wassqwfb",
+"posted": "2026-07-27",
+"score": 17,
+"title": "[Bay] TikTok — Research Scientist Graduate (TikTok - Data - Search - Visual Search) - 2027 Start (PhD) (San Jose, California)"
 },
 "https://freehire.me/jobs/research-scientist-machine-learning-llm-agentic-ai-tiktok-content-ecology-tiktok-xdqscuoa": {
 "bow": 5.1,
@@ -23213,6 +23895,17 @@
 "score": 4,
 "title": "[Remote] Optum — Senior AI ML Engineer"
 },
+"https://freehire.me/jobs/senior-ai-ml-engineer-remote-energy-innovation-in-us-energy-jobline-attb-cinoptoc": {
+"bow": 1.5,
+"desc": "<p>Energy Jobline ATTB</p><p>Us, FR</p>",
+"first_seen": "2027-01-02",
+"hits": 2,
+"key": "energyjoblineattbsenioraimlengineerremoteenergyinnovationinus",
+"link": "https://freehire.me/jobs/senior-ai-ml-engineer-remote-energy-innovation-in-us-energy-jobline-attb-cinoptoc",
+"posted": "2027-01-02",
+"score": 4,
+"title": "[Remote] Energy Jobline ATTB — Senior AI/ML Engineer – Remote Energy Innovation in , us (Us, FR)"
+},
 "https://freehire.me/jobs/senior-ai-ml-engineer-true-talent-solutions-partners-kd2udezd": {
 "bow": 3.9,
 "desc": "<p>True Talent Solutions Partners</p><p>San Francisco</p>",
@@ -23223,6 +23916,28 @@
 "posted": "2026-12-21",
 "score": 7,
 "title": "[Bay] True Talent Solutions Partners — Senior AI/ML Engineer (San Francisco)"
+},
+"https://freehire.me/jobs/senior-ai-ml-software-engineer-cvs-health-ehvgd4fw": {
+"bow": 5.2,
+"desc": "<p>CVS Health</p>",
+"first_seen": "2027-01-01",
+"hits": 10,
+"key": "cvshealthsenioraimlsoftwareengineer",
+"link": "https://freehire.me/jobs/senior-ai-ml-software-engineer-cvs-health-ehvgd4fw",
+"posted": "2027-01-01",
+"score": 18,
+"title": "[Remote] CVS Health — Senior AI/ML Software Engineer"
+},
+"https://freehire.me/jobs/senior-ai-ml-software-engineer-nuclear-data-remote-in-united-states-energy-jobline-attb-zi6frdp2": {
+"bow": 0.9,
+"desc": "<p>Energy Jobline ATTB</p><p>US</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "energyjoblineattbsenioraimlsoftwareengineernucleardataremoteinunitedstates",
+"link": "https://freehire.me/jobs/senior-ai-ml-software-engineer-nuclear-data-remote-in-united-states-energy-jobline-attb-zi6frdp2",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Remote] Energy Jobline ATTB — Senior AI/ML Software Engineer - Nuclear Data (Remote) in , United States (US)"
 },
 "https://freehire.me/jobs/senior-ai-networking-engineer-nvidia-inoptra-digital-innovations-inc-n46g22ty": {
 "bow": 0.2,
@@ -23256,6 +23971,17 @@
 "posted": "2026-12-28",
 "score": 7,
 "title": "[Remote] Jobgether — Senior AI Ops Engineer - Infrastructure (US)"
+},
+"https://freehire.me/jobs/senior-ai-performance-engineer-sambanova-cqy4fruv": {
+"bow": 1.2,
+"desc": "<p>SambaNova</p><p>San Jose, California, United States</p>",
+"first_seen": "2025-11-21",
+"hits": 2,
+"key": "sambanovasenioraiperformanceengineer",
+"link": "https://freehire.me/jobs/senior-ai-performance-engineer-sambanova-cqy4fruv",
+"posted": "2025-11-21",
+"score": 4,
+"title": "[Bay] SambaNova — Senior AI Performance Engineer (San Jose, California, United States)"
 },
 "https://freehire.me/jobs/senior-ai-platform-engineer-genesys-woek3h4c": {
 "bow": 1.3,
@@ -23807,6 +24533,17 @@
 "score": 0,
 "title": "[Remote] UnitedHealth Group — Senior Data Scientist - Remote (Minnetonka, Minnesota, USA)"
 },
+"https://freehire.me/jobs/senior-data-scientist-retention-lifecycle-calm-com-h3xwbtew": {
+"bow": 2.2,
+"desc": "<p>Calm.com</p><p>US Remote, US</p>",
+"first_seen": "2027-01-02",
+"hits": 3,
+"key": "calmcomseniordatascientistretentionlifecycle",
+"link": "https://freehire.me/jobs/senior-data-scientist-retention-lifecycle-calm-com-h3xwbtew",
+"posted": "2027-01-02",
+"score": 4,
+"title": "[Remote] Calm.com — Senior Data Scientist -  Retention & Lifecycle (US Remote, US)"
+},
 "https://freehire.me/jobs/senior-data-scientist-shipium-v2jh5kn4": {
 "bow": 3.5,
 "desc": "<p>Shipium</p><p>United States</p>",
@@ -24004,6 +24741,17 @@
 "posted": "2026-12-29",
 "score": 12,
 "title": "[Remote] Purple Drive — Senior Generative AI Engineer (Alpharetta, GA, USA)"
+},
+"https://freehire.me/jobs/senior-generative-ai-engineer-remote-energy-innovation-in-us-energy-jobline-attb-3re6s2wd": {
+"bow": 1.2,
+"desc": "<p>Energy Jobline ATTB</p><p>Us, FR</p>",
+"first_seen": "2027-01-02",
+"hits": 2,
+"key": "energyjoblineattbseniorgenerativeaiengineerremoteenergyinnovationinus",
+"link": "https://freehire.me/jobs/senior-generative-ai-engineer-remote-energy-innovation-in-us-energy-jobline-attb-3re6s2wd",
+"posted": "2027-01-02",
+"score": 3,
+"title": "[Remote] Energy Jobline ATTB — Senior Generative AI Engineer — Remote Energy Innovation in , us (Us, FR)"
 },
 "https://freehire.me/jobs/senior-hardware-engineer-ai-for-board-design-platforms-infrastructure-engineering-google-kml5nkhb": {
 "bow": 0.2,
@@ -24324,6 +25072,17 @@
 "score": 0,
 "title": "[Remote] Dell Technologies — Senior Onsite Service Engineer - AI Data Center - Oklahoma City, Oklahoma (OK, United States)"
 },
+"https://freehire.me/jobs/senior-optimization-engineer-power-markets-ai-at-tierra-in-united-states-energy-jobline-attb-ugmzmhlx": {
+"bow": 0.9,
+"desc": "<p>Energy Jobline ATTB</p><p>US</p>",
+"first_seen": "2027-01-02",
+"hits": 2,
+"key": "energyjoblineattbsenioroptimizationengineerpowermarketsaiattierrainunitedstates",
+"link": "https://freehire.me/jobs/senior-optimization-engineer-power-markets-ai-at-tierra-in-united-states-energy-jobline-attb-ugmzmhlx",
+"posted": "2027-01-02",
+"score": 2,
+"title": "[Remote] Energy Jobline ATTB — Senior Optimization Engineer - Power Markets & AI at Tierra in , United States (US)"
+},
 "https://freehire.me/jobs/senior-physical-ai-data-engineer-2100-nvidia-usa-w3szkca2": {
 "bow": 2.2,
 "desc": "<p>2100 NVIDIA USA</p><p>Santa Clara, United States</p>",
@@ -24599,6 +25358,17 @@
 "score": 13,
 "title": "[Remote] Blackbaud — Senior Software Engineer, AI Core Platform (Remote)"
 },
+"https://freehire.me/jobs/senior-software-engineer-ai-data-systems-database-infrastructure-ambient-jzv4p5dn": {
+"bow": 3.3,
+"desc": "<p>AMBIENT</p><p>Redwood City</p>",
+"first_seen": "2026-12-04",
+"hits": 6,
+"key": "ambientseniorsoftwareengineeraidatasystemsdatabaseinfrastructure",
+"link": "https://freehire.me/jobs/senior-software-engineer-ai-data-systems-database-infrastructure-ambient-jzv4p5dn",
+"posted": "2026-12-04",
+"score": 11,
+"title": "[Bay] AMBIENT — Senior Software Engineer, AI Data Systems & Database Infrastructure (Redwood City)"
+},
 "https://freehire.me/jobs/senior-software-engineer-ai-engineering-kin-insurance-4pn7wg2q": {
 "bow": 0.7,
 "desc": "<p>Kin Insurance</p><p>Remote</p>",
@@ -24863,6 +25633,17 @@
 "score": 6,
 "title": "[Remote] NBC Universal — Senior Staff AI Engineer - Mural (New York, NEW YORK, us)"
 },
+"https://freehire.me/jobs/senior-staff-ai-engineer-mural-universal-products-experiences-zng6dkvv": {
+"bow": 1.2,
+"desc": "<p>Universal Products &amp; Experiences</p>",
+"first_seen": "2026-12-23",
+"hits": 3,
+"key": "universalproductsexperiencesseniorstaffaiengineermural",
+"link": "https://freehire.me/jobs/senior-staff-ai-engineer-mural-universal-products-experiences-zng6dkvv",
+"posted": "2026-12-23",
+"score": 6,
+"title": "[Remote] Universal Products & Experiences — Senior Staff AI Engineer - Mural"
+},
 "https://freehire.me/jobs/senior-staff-ai-engineer-remote-eligible-capital-one-y5iwitvd": {
 "bow": 1.3,
 "desc": "<p>Capital One</p><p>Mc Lean</p>",
@@ -25050,6 +25831,17 @@
 "score": 6,
 "title": "[Bay] ServiceNow, Inc. — Senior Staff Software Engineer-Voice AI Agent Prompting (Santa Clara, California, USA)"
 },
+"https://freehire.me/jobs/senior-systems-safety-engineer-ai-ml-gatik-vnyg2s64": {
+"bow": 1.2,
+"desc": "<p>Gatik</p><p>Santa Clara, CA</p>",
+"first_seen": "2026-09-02",
+"hits": 0,
+"key": "gatikseniorsystemssafetyengineeraiml",
+"link": "https://freehire.me/jobs/senior-systems-safety-engineer-ai-ml-gatik-vnyg2s64",
+"posted": "2026-09-02",
+"score": 0,
+"title": "[Bay] Gatik — Senior Systems & Safety Engineer – AI/ML (Santa Clara, CA)"
+},
 "https://freehire.me/jobs/shenzhen-event-ai-sw-engineer-multiple-specializations-qualcomm-2qktlcb5": {
 "bow": 0.4,
 "desc": "<p>Qualcomm</p><p>Guangdong, China</p>",
@@ -25104,6 +25896,28 @@
 "posted": "2026-10-19",
 "score": 12,
 "title": "[Bay] Apple — SoC Machine Learning Software Engineer (Sunnyvale)"
+},
+"https://freehire.me/jobs/software-development-engineer-graduate-global-e-commerce-quality-platform-ai-test-automation-2027-start-tiktok-d2qnpw65": {
+"bow": 1.5,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-07-31",
+"hits": 2,
+"key": "tiktoksoftwaredevelopmentengineergraduateglobalecommercequalityplatformaitestautomation2027start",
+"link": "https://freehire.me/jobs/software-development-engineer-graduate-global-e-commerce-quality-platform-ai-test-automation-2027-start-tiktok-d2qnpw65",
+"posted": "2026-07-31",
+"score": 4,
+"title": "[Bay] TikTok — Software Development Engineer Graduate (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/software-development-engineer-is-t-ai-data-platforms-apple-iheh3zln": {
+"bow": 0.7,
+"desc": "<p>Apple</p><p>Shanghai</p>",
+"first_seen": "2026-10-17",
+"hits": 2,
+"key": "applesoftwaredevelopmentengineeristaidataplatforms",
+"link": "https://freehire.me/jobs/software-development-engineer-is-t-ai-data-platforms-apple-iheh3zln",
+"posted": "2026-10-17",
+"score": 4,
+"title": "[China] Apple — Software Development Engineer, IS&T Ai & Data Platforms (Shanghai)"
 },
 "https://freehire.me/jobs/software-engineer-ai-agents-koch-ywexjmx5": {
 "bow": 0.6,
@@ -25203,6 +26017,17 @@
 "posted": "2026-12-14",
 "score": 0,
 "title": "[Remote] Weekday (YC W21) — Software Engineer, AI Expert"
+},
+"https://freehire.me/jobs/software-engineer-ai-infrastructure-lvm-inference-evaluation-ambient-u3y6o26g": {
+"bow": 2.4,
+"desc": "<p>AMBIENT</p><p>Redwood City</p>",
+"first_seen": "2026-09-10",
+"hits": 8,
+"key": "ambientsoftwareengineeraiinfrastructurelvminferenceevaluation",
+"link": "https://freehire.me/jobs/software-engineer-ai-infrastructure-lvm-inference-evaluation-ambient-u3y6o26g",
+"posted": "2026-09-10",
+"score": 15,
+"title": "[Bay] AMBIENT — Software Engineer, AI Infrastructure - LVM Inference & Evaluation (Redwood City)"
 },
 "https://freehire.me/jobs/software-engineer-ai-kernels-performance-optimization-mtia-software-technical-leadership-meta-dc57cvwx": {
 "bow": 0.6,
@@ -25369,6 +26194,17 @@
 "score": 2,
 "title": "[Bay] AustinWorks — Software Engineer (Applied AI) (San Francisco Bay Area)"
 },
+"https://freehire.me/jobs/software-engineer-applied-ai-research-talentsignal-56ojqj4v": {
+"bow": 0.7,
+"desc": "<p>TalentSignal</p><p>Remote, United States; Canada</p>",
+"first_seen": "2027-01-02",
+"hits": 1,
+"key": "talentsignalsoftwareengineerappliedairesearch",
+"link": "https://freehire.me/jobs/software-engineer-applied-ai-research-talentsignal-56ojqj4v",
+"posted": "2027-01-02",
+"score": 2,
+"title": "[Remote] TalentSignal — Software Engineer, Applied AI Research (Remote, United States; Canada)"
+},
 "https://freehire.me/jobs/software-engineer-applied-ai-tjnudyk4": {
 "bow": 0.0,
 "desc": "<p>San Francisco, CA</p>",
@@ -25500,6 +26336,39 @@
 "posted": "2026-12-21",
 "score": 4,
 "title": "[Bay] Google — Software Engineer, Generative Media AI, Apparel ML (Mountain View, CA, USA; Seattle, WA, USA; New York, NY, USA)"
+},
+"https://freehire.me/jobs/software-engineer-graduate-recommendation-infrastructure-2027-start-tiktok-d3mz7fk2": {
+"bow": 2.2,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-12",
+"hits": 1,
+"key": "tiktoksoftwareengineergraduaterecommendationinfrastructure2027start",
+"link": "https://freehire.me/jobs/software-engineer-graduate-recommendation-infrastructure-2027-start-tiktok-d3mz7fk2",
+"posted": "2026-08-12",
+"score": 1,
+"title": "[Bay] TikTok — Software Engineer Graduate (Recommendation Infrastructure) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/software-engineer-graduate-tiktok-ai-search-visual-search-infra-team-2027-start-tiktok-q7yfigsx": {
+"bow": 7.0,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-10",
+"hits": 9,
+"key": "tiktoksoftwareengineergraduatetiktokaisearchvisualsearchinfrateam2027start",
+"link": "https://freehire.me/jobs/software-engineer-graduate-tiktok-ai-search-visual-search-infra-team-2027-start-tiktok-q7yfigsx",
+"posted": "2026-08-10",
+"score": 16,
+"title": "[Bay] TikTok — Software Engineer Graduate (TikTok AI Search & Visual Search Infra Team) - 2027 Start (San Jose, California)"
+},
+"https://freehire.me/jobs/software-engineer-graduate-tiktok-search-data-infra-2027-start-tiktok-tvlobeht": {
+"bow": 4.5,
+"desc": "<p>TikTok</p><p>San Jose, California</p>",
+"first_seen": "2026-08-19",
+"hits": 5,
+"key": "tiktoksoftwareengineergraduatetiktoksearchdatainfra2027start",
+"link": "https://freehire.me/jobs/software-engineer-graduate-tiktok-search-data-infra-2027-start-tiktok-tvlobeht",
+"posted": "2026-08-19",
+"score": 9,
+"title": "[Bay] TikTok — Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start (San Jose, California)"
 },
 "https://freehire.me/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation-g2i-a2eabsv2": {
 "bow": 0.0,
@@ -26105,6 +26974,28 @@
 "posted": "2026-12-23",
 "score": 4,
 "title": "[Remote] Jobgether — Sr. Software Engineer- AI and PHP (Texas)"
+},
+"https://freehire.me/jobs/sr-software-engineer-ai-first-development-las-vegas-sands-ehj5bfyf": {
+"bow": 1.7,
+"desc": "<p>Las Vegas Sands</p><p>Remote, United States</p>",
+"first_seen": "2027-01-01",
+"hits": 4,
+"key": "lasvegassandssrsoftwareengineeraifirstdevelopment",
+"link": "https://freehire.me/jobs/sr-software-engineer-ai-first-development-las-vegas-sands-ehj5bfyf",
+"posted": "2027-01-01",
+"score": 8,
+"title": "[Remote] Las Vegas Sands — Sr Software Engineer – AI-First Development (Remote, United States)"
+},
+"https://freehire.me/jobs/sr-software-engineer-ai-first-development-sands-nknmg6ci": {
+"bow": 1.7,
+"desc": "<p>sands</p><p>Remote, United States</p>",
+"first_seen": "2027-01-01",
+"hits": 4,
+"key": "sandssrsoftwareengineeraifirstdevelopment",
+"link": "https://freehire.me/jobs/sr-software-engineer-ai-first-development-sands-nknmg6ci",
+"posted": "2027-01-01",
+"score": 8,
+"title": "[Remote] sands — Sr Software Engineer - AI-First Development (Remote, United States)"
 },
 "https://freehire.me/jobs/sr-software-engineer-ai-native-sony-ih3tmg3j": {
 "bow": 0.5,
@@ -26798,6 +27689,17 @@
 "posted": "2026-12-21",
 "score": 2,
 "title": "[Bay] Commure Athelas — Staff Software Engineer, Claims & AI Billing (Mountain View, California, USA)"
+},
+"https://freehire.me/jobs/staff-software-engineer-ml-ai-calibration-652-d-wave-fwxhztry": {
+"bow": 2.4,
+"desc": "<p>D-Wave</p><p>Remote (United States)</p>",
+"first_seen": "2026-12-16",
+"hits": 5,
+"key": "dwavestaffsoftwareengineermlaicalibration652",
+"link": "https://freehire.me/jobs/staff-software-engineer-ml-ai-calibration-652-d-wave-fwxhztry",
+"posted": "2026-12-16",
+"score": 10,
+"title": "[Remote] D-Wave — Staff Software Engineer, ML/AI Calibration [652] (Remote (United States))"
 },
 "https://freehire.me/jobs/staff-software-engineer-search-platform-uber-3f73r57z": {
 "bow": 5.2,
@@ -37490,6 +38392,17 @@
 "score": 0,
 "title": "[Bay] Mara — Senior AI engineer (San Francisco, CA, USA)"
 },
+"https://www.linkedin.com/jobs/view/4365141987/": {
+"bow": 0.9,
+"desc": "<p>MeshyAI</p><p>Shanghai (Hybrid)</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "meshyaimachinelearningengineerhpc",
+"link": "https://www.linkedin.com/jobs/view/4365141987/",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[China] MeshyAI — Machine Learning Engineer – HPC (Shanghai (Hybrid))"
+},
 "https://www.linkedin.com/jobs/view/4382160826/": {
 "bow": 2.9,
 "desc": "<p>Fetch</p><p>United States (Remote)</p>",
@@ -37522,6 +38435,50 @@
 "posted": "2027-01-01",
 "score": 2,
 "title": "[Remote] 84.51˚ — Lead Data Scientist - Relevancy Sciences (P3764) (Remote available) (United States (Remote) 1 school alum)"
+},
+"https://www.linkedin.com/jobs/view/4455785794/": {
+"bow": 0.0,
+"desc": "<p>Amazon</p><p>Shanghai</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "amazonappliedscientist202627campusinternationaltechnologyteamshanghai",
+"link": "https://www.linkedin.com/jobs/view/4455785794/",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[China] Amazon — Applied Scientist (2026-27 Campus, International Technology Team), Shanghai (Shanghai)"
+},
+"https://www.linkedin.com/jobs/view/4455795075/": {
+"bow": 0.0,
+"desc": "<p>Amazon</p><p>Beijing</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "amazonappliedscientist202627campusinternationaltechnologyteambeijing",
+"link": "https://www.linkedin.com/jobs/view/4455795075/",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[China] Amazon — Applied Scientist (2026-27 Campus, International Technology Team), Beijing (Beijing)"
+},
+"https://www.linkedin.com/jobs/view/4455982826/": {
+"bow": 0.0,
+"desc": "<p>Amazon Web Services (AWS)</p><p>Santa Clara, CA</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "amazonwebservicesawsappliedscientistawsquick",
+"link": "https://www.linkedin.com/jobs/view/4455982826/",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Bay] Amazon Web Services (AWS) — Applied Scientist, AWS Quick (Santa Clara, CA)"
+},
+"https://www.linkedin.com/jobs/view/4456281702/": {
+"bow": 0.0,
+"desc": "<p>Tessera Labs</p><p>San Jose, CA (Hybrid)</p><p>$200K-$300K / year</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "tesseralabsresearchscientist",
+"link": "https://www.linkedin.com/jobs/view/4456281702/",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Bay] Tessera Labs — Research Scientist (San Jose, CA (Hybrid))"
 },
 "https://www.linkedin.com/jobs/view/4475863892/": {
 "bow": 0.0,
@@ -38730,6 +39687,17 @@
 "posted": "2026-11-09",
 "score": 6,
 "title": "[Bay] Ellipsis Health — AI Engineer (Senior Level +) (San Francisco, CA, US)"
+},
+"https://www.theantijobboard.com/startups/job/ai-evaluation-engineer-at-delta-exchange-fcc1072fc106": {
+"bow": 1.1,
+"desc": "<p>Delta Exchange</p><p>IN</p>",
+"first_seen": "2026-12-31",
+"hits": 2,
+"key": "deltaexchangeaievaluationengineer",
+"link": "https://www.theantijobboard.com/startups/job/ai-evaluation-engineer-at-delta-exchange-fcc1072fc106",
+"posted": "2026-12-31",
+"score": 3,
+"title": "[Remote] Delta Exchange — AI Evaluation Engineer (IN)"
 },
 "https://www.theantijobboard.com/startups/job/ai-evaluation-engineer-at-foodics-054fa1912c99": {
 "bow": 1.9,
@@ -41799,6 +42767,17 @@
 "posted": "2026-12-17",
 "score": 2,
 "title": "[Bay] Matter — Member of Technical Staff, Machine Learning Modeling (Sunnyvale, CA, US)"
+},
+"https://www.theantijobboard.com/startups/job/member-of-technical-staff-ml-performance-engineer-at-lucid-computing-04d11c588447": {
+"bow": 0.5,
+"desc": "<p>Lucid Computing</p><p>San Francisco, CA, US</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "lucidcomputingmemberoftechnicalstaffmlperformanceengineer",
+"link": "https://www.theantijobboard.com/startups/job/member-of-technical-staff-ml-performance-engineer-at-lucid-computing-04d11c588447",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Bay] Lucid Computing — Member of Technical Staff, ML Performance Engineer (San Francisco, CA, US)"
 },
 "https://www.theantijobboard.com/startups/job/member-of-technical-staff-ml-platform-engineer-at-preference-model-7a82e38211b5": {
 "bow": 0.2,
@@ -45298,6 +46277,17 @@
 "score": 4,
 "title": "[Bay] DoorDash — Software Engineer, ML Infrastructure (MDX) (San Francisco, CA, US | Sunnyvale, CA, US | Seattle, WA, US)"
 },
+"https://www.theantijobboard.com/startups/job/software-engineer-test-ai-and-automation-at-lyrebird-health-2b0cbcacf751": {
+"bow": 0.2,
+"desc": "<p>Lyrebird Health</p><p>GB</p>",
+"first_seen": "2026-12-09",
+"hits": 1,
+"key": "lyrebirdhealthsoftwareengineertestaiandautomation",
+"link": "https://www.theantijobboard.com/startups/job/software-engineer-test-ai-and-automation-at-lyrebird-health-2b0cbcacf751",
+"posted": "2026-12-09",
+"score": 2,
+"title": "[Remote] Lyrebird Health — Software Engineer - Test (AI and Automation) (GB)"
+},
 "https://www.theantijobboard.com/startups/job/software-engineering-agentic-ai-at-aria-networks-11abbe2391ec": {
 "bow": 2.4,
 "desc": "<p>Aria Networks</p><p>Bangalore, IN | Sunnyvale, CA, US | Bengaluru, IN</p>",
@@ -45572,6 +46562,17 @@
 "posted": "2026-09-29",
 "score": 4,
 "title": "[Bay] d-Matrix — Sr Staff Site Reliability Engineer, AI Infrastructure (Santa Clara, CA, US | Bangalore, IN)"
+},
+"https://www.theantijobboard.com/startups/job/staff-ai-engineer-at-cognna-494be6be1d72": {
+"bow": 2.1,
+"desc": "<p>COGNNA</p><p>NG</p>",
+"first_seen": "2026-12-31",
+"hits": 5,
+"key": "cognnastaffaiengineer",
+"link": "https://www.theantijobboard.com/startups/job/staff-ai-engineer-at-cognna-494be6be1d72",
+"posted": "2026-12-31",
+"score": 10,
+"title": "[Remote] COGNNA — Staff AI Engineer (NG)"
 },
 "https://www.theantijobboard.com/startups/job/staff-ai-engineer-at-drata-b2aca5613e1f": {
 "bow": 3.0,
@@ -74920,6 +75921,17 @@
 "posted": "",
 "title": "[US] Ericsson Service Architect Noida,Uttar Pradesh,India Contentsquare Senior Solution Consultant - US (remote) Los Angeles,"
 },
+"https://eworgmbh.teamtailor.com/jobs/8958980-consumer-ai-technical-sales-100-remote-m-f-d": {
+"bow": 0.0,
+"desc": "<p>cookllm · Eworgmbh Consumer AI Technical Sales (100 % remote) (m/f/d) Beijing, China</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "eworgmbhconsumeraitechnicalsales100remotemfdbeijingchina",
+"link": "https://eworgmbh.teamtailor.com/jobs/8958980-consumer-ai-technical-sales-100-remote-m-f-d",
+"posted": "",
+"score": 0,
+"title": "[CN] Eworgmbh Consumer AI Technical Sales (100 % remote) (m/f/d) Beijing, China"
+},
 "https://fedex.jibeapply.com/careers-home/jobs/RC338289": {
 "desc": "<p>cookllm · FedEx Director Data Engineering (Remote) Collierville, Tennessee, United States</p>",
 "first_seen": "2026-12-05",
@@ -75465,6 +76477,17 @@
 "link": "https://findremote.online/?job=4a90aa1f-a907-41ce-9f7e-cae4bfe1985c",
 "posted": "",
 "title": "[CN] NGS现场应用科学家"
+},
+"https://findremote.online/?job=4b14acb7-6f56-433a-9c1b-13ea907d775e": {
+"bow": 0.0,
+"desc": "<p>findremote · Cloudflare 安全工程师（亚洲） \n \n \n \n \n \n 薪资面议 \n 中国友好岗 软件与 IT 信息安全 全职 英语 \n \n 薪资面议 来源: Himalayas \n \n&lt;button class=&quot;drawer-trigger-btn px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors border border-slate-200 inline-flex items-center gap-1&quot; data-preview=&quot;4b14acb7-6f56-433</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "cloudflare",
+"link": "https://findremote.online/?job=4b14acb7-6f56-433a-9c1b-13ea907d775e",
+"posted": "",
+"score": 0,
+"title": "[CN] Cloudflare 安全工程师（亚洲）"
 },
 "https://findremote.online/?job=4dacd3b2-17ee-4313-9d9e-54f793470007": {
 "bow": 0.0,
@@ -77140,6 +78163,17 @@
 "score": 0,
 "title": "[US] Staff DevOps Eng Ad Hoc Â·"
 },
+"https://freshremoteroles.com/jobs/adaptive-innovations-general-manager-xvbjs0zw7q": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · General Manager Adaptive Innovations Â· Posted 1 January 2027 Remote United States Salary not stated We are fixing US healthcare by building an AI-native physical care platform, starting with home health. Home health is a $140B industry generating less than $10B in EBITDA - roughly 40% of revenue is...</p>",
+"first_seen": "2027-01-01",
+"hits": 0,
+"key": "generalmanageradaptiveinnovations",
+"link": "https://freshremoteroles.com/jobs/adaptive-innovations-general-manager-xvbjs0zw7q",
+"posted": "2027-01-01",
+"score": 0,
+"title": "[US] General Manager Adaptive Innovations Â·"
+},
 "https://freshremoteroles.com/jobs/adapty-io-gtm-lead-us-w4m6fvzvr6": {
 "desc": "<p>freshremoteroles · GTM Lead, US Adapty.io Â· Posted 5 December 2026 Remote Worldwide $140,000 - $180,000 a year More than 30,000 subscription apps run on Adapty: $5B in revenue tracked, 4B users served, 80B API calls a month. That&#x27;s one of the richest datasets in the app economy. Our mission is simple: make... RevenueCat</p>",
 "first_seen": "2026-12-05",
@@ -77493,6 +78527,28 @@
 "score": 0,
 "title": "[US] Founding AI/ML Engineer Clera Â·"
 },
+"https://freshremoteroles.com/jobs/clera-founding-sales-development-representative-16a2ds0gn0": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Founding Sales Development Representative Clera Â· Posted 2 January 2027 Remote United States $60,000 - $70,000 a year Join an early-stage AI recruiting services company as a founding sales development representative. You will build new client relationships by introducing the company&#x27;s services to startup founders and...</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "foundingsalesdevelopmentrepresentativeclera",
+"link": "https://freshremoteroles.com/jobs/clera-founding-sales-development-representative-16a2ds0gn0",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Founding Sales Development Representative Clera Â·"
+},
+"https://freshremoteroles.com/jobs/clera-head-of-growth-p9qexxej7q": {
+"bow": 0.5,
+"desc": "<p>freshremoteroles · Head of Growth Clera Â· Posted 2 January 2027 Remote United States $170,000 - $230,000 a year Lead growth for a fintech serving trade businesses with international payments and business spending tools. You will build the acquisition engine that expands the client base and creates new sources...</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "headofgrowthclera",
+"link": "https://freshremoteroles.com/jobs/clera-head-of-growth-p9qexxej7q",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Head of Growth Clera Â·"
+},
 "https://freshremoteroles.com/jobs/clera-medicinal-chemist-business-development-1mz9rq7t4j": {
 "bow": 0.0,
 "desc": "<p>freshremoteroles · Medicinal Chemist, Business Development Clera Â· Posted 20 December 2026 Remote United States $70,000 - $350,000 a year A biotech company developing an in silico phenotypic screening platform is seeking a Medicinal Chemist, Business Development. You will connect the platform&#x27;s capabilities with biotech and... Browse all 6,024 remote jobs &lt;div class=&quot;mx-auto grid max-w-content gap-8 px-4 lg:px-6 xl:grid-cols-4 pt-</p>",
@@ -77599,6 +78655,17 @@
 "posted": "2026-12-01",
 "score": 0,
 "title": "[US] Regional Sales Director - Commercial, Denver ClickHouse Â·"
+},
+"https://freshremoteroles.com/jobs/clickhouse-staff-product-manager-connectors-r2n8hj90aa": {
+"bow": 0.2,
+"desc": "<p>freshremoteroles · Staff Product Manager, Connectors ClickHouse Â· Posted 2 January 2027 Remote United States $220,000 - $290,000 a year We&#x27;re hiring a Product Manager to own connectors at ClickHouse. This role owns how data moves in and out of ClickHouse through the open source tools data teams already run: Kafka Connect, Spark... dbt , Kafka , Spark + 6 more technologies</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "staffproductmanagerconnectorsclickhouse",
+"link": "https://freshremoteroles.com/jobs/clickhouse-staff-product-manager-connectors-r2n8hj90aa",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Staff Product Manager, Connectors ClickHouse Â·"
 },
 "https://freshremoteroles.com/jobs/colibri-group-national-account-executive-hospital-65znwrpssz": {
 "bow": 0.2,
@@ -77757,6 +78824,17 @@
 "posted": "2026-12-23",
 "score": 0,
 "title": "[US] Marketing Manager EasySoftGroup Â·"
+},
+"https://freshremoteroles.com/jobs/eliseai-field-enablement-specialist-housing-3ymt0jbahc": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Field Enablement Specialist | Housing EliseAI Â· Posted 2 January 2027 Remote United States $70,000 - $110,000 a year At EliseAI, we&#x27;re improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they... G</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "fieldenablementspecialisthousingeliseai",
+"link": "https://freshremoteroles.com/jobs/eliseai-field-enablement-specialist-housing-3ymt0jbahc",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Field Enablement Specialist | Housing EliseAI Â·"
 },
 "https://freshremoteroles.com/jobs/ent-senior-browser-extension-engineer-6266nq93r9": {
 "desc": "<p>freshremoteroles · Senior Browser Extension Engineer Ent Â· Posted 5 December 2026 Remote Canada United States Salary not stated Ent is the intent-aware workspace security platform for securing human and AI-driven work. Built to protect productivity, the new attack surface, Ent understands not just what users and agents do but... TypeScript , GitHub Actions , GitHub + 3 more technologies</p>",
@@ -78693,6 +79771,17 @@
 "score": 0,
 "title": "[US] Sr. Director, Head of Platform & Data Accounting Payward Â·"
 },
+"https://freshremoteroles.com/jobs/pear-vc-growth-marketer-india-nwkx11bq5k": {
+"bow": 0.3,
+"desc": "<p>freshremoteroles · Growth Marketer (India) Pear VC Â· Posted 2 January 2027 Remote India Salary not stated Bangalore, in office Â· Full-time Â· Reports to the CEO Optexity builds AI for medical practices, clinics and hospitals in the US. Our flagship product, mdreasoning.com, helps doctors find information...</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "growthmarketerindiapearvc",
+"link": "https://freshremoteroles.com/jobs/pear-vc-growth-marketer-india-nwkx11bq5k",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Growth Marketer (India) Pear VC Â·"
+},
 "https://freshremoteroles.com/jobs/pomelo-care-lead-advanced-practice-provider-womens-health-and-primary-wpnsywsy78": {
 "bow": 0.0,
 "desc": "<p>freshremoteroles · Lead Advanced Practice Provider, Women&#x27;s Health &amp; Primary Care Pomelo Care Â· Posted 22 December 2026 Remote United States $135,000 - $145,000 a year Pomelo Care is the leading virtual medical practice for women and children, providing care across pregnancy, postpartum, pediatrics, menopause, and perimenopause. We combine proactive, 24/7 clinical...</p>",
@@ -79282,6 +80371,28 @@
 "score": 0,
 "title": "[US] IT & Security Operations Manager Tembo Health Â·"
 },
+"https://freshremoteroles.com/jobs/terac-audit-professionals-paid-review-of-financial-controls-v3zxf3byx9": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Audit Professionals: Paid Review of Financial Controls Terac Â· Posted 2 January 2027 Remote India $100 an hour We&#x27;re running a paid study on corporate audit practices, focusing specifically on internal financial controls. Getting accurate assessments of synthetic financial scenarios helps us understand how...</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "auditprofessionalspaidreviewoffinancialcontrolsterac",
+"link": "https://freshremoteroles.com/jobs/terac-audit-professionals-paid-review-of-financial-controls-v3zxf3byx9",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Audit Professionals: Paid Review of Financial Controls Terac Â·"
+},
+"https://freshremoteroles.com/jobs/terac-manufacturing-procurement-professionals-feedback-on-hggnjsjz4m": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Manufacturing Procurement Professionals: Feedback on Purchasing Scenarios Terac Â· Posted 2 January 2027 Remote United States $150 an hour We&#x27;re running a paid study on plant purchasing and receiving workflows. Our goal is to determine if realistic scenarios and sample records from a synthetic manufacturing company match actual industry...</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "manufacturingprocurementprofessionalsfeedbackonpurchasingscenariosterac",
+"link": "https://freshremoteroles.com/jobs/terac-manufacturing-procurement-professionals-feedback-on-hggnjsjz4m",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Manufacturing Procurement Professionals: Feedback on Purchasing Scenarios Terac Â·"
+},
 "https://freshremoteroles.com/jobs/terac-us-based-cpas-paid-ai-training-for-accounting-tasks-1ag3tgtj4x": {
 "desc": "<p>freshremoteroles · US-Based CPAs: Paid AI Training for Accounting Tasks Terac Â· Posted 13 December 2026 Remote United States $70 an hour We are running a paid study to improve how artificial intelligence handles professional accounting workflows. By having licensed experts complete and review accounting tasks, we can train these models...</p>",
 "first_seen": "2026-12-13",
@@ -79573,6 +80684,17 @@
 "link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-member-of-technical-staff-research-scientist-56cjkhcydh",
 "posted": "2026-12-04",
 "title": "[US] Member of Technical Staff, Research Scientist True Talent Solutions Partners Â·"
+},
+"https://freshremoteroles.com/jobs/true-talent-solutions-partners-partner-or-of-counsel-lihtc-9xdpbnt1mv": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · Partner or Of Counsel, LIHTC True Talent Solutions Partners Â· Posted 2 January 2027 Remote United States $300,000 - $400,000 a year Lead complex affordable housing transactions with a focus on Low-Income Housing Tax Credit (LIHTC) structures. This senior role combines hands-on deal leadership, client relationship management, and... T</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "partnerorofcounsellihtctruetalentsolutionspartners",
+"link": "https://freshremoteroles.com/jobs/true-talent-solutions-partners-partner-or-of-counsel-lihtc-9xdpbnt1mv",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] Partner or Of Counsel, LIHTC True Talent Solutions Partners Â·"
 },
 "https://freshremoteroles.com/jobs/true-talent-solutions-partners-product-lead-agentic-personalization-j8fpvh7qrb": {
 "bow": 2.4,
@@ -80099,6 +81221,17 @@
 "posted": "2026-12-25",
 "score": 0,
 "title": "[CN] Senior Data Analyst - Publishing - CHINA Voodoo Â·"
+},
+"https://freshremoteroles.com/jobs/vultr-people-operations-coordinator-g5rte6zs4x": {
+"bow": 0.0,
+"desc": "<p>freshremoteroles · People Operations Coordinator Vultr Â· Posted 2 January 2027 Remote India Salary not stated Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center... Google Workspace , Sheets</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "peopleoperationscoordinatorvultr",
+"link": "https://freshremoteroles.com/jobs/vultr-people-operations-coordinator-g5rte6zs4x",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Global] People Operations Coordinator Vultr Â·"
 },
 "https://freshremoteroles.com/jobs/wealthbox-implementation-consultant-vfwad174e2": {
 "desc": "<p>freshremoteroles · Implementation Consultant Wealthbox Â· Posted 11 December 2026 Remote United States Salary not stated Wealthbox is the #1 CRM software platform for financial advisors: rated #1 by the people who use it and #1 in market share. Tens of thousands of advisors and their teams run their day on it, and our... Zendesk</p>",
@@ -82947,6 +84080,17 @@
 "posted": "",
 "score": 0,
 "title": "[US] Deepgram Research Staff, Voice AI Foundations USA - Remote Aledade VP, Product (AI Go-to-Market) Remote, United States"
+},
+"https://jobs.ashbyhq.com/EliseAI/107686b2-98cb-4b9a-94c7-8ba0612c9d47/application": {
+"bow": 0.1,
+"desc": "<p>cookllm · EliseAI Strategy and Operations, Future Platforms Associate/Sr Associate | Housing New York City EWOR GmbH AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d) Princeton, New Jersey, United States EWOR GmbH AI Infrastructure Co-Founder / CEO (100 % remote) (m/f/d) Remote job EWOR GmbH AI Co-Founder / COO (100 % remote) (m/f/d) Provo, Utah, United States EWOR GmbH Applied AI Co-Founder / CEO (100 % remote) (m/f/d) Austin, Texas, United States EWOR GmbH Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) Lucknow, Uttar Pradesh, India EWOR GmbH AI Co-Founder /</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "eliseaistrategyandoperationsfutureplatformsassociatesrassociatehousingnewyorkcityeworgmbhairesearchl",
+"link": "https://jobs.ashbyhq.com/EliseAI/107686b2-98cb-4b9a-94c7-8ba0612c9d47/application",
+"posted": "",
+"score": 0,
+"title": "[US] EliseAI Strategy and Operations, Future Platforms Associate/Sr Associate | Housing New York City EWOR GmbH AI Research L"
 },
 "https://jobs.ashbyhq.com/Forward%20Financing/9f4522e5-e788-4445-9d8d-35b0e67c1387/application": {
 "bow": 0.0,
@@ -95251,6 +96395,17 @@
 "score": 0,
 "title": "[US/Global] Expensify: Customer Success Manager"
 },
+"https://weworkremotely.com/remote-jobs/f6-data-solutions-billing-specialist": {
+"bow": 0.1,
+"desc": "<p>weworkremotely · North America Only · Management and Finance</p>",
+"first_seen": "2026-12-30",
+"hits": 0,
+"key": "f6datasolutionsbillingspecialist",
+"link": "https://weworkremotely.com/remote-jobs/f6-data-solutions-billing-specialist",
+"posted": "2026-12-30",
+"score": 0,
+"title": "[US] F6 Data Solutions: Billing Specialist"
+},
 "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php": {
 "bow": 0.3,
 "desc": "<p>weworkremotely · Anywhere in the World · Customer Support</p>",
@@ -95820,6 +96975,17 @@
 "score": 0,
 "title": "[Global] Knack: Cloud Engineer"
 },
+"https://weworkremotely.com/remote-jobs/knock-loan-servicing-specialist-remote": {
+"bow": 0.6,
+"desc": "<p>weworkremotely · Anywhere in the World · Management and Finance</p>",
+"first_seen": "2026-12-31",
+"hits": 0,
+"key": "knockloanservicingspecialistremote",
+"link": "https://weworkremotely.com/remote-jobs/knock-loan-servicing-specialist-remote",
+"posted": "2026-12-31",
+"score": 0,
+"title": "[Global] Knock: Loan Servicing Specialist - Remote"
+},
 "https://weworkremotely.com/remote-jobs/lakeshore-talent-payroll-and-billing-specialist-contract": {
 "bow": 0.2,
 "desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
@@ -96370,6 +97536,17 @@
 "score": 2,
 "title": "[US] NVIDIA: Senior Infrastructure Engineer, Kubernetes Platform – EDA"
 },
+"https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud": {
+"bow": 0.3,
+"desc": "<p>weworkremotely · USA Only · Full-Stack Programming</p>",
+"first_seen": "2026-12-31",
+"hits": 2,
+"key": "nvidiaseniorperformanceengineerdgxcloud",
+"link": "https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud",
+"posted": "2026-12-31",
+"score": 3,
+"title": "[US] NVIDIA: Senior Performance Engineer - DGX Cloud"
+},
 "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud": {
 "bow": 0.4,
 "desc": "<p>weworkremotely · USA Only · DevOps and Sysadmin</p>",
@@ -96565,6 +97742,17 @@
 "posted": "2026-12-15",
 "score": 0,
 "title": "[US] Oscar Health: Senior Analyst, Payment Integrity"
+},
+"https://weworkremotely.com/remote-jobs/oura-accounts-receivable-manager": {
+"bow": 0.4,
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-31",
+"hits": 1,
+"key": "uraaccountsreceivablemanager",
+"link": "https://weworkremotely.com/remote-jobs/oura-accounts-receivable-manager",
+"posted": "2026-12-31",
+"score": 1,
+"title": "[US] ŌURA: Accounts Receivable Manager"
 },
 "https://weworkremotely.com/remote-jobs/oura-business-manager-product-pricing-forecasting": {
 "bow": 0.8,
@@ -97900,6 +99088,17 @@
 "score": 0,
 "title": "[US] TRM Labs: Senior Product Manager, Data Product & Integrations"
 },
+"https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us": {
+"bow": 0.9,
+"desc": "<p>weworkremotely · USA Only · Full-Stack Programming</p>",
+"first_seen": "2026-12-31",
+"hits": 1,
+"key": "trmlabsseniorsoftwareengineerdatagovernanceus",
+"link": "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us",
+"posted": "2026-12-31",
+"score": 2,
+"title": "[US] TRM Labs: Senior Software Engineer, Data Governance (US)"
+},
 "https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks": {
 "bow": 0.2,
 "desc": "<p>weworkremotely · Anywhere in the World 🇬🇧 United Kingdom of Great Britain and Northern Ireland, 🇸🇬 Singapore, and 🇺🇸 United States of America · All Other Remote</p>",
@@ -97932,6 +99131,17 @@
 "posted": "2026-12-22",
 "score": 8,
 "title": "[US] TTEC Digital: Senior Manager, Data Engineering"
+},
+"https://weworkremotely.com/remote-jobs/turbine-finance-structured-credit-associate-private-markets": {
+"bow": 1.3,
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-31",
+"hits": 1,
+"key": "turbinefinancestructuredcreditassociateprivatemarkets",
+"link": "https://weworkremotely.com/remote-jobs/turbine-finance-structured-credit-associate-private-markets",
+"posted": "2026-12-31",
+"score": 1,
+"title": "[US] Turbine Finance: Structured Credit Associate - Private Markets"
 },
 "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada": {
 "bow": 0.4,
@@ -98217,6 +99427,17 @@
 "posted": "2026-12-14",
 "score": 0,
 "title": "[US] Vultr: Senior Network Engineer - Peering & Interconnection"
+},
+"https://weworkremotely.com/remote-jobs/warrcloud-deployment-project-manager": {
+"bow": 0.3,
+"desc": "<p>weworkremotely · USA Only · Management and Finance</p>",
+"first_seen": "2026-12-30",
+"hits": 0,
+"key": "warrclouddeploymentprojectmanager",
+"link": "https://weworkremotely.com/remote-jobs/warrcloud-deployment-project-manager",
+"posted": "2026-12-30",
+"score": 0,
+"title": "[US] WarrCloud: Deployment Project Manager"
 },
 "https://weworkremotely.com/remote-jobs/wilson-language-training-professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position": {
 "bow": 0.7,
@@ -100781,6 +102002,17 @@
 "posted": "2026-12-07",
 "title": "[US] CAD工程师 - 完全远程 | 每小时最高$60 Mercor"
 },
+"https://yuanchengdao.com/job/cloud-data-architect-location-100-remote-esrhealthcare-and-exec-staff-recruiters-757848": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 云数据架构师 \n ESRhealthcare and EXEC STAFF RECRUITERS \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 云数据架构师\n\n地点：100% 远程\n\n\n\n经验要求\n\n计算机科学、工程或相关领域的学士学位，以及10年以上企业数据工程、数据仓库架构或云数据架构的经验，具有向架构所有权和技术领导角色的明显进展。\n\n证明有设计和拥有端到端数据架构的经验，包括本地、云和混合环境——不仅仅是实施他人定义的架构。\n\n对混合数据生态系统有深刻理解，包括：\n\n本地和云数据平台的共存\n\n在环境之间移动、同步和管理数据的策略\n\n设计支持逐步迁移而非提升和转移的架构\n\n强大的数据仓库和湖屋架构专业知识，包括：\n\n设计和操作青铜/白银/黄金数据层\n\n在多个仓库（本地和云）之间混合和联合数据\n\n支持受管的分析、语义层和企业报告\n\n高级数据建模技能，具有设计以下内容的实… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;rou</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "esrhealthcareandexecstaffrecruiters",
+"link": "https://yuanchengdao.com/job/cloud-data-architect-location-100-remote-esrhealthcare-and-exec-staff-recruiters-757848",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] 云数据架构师 ESRhealthcare and EXEC STAFF RECRUITERS"
+},
 "https://yuanchengdao.com/job/cloud-devops-engineer-100-remote-apetan-consulting-739326": {
 "desc": "<p>yuanchengdao · 云 DevOps 工程师 100% 远程 \n Apetan Consulting \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 / 合同 \n \n \n \n \n \n \n 查看人数 \n \n 10小时前 \n \n \n\n \n \n 10小时前\n \n \n \n\n \n \n 云 DevOps 工程师\n\n100% 远程\n\n职位概述\n\n我们正在寻找一位云 DevOps 工程师，负责设计、实施和维护云基础设施、部署管道和自动化流程。该角色将帮助改善应用程序的部署、可靠性、可扩展性、安全性和运营效率。\n\n主要职责\n设计、部署和管理 AWS、Azure 或 GCP 上的云基础设施。\n开发和维护应用程序部署的 CI/CD 管道。\n使用基础设施即代码 (IaC) 工具自动化基础设施的供应和配置。\n管理云环境、虚拟机、容器及相关服务。\n与开发和运维团队合作，改善部署和发布流程。\n实施监控、日志记录、警报和性能管理。\n管理 Docker 和 Kubernetes 等容器平台。\n使用脚本和 DevOps 工具自动化操作任务… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;d</p>",
 "first_seen": "2026-12-05",
@@ -101132,6 +102364,17 @@
 "link": "https://yuanchengdao.com/job/devops-engineer-u-s-remote-rxdiet-745771",
 "posted": "2026-12-07",
 "title": "[US] DevOps工程师 - 美国远程 RxDiet"
+},
+"https://yuanchengdao.com/job/devops-engineer-us-remote-motorola-solutions-inc-757840": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · DevOps工程师（美国远程） \n Motorola Solutions Inc \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥70万 - ¥84万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 公司概述\n\n在摩托罗拉解决方案公司，我们相信一切都始于我们的员工。我们是一个全球紧密团结的社区，团结在一起，努力帮助让每个人在任何地方都更安全。我们构建和连接技术，以帮助保护人们、财产和地方。我们的解决方案促进了对更安全的社区、更安全的学校、更安全的医院、更安全的企业，最终更安全的国家至关重要的协作。与一个重要的职业联系在一起，帮助我们建设一个更安全的未来。\n\n部门概述\n\nIT产品赋能团队作为我们全球研发组织的工程力量倍增器，赋能超过8000名多学科的软件和硬件工程师快速创新并自信交付。我们通过现代化工具链、简化敏捷工作流程和在复杂的全球生态系统中工程化可扩展平台解决方案，消除开发者体验中的摩擦。\n\n我们使命的核心支柱是领导技术整合… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-li</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "devopsmotorolasolutionsinc",
+"link": "https://yuanchengdao.com/job/devops-engineer-us-remote-motorola-solutions-inc-757840",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US/Global] DevOps工程师（美国远程） Motorola Solutions Inc"
 },
 "https://yuanchengdao.com/job/embedded-systems-engineer-us-citizen-required-remote-the-ranger-group-747918": {
 "desc": "<p>yuanchengdao · 嵌入式系统工程师 - 需要美国公民 (远程) \n The Ranger Group \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n The Ranger Group是一家领先的美国工程解决方案提供商，服务于航空航天与国防、医疗设备、电子和工业制造等行业的公司，目前正在为我们在美国的一家航空航天客户寻找一名嵌入式系统工程师，担任合同角色。该角色要求新员工100%远程工作。\n\n** 必须是美国公民\n** 不接受公司与公司候选人\n\n职位名称：航空航天嵌入式系统工程师\n地点：远程（基于美国）\n经验水平：初级到中级（3-12年经验）\n\n关于该角色：\n\n我们正在寻找一位才华横溢的航空航天嵌入式系统工程师，加入一个在航空航天行业从事前沿项目的动态团队。这是一个远程机会，您将负责开发和测试嵌入式系统，确保设计和性能的最高质量。理想的候选人应具有航空航天领域的经验，并对安全关键标… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
@@ -102232,6 +103475,17 @@
 "score": 0,
 "title": "[US] 产品经理（有偿，远程，仅限美国）· 每小时100美元 TalentBySam"
 },
+"https://yuanchengdao.com/job/product-manager-part-time-remote-fixed-term-contract-feeld-757912": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 产品经理（兼职，远程，固定期限合同） \n Feeld \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 20分钟前 \n \n \n\n \n \n 20分钟前\n \n \n \n\n \n \n 在Feeld，我们正在创造一个每个人都能更亲密地与彼此和自己联系的世界。我们正在构建一个包容性的人本产品，并寻找一位产品经理加入我们的远程团队，帮助提升人类在性和关系方面的体验。\n\n您将负责推动Feeld的Web产品路线图，帮助更多潜在成员理解Feeld的价值，并成功从网站转移到应用程序。\n\n要适合这个角色，您应该有拥有和交付Web产品体验的经验，理想情况下是在以消费者或增长为重点的环境中。您将能够独立工作，利用数据做出决策，并与设计、工程、市场营销和其他利益相关者紧密合作，以快速从机会转向影响。\n\n您将做的事情：负责Feeld的Web路线图和待办事项的日常产品管理，将战略优先事项和增长机会转化为明确的产品需求、用户故事和验收标准。… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n &lt;/di</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "feeld",
+"link": "https://yuanchengdao.com/job/product-manager-part-time-remote-fixed-term-contract-feeld-757912",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] 产品经理（兼职，远程，固定期限合同） Feeld 新"
+},
 "https://yuanchengdao.com/job/product-manager-product-innovation-remote-csaa-insurance-services-inc-733720": {
 "desc": "<p>yuanchengdao · 产品经理，产品创新 - 远程 \n CSAA Insurance Services, Inc. \n \n \n \n 🇺🇸 亚利桑那, 美国 \n ⏱ 全职 \n 💰 ¥93.6万 - ¥124.8万/年 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n 外部候选人：为了正确处理您的申请，请在申请之前登录。\n\n内部候选人：请访问Workday并点击“查找工作”链接。\n\n感谢您考虑与我们合作的机会！\n\n职位名称\n\n产品经理，产品创新 - 远程\n\n招聘编号\n\nR8117 产品经理，产品创新 - 远程（开放）\n\n地点\n\n亚利桑那州 - 家庭远程工作者\n\n其他地点\n\n阿拉巴马州 - 家庭远程工作者，阿拉巴马州 - 家庭远程工作者，阿肯色州 - 家庭远程工作者，加利福尼亚州 - 家庭远程工作者，科罗拉多州 - 家庭远程工作者，康涅狄格州 - 家庭远程工作者，特拉华州 - 家庭远程工作者，哥伦比亚特区 - 家庭远程工作者，佛罗里达州 - 家庭远程工作者，乔治亚州 - 家庭远程工作者，爱达荷州 -… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;</p>",
 "first_seen": "2026-12-04",
@@ -102880,6 +104134,17 @@
 "posted": "2026-12-24",
 "score": 0,
 "title": "[US] 远程AWS平台工程师，生产基础设施 Jobfern"
+},
+"https://yuanchengdao.com/job/remote-azure-data-engineer-technet-it-recruitment-757884": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · Azure 数据工程师 \n TechNET IT Recruitment \n \n \n \n 🇬🇧 伦敦, 英国 \n ⏱ 全职 \n 💰 最高 ¥3.5k/天 \n 📍 仅限英国 \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n Azure 数据工程师\n 英国 - 伦敦\n\n 发布日期：2026年3月4日\n\n\n\n\n 薪资：每日 £0.00 至 £500.00 \n\n ID：37235_BH\n\n\n\n\n\n\n Azure 数据工程师（合同）地点：远程（基于英国）费率：每日 £500.00 超出 IR35 开始日期：尽快 我们正在与一家全球制药和生命科学组织合作，寻求一位经验丰富的 Azure 数据工程师以合同形式加入。这是一个在高度监管和影响深远的行业中为大规模数据驱动的项目做出贡献的绝佳机会。角色 您将在设计、构建和优化 Azure 上的可扩展数据解决方案中发挥关键作用。在一个协作的数据团队中，您将帮助交付支持分析、研究和业务关键决策的强大数据管道和架构。主要职责… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "azuretechnetitrecruitment",
+"link": "https://yuanchengdao.com/job/remote-azure-data-engineer-technet-it-recruitment-757884",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Global] Azure 数据工程师 TechNET IT Recruitment"
 },
 "https://yuanchengdao.com/job/remote-azure-linux-paas-platform-engineer-conduent-747369": {
 "desc": "<p>yuanchengdao · Azure Linux 和 PaaS 平台工程师 \n Conduent \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥58.5万 - ¥76.5万/年 \n \n \n \n \n \n 查看人数 \n \n 47分钟前 \n \n \n\n \n \n 47分钟前\n \n \n \n\n \n \n 通过我们专注的员工，Conduent 代表财富 100 强公司和 500 多个政府提供关键任务服务和解决方案，为我们的客户和数百万依赖他们的人创造卓越的成果。您有机会亲自成长，做出改变，并成为一个重视个体差异的文化的一部分。\n\n关于该角色\n\n我们正在寻找一位经验丰富的 Azure Linux 和 PaaS 平台工程师，负责管理、监控、故障排除和优化基于 Linux 的工作负载和 Azure 平台服务。理想的候选人将具备强大的 Linux 系统管理经验、动手的 Azure IaaS 和 PaaS 知识、自动化技能、安全意识，以及支持基础设施、网络、身份、监控和托管平台服务的应用团队的能力。\n\n职责\n\n• 支持在 Azure IaaS… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;2&quot; d=&quot;M5 15l7-7 7</p>",
@@ -103810,6 +105075,17 @@
 "link": "https://yuanchengdao.com/job/remote-email-designer-virtustant-746999",
 "posted": "2026-12-10",
 "title": "[US] 电子邮件设计师 Virtustant"
+},
+"https://yuanchengdao.com/job/remote-embedded-java-software-engineer-jobfern-757837": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · [远程] 嵌入式Java软件工程师 \n Jobfern \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 3小时前 \n \n \n\n \n \n 3小时前\n \n \n \n\n \n \n 注意：该职位为远程工作，开放给美国的候选人。知名公司是智能气候和能源解决方案的领导者，致力于创新和可持续发展。他们正在寻找一名嵌入式Java软件开发人员，负责设计、开发和维护基于Java的嵌入式系统固件解决方案，确保满足性能和功能要求，同时与工程团队协作。\n\n\n职责\n\n使用敏捷方法开发和维护基于Java的嵌入式固件解决方案编写和维护与低级硬件组件（例如传感器、执行器、通信协议）交互的Java固件参与项目规划，通过调查嵌入式系统挑战的解决方案并提供准确的估算来参与项目规划与硬件和系统工程团队协作，确保固件与嵌入式硬件组件的顺利集成确保嵌入式固件满足时序和性能要求使用测试驱动开发（TDD）方法编写单元和功能测试，确保固件的质量和可靠性使… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n &lt;/d</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "javajobfern",
+"link": "https://yuanchengdao.com/job/remote-embedded-java-software-engineer-jobfern-757837",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] [远程] 嵌入式Java软件工程师 Jobfern"
 },
 "https://yuanchengdao.com/job/remote-embedded-linux-engineer-hexwired-recruitment-engineering-and-tech-recruitment-sp-719596": {
 "desc": "<p>yuanchengdao · 嵌入式Linux工程师 \n Hexwired Recruitment - Engineering and Tech Recruitment Specialists \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n 4小时前 \n \n \n\n \n \n 4小时前\n \n \n \n\n \n \n 嵌入式Linux工程师职位 - 完全远程 | 薪资：£65k\n\nHexwired Recruitment正在为一家快速扩张的解决方案提供商招聘。现在，他们正在寻找一名嵌入式Linux工程师，以帮助为各行业的客户交付关键项目！您将作为一个小型开发团队的一部分，利用行业最新技术工作。\n\n该公司扩展以满足客户的需求。他们寻求一名对Linux内核驱动程序以及BSP和引导加载程序开发特别感兴趣的嵌入式Linux工程师。您将成为一个小型开发团队的一部分，远程工作。这是一个完全远程的嵌入式Linux角色，与全球客户合作。\n\n嵌入式Linux工程师职位所需的关键经验：\n\n3年以上商业软件经验\n良好的商业嵌入式Linux经验\n开发Linux驱动程序的… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n T</p>",
@@ -106724,6 +108000,17 @@
 "score": 0,
 "title": "[Global] 高级游戏开发者（游戏体验、用户界面、动画、视觉特效） - Paper.io2 Voodoo"
 },
+"https://yuanchengdao.com/job/remote-senior-game-software-engineer-monopoly-go-scopely-757893": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 高级游戏软件工程师 — 大富翁 GO! \n Scopely \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 1小时前 \n \n \n\n \n \n 1小时前\n \n \n \n\n \n \n Scopely正在寻找一位高级游戏软件工程师加入我们的大富翁 GO!团队。该职位可以在英国远程工作，或在巴塞罗那或塞维利亚以混合方式工作，每周三天在办公室。\n\n大富翁 GO!是一个全球现象，也是历史上最大的移动游戏发布，吸引了全球数百万玩家。\n\n在Scopely，我们非常关心我们所做的事情，并希望每天都能激励游戏——无论是在我们与才华横溢的同事们一起工作的环境中，还是通过我们与社区的深厚联系。我们是一个全球游戏爱好者团队，致力于开发、发布和创新游戏行业，每天连接数百万玩家。\n\n大富翁 GO!技术团队构建了游戏系统和工程能力，为数百万玩家提供可靠、响应迅速的体验。我们正在寻找一位具有强大软件设计和架构技能的高级移动游戏工程师，能够跨越… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "goscopely",
+"link": "https://yuanchengdao.com/job/remote-senior-game-software-engineer-monopoly-go-scopely-757893",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[Global] 高级游戏软件工程师 — 大富翁 GO! Scopely"
+},
 "https://yuanchengdao.com/job/remote-senior-information-security-engineer-nike-737482": {
 "desc": "<p>yuanchengdao · 高级信息安全工程师 \n Nike \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥74.6万 - ¥149.2万/年 \n \n \n \n \n \n 查看人数 \n \n 8小时前 \n \n \n\n \n \n 8小时前\n \n \n \n\n \n \n 该职位开放远程工作，南达科他州、佛蒙特州和西弗吉尼亚州除外。\n\n\n\n该职位的年薪范围从我们最低地理市场的107,700美元到我们最高地理市场的212,600美元。实际薪资将根据候选人的地点、资格、技能和经验而有所不同。\n\n有关福利的信息可以在这里找到。\n\n\n\n\n\n您将与谁合作\n\n \n\n您将向NEST（网络工程与安全技术）总监汇报，并将在公司信息安全（CIS）团队内以及Nike内部跨职能工作。您将定期与Nike业务和全球技术团队会面。\n\n \n\n我们在寻找谁\n\n \n\n我们正在寻找一位高级安全工程师。该角色为一个24x7的专职安全工程师团队提供实践技术和战术专业知识，专注于维护操作稳定性，同时降低风险，并且是一个多元化的跨职能团队的一部分… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
 "first_seen": "2026-12-05",
@@ -108197,6 +109484,17 @@
 "score": 0,
 "title": "[Global] 高级软件工程师，分布式系统 LiveKit 🇩🇪 远程, 德国 ⏱ 全职 💰 ¥90万 - ¥200万/年 查看人数 5小时前 5小时前 关于LiveKit LiveKit正在通过提供支持多模态AI接口的必要网络基础设施来革命化AI领域，使"
 },
+"https://yuanchengdao.com/job/remote-staff-software-engineer-front-end-web-ui-platform-github-inc-757855": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 高级软件工程师，前端网页用户界面平台 \n GitHub, Inc. \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 全职 \n 💰 ¥9.6万 - ¥24.7万/年 \n \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 关于GitHub\n\nGitHub是全球领先的代理软件开发平台 - 由Copilot驱动，构建、扩展和交付安全软件。超过1.8亿开发者，包括90%以上的财富100强公司，使用GitHub进行协作，超过77,000个组织已采用GitHub Copilot。\n\n地点\n\n在这个角色中，您可以在美国远程工作。\n\n概述\n\nGitHub的核心用户体验组织负责GitHub.com背后的前端平台：架构、工具和标准，使数百名工程师能够交付快速、可访问、一致和可靠的用户界面。我们正在寻找一位首席软件工程师，以设定该平台的技术方向，并提升前端为数百万开发者所能做的事情的上限。\n\n这是一个系统角色，而不是单一团队角色。您将跨越前端在规模上的重叠关注点：性能、… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-l</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "githubinc",
+"link": "https://yuanchengdao.com/job/remote-staff-software-engineer-front-end-web-ui-platform-github-inc-757855",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US/Global] 高级软件工程师，前端网页用户界面平台 GitHub, Inc."
+},
 "https://yuanchengdao.com/job/remote-staff-software-engineer-mobile-development-productivity-stripe-747223": {
 "desc": "<p>yuanchengdao · 高级软件工程师，移动开发生产力 \n Stripe \n \n \n \n 🇩🇪 任意地点, 德国 \n ⏱ 全职 \n 💰 ¥156万 - ¥224万/年 \n \n \n \n \n \n 查看人数 \n \n 5小时前 \n \n \n\n \n \n 5小时前\n \n \n \n\n \n \n 我们是谁关于StripeStripe是一个为企业提供金融基础设施的平台。数百万公司——从世界上最大的企业到最雄心勃勃的初创公司——都使用Stripe来接受支付、增加收入并加速新的商业机会。我们的使命是提高互联网的GDP，我们面临着巨大的工作量。这意味着您有前所未有的机会将全球经济带入每个人的触手可及之处，同时做您职业生涯中最重要的工作。\n\n关于团队移动开发生产力团队使构建、测试和发布Stripe的移动应用程序和设备集成软件变得快速、可靠和安全。该团队负责移动开发平台的端到端，包括开发环境、模拟器和仿真器、持续集成、自动化测试、构建和发布。我们支持在iOS、Android、React Native、Kotlin Multiplatfo… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
 "first_seen": "2026-12-11",
@@ -108328,6 +109626,17 @@
 "posted": "2026-12-28",
 "score": 0,
 "title": "[Global] 技术负责人，前景，飞轮 Jobfern 🇩🇪 远程, 德国 ⏱ 全职 查看人数 3小时前 3小时前 在HubSpot，我们的使命是帮助数百万组织更好地成长。我们的平台被全球企业用于管理他们的营销、销售、服务和运营——在后台，我们的产品旨在为"
+},
+"https://yuanchengdao.com/job/remote-technical-lead-xstore-qa-valtech-757858": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 技术负责人 Xstore QA \n Valtech \n \n \n \n 🇬🇧 远程, 英国 \n ⏱ 全职 \n \n \n 🗣️ 需英语中高级 \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 为什么选择Valtech？我们是体验创新公司——全球最知名品牌的可信合作伙伴。我们为员工提供成长机会、以价值为导向的文化、国际职业生涯以及塑造体验未来的机会。机会在Valtech，您将发现一个旨在持续学习、有意义影响和专业成长的环境。无论您是在开创新的数字解决方案、挑战传统思维，还是构建下一代客户体验，您的工作都将帮助转变行业。我们为以下内容感到自豪：我们所做的工作和推动的创新；我们的分享、关心和勇敢的价值观；促进创造力、多样性和自主权的工作文化；我们的无国界全球框架，使无缝协作成为可能。角色作为[职位名称]，您对体验创新充满热情，渴望推动可能性的边界。您带来了[X年]的经验、成长心态和创造持久影响的动力。如果您是：一个好奇的问题解… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情</p>",
+"first_seen": "2027-01-02",
+"hits": 1,
+"key": "xstoreqavaltech",
+"link": "https://yuanchengdao.com/job/remote-technical-lead-xstore-qa-valtech-757858",
+"posted": "2027-01-02",
+"score": 1,
+"title": "[Global] 技术负责人 Xstore QA Valtech"
 },
 "https://yuanchengdao.com/job/remote-technical-pm-apetan-consulting-729012": {
 "desc": "<p>yuanchengdao · 远程 - 技术项目经理 \n Apetan Consulting \n \n \n \n 🇺🇸 远程, 美国 \n ⏱ 合同 \n \n \n \n \n 10小时前 \n \n \n\n \n \n 10小时前\n \n \n \n\n \n \n 角色：技术项目经理\n\n100% 远程\n\n合同：6 个月 + 定期续签\n\n技术项目经理的主要职责包括管理战略数据管理项目，识别和管理程序问题和风险的解决方案，促进每日 Scrum 和状态会议，管理项目进度和交付，识别障碍并使用敏捷方法应对范围/预算的变化。该候选人还将负责与数据管理职能负责人密切合作，制定项目时间表和资源需求。\n\n职责\n\n以协作和战略的方式管理跨技术团队的战略数据管理项目。寻找具有多年经验的人，能够管理大量技术交付实施项目，并能够同时管理多个项目。\n\n处理问题和升级的经验\n识别、记录、解决、减轻和升级程序问题和风险。\n与外部供应商、项目团队和领导层进行会议和讨论，以消除障碍或解决范围、进度或预算的变化。\n使用敏捷方法管… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Axiom</p>",
@@ -108837,6 +110146,17 @@
 "posted": "2026-12-29",
 "score": 0,
 "title": "[US] 敏捷教练 - 远程 - 3个月 - RTG Robusta Technology Group"
+},
+"https://yuanchengdao.com/job/search-social-media-specialist-temporary-fully-remote-in-colorado-only-vladimir--757852": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · 搜索与社交媒体专员（临时）（仅限科罗拉多州全远程） \n Vladimir Jones \n \n \n \n 🇺🇸 任何地方, 美国 \n \n 💰 ¥173 - ¥216/时 \n 📍 仅限美国 \n \n \n \n \n 查看人数 \n \n 2小时前 \n \n \n\n \n \n 2小时前\n \n \n \n\n \n \n 搜索与社交媒体专员（临时）（仅限科罗拉多州全远程）\n\n\n\n\n\n\n职位简介：\n\n\nVladimir Jones正在寻找一名临时的搜索与社交媒体专员，以支持在各种客户和行业中执行、管理和优化付费搜索和付费社交媒体活动。该职位将隶属于我们的综合媒体与数据（IM&amp;D）团队，并与媒体规划、激活和优化专业人员合作。\n\n\n\n\n\n\n这是一个完全远程的临时W-2雇佣机会，预计持续三个月。申请者必须居住在科罗拉多州，并在整个雇佣期间保持科罗拉多州的居住身份。\n\n\n\n\n\n\n职责包括：\n\n\n\n\n在多个广告平台上执行和优化付费搜索和付费社交媒体活动。\n支持活动设置、实施和持续的性能优化。\n监控活动性能、预算进度和关键绩效指标。\n进行关键词研究、受众分析和竞争… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path s</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "vladimirjones",
+"link": "https://yuanchengdao.com/job/search-social-media-specialist-temporary-fully-remote-in-colorado-only-vladimir--757852",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US] 搜索与社交媒体专员（临时）（仅限科罗拉多州全远程） Vladimir Jones"
 },
 "https://yuanchengdao.com/job/security-engineer-application-ai-remote-brain-co-721280": {
 "desc": "<p>yuanchengdao · 安全工程师，应用与人工智能（远程） \n Brain Co. \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥130万 - ¥220万/年 \n \n \n \n 21分钟前 \n \n \n\n \n \n 21分钟前\n \n \n \n\n \n \n 我们的使命重建全球经济以适应人工智能时代。\n\n关于Brain Co.大多数经济是在人工智能之前建立的。Brain Co.建立以人工智能为首的组织，以便每个人依赖的机构能够服务更多的人，承担更大的挑战，并追求那些曾经遥不可及的想法。\n\n我们的工程师、运营人员和领域专家与内部人员合作，重新思考工作如何完成，首个工作流程在几周内上线。Brain Co.已经在政府和财富2000强公司内部部署，推动每年数亿的影响。\n\n为什么现在Brain Co.正在扩展其产品、平台和团队，覆盖旧金山、纽约、伦敦、阿布扎比和多哈。\n\n您将加入来自Palantir、Meta、Harvey、Ramp和Anduril的200多名员工，其中许多是前创始人。这里的每个人… \n\n \n\n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n \n \n Gordian</p>",
@@ -110246,6 +111566,17 @@
 "posted": "2026-12-25",
 "score": 0,
 "title": "[US] 用户体验设计师 (UX/UI/品牌) (远程, 美国本地, 合同工) Variate"
+},
+"https://yuanchengdao.com/job/veeva-crm-business-analyst-remote-united-states-slipstream-it-757907": {
+"bow": 0.0,
+"desc": "<p>yuanchengdao · Veeva CRM业务分析师 - 远程，美国 \n Slipstream IT \n 新 \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n \n \n \n \n \n \n 查看人数 \n \n 30分钟前 \n \n \n\n \n \n 30分钟前\n \n \n \n\n \n \n 在Slipstream，我们致力于简化IT支持并提供管理解决方案，采用战略咨询和全球领导管理的方法。我们的解决方案专门为新兴制药和生物技术组织设计。\n\nSlipstream的行业领先解决方案使客户摆脱内部IT的需求，能够迅速推进他们的使命。由一个在一起工作超过10年的领导团队领导，您将加入一个经过验证的团队、文化和战略，以推动IT外包行业的创新，同时在内部成长的机会中发展您的技能。\n\n职位概述\n\n我们正在寻找一位对帮助生命科学公司转变与医疗专业人士互动方式充满热情的Veeva CRM业务分析师。在这个角色中，您将直接与客户合作，了解他们的业务需求，设计可扩展的CRM解决方案，并成功交付Veeva CRM实施。\n\n如果您喜欢与利益相关… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke</p>",
+"first_seen": "2027-01-02",
+"hits": 0,
+"key": "veevacrmslipstreamit",
+"link": "https://yuanchengdao.com/job/veeva-crm-business-analyst-remote-united-states-slipstream-it-757907",
+"posted": "2027-01-02",
+"score": 0,
+"title": "[US/Global] Veeva CRM业务分析师 - 远程，美国 Slipstream IT 新"
 },
 "https://yuanchengdao.com/job/web-engineer-iii-remote-onx-742890": {
 "desc": "<p>yuanchengdao · 网络工程师 III [远程] \n onX \n \n \n \n 🇺🇸 任何地方, 美国 \n ⏱ 全职 \n 💰 ¥90万 - ¥102万/年 \n \n \n \n \n \n 查看人数 \n \n 6小时前 \n \n \n\n \n \n 6小时前\n \n \n \n\n \n \n 关于 onX 我们是一支建设者、冒险者和冒险者的团队，利用技术帮助人们自信地探索户外。我们的使命是唤醒每个人内心的冒险者，我们构建的产品优化每一次户外体验，并激励人们走出去，走得更远。\n\n我们是一家高速增长的科技公司。节奏很快，工作需要毅力，模糊性是工作的一部分。随着世界的变化，我们不断适应——持续演变我们的构建、优先级和交付方式。\n\n我们的业务发展迅速，真正有机会塑造我们接下来构建的内容。我们的每个垂直领域——狩猎、越野、后山和钓鱼——都处于不同的成熟阶段，这意味着您所遇到的挑战和您所产生的影响将根据您所在的位置和业务的需求而有所不同。\n\n我们以实验的心态运作，不断迭代和改进我们解决问题的方式。我们期望我们的员工明智而负责任地使用… \n\n \n\n \n \n \n \n \n \n \n 申请\n \n \n \n \n 详情\n \n \n \n \n \n \n \n \n \n &lt;div class=&quot;job-row border-b</p>",
